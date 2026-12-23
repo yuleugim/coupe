@@ -34,7 +34,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/lib/recipeMarks.ts` — loads and saves tried and favorite marks.
 - `src/lib/bar.ts` — Supabase bar-ingredient list, add, and remove operations.
 - `src/components/` — reusable layout, status, and recipe UI components.
-- `src/pages/` — login, bar, suggestions, and recipe detail routes.
+- `src/pages/` — login, privacy policy, bar, suggestions, and recipe detail routes. Google sign-in requires the public privacy policy, so update it when the app stores something new or uses a new service.
 - `supabase/schema.sql` — schema and RLS policies for a new Supabase project.
 
 ## Setup and reproduction commands
@@ -63,7 +63,7 @@ VITE_SUPABASE_ANON_KEY=your-public-anon-key
 
 ## Vite output and SPA hosting
 
-The app uses `BrowserRouter` with `/login`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
+The app uses `BrowserRouter` with `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
 
 Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `index.html` for addresses that don't match a file. The Worker has no script. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
 

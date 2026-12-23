@@ -1,5 +1,5 @@
 import { Suspense, useState } from "react";
-import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthProvider";
 import { LicenseNotice } from "./LicenseNotice";
 
@@ -45,6 +45,7 @@ export function Layout() {
       <footer className="app-footer">
         <p>Recipe data and attribution are provided by the sources linked on each recipe.</p>
         <LicenseNotice />
+        <p><Link to="/privacy">Privacy policy</Link></p>
       </footer>
     </div>
   );

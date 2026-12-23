@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Navigate, useLocation, useNavigate } from "react-router-dom";
+import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { LicenseNotice } from "../components/LicenseNotice";
 
@@ -113,6 +113,7 @@ export function LoginPage() {
       </section>
       <footer className="login-notice">
         <LicenseNotice />
+        <p><Link to="/privacy">Privacy policy</Link></p>
       </footer>
     </main>
   );

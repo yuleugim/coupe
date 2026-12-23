@@ -86,7 +86,7 @@ These commands need Git. `npm run build` never downloads or regenerates data.
 
 `vite.config.ts` enables the React plugin and Vitest jsdom setup. There are no custom development-server proxy or production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
 
-The app uses `BrowserRouter` with `/login`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
+The app uses `BrowserRouter` with `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
 
 ## Hosting
 
