@@ -39,20 +39,41 @@ export interface RecipeSource {
   id: string;
   name: string;
   url: string;
-  recipeUrl: string;
   attribution: string;
   reuseNote: string;
+}
+
+export interface RecipeAttribution {
+  role: string;
+  name: string;
+  location: string | null;
+  url: string | null;
+}
+
+export interface RecipeReference {
+  type: string;
+  title: string;
+  detail: string | null;
+  url: string | null;
 }
 
 export interface Cocktail {
   id: string;
   name: string;
+  // Only Bar Assistant recipes have one.
+  description?: string;
   ingredients: CocktailIngredient[];
   method: string;
   steps: string[];
   glass: string;
+  // Ice and serving style. Only Indexotica recipes have it.
+  servedOn?: string;
   garnish: string;
   tags: string[];
+  // Who made the drink.
+  attributions: RecipeAttribution[];
+  // Where the recipe was published.
+  references: RecipeReference[];
   source: RecipeSource;
 }
 

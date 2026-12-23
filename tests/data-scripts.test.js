@@ -3,6 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { buildCatalogs, writeCatalogs } from "../scripts/build-cocktails.cjs";
+import { findGarnish } from "../scripts/indexotica-garnish.cjs";
 import { compareCatalogs, formatReport } from "../scripts/compare-catalogs.cjs";
 
 const source = path.resolve("tests/fixtures/bar-assistant");
@@ -56,6 +57,20 @@ describe("catalog generator", () => {
     expect(tonic.ingredients[2]).toMatchObject({ required: false, optional: true });
   });
 
+  it("keeps the description, creator, and source of a recipe", () => {
+    const [sour, tonic] = buildCatalogs(source).cocktails.recipes;
+
+    expect(sour).toMatchObject({
+      description: "A test drink.\n\nSecond paragraph.",
+      attributions: [{ role: "Created by", name: "Test Author", location: null, url: null }],
+      references: [
+        { type: "Website", title: "example.com", detail: null, url: "https://www.example.com/test-sour" },
+      ],
+    });
+    expect(tonic).toMatchObject({ attributions: [], references: [] });
+    expect(tonic).not.toHaveProperty("description");
+  });
+
   it("writes the same files whether or not earlier output exists", () => {
     const empty = makeTempDir();
     const used = makeTempDir();
@@ -102,20 +117,67 @@ describe("Indexotica recipes", () => {
     ]);
   });
 
-  it("writes its own steps for book recipes and credits the book", () => {
-    const { steps, source: credit } = find("indexotica-melon-fizz");
+  it("writes its own steps for book recipes", () => {
+    const { steps } = find("indexotica-melon-fizz");
     expect(steps).toEqual([
       "Shake everything except the Club soda with ice.",
       "Strain into a highball glass over ice.",
       "Top with the Club soda.",
     ]);
-    expect(credit.attribution).toContain("Test Book, page 12; created by Test Author");
+  });
+
+  it("keeps the glass, serving style, and garnish without the book's wording", () => {
+    const recipe = find("indexotica-melon-fizz");
+    expect(recipe).toMatchObject({
+      method: "Shake",
+      glass: "Highball",
+      servedOn: "Over ice cubes",
+      garnish: "Lime wheel and mint sprig",
+    });
+    expect(JSON.stringify(recipe)).not.toContain("Wording copied");
+    expect(find("indexotica-channel-drink").garnish).toBe("Not specified");
+  });
+
+  it("lists who made a drink apart from where it was published", () => {
+    const { attributions, references } = find("indexotica-melon-fizz");
+    expect(attributions).toEqual([
+      { role: "Created by", name: "Test Author", location: null, url: null },
+      { role: "Bar", name: "Test Bar", location: "New York, NY", url: null },
+    ]);
+    expect(references).toEqual([
+      { type: "Book", title: "Test Book", detail: "page 12", url: null },
+      {
+        type: "Video",
+        title: "Test Channel",
+        detail: null,
+        url: "https://www.youtube.com/watch?v=def456&t=30s",
+      },
+    ]);
   });
 
   it("keeps Indexotica's own steps for videos and links to the video", () => {
-    const { steps, source: credit } = find("indexotica-channel-drink");
+    const { steps, references } = find("indexotica-channel-drink");
     expect(steps).toEqual(["Stir and strain."]);
-    expect(credit.recipeUrl).toBe("https://www.youtube.com/watch?v=abc123");
+    expect(references[0].url).toBe("https://www.youtube.com/watch?v=abc123");
+  });
+});
+
+describe("garnish from instructions", () => {
+  it.each([
+    ["Garnish with the lime wedge.", "Lime wedge"],
+    ["Pour into a mug and garnish with mint, an orchid, and a lime wheel.", "Mint, orchid, and lime wheel"],
+    ["Garnish with 6 lime wheels and serve with a ladle and punch glasses.", "6 lime wheels"],
+    ["Garnish with a pineapple fan (thin-sliced half moon).", "Pineapple fan"],
+    ["Express the lemon twist over the drink, then place it in the drink.", "Lemon twist"],
+    ["Express the lemon twist over the drink and discard.", "Lemon twist (expressed, then discarded)"],
+    ["Garnish with a mint bouquet and dust the top of the drink with powdered sugar.", "Mint bouquet; powdered sugar"],
+    ["Grate some nutmeg over the top of the drink.", "Grated nutmeg"],
+    ["Lime wheel for garnish.", "Lime wheel"],
+    ["Strain into a coupe. No garnish.", "None"],
+    ["Shake with ice, then strain into a coupe.", null],
+    ["Garnish as desired.", null],
+  ])("reads %j as %j", (sentence, garnish) => {
+    expect(findGarnish([sentence])).toBe(garnish);
   });
 });
 

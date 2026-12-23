@@ -15,7 +15,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
 - **Ingredient search:** Options come from `ingredients.json`. Exact matches are listed first, and matches that come only from a substitute are listed last.
 - **Suggestion search, filters, and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, filters to favorites or recipes not tried yet, and sorts by best match or name. Every word must match. The page draws 60 cocktails at a time. It keeps its view in the URL as `q`, `sort`, `favorites`, and `untried`.
-- **Recipe details:** Measurements, preparation steps, glass, and garnish information are shown with the source name, direct source URL, original recipe URL, attribution, and reuse note.
+- **Recipe details:** Each page shows the description, preparation, glass, serving style, garnish, measurements, and steps that the source provides. Attributions (who made the drink) and references (where it was published) are separate lists, followed by the data source with its link and reuse note.
 
 ## Suggested structure
 
@@ -26,6 +26,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `scripts/fetch-sources.cjs` — downloads those commits into `.cache/`.
 - `scripts/build-cocktails.cjs` — generates both catalogs (`npm run build:data`).
 - `scripts/build-indexotica.cjs` — converts Indexotica's recipes, leaves out drinks Coupe has, and matches bottles to ingredients.
+- `scripts/indexotica-garnish.cjs` — finds the garnish in Indexotica's written instructions.
 - `scripts/indexotica-names.json` — names that Indexotica's categories alone don't match to Coupe's.
 - `scripts/update-sources.cjs` — moves to the newest commits and reports the changes (`npm run update:data`).
 - `scripts/validate-cocktails.cjs` — checks both catalogs. It repeats the matching rules in `src/lib/matching.ts`, so change them together.
@@ -74,7 +75,7 @@ Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 108 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 125 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (644 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 - **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution
@@ -83,7 +84,7 @@ Checked on 2026-12-23:
 
 - `LICENSE`, which is also Indexotica's license;
 - the [Bar Assistant MIT license](https://github.com/bar-assistant/data/blob/v5/LICENSE) and local notice in `src/data/bar-assistant-LICENSE.txt`, including the Bar Assistant copyright and permission notice;
-- the source registry and per-recipe direct/original source links, attribution, and reuse notes in `src/data/cocktails.json`;
+- the source registry and per-recipe source links, attributions, references, and reuse notes in `src/data/cocktails.json`;
 - the source review in `src/data/cocktail-source-audit.json`.
 
-Descriptions and images are omitted. Mixel proprietary recipes, descriptions, and images were not copied.
+Images are omitted. Bar Assistant's descriptions are included. Mixel proprietary recipes, descriptions, and images were not copied.

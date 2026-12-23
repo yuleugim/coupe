@@ -779,6 +779,11 @@ button {
   color: var(--muted);
 }
 
+.recipe-description {
+  max-width: 70ch;
+  white-space: pre-line;
+}
+
 .recipe-meta {
   display: flex;
   flex-wrap: wrap;
@@ -809,6 +814,19 @@ button {
 
 .recipe-steps li {
   margin-bottom: 8px;
+}
+
+.credit-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credit-list span {
+  margin-right: 6px;
+  color: var(--muted);
 }
 
 .source-panel {

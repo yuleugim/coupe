@@ -17,13 +17,8 @@ function normalize(value) {
   return String(value).trim().toLowerCase().replace(/\s+/g, " ");
 }
 
-function isHttpsUrl(value) {
-  if (typeof value !== "string") return false;
-  try {
-    return new URL(value).protocol === "https:";
-  } catch {
-    return false;
-  }
+function isWebUrl(value) {
+  return URL.canParse(value) && /^https?:$/.test(new URL(value).protocol);
 }
 
 function option(name) {
@@ -51,17 +46,37 @@ function directSourceUrl(id) {
   return `https://github.com/bar-assistant/data/blob/v5/data/cocktails/${encodeURIComponent(id)}/data.json`;
 }
 
-function sourceAttribution(originalSource) {
-  if (isHttpsUrl(originalSource)) {
-    const label = originalSource.includes("iba-world.com")
-      ? "IBA"
-      : new URL(originalSource).hostname;
-    return `Recipe data from Bar Assistant (MIT); original source: ${label}.`;
-  }
-  if (typeof originalSource === "string" && originalSource.trim()) {
-    return `Recipe data from Bar Assistant (MIT); original source: ${originalSource} (no HTTPS URL).`;
-  }
-  return "Recipe data from Bar Assistant (MIT); original source not provided.";
+// Where the recipe was published. Bar Assistant's source is a link or free text.
+function buildReferences({ source }) {
+  const text = typeof source === "string" ? source.trim() : "";
+  // Bar Assistant's own placeholder for a recipe that was typed in.
+  if (!text || text === "Raw text input") return [];
+  if (!isWebUrl(text)) return [{ type: "Source", title: text, detail: null, url: null }];
+  const site = new URL(text).hostname.replace(/^www\./, "");
+  return [
+    {
+      type: site === "youtube.com" ? "Video" : "Website",
+      title: site === "iba-world.com" ? "IBA" : site,
+      detail: null,
+      url: text
+    }
+  ];
+}
+
+// Who made the drink.
+function buildAttributions({ author, origin_bar: bar }) {
+  return [
+    ["Created by", author],
+    ["Bar", bar]
+  ]
+    .filter(([, name]) => typeof name === "string" && name.trim())
+    .map(([role, name]) => ({ role, name: name.trim(), location: null, url: null }));
+}
+
+// A few descriptions use Markdown bold, which the app would show as asterisks.
+function cleanDescription(description) {
+  if (typeof description !== "string") return null;
+  return description.replace(/\r\n/g, "\n").replaceAll("**", "").trim() || null;
 }
 
 function parseSteps(instructions) {
@@ -138,28 +153,29 @@ function buildIngredient(definitions, ingredient) {
 
 function buildRecipe(definitions, recipe) {
   const directUrl = directSourceUrl(recipe._id);
-  const originalSource = typeof recipe.source === "string" ? recipe.source : null;
-  const recipeUrl = isHttpsUrl(originalSource) ? originalSource : directUrl;
   const ingredients = [...(recipe.ingredients || [])]
     .sort((a, b) => (a.sort ?? 0) - (b.sort ?? 0))
     .map((ingredient) => buildIngredient(definitions, ingredient));
 
+  const description = cleanDescription(recipe.description);
   return {
     id: recipe._id,
     name: recipe.name,
+    ...(description && { description }),
     ingredients,
     method: recipe.method || unspecified,
     steps: parseSteps(recipe.instructions),
     glass: recipe.glass || unspecified,
     garnish: recipe.garnish || unspecified,
     tags: Array.isArray(recipe.tags) ? recipe.tags : [],
+    attributions: buildAttributions(recipe),
+    references: buildReferences(recipe),
     source: {
       id: "bar-assistant-data",
       name: "Bar Assistant data",
       url: directUrl,
-      recipeUrl,
-      attribution: sourceAttribution(originalSource),
-      reuseNote: "Seeded from the v5 data; descriptions and images omitted."
+      attribution: "Recipe data from Bar Assistant (MIT).",
+      reuseNote: "Seeded from the v5 data; images omitted."
     }
   };
 }
@@ -172,7 +188,7 @@ const barAssistantSource = {
   licenseUrl: "https://github.com/bar-assistant/data/blob/v5/LICENSE",
   copyright: "Copyright (c) 2026 Bar Assistant",
   attribution: "Recipe data from Bar Assistant; original recipe sources are linked by each recipe.",
-  reuseNote: "MIT-licensed JSON seed; descriptions and images omitted.",
+  reuseNote: "MIT-licensed JSON seed; images omitted.",
   licenseNoticeFile: "bar-assistant-LICENSE.txt"
 };
 

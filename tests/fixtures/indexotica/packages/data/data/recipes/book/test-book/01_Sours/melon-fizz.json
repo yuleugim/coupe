@@ -9,7 +9,13 @@
     { "name": "Test Melon", "type": "liqueur", "quantity": { "amount": 0.5, "unit": "oz" } },
     { "name": "Seltzer", "type": "soda", "quantity": { "amount": 1, "unit": "unit" } }
   ],
-  "instructions": ["Wording copied from the book."],
-  "attributions": [{ "relation": "recipe author", "source": "Test Author" }],
-  "refs": [{ "type": "book", "title": "test-book", "page": 12 }]
+  "instructions": ["Wording copied from the book.", "Garnish with the lime wheel and a mint sprig, and serve with a straw."],
+  "attributions": [
+    { "relation": "recipe author", "source": "Test Author" },
+    { "relation": "bar", "source": "Test Bar", "location": "New York, NY" }
+  ],
+  "refs": [
+    { "type": "book", "title": "Test Book", "page": 12 },
+    { "type": "youtube", "videoId": "def456", "channel": "test-channel", "start": 30 }
+  ]
 }

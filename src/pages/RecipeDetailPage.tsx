@@ -7,6 +7,8 @@ import {
   type CocktailIngredient,
 } from "../lib/recipes";
 
+const unspecified = "Not specified";
+
 interface RecipeLocationState {
   suggestionsSearch?: string;
 }
@@ -37,7 +39,13 @@ export function RecipeDetailPage() {
     );
   }
 
-  const source = recipe.source;
+  const { source, attributions, references } = recipe;
+  const details = [
+    ["Preparation", recipe.method],
+    ["Glass", recipe.glass],
+    ["Served", recipe.servedOn],
+    ["Garnish", recipe.garnish],
+  ].filter(([, value]) => value && value !== unspecified);
 
   return (
     <article className="recipe-detail" aria-labelledby="recipe-title">
@@ -57,14 +65,12 @@ export function RecipeDetailPage() {
       </header>
       {marksError && <p className="message message-error" role="alert">{marksError}</p>}
 
+      {recipe.description && <p className="recipe-description">{recipe.description}</p>}
+
       <div className="recipe-meta">
-        {recipe.glass && recipe.glass !== "Not specified" && (
-          <p><strong>Glass:</strong> {recipe.glass}</p>
-        )}
-        {recipe.method && <p><strong>Method:</strong> {recipe.method}</p>}
-        {recipe.garnish && recipe.garnish !== "Not specified" && (
-          <p><strong>Garnish:</strong> {recipe.garnish}</p>
-        )}
+        {details.map(([label, value]) => (
+          <p key={label}><strong>{label}:</strong> {value}</p>
+        ))}
       </div>
 
       <section aria-labelledby="ingredients-title">
@@ -88,19 +94,47 @@ export function RecipeDetailPage() {
       </section>
 
       <section aria-labelledby="steps-title">
-        <h2 id="steps-title">Method</h2>
+        <h2 id="steps-title">Steps</h2>
         <ol className="recipe-steps">
           {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
         </ol>
       </section>
 
+      {attributions.length > 0 && (
+        <section aria-labelledby="attributions-title">
+          <h2 id="attributions-title">Attributions</h2>
+          <ul className="credit-list">
+            {attributions.map(({ role, name, location: place, url }, index) => (
+              <li key={index}>
+                <span>{role}</span>{" "}
+                {url ? <a href={url} target="_blank" rel="noreferrer">{name}</a> : name}
+                {place && `, ${place}`}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {references.length > 0 && (
+        <section aria-labelledby="references-title">
+          <h2 id="references-title">References</h2>
+          <ul className="credit-list">
+            {references.map(({ type, title, detail, url }, index) => (
+              <li key={index}>
+                <span>{type}</span>{" "}
+                {url ? <a href={url} target="_blank" rel="noreferrer">{title}</a> : title}
+                {detail && `, ${detail}`}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="source-panel" aria-labelledby="source-title">
-        <h2 id="source-title">Source and attribution</h2>
+        <h2 id="source-title">Recipe data</h2>
         <p><strong>{source.name}</strong></p>
         <p>
           <a href={source.url} target="_blank" rel="noreferrer">Direct source</a>
-          {" · "}
-          <a href={source.recipeUrl} target="_blank" rel="noreferrer">Original recipe</a>
         </p>
         <p>{source.attribution}</p>
         <p>{source.reuseNote}</p>

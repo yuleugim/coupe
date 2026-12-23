@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const { findGarnish } = require("./indexotica-garnish.cjs");
 const nameTable = require("./indexotica-names.json");
 
 const source = {
@@ -44,6 +45,21 @@ const glasses = {
   "footed pilsner": "Pilsner",
   goblet: "Goblet",
   "wine glass": "Wine"
+};
+
+const servedOn = {
+  up: "Up, without ice",
+  "ice cubes": "Over ice cubes",
+  "big rock": "Over one large ice cube",
+  "crushed ice": "Over crushed ice",
+  blended: "Blended with ice"
+};
+
+const credits = {
+  "recipe author": "Created by",
+  "adapted by": "Adapted by",
+  bar: "Bar",
+  book: "Book"
 };
 
 const glassPhrases = {
@@ -313,61 +329,88 @@ function generateSteps(recipe, ingredients, glass) {
   return steps;
 }
 
-function describeOrigin(recipe, collection) {
-  const ref = recipe.refs?.[0];
-  let origin = collection.name;
-  let url = null;
-  if (ref?.type === "book") origin = `${collection.name}, page ${ref.page}`;
-  if (ref?.type === "youtube") url = `https://www.youtube.com/watch?v=${encodeURIComponent(ref.videoId)}`;
-  if (ref?.type === "website") {
-    origin = ref.name;
-    url = ref.url;
-  }
-  if (ref?.type === "podcast") url = ref.episodeLink ?? null;
-
-  const credits = (recipe.attributions ?? []).map(({ relation, source: who }) =>
-    ({
-      "recipe author": `created by ${who}`,
-      "adapted by": `adapted by ${who}`,
-      bar: `from ${who}`,
-      book: `first in ${who}`
-    })[relation]
-  );
-  return {
-    text: [origin, ...new Set(credits.filter(Boolean))].join("; "),
-    url: typeof url === "string" && url.startsWith("https://") ? url : null
-  };
+function httpsUrl(value) {
+  return typeof value === "string" && value.startsWith("https://") ? value : null;
 }
 
-function buildRecipe({ recipe, relativePath, collection, fromBook }, resolveName) {
-  const ingredients = recipe.ingredients.map((entry) => buildIngredient(entry, resolveName));
+// Who made the drink.
+function buildAttributions(recipe) {
+  return (recipe.attributions ?? []).map(({ relation, source: name, location, url }) => {
+    if (!credits[relation]) throw new Error(`Unknown Indexotica attribution: ${relation}`);
+    return { role: credits[relation], name, location: location ?? null, url: httpsUrl(url) };
+  });
+}
+
+// Where the recipe was published.
+function buildReference(ref, collectionNames) {
+  switch (ref.type) {
+    case "book":
+      return { type: "Book", title: ref.title, detail: `page ${ref.page}`, url: null };
+    case "youtube": {
+      const start = ref.start ? `&t=${ref.start}s` : "";
+      return {
+        type: "Video",
+        title: collectionNames.get(ref.channel) ?? ref.channel,
+        detail: null,
+        url: `https://www.youtube.com/watch?v=${encodeURIComponent(ref.videoId)}${start}`
+      };
+    }
+    case "website":
+      return { type: "Website", title: ref.name, detail: null, url: httpsUrl(ref.url) };
+    case "podcast":
+      return { type: "Podcast", title: ref.episodeTitle, detail: null, url: httpsUrl(ref.episodeLink) };
+    default:
+      throw new Error(`Unknown Indexotica reference: ${ref.type}`);
+  }
+}
+
+// A recipe without references still sits in the folder of a book, channel or podcast.
+function buildReferences({ recipe, collection, kind, collectionNames }) {
+  if (!recipe.refs?.length) {
+    const type = { book: "Book", podcast: "Podcast", "youtube-channel": "Video" }[kind];
+    if (!type) throw new Error(`Unknown Indexotica collection: ${kind}`);
+    return [{ type, title: collection.name, detail: null, url: null }];
+  }
+  return recipe.refs.map((ref) => buildReference(ref, collectionNames));
+}
+
+function buildRecipe(entry, resolveName) {
+  const { recipe, relativePath, kind } = entry;
+  const ingredients = recipe.ingredients.map((raw) => buildIngredient(raw, resolveName));
   const glass = glasses[recipe.glassware];
   if (!glass) throw new Error(`Unknown Indexotica glass: ${recipe.glassware}`);
+  const served = servedOn[recipe.served_on];
+  if (!served) throw new Error(`Unknown Indexotica serving style: ${recipe.served_on}`);
 
   const written = (recipe.instructions ?? []).map((step) => step.trim()).filter(Boolean);
-  const generated = fromBook || written.length === 0;
+  const generated = kind === "book" || written.length === 0;
   const url = `https://github.com/sboudrias/cocktails/blob/main/packages/data/data/recipes/${relativePath
     .split("/")
     .map(encodeURIComponent)
     .join("/")}`;
-  const origin = describeOrigin(recipe, collection);
+  const slug = path.posix.basename(relativePath, ".json");
+  const garnish = findGarnish(written, slug);
   return {
-    id: `indexotica-${path.posix.basename(relativePath, ".json")}`,
+    id: `indexotica-${slug}`,
     name: recipe.name,
     ingredients,
     method: methods[recipe.preparation] ?? "Not specified",
     steps: generated ? generateSteps(recipe, ingredients, glass) : written,
     glass,
-    garnish: "Not specified",
+    servedOn: served,
+    garnish: garnish ?? "Not specified",
     tags: [],
+    attributions: buildAttributions(recipe),
+    references: buildReferences(entry),
     source: {
       id: source.id,
       name: source.name,
       url,
-      recipeUrl: origin.url ?? url,
-      attribution: `Recipe data from Indexotica (AGPL-3.0); original source: ${origin.text}.`,
+      attribution: "Recipe data from Indexotica (AGPL-3.0).",
       reuseNote: generated
-        ? "Steps were generated from the listed method and glass, so a garnish may be missing."
+        ? `Steps were generated from the listed method and glass.${
+            garnish ? "" : " The source doesn't name a garnish."
+          }`
         : "Ingredient names were matched to Coupe's."
     }
   };
@@ -393,6 +436,7 @@ function chooseVersions(entries) {
 
 function loadEntries(recipesDir) {
   const collections = new Map();
+  const collectionNames = new Map();
   return listJson(recipesDir)
     .filter((file) => !path.basename(file).startsWith("_"))
     .map((file) => {
@@ -401,12 +445,14 @@ function loadEntries(recipesDir) {
       const folder = path.join(recipesDir, kind, slug);
       if (!collections.has(folder)) {
         collections.set(folder, readJson(path.join(folder, "_source.json")));
+        collectionNames.set(slug, collections.get(folder).name);
       }
       return {
         recipe: readJson(file),
         relativePath,
         collection: collections.get(folder),
-        fromBook: kind === "book"
+        kind,
+        collectionNames
       };
     });
 }

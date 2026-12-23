@@ -73,20 +73,50 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(await screen.findByRole("alert")).toHaveTextContent("Could not load your bar.");
   });
 
-  it("renders recipe source and attribution links", async () => {
+  it("shows the description, creator, and original source", async () => {
+    setup();
+    renderAt("/recipes/amaro-daiquiri");
+
+    expect(await screen.findByRole("heading", { name: "Amaro Daiquiri" })).toBeInTheDocument();
+    expect(screen.getByText(/^Winterize a warm-weather classic/)).toBeInTheDocument();
+    expect(screen.getByRole("region", { name: "Attributions" })).toHaveTextContent("Created by Paul McGee");
+    expect(screen.getByRole("link", { name: "Direct source" })).toHaveAttribute(
+      "href",
+      "https://github.com/bar-assistant/data/blob/v5/data/cocktails/amaro-daiquiri/data.json",
+    );
+    expect(screen.getByRole("link", { name: "imbibemagazine.com" })).toHaveAttribute(
+      "href",
+      "https://imbibemagazine.com/recipe/amaro-daiquiri/",
+    );
+    expect(screen.getByText("Recipe data from Bar Assistant (MIT).")).toBeInTheDocument();
+  });
+
+  it("shows how a drink is served and separates attributions from references", async () => {
+    setup();
+    renderAt("/recipes/indexotica-alexs-daiquiri");
+
+    expect(await screen.findByRole("heading", { name: "Alex's Daiquiri" })).toBeInTheDocument();
+    const details = [...document.querySelectorAll(".recipe-meta p")].map((line) => line.textContent);
+    expect(details).toEqual([
+      "Preparation: Shake",
+      "Glass: Coupe",
+      "Served: Up, without ice",
+      "Garnish: Lime wedge",
+    ]);
+    expect(screen.getByRole("region", { name: "Attributions" })).toHaveTextContent("Created by Alex Day");
+    expect(screen.getByRole("region", { name: "References" })).toHaveTextContent(
+      "Book Death & Co: Modern Classic Cocktails, page 265",
+    );
+  });
+
+  it("leaves out sections a recipe has no data for", async () => {
     setup();
     renderAt("/recipes/margarita");
 
-    expect(await screen.findByRole("heading", { name: "Margarita" })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Direct source" })).toHaveAttribute(
-      "href",
-      "https://github.com/bar-assistant/data/blob/v5/data/cocktails/margarita/data.json",
-    );
-    expect(screen.getByRole("link", { name: "Original recipe" })).toHaveAttribute(
-      "href",
-      "https://iba-world.com/margarita/",
-    );
-    expect(screen.getByText("Recipe data from Bar Assistant (MIT); original source: IBA.")).toBeInTheDocument();
+    await screen.findByRole("heading", { name: "Margarita" });
+    expect(screen.queryByRole("region", { name: "Attributions" })).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "IBA" })).toBeInTheDocument();
+    expect(screen.queryByText("Served:")).not.toBeInTheDocument();
   });
 
   it("handles an unknown recipe", async () => {

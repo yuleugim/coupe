@@ -59,7 +59,8 @@ for (const recipe of catalog.recipes) {
   check(Array.isArray(recipe.steps) && recipe.steps.length > 0 && recipe.steps.every((step) => typeof step === "string"), `steps missing: ${recipe.id}`);
   check(typeof recipe.glass === "string" && recipe.glass.length > 0, `glass missing: ${recipe.id}`);
   check(typeof recipe.garnish === "string" && recipe.garnish.length > 0, `garnish missing: ${recipe.id}`);
-  check(!Object.hasOwn(recipe, "description") && !Object.hasOwn(recipe, "images"), `description/images should be omitted: ${recipe.id}`);
+  check(!Object.hasOwn(recipe, "images"), `images should be omitted: ${recipe.id}`);
+  check(recipe.description === undefined || (typeof recipe.description === "string" && recipe.description.length > 0), `description must be text: ${recipe.id}`);
 
   for (const [index, ingredient] of recipe.ingredients.entries()) {
     const label = `${recipe.id} ingredient ${index + 1}`;
@@ -78,11 +79,26 @@ for (const recipe of catalog.recipes) {
     }
   }
 
+  check(Array.isArray(recipe.attributions), `attributions must be an array: ${recipe.id}`);
+  check(Array.isArray(recipe.references), `references must be an array: ${recipe.id}`);
+  // Bar Assistant doesn't say how a drink is served, and can lack a source.
+  if (recipe.source?.id === "indexotica") {
+    check(typeof recipe.servedOn === "string" && recipe.servedOn.length > 0, `servedOn missing: ${recipe.id}`);
+    check(recipe.references?.length > 0, `references missing: ${recipe.id}`);
+  }
+  for (const { role, name, url } of recipe.attributions ?? []) {
+    check(Boolean(role && name), `attribution needs a role and name: ${recipe.id}`);
+    check(url === null || isUrl(url), `attribution URL is invalid: ${recipe.id}`);
+  }
+  for (const { type, title, url } of recipe.references ?? []) {
+    check(Boolean(type && title), `reference needs a type and title: ${recipe.id}`);
+    check(url === null || /^https?:\/\//.test(url), `reference URL is invalid: ${recipe.id}`);
+  }
+
   const source = recipe.source;
   check(source && sourceIds.has(source.id), `unknown source id: ${recipe.id}`);
   check(source && typeof source.name === "string" && source.name.length > 0, `source name missing: ${recipe.id}`);
   check(source && isUrl(source.url), `direct source URL missing: ${recipe.id}`);
-  check(source && isUrl(source.recipeUrl), `original recipe URL missing: ${recipe.id}`);
   check(source && typeof source.attribution === "string" && source.attribution.length > 0, `recipe attribution missing: ${recipe.id}`);
   check(source && typeof source.reuseNote === "string" && source.reuseNote.length > 0, `recipe reuse note missing: ${recipe.id}`);
 }

@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 108 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 125 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (644 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -78,7 +78,9 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 - Bar Assistant comes first. An Indexotica drink is left out when Coupe already has one with the same name, ignoring capitals, accents, and text in parentheses. When Indexotica has several versions of a drink, one is kept.
 - Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle as a note, and searching for the bottle finds the ingredient.
 - An ingredient that matches nothing in Coupe becomes a new ingredient.
-- Steps for book recipes, and for recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied, so garnishes can be missing.
+- Steps for book recipes, and for recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied.
+- Indexotica has no garnish field. `scripts/indexotica-garnish.cjs` takes only the garnish from the written instructions. It is missing when a recipe has no instructions or they don't name one.
+- Both sources give attributions (who made a drink) and references (where it was published), which are stored apart. Only Bar Assistant has descriptions, and only Indexotica says how a drink is served.
 
 To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
 
@@ -152,8 +154,8 @@ Coupe is licensed under the GNU Affero General Public License v3 (see `LICENSE`)
 
 - `LICENSE`, which is also Indexotica's license;
 - the [Bar Assistant MIT license](https://github.com/bar-assistant/data/blob/v5/LICENSE) and `src/data/bar-assistant-LICENSE.txt`, including the Bar Assistant copyright and MIT permission notice;
-- the source registry and per-recipe direct/original source links in `src/data/cocktails.json`;
+- the source registry, per-recipe source links, and references in `src/data/cocktails.json`;
 - attribution and reuse notes in each recipe;
 - the source review in `src/data/cocktail-source-audit.json`.
 
-Descriptions and images are omitted. Mixel proprietary recipes, descriptions, and images were not copied.
+Images are omitted. Bar Assistant's descriptions are included, and many come from the page each recipe references. Mixel proprietary recipes, descriptions, and images were not copied.
