@@ -1,0 +1,28 @@
+{
+  "_id": "test-tonic",
+  "name": "Test Tonic",
+  "instructions": "Build over ice.",
+  "ingredients": [
+    {
+      "_id": "gin",
+      "name": "Gin",
+      "amount": 50,
+      "units": "ml",
+      "sort": 1
+    },
+    {
+      "_id": "tonic",
+      "name": "Tonic",
+      "amount": 100,
+      "sort": 2
+    },
+    {
+      "_id": "lemon-juice",
+      "name": "Lemon Juice",
+      "amount": 5,
+      "units": "ml",
+      "sort": 3,
+      "optional": true
+    }
+  ]
+}

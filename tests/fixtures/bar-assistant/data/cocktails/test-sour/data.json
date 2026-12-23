@@ -1,0 +1,34 @@
+{
+  "_id": "test-sour",
+  "name": "Test Sour",
+  "instructions": "1. Shake.\n2. Strain.",
+  "source": "https://example.com/test-sour",
+  "glass": "Coupe",
+  "method": "Shake",
+  "garnish": "Lemon wheel",
+  "tags": [
+    "Sour"
+  ],
+  "ingredients": [
+    {
+      "_id": "lemon-juice",
+      "name": "Lemon juice",
+      "amount": 30,
+      "units": "ml",
+      "sort": 2
+    },
+    {
+      "_id": "tequila",
+      "name": "Tequila",
+      "amount": 60,
+      "units": "ml",
+      "sort": 1,
+      "substitutes": [
+        {
+          "_id": "gin",
+          "name": "Gin"
+        }
+      ]
+    }
+  ]
+}
