@@ -4,28 +4,24 @@ const { execFileSync } = require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
 
-const root = path.resolve(__dirname, "..");
-const pinPath = path.join(root, "src/data/bar-assistant-source.json");
-const cacheRoot = path.join(root, ".cache", "bar-assistant");
+const { sources } = require("./data-sources.cjs");
 
-// Only the recipe and ingredient records are needed. This skips the images.
-const sparsePaths = ["/LICENSE", "/data/cocktails/*/data.json", "/data/ingredients/*/data.json"];
-
-function checkPin(pin) {
+function checkPin(source, pin) {
+  const file = path.basename(source.pinPath);
   if (!/^https:\/\/\S+$/.test(pin.repository)) {
-    throw new Error("bar-assistant-source.json: repository must be an https URL");
+    throw new Error(`${file}: repository must be an https URL`);
   }
   if (!/^[\w][\w./-]*$/.test(pin.branch)) {
-    throw new Error("bar-assistant-source.json: branch is invalid");
+    throw new Error(`${file}: branch is invalid`);
   }
   if (!/^[0-9a-f]{40}$/.test(pin.commit)) {
-    throw new Error("bar-assistant-source.json: commit must be a full 40-character hash");
+    throw new Error(`${file}: commit must be a full 40-character hash`);
   }
   return pin;
 }
 
-function readPin() {
-  return checkPin(JSON.parse(fs.readFileSync(pinPath, "utf8")));
+function readPin(source) {
+  return checkPin(source, JSON.parse(fs.readFileSync(source.pinPath, "utf8")));
 }
 
 function git(args) {
@@ -37,7 +33,7 @@ function git(args) {
     }).trim();
   } catch (error) {
     if (error.code === "ENOENT") {
-      throw new Error("Git is required to download the Bar Assistant data, but it was not found.");
+      throw new Error("Git is required to download the recipe data, but it was not found.");
     }
     throw new Error(`git ${args.join(" ")} failed: ${String(error.stderr || error.message).trim()}`);
   }
@@ -64,12 +60,13 @@ function removeDir(dir) {
 }
 
 // Returns the folder holding the given commit, downloading it if needed.
-function fetchSource(pin) {
-  checkPin(pin);
+function fetchSource(source, pin = readPin(source)) {
+  const { cacheRoot, sparsePaths } = source;
+  checkPin(source, pin);
   const target = path.join(cacheRoot, pin.commit);
   if (isComplete(target, pin.commit)) return target;
 
-  console.log(`Downloading Bar Assistant data at ${pin.commit.slice(0, 7)}...`);
+  console.log(`Downloading ${source.name} data at ${pin.commit.slice(0, 7)}...`);
   // Download straight into the final folder: Windows can refuse to rename a
   // folder that was just written. isComplete rejects an interrupted download.
   removeDir(target);
@@ -77,6 +74,8 @@ function fetchSource(pin) {
   try {
     git(["init", "--quiet", "--template=", target]);
     gitIn(target, ["config", "core.autocrlf", "false"]);
+    // Indexotica has long file names, which Windows limits by default.
+    gitIn(target, ["config", "core.longpaths", "true"]);
     gitIn(target, ["remote", "add", "origin", pin.repository]);
     gitIn(target, ["config", "core.sparseCheckout", "true"]);
     fs.mkdirSync(path.join(target, ".git", "info"), { recursive: true });
@@ -106,12 +105,14 @@ function latestCommit({ repository, branch }) {
 }
 
 if (require.main === module) {
-  try {
-    console.log(`Bar Assistant data is ready in ${fetchSource(readPin())}`);
-  } catch (error) {
-    console.error(`Could not fetch the Bar Assistant data: ${error.message}`);
-    process.exitCode = 1;
+  for (const source of sources) {
+    try {
+      console.log(`${source.name} data is ready in ${fetchSource(source)}`);
+    } catch (error) {
+      console.error(`Could not fetch the ${source.name} data: ${error.message}`);
+      process.exitCode = 1;
+    }
   }
 }
 
-module.exports = { fetchSource, git, latestCommit, pinPath, readPin };
+module.exports = { fetchSource, git, latestCommit, readPin };

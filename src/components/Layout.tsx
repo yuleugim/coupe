@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthProvider";
+import { LicenseNotice } from "./LicenseNotice";
 
 export function Layout() {
   const { user, signOut } = useAuth();
@@ -37,10 +38,13 @@ export function Layout() {
       </header>
       {error && <p className="message message-error" role="alert">{error}</p>}
       <main className="app-main">
-        <Outlet />
+        <Suspense fallback={<p>Loading recipes…</p>}>
+          <Outlet />
+        </Suspense>
       </main>
       <footer className="app-footer">
-        Recipe data and attribution are provided by the sources linked on each recipe.
+        <p>Recipe data and attribution are provided by the sources linked on each recipe.</p>
+        <LicenseNotice />
       </footer>
     </div>
   );

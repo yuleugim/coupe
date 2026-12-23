@@ -201,6 +201,26 @@ a:hover {
   text-transform: uppercase;
 }
 
+.app-footer p {
+  margin: 0;
+}
+
+.app-footer p + p {
+  margin-top: 6px;
+}
+
+.login-notice {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.show-more {
+  display: block;
+  margin: 24px auto 0;
+}
+
 .page-heading {
   display: flex;
   align-items: flex-start;

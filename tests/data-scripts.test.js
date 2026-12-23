@@ -6,6 +6,7 @@ import { buildCatalogs, writeCatalogs } from "../scripts/build-cocktails.cjs";
 import { compareCatalogs, formatReport } from "../scripts/compare-catalogs.cjs";
 
 const source = path.resolve("tests/fixtures/bar-assistant");
+const indexotica = path.resolve("tests/fixtures/indexotica");
 const tempDirs = [];
 
 function makeTempDir() {
@@ -65,6 +66,56 @@ describe("catalog generator", () => {
 
     expect(readOutput(used)).toEqual(readOutput(empty));
     expect(fs.readdirSync(used).sort()).toEqual(["cocktails.json", "ingredients.json"]);
+  });
+});
+
+describe("Indexotica recipes", () => {
+  const { cocktails, ingredients } = buildCatalogs(source, indexotica);
+  const find = (id) => cocktails.recipes.find((recipe) => recipe.id === id);
+
+  it("adds only drinks Coupe does not have, with one version of each", () => {
+    expect(cocktails.recipes.map(({ id }) => id)).toEqual([
+      "test-sour",
+      "test-tonic",
+      "indexotica-channel-drink",
+      "indexotica-melon-fizz",
+    ]);
+    expect(cocktails.recipes.slice(0, 2)).toEqual(buildCatalogs(source).cocktails.recipes);
+    expect(cocktails.sources.map(({ license }) => license)).toEqual(["MIT", "AGPL-3.0"]);
+  });
+
+  it("matches bottles to Coupe's ingredients and adds the ones it lacks", () => {
+    const [bottle, , melon, seltzer] = find("indexotica-melon-fizz").ingredients;
+    expect(bottle).toMatchObject({
+      name: "Gin",
+      normalizedName: "gin",
+      aliases: ["test bottle no. 5"],
+      amount: 1.5,
+      unit: "oz",
+      note: "Listed as Test Bottle No. 5",
+    });
+    expect(melon.name).toBe("Melon liqueur");
+    expect(seltzer).toMatchObject({ name: "Club soda", amount: null, unit: null });
+    expect(ingredients.ingredients.find(({ name }) => name === "Gin").aliases).toEqual([
+      "dry gin",
+      "test bottle no. 5",
+    ]);
+  });
+
+  it("writes its own steps for book recipes and credits the book", () => {
+    const { steps, source: credit } = find("indexotica-melon-fizz");
+    expect(steps).toEqual([
+      "Shake everything except the Club soda with ice.",
+      "Strain into a highball glass over ice.",
+      "Top with the Club soda.",
+    ]);
+    expect(credit.attribution).toContain("Test Book, page 12; created by Test Author");
+  });
+
+  it("keeps Indexotica's own steps for videos and links to the video", () => {
+    const { steps, source: credit } = find("indexotica-channel-drink");
+    expect(steps).toEqual(["Stir and strain."]);
+    expect(credit.recipeUrl).toBe("https://www.youtube.com/watch?v=abc123");
   });
 });
 

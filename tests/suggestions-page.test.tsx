@@ -2,6 +2,7 @@ import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
+import { cocktails } from "../src/lib/recipes";
 import {
   createMockSupabase,
   makeBarRow,
@@ -51,6 +52,23 @@ async function findFilter(name: string) {
   return button;
 }
 
+describe("long lists", () => {
+  it("shows 60 cocktails at a time and starts over after a new search", async () => {
+    const user = userEvent.setup();
+    setup("/suggestions");
+
+    expect(await findCardNames()).toHaveLength(60);
+    await user.click(screen.getByRole("button", { name: "Show more cocktails" }));
+    expect(await findCardNames()).toHaveLength(120);
+
+    const search = screen.getByRole("searchbox", { name: "Search" });
+    await user.type(search, "negroni");
+    expect(screen.queryByRole("button", { name: "Show more cocktails" })).not.toBeInTheDocument();
+    await user.clear(search);
+    expect(await findCardNames()).toHaveLength(60);
+  });
+});
+
 describe("suggestion cards", () => {
   it("shows each cocktail's status, missing ingredients, link and buttons", async () => {
     setup("/suggestions?q=negroni", {
@@ -80,7 +98,12 @@ describe("suggestion cards", () => {
       ),
     });
 
-    expect((await findCardNames())[0]).toBe("Negroni");
+    const list = await screen.findByRole("list", { name: "Cocktail suggestions" });
+    const cards = within(list).getAllByRole("article");
+    const ready = cards.map((card) => within(card).queryByText("Ready to make") !== null);
+    expect(ready[0]).toBe(true);
+    expect(ready).toEqual([...ready].sort((a, b) => Number(b) - Number(a)));
+    expect((await findCardNames()).slice(0, ready.lastIndexOf(true) + 1)).toContain("Negroni");
     expect(screen.getByRole("combobox", { name: "Sort by" })).toHaveValue("match");
   });
 });
@@ -92,18 +115,18 @@ describe("suggestion filters", () => {
 
     await user.click(await findFilter("Favorites"));
     expect((await findCardNames()).sort()).toEqual(["Margarita", "Negroni"]);
-    expect(screen.getByText("2 of 800 cocktails")).toBeInTheDocument();
+    expect(screen.getByText(`2 of ${cocktails.length} cocktails`)).toBeInTheDocument();
 
     await user.click(await findFilter("Not tried"));
     expect(await findCardNames()).toEqual(["Margarita"]);
 
     await user.click(screen.getByRole("link", { name: "View recipe and sources" }));
-    await user.click(screen.getByRole("link", { name: "← Back to suggestions" }));
+    await user.click(await screen.findByRole("link", { name: "← Back to suggestions" }));
     expect(await findCardNames()).toEqual(["Margarita"]);
     expect(await findFilter("Favorites")).toHaveAttribute("aria-pressed", "true");
 
     await user.click(await findFilter("Favorites"));
-    expect(screen.getByText("799 of 800 cocktails")).toBeInTheDocument();
+    expect(screen.getByText(`${cocktails.length - 1} of ${cocktails.length} cocktails`)).toBeInTheDocument();
   });
 
   it("works together with search", async () => {
@@ -122,14 +145,14 @@ describe("suggestion filters", () => {
     expect(screen.getByRole("heading", { name: "No cocktails found" })).toBeInTheDocument();
     expect(screen.getByText("Nothing matches these filters.")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Clear search and filters" }));
-    expect(screen.getByText("800 cocktails")).toBeInTheDocument();
+    expect(screen.getByText(`${cocktails.length} cocktails`)).toBeInTheDocument();
     expect(window.location.search).toBe("");
   });
 
   it("shows every cocktail when marks cannot be loaded", async () => {
     setup("/suggestions?favorites=1", { marksListError: "Mock failure" });
 
-    expect(await screen.findByText("800 cocktails")).toBeInTheDocument();
+    expect(await screen.findByText(`${cocktails.length} cocktails`)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Favorites" })).toBeDisabled();
   });
 });

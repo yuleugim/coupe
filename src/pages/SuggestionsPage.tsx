@@ -18,6 +18,9 @@ import {
 } from "../lib/suggestions";
 import { supabase } from "../lib/supabase";
 
+// Drawing thousands of cards at once makes the page slow, so show some at a time.
+const pageSize = 60;
+
 export function SuggestionsPage() {
   const { user } = useAuth();
   const userId = user?.id;
@@ -29,16 +32,19 @@ export function SuggestionsPage() {
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
   const { query, sort, favoritesOnly, untriedOnly } = view;
   const deferredQuery = useDeferredValue(query);
+  const [shownCount, setShownCount] = useState(pageSize);
   const filtering = favoritesOnly || untriedOnly;
 
   // Clicking the page's link again starts over from what the URL says.
   useEffect(() => {
     setView(parseView(location.search));
+    setShownCount(pageSize);
   }, [location.key, location.search]);
 
   function updateView(changes: Partial<SuggestionView>) {
     const nextView = { ...view, ...changes };
     setView(nextView);
+    setShownCount(pageSize);
     // Written directly because a router navigation on each keystroke would make
     // typing lag. Going back to this page still restores the search.
     window.history.replaceState(
@@ -180,42 +186,53 @@ export function SuggestionsPage() {
               </button>
             </div>
           ) : (
-            <ul className="suggestion-list" aria-label="Cocktail suggestions">
-              {visibleMatches.map((match) => (
-                <li key={match.recipe.id}>
-                  <article className="card suggestion-card">
-                    <div className="suggestion-heading">
-                      <h2>{match.recipe.name}</h2>
-                      <span className={match.ready ? "status status-ready" : "status"}>
-                        {match.ready ? "Ready to make" : `${match.missingRequired.length} missing required`}
-                      </span>
-                    </div>
-                    {match.missingRequired.length > 0 && (
-                      <p><strong>Missing required:</strong> {match.missingRequired.join(", ")}</p>
-                    )}
-                    {match.missingOptional.length > 0 && (
-                      <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
-                    )}
-                    <div className="suggestion-footer">
-                      <Link
-                        to={`/recipes/${match.recipe.id}`}
-                        state={{ suggestionsSearch: toSearchString(view) }}
-                      >
-                        View recipe and sources
-                      </Link>
-                      <RecipeMarkButtons
-                        recipeId={match.recipe.id}
-                        recipeName={match.recipe.name}
-                        tried={marks.get(match.recipe.id)?.tried ?? false}
-                        favorite={marks.get(match.recipe.id)?.favorite ?? false}
-                        disabled={!marksReady}
-                        onToggle={setMark}
-                      />
-                    </div>
-                  </article>
-                </li>
-              ))}
-            </ul>
+            <>
+              <ul className="suggestion-list" aria-label="Cocktail suggestions">
+                {visibleMatches.slice(0, shownCount).map((match) => (
+                  <li key={match.recipe.id}>
+                    <article className="card suggestion-card">
+                      <div className="suggestion-heading">
+                        <h2>{match.recipe.name}</h2>
+                        <span className={match.ready ? "status status-ready" : "status"}>
+                          {match.ready ? "Ready to make" : `${match.missingRequired.length} missing required`}
+                        </span>
+                      </div>
+                      {match.missingRequired.length > 0 && (
+                        <p><strong>Missing required:</strong> {match.missingRequired.join(", ")}</p>
+                      )}
+                      {match.missingOptional.length > 0 && (
+                        <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
+                      )}
+                      <div className="suggestion-footer">
+                        <Link
+                          to={`/recipes/${match.recipe.id}`}
+                          state={{ suggestionsSearch: toSearchString(view) }}
+                        >
+                          View recipe and sources
+                        </Link>
+                        <RecipeMarkButtons
+                          recipeId={match.recipe.id}
+                          recipeName={match.recipe.name}
+                          tried={marks.get(match.recipe.id)?.tried ?? false}
+                          favorite={marks.get(match.recipe.id)?.favorite ?? false}
+                          disabled={!marksReady}
+                          onToggle={setMark}
+                        />
+                      </div>
+                    </article>
+                  </li>
+                ))}
+              </ul>
+              {visibleMatches.length > shownCount && (
+                <button
+                  className="button button-secondary show-more"
+                  type="button"
+                  onClick={() => setShownCount(shownCount + pageSize)}
+                >
+                  Show more cocktails
+                </button>
+              )}
+            </>
           )}
         </>
       )}

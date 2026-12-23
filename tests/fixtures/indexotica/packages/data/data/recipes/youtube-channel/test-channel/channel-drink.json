@@ -1,0 +1,9 @@
+{
+  "name": "Channel Drink",
+  "preparation": "stirred",
+  "served_on": "up",
+  "glassware": "coupe",
+  "ingredients": [{ "name": "Dry gin", "type": "category", "quantity": { "amount": 2, "unit": "oz" } }],
+  "instructions": ["Stir and strain."],
+  "refs": [{ "type": "youtube", "videoId": "abc123", "channel": "test-channel" }]
+}

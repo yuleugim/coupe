@@ -41,12 +41,9 @@ function evaluateRecipe(recipe: Cocktail, bar: ReadonlySet<string>): RecipeMatch
   for (const ingredient of recipe.ingredients) {
     if (isAvailable(ingredient, bar)) continue;
 
-    if (ingredient.required && !ingredient.optional) {
-      missingRequired.push(ingredient.normalizedName);
-    }
-    if (ingredient.optional) {
-      missingOptional.push(ingredient.normalizedName);
-    }
+    // A recipe can list one ingredient twice, such as two brands of rum.
+    const missing = ingredient.optional ? missingOptional : missingRequired;
+    if (!missing.includes(ingredient.normalizedName)) missing.push(ingredient.normalizedName);
   }
 
   return {

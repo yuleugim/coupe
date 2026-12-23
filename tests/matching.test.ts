@@ -60,6 +60,15 @@ describe("deterministic cocktail matching", () => {
     expect(margarita?.missingOptional).toEqual(["agave syrup"]);
   });
 
+  it("counts an ingredient that a recipe lists twice only once", () => {
+    const negroni = catalog.recipes.find((recipe) => recipe.id === "negroni")!;
+    const [gin, ...others] = negroni.ingredients;
+    const recipe = { ...negroni, ingredients: [gin, gin, ...others] };
+    const [match] = rankCocktails({ ...catalog, recipes: [recipe] }, []);
+
+    expect(match.missingRequired).toEqual(["gin", "campari", "sweet vermouth"]);
+  });
+
   it("applies a substitute only to the recipe that lists it", () => {
     const readyWith = (bar: string[], id: string) =>
       rankCocktails(catalog, bar).find((match) => match.recipe.id === id)?.ready;

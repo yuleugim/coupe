@@ -2,7 +2,9 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
-const { fetchSource, readPin } = require("./fetch-bar-assistant.cjs");
+const { buildIndexoticaRecipes, indexoticaSource } = require("./build-indexotica.cjs");
+const { barAssistant, indexotica } = require("./data-sources.cjs");
+const { fetchSource } = require("./fetch-sources.cjs");
 
 const defaultOutputDir = path.resolve(__dirname, "../src/data");
 const unspecified = "Not specified";
@@ -162,19 +164,17 @@ function buildRecipe(definitions, recipe) {
   };
 }
 
-const sources = [
-  {
-    id: "bar-assistant-data",
-    name: "Bar Assistant data",
-    url: "https://github.com/bar-assistant/data/tree/v5/data/cocktails",
-    license: "MIT",
-    licenseUrl: "https://github.com/bar-assistant/data/blob/v5/LICENSE",
-    copyright: "Copyright (c) 2026 Bar Assistant",
-    attribution: "Recipe data from Bar Assistant; original recipe sources are linked by each recipe.",
-    reuseNote: "MIT-licensed JSON seed; descriptions and images omitted.",
-    licenseNoticeFile: "bar-assistant-LICENSE.txt"
-  }
-];
+const barAssistantSource = {
+  id: "bar-assistant-data",
+  name: "Bar Assistant data",
+  url: "https://github.com/bar-assistant/data/tree/v5/data/cocktails",
+  license: "MIT",
+  licenseUrl: "https://github.com/bar-assistant/data/blob/v5/LICENSE",
+  copyright: "Copyright (c) 2026 Bar Assistant",
+  attribution: "Recipe data from Bar Assistant; original recipe sources are linked by each recipe.",
+  reuseNote: "MIT-licensed JSON seed; descriptions and images omitted.",
+  licenseNoticeFile: "bar-assistant-LICENSE.txt"
+};
 
 function compareText(a, b) {
   if (a === b) return 0;
@@ -225,7 +225,8 @@ function buildIngredientCatalog(recipes) {
   return { version: 1, ingredients };
 }
 
-function buildCatalogs(sourceDir) {
+// Without an Indexotica folder, the catalogs hold only the Bar Assistant recipes.
+function buildCatalogs(sourceDir, indexoticaDir = null) {
   const definitions = new Map(
     loadRecords(path.join(sourceDir, "data", "ingredients")).map((definition) => [
       definition._id,
@@ -242,6 +243,12 @@ function buildCatalogs(sourceDir) {
   }
 
   const recipes = upstreamRecipes.map((recipe) => buildRecipe(definitions, recipe));
+  const sources = [barAssistantSource];
+  if (indexoticaDir) {
+    const { ingredients } = buildIngredientCatalog(recipes);
+    recipes.push(...buildIndexoticaRecipes(indexoticaDir, recipes, ingredients));
+    sources.push(indexoticaSource);
+  }
   return {
     cocktails: { version: 1, recipes, sources },
     ingredients: buildIngredientCatalog(recipes)
@@ -261,10 +268,10 @@ function writeCatalogs(catalogs, outputDir) {
 }
 
 function main() {
-  const sourceDir =
-    option("--source") || process.env.BAR_ASSISTANT_DATA_DIR || fetchSource(readPin());
+  const findSource = (source) =>
+    option(`--${source.id}`) || process.env[source.folderVariable] || fetchSource(source);
   const outputDir = option("--output-dir") || defaultOutputDir;
-  const catalogs = buildCatalogs(sourceDir);
+  const catalogs = buildCatalogs(findSource(barAssistant), findSource(indexotica));
   writeCatalogs(catalogs, outputDir);
 
   const { recipes } = catalogs.cocktails;

@@ -1,0 +1,15 @@
+{
+  "name": "Melon Fizz",
+  "preparation": "shaken",
+  "served_on": "ice cubes",
+  "glassware": "highball",
+  "ingredients": [
+    { "name": "Test Bottle No. 5", "type": "spirit", "quantity": { "amount": 1.5, "unit": "oz" } },
+    { "name": "Dry gin", "type": "category", "quantity": { "amount": 0.5, "unit": "oz" } },
+    { "name": "Test Melon", "type": "liqueur", "quantity": { "amount": 0.5, "unit": "oz" } },
+    { "name": "Seltzer", "type": "soda", "quantity": { "amount": 1, "unit": "unit" } }
+  ],
+  "instructions": ["Wording copied from the book."],
+  "attributions": [{ "relation": "recipe author", "source": "Test Author" }],
+  "refs": [{ "type": "book", "title": "test-book", "page": 12 }]
+}

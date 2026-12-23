@@ -21,14 +21,11 @@ describe("suggestion search and sorting", () => {
   it("does not return ginger drinks for gin", () => {
     const results = search("gin");
     expect(results.length).toBeGreaterThan(0);
-    for (const recipe of results) {
-      const text = [recipe.name, ...recipe.ingredients.map(({ name }) => name)].join(" ");
-      expect(text).toMatch(/\bgins?\b/i);
-    }
+    const searchedText = (recipe: (typeof results)[number]) =>
+      [recipe.name, ...recipe.ingredients.flatMap(({ name, aliases }) => [name, ...aliases])].join(" ");
+    for (const recipe of results) expect(searchedText(recipe)).toMatch(/\bgins?\b/i);
     const gingerOnly = search("ginger").filter(
-      (recipe) =>
-        !/\bgins?\b/i.test(recipe.name) &&
-        !recipe.ingredients.some(({ name }) => /\bgins?\b/i.test(name)),
+      (recipe) => !/\bgins?\b/i.test(searchedText(recipe)),
     );
     expect(gingerOnly.length).toBeGreaterThan(0);
     for (const recipe of gingerOnly) expect(results).not.toContain(recipe);

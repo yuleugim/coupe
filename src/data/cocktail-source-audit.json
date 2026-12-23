@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-20",
+  "reviewedOn": "2026-12-23",
   "sources": [
     {
       "name": "IBA official cocktail catalog",
@@ -72,6 +72,18 @@
       "permittedUse": "Seed the curated recipes and expand the personal catalog from the MIT-licensed v5 data.",
       "attribution": "Retain the Bar Assistant copyright and MIT permission notice and original source URLs.",
       "restrictions": "Descriptions and images are omitted; Mixel content is not used."
+    },
+    {
+      "name": "Indexotica",
+      "publisher": "Simon Boudrias",
+      "coverage": "Recipe, ingredient and category JSON in packages/data/data",
+      "canonicalUrl": "https://github.com/sboudrias/cocktails",
+      "termsUrl": "https://github.com/sboudrias/cocktails/blob/main/LICENSE",
+      "termsDate": null,
+      "decision": "JSON seed allowed",
+      "permittedUse": "Seed recipes under AGPL-3.0. Coupe as a whole is licensed under AGPL-3.0 because it includes this data.",
+      "attribution": "Keep the AGPL-3.0 text in LICENSE, credit the original book, video or website on each recipe, and link the live site to Coupe's source code.",
+      "restrictions": "Instructions from books are not copied; steps for those recipes are generated from the structured fields."
     }
   ]
 }

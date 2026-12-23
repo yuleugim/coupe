@@ -48,7 +48,7 @@ npm run preview
 - `build` runs `tsc --noEmit` followed by `vite build`, producing static output in `dist`.
 - `preview` runs `vite preview` against that output; it is not a hosted deployment.
 
-Checked on 2026-12-23: validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 9 test files and 57 tests passed; the build passed. Vite still warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 10 test files and 65 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -58,18 +58,27 @@ The app reads two generated files. Don't edit them by hand, because the next reb
 | --- | --- |
 | `cocktails.json` | Every recipe, with its own amounts, flags, and substitutes |
 | `ingredients.json` | Each ingredient once, with its aliases and search terms |
-| `bar-assistant-source.json` | The Bar Assistant repository, branch, and commit the files were built from |
+| `bar-assistant-source.json`, `indexotica-source.json` | The repository, branch, and commit each source was built from |
 
 ```sh
 npm run build:data
 npm run update:data
 ```
 
-- `build:data` rebuilds both files from the pinned commit. It downloads the source (about 11 MB, no images) into the gitignored `.cache/` folder the first time, and works offline after that. To use your own copy of the source, run `npm run build:data -- --source <path>` or set `BAR_ASSISTANT_DATA_DIR`.
-- `update:data` moves to the newest commit on the branch. It lists the recipes, ingredients, and substitutes that changed, validates the new files, and then replaces the old ones. It stops without changing anything if `src/data` has uncommitted changes, validation fails, or the Bar Assistant license has changed.
-- `fetch:data` only downloads the source.
+- `build:data` rebuilds both files from the pinned commits. It downloads the sources (about 32 MB, no images) into the gitignored `.cache/` folder the first time, and works offline after that. To use your own copies, run `npm run build:data -- --bar-assistant <path> --indexotica <path>` or set `BAR_ASSISTANT_DATA_DIR` and `INDEXOTICA_DATA_DIR`.
+- `update:data` moves both sources to the newest commit on their branch. It lists the recipes, ingredients, and substitutes that changed, validates the new files, and then replaces the old ones. It stops without changing anything if `src/data` has uncommitted changes, validation fails, or a source's license has changed.
+- `fetch:data` only downloads the sources.
 
 After an update, read the report and `git diff`, run `npm test`, and then commit or discard the changes. Check removed ingredients in particular: anyone who saved one keeps it in their bar, but it no longer matches a recipe.
+
+### How the two sources are combined
+
+- Bar Assistant comes first. An Indexotica drink is left out when Coupe already has one with the same name, ignoring capitals, accents, and text in parentheses. When Indexotica has several versions of a drink, one is kept.
+- Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle as a note, and searching for the bottle finds the ingredient.
+- An ingredient that matches nothing in Coupe becomes a new ingredient.
+- Steps for book recipes, and for recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied, so garnishes can be missing.
+
+To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
 
 These commands need Git. `npm run build` never downloads or regenerates data.
 
@@ -101,10 +110,15 @@ Checked on 2026-12-22 using Supabase API requests:
 
 The schema file defines RLS policies, but a successful table read is not proof that every policy or cross-user isolation check works. No remote schema changes were made during this handoff; project/SQL administration access remains unestablished, so the full schema/RLS deployment state is not verified. No additional users or deployment were made during the documentation update.
 
-## Catalog attribution and license
+## License
 
-The 800-recipe catalog is generated from the [MIT-licensed Bar Assistant v5 JSON data](https://github.com/bar-assistant/data/tree/v5/data/cocktails). Retain:
+Coupe is licensed under the GNU Affero General Public License v3 (see `LICENSE`), because it includes AGPL-3.0 recipe data from Indexotica. If you put Coupe online, its complete source code must be available to the people who use it. Publish the code, then set `VITE_SOURCE_CODE_URL` to its address when building, which adds a source link to every page.
 
+## Catalog attribution
+
+800 recipes are generated from the [MIT-licensed Bar Assistant v5 JSON data](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,118 from the [AGPL-3.0-licensed Indexotica data](https://github.com/sboudrias/cocktails). Retain:
+
+- `LICENSE`, which is also Indexotica's license;
 - the [Bar Assistant MIT license](https://github.com/bar-assistant/data/blob/v5/LICENSE) and `src/data/bar-assistant-LICENSE.txt`, including the Bar Assistant copyright and MIT permission notice;
 - the source registry and per-recipe direct/original source links in `src/data/cocktails.json`;
 - attribution and reuse notes in each recipe;

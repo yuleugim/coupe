@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
+import { LicenseNotice } from "../components/LicenseNotice";
 
 interface LoginLocationState {
   from?: { pathname?: string };
@@ -110,6 +111,9 @@ export function LoginPage() {
           {mode === "signin" ? "Need an account? Sign up" : "Already have an account? Log in"}
         </button>
       </section>
+      <footer className="login-notice">
+        <LicenseNotice />
+      </footer>
     </main>
   );
 }

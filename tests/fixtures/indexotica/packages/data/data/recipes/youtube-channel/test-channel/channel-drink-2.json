@@ -1,0 +1,7 @@
+{
+  "name": "Channel Drink (Holiday)",
+  "preparation": "stirred",
+  "served_on": "up",
+  "glassware": "coupe",
+  "ingredients": [{ "name": "Dry gin", "type": "category", "quantity": { "amount": 1, "unit": "oz" } }]
+}

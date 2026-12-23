@@ -13,7 +13,6 @@ const readGenerated = (name) =>
 
 const catalog = readGenerated("cocktails.json");
 const ingredientCatalog = readGenerated("ingredients.json");
-const pin = readJson("src/data/bar-assistant-source.json");
 const fixtures = readJson("tests/cocktail-validation-fixtures.json");
 const audit = readJson("src/data/cocktail-source-audit.json");
 const errors = [];
@@ -93,8 +92,16 @@ const licenseNotice = fs.readFileSync(licenseNoticePath, "utf8");
 check(licenseNotice.includes("Copyright (c) 2026 Bar Assistant"), "Bar Assistant copyright notice missing");
 check(licenseNotice.includes("Permission is hereby granted"), "Bar Assistant permission notice missing");
 check(audit.sources.some((source) => source.name === "Bar Assistant data" && source.decision === "JSON seed allowed"), "Bar Assistant seed decision missing from audit");
+check(audit.sources.some((source) => source.name === "Indexotica" && source.decision === "JSON seed allowed"), "Indexotica seed decision missing from audit");
+check(
+  fs.readFileSync(path.join(root, "LICENSE"), "utf8").includes("GNU AFFERO GENERAL PUBLIC LICENSE"),
+  "LICENSE must hold the GNU Affero General Public License that Indexotica requires"
+);
 
-check(/^[0-9a-f]{40}$/.test(pin.commit), "bar-assistant-source.json: commit must be a full 40-character hash");
+for (const file of ["bar-assistant-source.json", "indexotica-source.json"]) {
+  const pin = readJson(`src/data/${file}`);
+  check(/^[0-9a-f]{40}$/.test(pin.commit), `${file}: commit must be a full 40-character hash`);
+}
 
 const isStringArray = (value) =>
   Array.isArray(value) && value.every((entry) => typeof entry === "string" && entry.length > 0);
@@ -153,8 +160,9 @@ function evaluate(recipe, bar) {
   for (const ingredient of recipe.ingredients) {
     const available = isAvailable(ingredient, bar);
     if (available) continue;
-    if (ingredient.required && !ingredient.optional) missingRequired.push(ingredient.normalizedName);
-    if (ingredient.optional) missingOptional.push(ingredient.normalizedName);
+    // A recipe can list one ingredient twice, such as two brands of rum.
+    const missing = ingredient.optional ? missingOptional : missingRequired;
+    if (!missing.includes(ingredient.normalizedName)) missing.push(ingredient.normalizedName);
   }
   return {
     id: recipe.id,
@@ -218,5 +226,5 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Validated ${catalog.recipes.length} recipes, ${canonicalNames.size} ingredients, ${catalog.sources.length} source, and ${fixtures.cases.length} fixture cases.`);
+console.log(`Validated ${catalog.recipes.length} recipes, ${canonicalNames.size} ingredients, ${catalog.sources.length} sources, and ${fixtures.cases.length} fixture cases.`);
 console.log("All schema, attribution, alias, ingredient-flag, and deterministic-ranking checks passed.");

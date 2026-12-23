@@ -1,6 +1,7 @@
 {
   "name": "coupe",
   "private": true,
+  "license": "AGPL-3.0-only",
   "version": "0.1.0",
   "type": "module",
   "scripts": {
@@ -10,9 +11,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:cocktails": "node scripts/validate-cocktails.cjs",
-    "fetch:data": "node scripts/fetch-bar-assistant.cjs",
+    "fetch:data": "node scripts/fetch-sources.cjs",
     "build:data": "node scripts/build-cocktails.cjs",
-    "update:data": "node scripts/update-bar-assistant.cjs"
+    "update:data": "node scripts/update-sources.cjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",

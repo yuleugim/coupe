@@ -2,8 +2,48 @@
   "version": 1,
   "ingredients": [
     {
+      "name": "#9 syrup",
+      "normalizedName": "#9 syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "7 Up",
+      "normalizedName": "7 up",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Absinthe",
       "normalizedName": "absinthe",
+      "aliases": [
+        "absentroux",
+        "absinthe blanche",
+        "herbsaint",
+        "la clandestine absinthe",
+        "letherbee barrel-aged absinthe",
+        "nouvelle orleans absinthe superieure",
+        "st. george absinthe verte",
+        "tempus fugit vieux pontarlier absinthe",
+        "vieux pontarlier absinthe"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Absinthe air",
+      "normalizedName": "absinthe air",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Abuelita’s Hot Chocolate",
+      "normalizedName": "abuelita’s hot chocolate",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Acid phosphate",
+      "normalizedName": "acid phosphate",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -26,17 +66,70 @@
       ]
     },
     {
+      "name": "Allspice berry",
+      "normalizedName": "allspice berry",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Allspice bitters",
+      "normalizedName": "allspice bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Allspice dram",
       "normalizedName": "allspice dram",
       "aliases": [
-        "allspice-dram"
+        "allspice-dram",
+        "bitter truth pimento dram",
+        "hamilton pimento dram",
+        "st-elizabeth allspice dram"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Almond bitters",
+      "normalizedName": "almond bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Almond extract",
+      "normalizedName": "almond extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Aloe liqueur",
+      "normalizedName": "aloe liqueur",
+      "aliases": [
+        "chareau aloe"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Aloe Vera Juice",
+      "normalizedName": "aloe vera juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Alpenglow Cordial",
+      "normalizedName": "alpenglow cordial",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Amaretto",
       "normalizedName": "amaretto",
-      "aliases": [],
+      "aliases": [
+        "caffo amaretto",
+        "faretti biscotti",
+        "lazzaroni amaretto",
+        "luxardo amaretto di saschira",
+        "tempus fugit crème de noyaux"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -48,7 +141,28 @@
     {
       "name": "Amaro",
       "normalizedName": "amaro",
-      "aliases": [],
+      "aliases": [
+        "amante 1530",
+        "amargo-vallet angostura",
+        "amaro angelino",
+        "amaro pasubio",
+        "amaro sfumato",
+        "amaro zucca",
+        "amer picon",
+        "branca menta",
+        "braulio",
+        "cappelletti pasubio",
+        "cardamaro",
+        "elisir novasalus",
+        "fernet menta",
+        "fernet vallet",
+        "forthave spirits marseille amaro",
+        "granada-vallet",
+        "lo-fi gentian amaro",
+        "luxardo amaro abano",
+        "luxardo fernet amaro",
+        "nardini amaro"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -65,7 +179,8 @@
       "name": "Amaro CioCiaro",
       "normalizedName": "amaro ciociaro",
       "aliases": [
-        "amaro-ciociaro"
+        "amaro-ciociaro",
+        "ciociaro"
       ],
       "substituteSearchTerms": []
     },
@@ -128,7 +243,8 @@
       "name": "Amaro Ramazzotti",
       "normalizedName": "amaro ramazzotti",
       "aliases": [
-        "amaro-ramazzotti"
+        "amaro-ramazzotti",
+        "ramazzotti amaro"
       ],
       "substituteSearchTerms": []
     },
@@ -136,11 +252,30 @@
       "name": "Amaro Sibilla",
       "normalizedName": "amaro sibilla",
       "aliases": [
-        "amaro-sibilla"
+        "amaro-sibilla",
+        "varnelli amaro sibilla"
       ],
       "substituteSearchTerms": [
         "fernet branca"
       ]
+    },
+    {
+      "name": "Amber vermouth",
+      "normalizedName": "amber vermouth",
+      "aliases": [
+        "noilly prat ambré vermouth"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amontillado sherry",
+      "normalizedName": "amontillado sherry",
+      "aliases": [
+        "lustau amontillado los arcos sherry",
+        "lustau amontillado sherry",
+        "sherry (amontillado)"
+      ],
+      "substituteSearchTerms": []
     },
     {
       "name": "Ancho Reyes",
@@ -156,7 +291,12 @@
       "name": "Angostura aromatic bitters",
       "normalizedName": "angostura aromatic bitters",
       "aliases": [
-        "angostura-aromatic-bitters"
+        "abbott's bitters",
+        "angostura bitters",
+        "angostura-aromatic-bitters",
+        "aromatic bitters",
+        "bitter truth aromatic bitters",
+        "fee brothers whiskey barrel-aged bitters"
       ],
       "substituteSearchTerms": []
     },
@@ -172,7 +312,8 @@
       "name": "Aperitivo Cappelletti",
       "normalizedName": "aperitivo cappelletti",
       "aliases": [
-        "aperitivo-cappelletti"
+        "aperitivo-cappelletti",
+        "cappelletti vino aperitivo"
       ],
       "substituteSearchTerms": []
     },
@@ -185,14 +326,19 @@
     {
       "name": "Apple",
       "normalizedName": "apple",
-      "aliases": [],
+      "aliases": [
+        "fuji apple",
+        "granny smith apple",
+        "green apple"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Apple bitters",
       "normalizedName": "apple bitters",
       "aliases": [
-        "apple-bitters"
+        "apple-bitters",
+        "bar code baked apple bitters"
       ],
       "substituteSearchTerms": []
     },
@@ -200,8 +346,29 @@
       "name": "Apple Brandy",
       "normalizedName": "apple brandy",
       "aliases": [
-        "apple-brandy"
+        "apple-brandy",
+        "brandy (apple)",
+        "busnel vsop calvados",
+        "calvados",
+        "clear creek 2 year apple brandy",
+        "clear creek 8 year apple brandy",
+        "copper & kings floodwall apple brandy",
+        "cyril zangs 00 apple cider eau-de-vie",
+        "domaine du manoir de montreuil calvados",
+        "dupont calvados hors d'age",
+        "dupont fine reserve calvados",
+        "laird's bonded apple brandy",
+        "laird's straight applejack 86",
+        "lemorton pommeau de normandie",
+        "lemorton selection calvados domfrontais",
+        "rhine hall apple brandy"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple butter",
+      "normalizedName": "apple butter",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -221,6 +388,12 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Apple cider syrup",
+      "normalizedName": "apple cider syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Apple cider vinegar",
       "normalizedName": "apple cider vinegar",
       "aliases": [
@@ -229,18 +402,43 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Apple Cordial",
+      "normalizedName": "apple cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Apple Juice",
       "normalizedName": "apple juice",
       "aliases": [
-        "apple-juice"
+        "apple-juice",
+        "fuji apple juice",
+        "granny smith apple juice",
+        "green apple juice",
+        "unfiltered apple juice"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple liqueur",
+      "normalizedName": "apple liqueur",
+      "aliases": [
+        "dupont pommeau de normandie"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple-peas cordial",
+      "normalizedName": "apple-peas cordial",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Apricot Brandy",
       "normalizedName": "apricot brandy",
       "aliases": [
-        "apricot-brandy"
+        "apricot-brandy",
+        "blume marillen apricot eau-de-vie"
       ],
       "substituteSearchTerms": []
     },
@@ -248,7 +446,10 @@
       "name": "Apricot liqueur",
       "normalizedName": "apricot liqueur",
       "aliases": [
-        "apricot-liqueur"
+        "apricot-liqueur",
+        "bitter truth apricot liqueur",
+        "giffard abricot du roussillon",
+        "rothman & winter orchard apricot"
       ],
       "substituteSearchTerms": []
     },
@@ -263,7 +464,13 @@
     {
       "name": "Aquavit",
       "normalizedName": "aquavit",
-      "aliases": [],
+      "aliases": [
+        "brennivin aquavit",
+        "gamle ode dill aquavit",
+        "krogstad aquavit",
+        "linie aquavit",
+        "svöl swedish style aquavit"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -295,10 +502,20 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Baijiu",
+      "normalizedName": "baijiu",
+      "aliases": [
+        "ming river baijiu"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Baileys Irish Cream",
       "normalizedName": "baileys irish cream",
       "aliases": [
-        "baileys-irish-cream"
+        "baileys",
+        "baileys-irish-cream",
+        "irish cream"
       ],
       "substituteSearchTerms": []
     },
@@ -306,6 +523,7 @@
       "name": "Balsamic vinegar",
       "normalizedName": "balsamic vinegar",
       "aliases": [
+        "aged balsamic vinegar",
         "balsamic-vinegar"
       ],
       "substituteSearchTerms": []
@@ -317,22 +535,95 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Banana milk",
+      "normalizedName": "banana milk",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Banana oleosaccharum",
+      "normalizedName": "banana oleosaccharum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Banana purée",
+      "normalizedName": "banana purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Banana syrup",
+      "normalizedName": "banana syrup",
+      "aliases": [
+        "banana bread syrup",
+        "banana syrup (reàl)"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Barbados Rum",
       "normalizedName": "barbados rum",
       "aliases": [
-        "barbados-rum"
+        "barbados-rum",
+        "blended aged rum (barbados)",
+        "blended lightly aged rum (barbados)",
+        "plantation barbados 5 year",
+        "r.l. seale 10 year rum",
+        "the real mccoy 3 year",
+        "the real mccoy 5 year"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Barley shochu",
+      "normalizedName": "barley shochu",
+      "aliases": [
+        "iichiko mugi shochu",
+        "kintaro baisen mugi shochu",
+        "mizu saga barley shochu"
       ],
       "substituteSearchTerms": []
     },
     {
       "name": "Basil",
       "normalizedName": "basil",
+      "aliases": [
+        "basil leaves"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Basil brandy",
+      "normalizedName": "basil brandy",
+      "aliases": [
+        "st. george aqua perfecta basil eau-de-vie"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Basil liqueur",
+      "normalizedName": "basil liqueur",
+      "aliases": [
+        "massenez garden party"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Batavia Arrack van Oosten",
+      "normalizedName": "batavia arrack van oosten",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Batter",
       "normalizedName": "batter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bay Leaf Syrup",
+      "normalizedName": "bay leaf syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -345,7 +636,22 @@
     {
       "name": "Beer",
       "normalizedName": "beer",
-      "aliases": [],
+      "aliases": [
+        "blanche de bruxelles",
+        "founder's porter",
+        "full sail session black lager",
+        "ipa",
+        "miller high life",
+        "modelo negra",
+        "porter",
+        "reuben's gose",
+        "spiteful brewing oktoberfest",
+        "spotted cow farmhouse ale",
+        "stillwater nu-tropic ipa",
+        "temperance gatecrasher ipa",
+        "victory prima pils",
+        "westbrook gose"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -357,11 +663,152 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Bergamot liqueur",
+      "normalizedName": "bergamot liqueur",
+      "aliases": [
+        "italicus"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bergerac Mix",
+      "normalizedName": "bergerac mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "BG Reynolds Pineapple Molasses",
+      "normalizedName": "bg reynolds pineapple molasses",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "BG Reynolds Tiki Spice",
+      "normalizedName": "bg reynolds tiki spice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "BG Reynolds Zombie Punch",
+      "normalizedName": "bg reynolds zombie punch",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bianco bitter",
+      "normalizedName": "bianco bitter",
+      "aliases": [
+        "luxardo bitter bianco"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Bigallet China China",
       "normalizedName": "bigallet china china",
       "aliases": [
-        "bigallet-china-china"
+        "bigallet-china-china",
+        "china china amer"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Birch brandy",
+      "normalizedName": "birch brandy",
+      "aliases": [
+        "clear creek douglas fir eau-de-vie"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bird's Original Custard Powder",
+      "normalizedName": "bird's original custard powder",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitter apéritif",
+      "normalizedName": "bitter apéritif",
+      "aliases": [
+        "primo aperitivo"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitter End Curry Bitters",
+      "normalizedName": "bitter end curry bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitter End Jamaican Jerk Bitters",
+      "normalizedName": "bitter end jamaican jerk bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitter End Moroccan Bitters",
+      "normalizedName": "bitter end moroccan bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitter Truth Jerry Thomas' Own Decanter Bitters",
+      "normalizedName": "bitter truth jerry thomas' own decanter bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitter Truth Peach Bitters",
+      "normalizedName": "bitter truth peach bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittercube Jamaican Black Strap Bitters",
+      "normalizedName": "bittercube jamaican black strap bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens Boston Bittahs",
+      "normalizedName": "bittermens boston bittahs",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens Citron Sauvage",
+      "normalizedName": "bittermens citron sauvage",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens Hellfire Habanero Shrub",
+      "normalizedName": "bittermens hellfire habanero shrub",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens New England Spiced Cranberry bitters",
+      "normalizedName": "bittermens new england spiced cranberry bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens Orange Cream Citrate bitters",
+      "normalizedName": "bittermens orange cream citrate bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens Winter Melon Bitters",
+      "normalizedName": "bittermens winter melon bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bittermens' Burlesque Bitters",
+      "normalizedName": "bittermens' burlesque bitters",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -371,8 +818,54 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Black cherry syrup (Reàl)",
+      "normalizedName": "black cherry syrup (reàl)",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Black sesame syrup",
+      "normalizedName": "black sesame syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Black Tea Honey",
+      "normalizedName": "black tea honey",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Black tea syrup",
+      "normalizedName": "black tea syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Black walnut bitters",
+      "normalizedName": "black walnut bitters",
+      "aliases": [
+        "fee brothers black walnut bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Black-blueberry syrup",
+      "normalizedName": "black-blueberry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Blackberries",
       "normalizedName": "blackberries",
+      "aliases": [
+        "blackberry"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blackberry syrup",
+      "normalizedName": "blackberry syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -380,7 +873,15 @@
       "name": "Blended Scotch Whisky",
       "normalizedName": "blended scotch whisky",
       "aliases": [
-        "blended-scotch-whisky"
+        "blended-scotch-whisky",
+        "compass box artist blend scotch whisky",
+        "compass box great king street glasgow blend",
+        "cutty sark prohibition",
+        "famous grouse",
+        "monkey shoulder blended scotch",
+        "naked grouse",
+        "street pumas",
+        "whisky (blended scotch)"
       ],
       "substituteSearchTerms": []
     },
@@ -395,11 +896,61 @@
       ]
     },
     {
+      "name": "Blood Orange Purée",
+      "normalizedName": "blood orange purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blood orange syrup",
+      "normalizedName": "blood orange syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blue Cream",
+      "normalizedName": "blue cream",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Blue Curaçao",
       "normalizedName": "blue curaçao",
       "aliases": [
-        "blue-curacao"
+        "blue-curacao",
+        "giffard blue curaçao",
+        "senior & co. the genuine blue curaçao"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blue spirulina",
+      "normalizedName": "blue spirulina",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blueberries",
+      "normalizedName": "blueberries",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blueberry lavender shrub",
+      "normalizedName": "blueberry lavender shrub",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blueberry syrup",
+      "normalizedName": "blueberry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blueberry syrup (Reàl)",
+      "normalizedName": "blueberry syrup (reàl)",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -422,34 +973,167 @@
       "name": "Bourbon Whiskey",
       "normalizedName": "bourbon whiskey",
       "aliases": [
-        "bourbon-whiskey"
+        "baker's bourbon",
+        "barrell whiskey batch 004",
+        "basil hayden bourbon",
+        "booker's bourbon",
+        "bourbon-whiskey",
+        "buffalo trace bourbon",
+        "bulleit bourbon",
+        "eagle rare bourbon",
+        "elijah craig bourbon",
+        "evan williams 1783 small batch bourbon",
+        "evan williams black label",
+        "evan williams bottled-in-bond",
+        "evan williams single-barrel bourbon",
+        "evan williams white label",
+        "four roses bourbon",
+        "four roses single barrel",
+        "j. rieger kansas city whiskey",
+        "knob creek 100",
+        "mic drop bourbon",
+        "old forester 100",
+        "old forester signature",
+        "old grand-dad 114 proof bourbon",
+        "old grand-dad bonded bourbon",
+        "old weller antique 107 bourbon",
+        "rabbit hole bourbon",
+        "russell's reserve bourbon",
+        "stagg jr. barrel strength bourbon",
+        "weller special reserve",
+        "whiskey (bourbon)",
+        "wild turkey 101",
+        "woodford reserve bourbon",
+        "woodford reserve double oaked bourbon",
+        "wyoming whiskey"
       ],
       "substituteSearchTerms": [
         "rye whiskey"
       ]
     },
     {
+      "name": "Braeburn apple syrup",
+      "normalizedName": "braeburn apple syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Brandy",
       "normalizedName": "brandy",
-      "aliases": [],
+      "aliases": [
+        "bertoux",
+        "brandy (grapes)",
+        "christian brothers brandy",
+        "château de pellehaut sélection armagnac",
+        "château du tariquet 15 year armagnac",
+        "cobrafire eau-de-vie de raisin",
+        "delord 25 year bas armagnac",
+        "delord napoléon armagnac",
+        "domaine d'espérance blanche armagnac",
+        "korbel brandy",
+        "lustau brandy de jerez",
+        "lustau solera reserva brandy de jerez",
+        "monteru brandy",
+        "tariquet classique vs armagnac",
+        "torres 15 year brandy"
+      ],
       "substituteSearchTerms": [
         "dark rum",
         "plum brandy"
       ]
     },
     {
+      "name": "Brazilian Lemonade",
+      "normalizedName": "brazilian lemonade",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Brown Rum",
       "normalizedName": "brown rum",
       "aliases": [
-        "brown-rum"
+        "aged rum",
+        "angostura 1919 rum",
+        "angostura 7",
+        "bacardi 4",
+        "bacardi 8",
+        "bacardí heritage",
+        "banks 7 golden age rum",
+        "blended aged rum",
+        "brown-rum",
+        "brugal 1888",
+        "cane coffey still aged rum",
+        "chairman's reserve legacy rum",
+        "chairman's reserve rum",
+        "chairman's reserve the forgotten cask",
+        "column still aged rum",
+        "cruzan single barrel",
+        "denizen merchants reserve",
+        "diplomático reserva exclusiva",
+        "don pancho orígenes 8 year",
+        "don q añejo",
+        "don q gold rum",
+        "don q reserva 7 rum",
+        "dos maderas 5+5",
+        "el dorado 12 year",
+        "el dorado 15 year",
+        "el dorado 5 year",
+        "el dorado 8 year",
+        "el dorado versailles single still",
+        "elements eight vendôme",
+        "english harbour 5 year old rum",
+        "flor de caña 5 year",
+        "flor de caña 7 year",
+        "hamilton saint lucia pot still 8 year",
+        "hamilton west indies 1670 blend rum",
+        "havana club cuban smoky",
+        "havana club profundo",
+        "mount gay black barrel",
+        "pampero aniversario rum",
+        "panamá-pacific 9 year rum",
+        "planteray 5 year",
+        "pusser's british navy rum",
+        "pyrat x.o. reserve rum",
+        "ron abuelo 7-year añejo rum",
+        "ron del barrilito 3 star",
+        "ron matusalem 15",
+        "ron navazos palazzi oloroso cask strength rum",
+        "santa teresa 1796 rum",
+        "the real mccoy 12 year",
+        "zacapa 23"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Brown sugar syrup",
+      "normalizedName": "brown sugar syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bundaberg guava soda",
+      "normalizedName": "bundaberg guava soda",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Butter",
+      "normalizedName": "butter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Butterscotch schnapps",
+      "normalizedName": "butterscotch schnapps",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Bénédictine",
       "normalizedName": "bénédictine",
       "aliases": [
-        "benedictine"
+        "benedictine",
+        "bénédictine d.o.m."
       ],
       "substituteSearchTerms": [
         "drambuie"
@@ -459,7 +1143,18 @@
       "name": "Cachaça",
       "normalizedName": "cachaça",
       "aliases": [
-        "cachaca"
+        "aged cachaça",
+        "avua amburana",
+        "avua prata",
+        "avuá oak cachaça",
+        "cachaca",
+        "novo fogo gold",
+        "novo fogo silver",
+        "novo fogo silver bar strength",
+        "unaged cachaça",
+        "yaguara cachaça branca",
+        "yaguara cachaça ouro",
+        "yaguara cachaça prata"
       ],
       "substituteSearchTerms": [
         "rhum agricole",
@@ -467,9 +1162,37 @@
       ]
     },
     {
+      "name": "Calamansi juice",
+      "normalizedName": "calamansi juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Calamansi purée",
+      "normalizedName": "calamansi purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Calamansi syrup",
+      "normalizedName": "calamansi syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Calpico concentrate",
+      "normalizedName": "calpico concentrate",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Campari",
       "normalizedName": "campari",
-      "aliases": [],
+      "aliases": [
+        "martini riserva speciale bitter",
+        "select aperitivo",
+        "st. george bruto americano"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -481,10 +1204,49 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Cantaloupe",
+      "normalizedName": "cantaloupe",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cantaloupe juice",
+      "normalizedName": "cantaloupe juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Caramel syrup",
+      "normalizedName": "caramel syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Cardamom bitters",
       "normalizedName": "cardamom bitters",
       "aliases": [
-        "cardamom-bitters"
+        "cardamom-bitters",
+        "scrappy's cardamom bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cardamom pods",
+      "normalizedName": "cardamom pods",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cardamom tincture",
+      "normalizedName": "cardamom tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Carrot brandy",
+      "normalizedName": "carrot brandy",
+      "aliases": [
+        "reisetbauer carrot eau-de-vie"
       ],
       "substituteSearchTerms": []
     },
@@ -507,6 +1269,12 @@
       ]
     },
     {
+      "name": "CBD oil",
+      "normalizedName": "cbd oil",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Celery",
       "normalizedName": "celery",
       "aliases": [],
@@ -516,14 +1284,48 @@
       "name": "Celery bitters",
       "normalizedName": "celery bitters",
       "aliases": [
-        "celery-bitters"
+        "bitter truth celery bitters",
+        "celery-bitters",
+        "scrappy's celery bitters"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Celery juice",
+      "normalizedName": "celery juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Celery root liqueur",
+      "normalizedName": "celery root liqueur",
+      "aliases": [
+        "apologue celery root liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Celery serrano juice",
+      "normalizedName": "celery serrano juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Celery syrup",
+      "normalizedName": "celery syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Chambord",
       "normalizedName": "chambord",
-      "aliases": [],
+      "aliases": [
+        "giffard crème de framboise",
+        "giffard muroise du val de loire",
+        "jean-luc pasquet marie-framboise",
+        "raspberry liqueur",
+        "st. george raspberry liqueur"
+      ],
       "substituteSearchTerms": [
         "grenadine syrup"
       ]
@@ -537,18 +1339,52 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Chamomile tea",
+      "normalizedName": "chamomile tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Champagne",
       "normalizedName": "champagne",
-      "aliases": [],
+      "aliases": [
+        "baron-fuenté grand reserve brut champagne",
+        "charles ellner brut champagne",
+        "laurent-perrier brut champagne",
+        "taittinger brut champagne"
+      ],
       "substituteSearchTerms": [
         "prosecco"
       ]
     },
     {
+      "name": "Champagne Acid Solution",
+      "normalizedName": "champagne acid solution",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Champagne syrup",
+      "normalizedName": "champagne syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cherry bitters",
+      "normalizedName": "cherry bitters",
+      "aliases": [
+        "bittercube cherry bark and vanilla bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Cherry heering",
       "normalizedName": "cherry heering",
       "aliases": [
-        "cherry-heering"
+        "cherry heering liqueur",
+        "cherry-heering",
+        "leopold bros. michigan tart cherry liqueur",
+        "rothman & winter cherry liqueur"
       ],
       "substituteSearchTerms": []
     },
@@ -557,6 +1393,36 @@
       "normalizedName": "cherry juice",
       "aliases": [
         "cherry-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cherry syrup",
+      "normalizedName": "cherry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cherry tomato",
+      "normalizedName": "cherry tomato",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Chile liqueur",
+      "normalizedName": "chile liqueur",
+      "aliases": [
+        "ancho reyes ancho chile liqueur",
+        "ancho reyes verde chile poblano liqueur",
+        "empirical spirits habanero"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Chili vodka",
+      "normalizedName": "chili vodka",
+      "aliases": [
+        "absolut tabasco"
       ],
       "substituteSearchTerms": []
     },
@@ -579,22 +1445,79 @@
       ]
     },
     {
+      "name": "Chocolate ice cream",
+      "normalizedName": "chocolate ice cream",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Chocolate vodka",
+      "normalizedName": "chocolate vodka",
+      "aliases": [
+        "alchemia chocolate vodka"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Cilantro",
       "normalizedName": "cilantro",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
+      "name": "Cilantro tincture",
+      "normalizedName": "cilantro tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Cinnamon",
       "normalizedName": "cinnamon",
-      "aliases": [],
+      "aliases": [
+        "cinnamon stick"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cinnamon liqueur",
+      "normalizedName": "cinnamon liqueur",
+      "aliases": [
+        "fireball cinnamon whisky"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Cinnamon syrup",
       "normalizedName": "cinnamon syrup",
       "aliases": [
+        "cassia cinnamon bark syrup",
         "cinnamon-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cinnamon tincture",
+      "normalizedName": "cinnamon tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cinnamon-sugar rim",
+      "normalizedName": "cinnamon-sugar rim",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Citric Acid Solution",
+      "normalizedName": "citric acid solution",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Citrus vodka",
+      "normalizedName": "citrus vodka",
+      "aliases": [
+        "lemon vodka"
       ],
       "substituteSearchTerms": []
     },
@@ -615,16 +1538,25 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Clarified Spiced Margarita Cordial",
+      "normalizedName": "clarified spiced margarita cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Clove",
       "normalizedName": "clove",
-      "aliases": [],
+      "aliases": [
+        "cloves"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Club soda",
       "normalizedName": "club soda",
       "aliases": [
-        "club-soda"
+        "club-soda",
+        "seltzer"
       ],
       "substituteSearchTerms": [
         "ginger beer"
@@ -634,6 +1566,7 @@
       "name": "Cocchi Aperitivo Americano",
       "normalizedName": "cocchi aperitivo americano",
       "aliases": [
+        "cocchi americano",
         "cocchi-aperitivo-americano"
       ],
       "substituteSearchTerms": [
@@ -649,6 +1582,27 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Coconut cream",
+      "normalizedName": "coconut cream",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut espresso cloud",
+      "normalizedName": "coconut espresso cloud",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut liqueur",
+      "normalizedName": "coconut liqueur",
+      "aliases": [
+        "kalani coconut liqueur",
+        "rhum clément mahina coco"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Coconut milk",
       "normalizedName": "coconut milk",
       "aliases": [
@@ -657,11 +1611,31 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Coconut mix",
+      "normalizedName": "coconut mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut oil",
+      "normalizedName": "coconut oil",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Coconut Rum",
       "normalizedName": "coconut rum",
       "aliases": [
-        "coconut-rum"
+        "blue chair bay coconut rum",
+        "coconut-rum",
+        "kōloa kauaʻi coconut rum"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut soda",
+      "normalizedName": "coconut soda",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -687,17 +1661,63 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Coffee bitters",
+      "normalizedName": "coffee bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coffee cream",
+      "normalizedName": "coffee cream",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Coffee liqueur",
       "normalizedName": "coffee liqueur",
       "aliases": [
-        "coffee-liqueur"
+        "bittermens' new orleans coffee liqueur",
+        "borghetti",
+        "coffee-liqueur",
+        "galliano ristretto",
+        "kahlua especial",
+        "kahlua original coffee liqueur",
+        "luxardo espresso",
+        "mr. black coffee liqueur",
+        "st. george nola coffee liqueur"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coffee syrup",
+      "normalizedName": "coffee syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coffee tincture",
+      "normalizedName": "coffee tincture",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Cognac",
       "normalizedName": "cognac",
-      "aliases": [],
+      "aliases": [
+        "courvoisier cognac",
+        "gourry de chadeville overproof cognac",
+        "guillon-painturaud vsop",
+        "hine rare vsop cognac",
+        "landy vs cognac",
+        "louis royer force 53 cognac",
+        "maison rouge vsop cognac",
+        "paul beau hors d'age",
+        "paul beau vs",
+        "pierre ferrand 1840 cognac",
+        "pierre ferrand ambré",
+        "pierre ferrand cognac",
+        "rémy martin 1738 accord royal cognac"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -709,14 +1729,37 @@
     {
       "name": "Cola",
       "normalizedName": "cola",
-      "aliases": [],
+      "aliases": [
+        "coca-cola"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Cold brew coffee",
       "normalizedName": "cold brew coffee",
       "aliases": [
-        "cold-brew-coffee"
+        "cold-brew-coffee",
+        "cold-brewed coffee concentrate"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coola Culla Mix",
+      "normalizedName": "coola culla mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coriander seeds",
+      "normalizedName": "coriander seeds",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Corn whiskey",
+      "normalizedName": "corn whiskey",
+      "aliases": [
+        "mellow corn straight corn whiskey"
       ],
       "substituteSearchTerms": []
     },
@@ -735,9 +1778,36 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Cranberry liqueur",
+      "normalizedName": "cranberry liqueur",
+      "aliases": [
+        "clear creek cranberry liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cranberry simple syrup",
+      "normalizedName": "cranberry simple syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Cream",
       "normalizedName": "cream",
-      "aliases": [],
+      "aliases": [
+        "half and half",
+        "heavy whipping cream",
+        "sweet cream"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream liqueur",
+      "normalizedName": "cream liqueur",
+      "aliases": [
+        "amarula",
+        "rumchata"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -746,6 +1816,35 @@
       "aliases": [
         "cream-of-coconut"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream sherry",
+      "normalizedName": "cream sherry",
+      "aliases": [
+        "alvear festival pale cream",
+        "emilio hidalgo \"morenita\" cream sherry",
+        "lustau east india solera sherry",
+        "zurbaran cream sherry"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream soda",
+      "normalizedName": "cream soda",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream Soda Grog Concentrate",
+      "normalizedName": "cream soda grog concentrate",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream syrup",
+      "normalizedName": "cream syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -760,7 +1859,11 @@
       "name": "Crème de banane",
       "normalizedName": "crème de banane",
       "aliases": [
-        "creme-de-banane"
+        "banana bunch liqueur (tropical standard)",
+        "banana liqueur",
+        "creme-de-banane",
+        "giffard banane du brésil",
+        "tempus fugit crème de banane"
       ],
       "substituteSearchTerms": []
     },
@@ -768,7 +1871,9 @@
       "name": "Crème de Cacao (Dark)",
       "normalizedName": "crème de cacao (dark)",
       "aliases": [
-        "creme-de-cacao-dark"
+        "creme-de-cacao-dark",
+        "crème de cacao",
+        "tempus fugit crème de cacao"
       ],
       "substituteSearchTerms": []
     },
@@ -776,7 +1881,10 @@
       "name": "Crème de Cacao (White)",
       "normalizedName": "crème de cacao (white)",
       "aliases": [
-        "creme-de-cacao-white"
+        "creme-de-cacao-white",
+        "giffard crème de cacao blanc",
+        "marie brizard crème de cacao blanc",
+        "marie brizard white crème de cacao"
       ],
       "substituteSearchTerms": []
     },
@@ -784,7 +1892,9 @@
       "name": "Crème de cassis",
       "normalizedName": "crème de cassis",
       "aliases": [
-        "creme-de-cassis"
+        "creme-de-cassis",
+        "jules theuriet crème de cassis de dijon",
+        "lejay crème de cassis de dijon"
       ],
       "substituteSearchTerms": []
     },
@@ -792,7 +1902,11 @@
       "name": "Crème de menthe",
       "normalizedName": "crème de menthe",
       "aliases": [
-        "creme-de-menthe"
+        "creme-de-menthe",
+        "giffard crème de menthe",
+        "giffard menthe-pastille",
+        "marie brizard white crème de menthe",
+        "tempus fugit crème de menthe"
       ],
       "substituteSearchTerms": []
     },
@@ -800,7 +1914,10 @@
       "name": "Crème de mûre",
       "normalizedName": "crème de mûre",
       "aliases": [
-        "creme-de-mure"
+        "combier crème de mûre",
+        "creme-de-mure",
+        "giffard crème de mûre",
+        "leopold brothers rocky mountain blackberry liqueur"
       ],
       "substituteSearchTerms": [
         "crème de cassis"
@@ -815,16 +1932,61 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Crème de Rose",
+      "normalizedName": "crème de rose",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Crème de Violette",
       "normalizedName": "crème de violette",
       "aliases": [
-        "creme-de-violette"
+        "creme-de-violette",
+        "crème yvette",
+        "giffard crème de violette",
+        "rothman and winter crème de violette"
       ],
       "substituteSearchTerms": []
     },
     {
       "name": "Cucumber",
       "normalizedName": "cucumber",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cucumber bitters",
+      "normalizedName": "cucumber bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cucumber juice",
+      "normalizedName": "cucumber juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cucumber Magnesium Syrup",
+      "normalizedName": "cucumber magnesium syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cumin syrup",
+      "normalizedName": "cumin syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Curried ginger syrup",
+      "normalizedName": "curried ginger syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Curry leaves",
+      "normalizedName": "curry leaves",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -846,15 +2008,40 @@
       "name": "Dark Rum",
       "normalizedName": "dark rum",
       "aliases": [
-        "dark-rum"
+        "black blended rum",
+        "black blended rum (demerara)",
+        "black blended rum (jamaica)",
+        "black pot still rum",
+        "black pot still unaged rum",
+        "bounty dark rum",
+        "coruba",
+        "cruzan black strap",
+        "dark-rum",
+        "goslings black seal rum",
+        "hamilton jamaican pot still black",
+        "kōloa kauaʻi dark rum",
+        "mai-kai dark jamaican rum blend",
+        "myers's original dark rum",
+        "planteray original dark",
+        "thomas tew dark rum"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Death & Co Horchata",
+      "normalizedName": "death & co horchata",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Demerara Rum",
       "normalizedName": "demerara rum",
       "aliases": [
-        "demerara-rum"
+        "blended aged rum (demerara)",
+        "blended lightly aged rum (demerara)",
+        "demerara-rum",
+        "el dorado lbi/dhe",
+        "hamilton 86 demerara rum"
       ],
       "substituteSearchTerms": []
     },
@@ -864,6 +2051,12 @@
       "aliases": [
         "demerara-syrup"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Diet Coke",
+      "normalizedName": "diet coke",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -877,11 +2070,41 @@
       ]
     },
     {
+      "name": "Don's Remix",
+      "normalizedName": "don's remix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Donn's Mix",
       "normalizedName": "donn's mix",
       "aliases": [
         "donns-mix"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Donn's Spices #2",
+      "normalizedName": "donn's spices #2",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Donn's Zombie Mix",
+      "normalizedName": "donn's zombie mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Dr Pepper",
+      "normalizedName": "dr pepper",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Dragon fruit syrup",
+      "normalizedName": "dragon fruit syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -891,29 +2114,87 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Dry apple cider",
+      "normalizedName": "dry apple cider",
+      "aliases": [
+        "aval cider",
+        "eric bordelet poire authentique pear cider",
+        "etienne dupont cidre",
+        "isastegi spanish cider"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Dry Curaçao",
       "normalizedName": "dry curaçao",
       "aliases": [
-        "dry-curacao"
+        "dry-curacao",
+        "pierre ferrand dry curaçao"
       ],
       "substituteSearchTerms": [
         "grand marnier"
       ]
     },
     {
+      "name": "Dry Riesling",
+      "normalizedName": "dry riesling",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Dry Riesling syrup",
+      "normalizedName": "dry riesling syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Dry Vermouth",
       "normalizedName": "dry vermouth",
       "aliases": [
-        "dry-vermouth"
+        "dolin dry vermouth de chambéry",
+        "dry-vermouth",
+        "noilly prat extra dry vermouth"
       ],
       "substituteSearchTerms": [
         "lillet blanc"
       ]
     },
     {
+      "name": "Dupont Aigre-Doux",
+      "normalizedName": "dupont aigre-doux",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Earl Grey tea syrup",
+      "normalizedName": "earl grey tea syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Educated Barfly Apple Pie Syrup",
+      "normalizedName": "educated barfly apple pie syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Educated Barfly Gingerbread Syrup",
+      "normalizedName": "educated barfly gingerbread syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Educated Barfly Marion Blackberry Syrup",
+      "normalizedName": "educated barfly marion blackberry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Egg",
       "normalizedName": "egg",
-      "aliases": [],
+      "aliases": [
+        "whole egg"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -925,11 +2206,29 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Egg yolk",
+      "normalizedName": "egg yolk",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Elixir Végétal de la Grande-Chartreuse",
       "normalizedName": "elixir végétal de la grande-chartreuse",
       "aliases": [
         "elixir-vegetal-de-la-grande-chartreuse"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Empress 1908 0.0 Indigo",
+      "normalizedName": "empress 1908 0.0 indigo",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Escubac",
+      "normalizedName": "escubac",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -939,8 +2238,72 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Espresso foam",
+      "normalizedName": "espresso foam",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Evaporated milk",
+      "normalizedName": "evaporated milk",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Falernum",
       "normalizedName": "falernum",
+      "aliases": [
+        "anders x portland syrups falernum",
+        "bg reynolds falernum",
+        "bitter truth golden falernum",
+        "falernum (tropical standard)",
+        "falernum liqueur",
+        "falernum syrup",
+        "john d. taylor's velvet falernum",
+        "maggie's farm falernum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fassionola",
+      "normalizedName": "fassionola",
+      "aliases": [
+        "doc parks' gold fassionola",
+        "red fassionola",
+        "trailer happiness fassionola",
+        "yellow fassionola"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fee Brothers Bacon Fat Wash",
+      "normalizedName": "fee brothers bacon fat wash",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fee Brothers Roasted Duck Fat Wash",
+      "normalizedName": "fee brothers roasted duck fat wash",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fee Foamer",
+      "normalizedName": "fee foamer",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fennel liqueur",
+      "normalizedName": "fennel liqueur",
+      "aliases": [
+        "don ciccio & figli finocchietto"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fentimans victorian lemonade",
+      "normalizedName": "fentimans victorian lemonade",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -950,6 +2313,12 @@
       "aliases": [
         "fernet-branca"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fig & Cinnamon Cordial",
+      "normalizedName": "fig & cinnamon cordial",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -971,6 +2340,18 @@
     {
       "name": "Fino",
       "normalizedName": "fino",
+      "aliases": [
+        "alvear fino sherry",
+        "lustau jarana fino sherry",
+        "sherry (fino)",
+        "tio pepe fino",
+        "valdespino \"ynocente\" fino sherry"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Firewater Bitters",
+      "normalizedName": "firewater bitters",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -991,18 +2372,48 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Frost Bloom Mint & Lime Soda",
+      "normalizedName": "frost bloom mint & lime soda",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Frozen concentrated lemonade",
+      "normalizedName": "frozen concentrated lemonade",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Frozen concentrated orange juice",
+      "normalizedName": "frozen concentrated orange juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Galliano",
       "normalizedName": "galliano",
-      "aliases": [],
+      "aliases": [
+        "galliano l'autentico"
+      ],
       "substituteSearchTerms": [
         "drambuie"
       ]
     },
     {
+      "name": "Gamay",
+      "normalizedName": "gamay",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Gardenia Mix",
       "normalizedName": "gardenia mix",
       "aliases": [
-        "gardenia-mix"
+        "brown butter gardenia mix",
+        "gardenia mix 2.0",
+        "gardenia-mix",
+        "laki kane gardenia mix",
+        "passionfruit gardenia mix"
       ],
       "substituteSearchTerms": []
     },
@@ -1015,6 +2426,22 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Gatorade",
+      "normalizedName": "gatorade",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Genever",
+      "normalizedName": "genever",
+      "aliases": [
+        "anchor genevieve gin",
+        "bols barrel-aged genever",
+        "bols genever"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Gentian Liqueur",
       "normalizedName": "gentian liqueur",
       "aliases": [
@@ -1023,9 +2450,56 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Giardiniera oil",
+      "normalizedName": "giardiniera oil",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Giffard Apéritif Syrup",
+      "normalizedName": "giffard apéritif syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Gin",
       "normalizedName": "gin",
-      "aliases": [],
+      "aliases": [
+        "anchor junipero gin",
+        "astraea ocean gin",
+        "aviation gin",
+        "beefeater 24 gin",
+        "beefeater london dry gin",
+        "bimini gin",
+        "bombay london dry gin",
+        "captive spirits bourbon barreled big gin",
+        "death's door gin",
+        "dorothy parker gin",
+        "dry gin",
+        "empress 1908 cucumber lemon gin",
+        "empress 1908 elderflower rose gin",
+        "empress 1908 gin",
+        "fords gin",
+        "gin (new american)",
+        "london dry gin",
+        "mahón xoriguer gin",
+        "martin miller's gin",
+        "monkey 47 schwarzwald dry gin",
+        "oakland spirits co. automatic sea gin",
+        "old harbor san miguel southwestern gin",
+        "plymouth gin",
+        "purity london dry gin",
+        "reisetbauer blue gin",
+        "sipsmith gin",
+        "st. george dry rye reposado",
+        "st. george terroir gin",
+        "suntory roku",
+        "tanqueray london dry gin",
+        "tanqueray malacca gin",
+        "tanqueray no. ten",
+        "the botanist islay dry gin",
+        "uncle val's botanical gin"
+      ],
       "substituteSearchTerms": [
         "old tom gin"
       ]
@@ -1033,6 +2507,12 @@
     {
       "name": "Ginger",
       "normalizedName": "ginger",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ginger ale",
+      "normalizedName": "ginger ale",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1045,11 +2525,31 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Ginger liqueur",
+      "normalizedName": "ginger liqueur",
+      "aliases": [
+        "giffard ginger of the indies"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ginger oleosaccharum",
+      "normalizedName": "ginger oleosaccharum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Ginger syrup",
       "normalizedName": "ginger syrup",
       "aliases": [
         "ginger-syrup"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Gorilla Grog",
+      "normalizedName": "gorilla grog",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1071,6 +2571,12 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Grape juice",
+      "normalizedName": "grape juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Grapefruit",
       "normalizedName": "grapefruit",
       "aliases": [],
@@ -1080,8 +2586,16 @@
       "name": "Grapefruit bitters",
       "normalizedName": "grapefruit bitters",
       "aliases": [
-        "grapefruit-bitters"
+        "bittermens hopped grapefruit bitters",
+        "grapefruit-bitters",
+        "scrappy's grapefruit bitters"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapefruit Cordial",
+      "normalizedName": "grapefruit cordial",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1093,11 +2607,23 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Grapefruit punch syrup",
+      "normalizedName": "grapefruit punch syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Grapefruit soda",
       "normalizedName": "grapefruit soda",
       "aliases": [
         "grapefruit-soda"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapefruit syrup",
+      "normalizedName": "grapefruit syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1109,6 +2635,27 @@
     {
       "name": "Grappa",
       "normalizedName": "grappa",
+      "aliases": [
+        "clear creek muscat grappa",
+        "ransom gewürztraminer grappa"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Greek yogurt",
+      "normalizedName": "greek yogurt",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Greek Yogurt Syrup",
+      "normalizedName": "greek yogurt syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green bell pepper juice",
+      "normalizedName": "green bell pepper juice",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1121,10 +2668,75 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Green chile brandy",
+      "normalizedName": "green chile brandy",
+      "aliases": [
+        "st. george green chile vodka"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green grape juice",
+      "normalizedName": "green grape juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green shiso leaves",
+      "normalizedName": "green shiso leaves",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green spirulina",
+      "normalizedName": "green spirulina",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green tea",
+      "normalizedName": "green tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green Tea Syrup",
+      "normalizedName": "green tea syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Grenadine Syrup",
       "normalizedName": "grenadine syrup",
       "aliases": [
+        "grenadine",
         "grenadine-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grog concentrate syrup",
+      "normalizedName": "grog concentrate syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Groseille syrup",
+      "normalizedName": "groseille syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Guarana Antarctica",
+      "normalizedName": "guarana antarctica",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Guava brandy",
+      "normalizedName": "guava brandy",
+      "aliases": [
+        "rhine hall guava eau-de-vie"
       ],
       "substituteSearchTerms": []
     },
@@ -1137,11 +2749,94 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Guava purée",
+      "normalizedName": "guava purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Guava syrup",
+      "normalizedName": "guava syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Génépy",
       "normalizedName": "génépy",
       "aliases": [
+        "dolin génépy des alpes",
         "genepy"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Habanero tincture",
+      "normalizedName": "habanero tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hazelnut brandy",
+      "normalizedName": "hazelnut brandy",
+      "aliases": [
+        "reisetbauer hazelnut eau-de-vie"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hazelnut liqueur",
+      "normalizedName": "hazelnut liqueur",
+      "aliases": [
+        "frangelico"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hellfire tincture",
+      "normalizedName": "hellfire tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Herbstura",
+      "normalizedName": "herbstura",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hibiscus honey syrup",
+      "normalizedName": "hibiscus honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hibiscus powder",
+      "normalizedName": "hibiscus powder",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hibiscus Shrub",
+      "normalizedName": "hibiscus shrub",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hibiscus syrup",
+      "normalizedName": "hibiscus syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hibiscus tea",
+      "normalizedName": "hibiscus tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hojicha tea",
+      "normalizedName": "hojicha tea",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1159,6 +2854,12 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Honey Lilikoi Foam",
+      "normalizedName": "honey lilikoi foam",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Honey liqueur",
       "normalizedName": "honey liqueur",
       "aliases": [
@@ -1170,12 +2871,40 @@
       "name": "Honey Syrup",
       "normalizedName": "honey syrup",
       "aliases": [
+        "acacia honey syrup",
         "honey-syrup"
       ],
       "substituteSearchTerms": [
         "ginger syrup",
         "simple syrup"
       ]
+    },
+    {
+      "name": "Honeydew juice",
+      "normalizedName": "honeydew juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hopped Lime Acid",
+      "normalizedName": "hopped lime acid",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hopped Pineapple Gum Syrup",
+      "normalizedName": "hopped pineapple gum syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Horchata",
+      "normalizedName": "horchata",
+      "aliases": [
+        "licor 43 horchata",
+        "red rice horchata"
+      ],
+      "substituteSearchTerms": []
     },
     {
       "name": "Horseradish",
@@ -1200,18 +2929,51 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Hot sauce",
+      "normalizedName": "hot sauce",
+      "aliases": [
+        "cholula hot sauce"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Humbug spices",
+      "normalizedName": "humbug spices",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Ice cream",
       "normalizedName": "ice cream",
       "aliases": [
-        "ice-cream"
+        "ice-cream",
+        "vanilla ice cream"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Iced tea",
+      "normalizedName": "iced tea",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Irish whiskey",
       "normalizedName": "irish whiskey",
       "aliases": [
-        "irish-whiskey"
+        "bushmills irish whiskey",
+        "clontarf 1014 irish whiskey",
+        "connemara irish whiskey",
+        "green spot irish whiskey",
+        "irish-whiskey",
+        "jameson",
+        "jameson black barrel",
+        "knappogue castle 12 year irish whiskey",
+        "powers gold label",
+        "prizefight irish whiskey",
+        "redbreast 12 year irish whiskey",
+        "tyrconnell single malt",
+        "whiskey (irish)"
       ],
       "substituteSearchTerms": []
     },
@@ -1219,7 +2981,18 @@
       "name": "Islay Scotch Whiskey",
       "normalizedName": "islay scotch whiskey",
       "aliases": [
-        "islay-scotch-whiskey"
+        "amrut peated cask strength",
+        "bowmore 12 year",
+        "bruichladdich port charlotte",
+        "bruichladdich the classic laddie whisky",
+        "caol ila 12 year",
+        "islay-scotch-whiskey",
+        "kilchoman machir bay",
+        "laphroaig 10",
+        "laphroaig 12-year scotch",
+        "laphroaig select",
+        "talisker 10 year old single malt scotch whisky",
+        "whisky (islay scotch)"
       ],
       "substituteSearchTerms": []
     },
@@ -1232,10 +3005,48 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Jack Daniel's Tennessee Honey",
+      "normalizedName": "jack daniel's tennessee honey",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jalapeño",
+      "normalizedName": "jalapeño",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jamaican Coffee Foam",
+      "normalizedName": "jamaican coffee foam",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Jamaican Rum",
       "normalizedName": "jamaican rum",
       "aliases": [
-        "jamaican-rum"
+        "appleton 12",
+        "appleton 21",
+        "appleton 8",
+        "appleton signature",
+        "appleton white rum",
+        "blended aged rum (jamaica)",
+        "blended lightly aged rum (jamaica)",
+        "hamilton jamaican pot still blonde",
+        "hamilton jamaican pot still gold",
+        "hampden estate 46",
+        "hampden hlcf classic",
+        "jamaican-rum",
+        "planteray 2000 jamaican rum",
+        "planteray xaymaca",
+        "rum-bar gold",
+        "smith & cross",
+        "the funk jamaican rum",
+        "two james doctor bird rum",
+        "worthy park select",
+        "worthy park single estate",
+        "wray & nephew white overproof"
       ],
       "substituteSearchTerms": [
         "dark rum"
@@ -1245,8 +3056,38 @@
       "name": "Japanese Whiskey",
       "normalizedName": "japanese whiskey",
       "aliases": [
-        "japanese-whiskey"
+        "hibiki japanese harmony",
+        "japanese-whiskey",
+        "nikka coffey grain whisky",
+        "nikka taketsuru",
+        "suntory hakushu 12 year whisky",
+        "suntory toki",
+        "yamazaki 12 year"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jasmine tea syrup",
+      "normalizedName": "jasmine tea syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jasper's Mix",
+      "normalizedName": "jasper's mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jerk syrup",
+      "normalizedName": "jerk syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Juniper essence",
+      "normalizedName": "juniper essence",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1258,9 +3099,82 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Kefir whey",
+      "normalizedName": "kefir whey",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Key lime cordial",
+      "normalizedName": "key lime cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Kirsch",
+      "normalizedName": "kirsch",
+      "aliases": [
+        "brandy (cherry)",
+        "massenez kirsch vieux",
+        "massenez kirschwasser",
+        "rhine hall cherry brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Kiwi",
       "normalizedName": "kiwi",
       "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Kiwi purée",
+      "normalizedName": "kiwi purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Kiwi syrup",
+      "normalizedName": "kiwi syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Kumquat Cordial",
+      "normalizedName": "kumquat cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Kümmel",
+      "normalizedName": "kümmel",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lactart",
+      "normalizedName": "lactart",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lactic Acid Solution",
+      "normalizedName": "lactic acid solution",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lambrusco",
+      "normalizedName": "lambrusco",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lavender bitters",
+      "normalizedName": "lavender bitters",
+      "aliases": [
+        "scrappy's lavender bitters"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -1278,11 +3192,35 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Lemon bitters",
+      "normalizedName": "lemon bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemon curd",
+      "normalizedName": "lemon curd",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Lemon juice",
       "normalizedName": "lemon juice",
       "aliases": [
         "lemon-juice"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemon oleosaccharum",
+      "normalizedName": "lemon oleosaccharum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemon punch syrup",
+      "normalizedName": "lemon punch syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1294,6 +3232,60 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Lemonade",
+      "normalizedName": "lemonade",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemongrass and Thai Chili Syrup",
+      "normalizedName": "lemongrass and thai chili syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemongrass Syrup",
+      "normalizedName": "lemongrass syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Leopold Bros. New York Sour Apple",
+      "normalizedName": "leopold bros. new york sour apple",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Li Hing Mui powder",
+      "normalizedName": "li hing mui powder",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Li Hing Mui syrup",
+      "normalizedName": "li hing mui syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Liber & Co. Fiery Ginger Syrup",
+      "normalizedName": "liber & co. fiery ginger syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Liber & Co. Japanese Yuzu Syrup",
+      "normalizedName": "liber & co. japanese yuzu syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Liber & Co. Kola Syrup",
+      "normalizedName": "liber & co. kola syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Licor 43",
       "normalizedName": "licor 43",
       "aliases": [
@@ -1302,10 +3294,51 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Light corn syrup",
+      "normalizedName": "light corn syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Light Rum",
       "normalizedName": "light rum",
       "aliases": [
-        "light-rum"
+        "bacardi ron superior limited edition",
+        "bacardi superior",
+        "banks 5 island rum",
+        "blended lightly aged rum",
+        "casa magdalena",
+        "caña brava rum",
+        "column still lightly aged rum",
+        "denizen aged white",
+        "denizen vatted rum",
+        "diplomatico planas",
+        "don q cristal rum",
+        "el dorado 3 year",
+        "flor de caña 4 year",
+        "hamilton breezeway blend",
+        "hamilton white stache",
+        "hampden estate rum fire",
+        "havana club 3 year",
+        "light-rum",
+        "maggie's farm queen's share rum",
+        "maggie's farm white rum",
+        "misguided spirits caribbean queen’s red sky silver rum",
+        "mount gay eclipse",
+        "planteray 3 star",
+        "pot still lightly aged overproof rum",
+        "pot still lightly aged rum",
+        "pot still lightly aged rum (new england)",
+        "pot still unaged overproof rum",
+        "pot still unaged rum",
+        "probitas rum",
+        "ron del barrilito 2 star",
+        "rum-bar overproof",
+        "rum-bar silver",
+        "scarlet ibis trinidad rum",
+        "starr african rum",
+        "tanduay gold rum",
+        "tiki lovers white"
       ],
       "substituteSearchTerms": []
     },
@@ -1324,6 +3357,7 @@
       "name": "Lillet Rose",
       "normalizedName": "lillet rose",
       "aliases": [
+        "lillet rosé",
         "lillet-rose"
       ],
       "substituteSearchTerms": []
@@ -1338,7 +3372,8 @@
       "name": "Lime cordial",
       "normalizedName": "lime cordial",
       "aliases": [
-        "lime-cordial"
+        "lime-cordial",
+        "toby's lime cordial"
       ],
       "substituteSearchTerms": []
     },
@@ -1351,8 +3386,131 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Lime Leaf, Lemongrass & Shiso Syrup",
+      "normalizedName": "lime leaf, lemongrass & shiso syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lime punch syrup",
+      "normalizedName": "lime punch syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Limoncello",
       "normalizedName": "limoncello",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Loganberry liqueur",
+      "normalizedName": "loganberry liqueur",
+      "aliases": [
+        "clear creek loganberry liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Louisiana hot sauce",
+      "normalizedName": "louisiana hot sauce",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lychee Foam",
+      "normalizedName": "lychee foam",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lychee Juice",
+      "normalizedName": "lychee juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lychee liqueur",
+      "normalizedName": "lychee liqueur",
+      "aliases": [
+        "giffard lichi li"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lyre's Dark Cane Spirit",
+      "normalizedName": "lyre's dark cane spirit",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Macadamia nut liqueur",
+      "normalizedName": "macadamia nut liqueur",
+      "aliases": [
+        "trader vic's macadamia nut liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Macvin du Jura",
+      "normalizedName": "macvin du jura",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "MaD Pomegranate Syrup",
+      "normalizedName": "mad pomegranate syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "MaD Spices No 7",
+      "normalizedName": "mad spices no 7",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "MaD waffle orgeat",
+      "normalizedName": "mad waffle orgeat",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Madeira wine",
+      "normalizedName": "madeira wine",
+      "aliases": [
+        "blandy's 5 year malmsey madeira",
+        "blandy's 5 year verdelho madeira",
+        "boal madeira",
+        "henriques & henriques 5 year vino generoso doce madeira",
+        "henriques & henriques rainwater madeira",
+        "rare wine co. boston bual madeira",
+        "sandeman rainwater madeira",
+        "saveiro 'vento do oeste' madeira"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Madras Curry Syrup",
+      "normalizedName": "madras curry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Makrut lime leaf",
+      "normalizedName": "makrut lime leaf",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Makrut lime leaf tincture",
+      "normalizedName": "makrut lime leaf tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Malic Acid Solution",
+      "normalizedName": "malic acid solution",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1360,23 +3518,99 @@
       "name": "Malört",
       "normalizedName": "malört",
       "aliases": [
+        "jeppson's malört",
         "malort"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mandarin orange juice",
+      "normalizedName": "mandarin orange juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango Boba",
+      "normalizedName": "mango boba",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango brandy",
+      "normalizedName": "mango brandy",
+      "aliases": [
+        "brandy (mango)",
+        "rhine hall mango brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango Habenero Syrup",
+      "normalizedName": "mango habenero syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango Juice",
+      "normalizedName": "mango juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango lemon sorbet",
+      "normalizedName": "mango lemon sorbet",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Mango puree",
       "normalizedName": "mango puree",
       "aliases": [
+        "mango purée",
         "mango-puree"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango soda",
+      "normalizedName": "mango soda",
+      "aliases": [
+        "thomas henry mystic mango soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango Syrup",
+      "normalizedName": "mango syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Manguo liqueur",
+      "normalizedName": "manguo liqueur",
+      "aliases": [
+        "chinola manguo liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Manos Negras Malbec",
+      "normalizedName": "manos negras malbec",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Manzanilla sherry",
       "normalizedName": "manzanilla sherry",
       "aliases": [
-        "manzanilla-sherry"
+        "barbadillo manzanilla sherry",
+        "bodegas yuste aurora manzanilla",
+        "hidalgo \"la gitana\" manzanilla sherry",
+        "la cigarrera manzanilla sherry",
+        "lustau papirusa manzanilla",
+        "manzanilla-sherry",
+        "orleans borbon manzanilla sherry",
+        "sherry (manzanilla)"
       ],
       "substituteSearchTerms": []
     },
@@ -1391,30 +3625,168 @@
     {
       "name": "Maraschino",
       "normalizedName": "maraschino",
+      "aliases": [
+        "luxardo maraschino liqueur",
+        "maraschino liqueur",
+        "maraska maraschino liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Maraschino cherry syrup",
+      "normalizedName": "maraschino cherry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Marjoram and pink peppercorn syrup",
+      "normalizedName": "marjoram and pink peppercorn syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Marmalade",
       "normalizedName": "marmalade",
+      "aliases": [
+        "orange marmalade"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Masala syrup",
+      "normalizedName": "masala syrup",
       "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mastiha liqueur",
+      "normalizedName": "mastiha liqueur",
+      "aliases": [
+        "skinos mastiha liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Matcha powder",
+      "normalizedName": "matcha powder",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Matcha Tea",
+      "normalizedName": "matcha tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mate tea",
+      "normalizedName": "mate tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Melon liqueur",
+      "normalizedName": "melon liqueur",
+      "aliases": [
+        "midori melon liqueur"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Mezcal",
       "normalizedName": "mezcal",
-      "aliases": [],
+      "aliases": [
+        "agave de cortes mezcal",
+        "alipús san luis del rio mezcal",
+        "del maguey chichicapa mezcal",
+        "del maguey crema de mezcal",
+        "del maguey espadin especial mezcal",
+        "del maguey san luis del rio mezcal",
+        "del maguey santo domingo albarradas mezcal",
+        "del maguey tóbala mezcal",
+        "del maguey vida mezcal",
+        "illegal joven mezcal",
+        "la luna mezcal",
+        "los amantes joven mezcal",
+        "mal bien espadin mezcal",
+        "mezcal vago elote",
+        "nuestra soledad espadin joven mezcal",
+        "nuestra soledad san luis del rio mezcal",
+        "pelotón de la muerte espadín mezcal",
+        "sombra mezcal",
+        "tileño mezcal espadin joven",
+        "yola 1971 mezcal"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Milk",
       "normalizedName": "milk",
+      "aliases": [
+        "2% milk",
+        "whole milk"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Milk syrup",
+      "normalizedName": "milk syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Mint",
       "normalizedName": "mint",
+      "aliases": [
+        "mint leaves"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Miracle Mile Cucumber/Orris Root Bitters",
+      "normalizedName": "miracle mile cucumber/orris root bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Miracle Mile Pecan Bitters",
+      "normalizedName": "miracle mile pecan bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Miracle Mile Redeye Bitters",
+      "normalizedName": "miracle mile redeye bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Miracle Mile Yuzu Bitters",
+      "normalizedName": "miracle mile yuzu bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mixing Up Tiki Peony Mix",
+      "normalizedName": "mixing up tiki peony mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mixing Up Tiki Pomegranate Shrub",
+      "normalizedName": "mixing up tiki pomegranate shrub",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Molasses",
+      "normalizedName": "molasses",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Molasses syrup",
+      "normalizedName": "molasses syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1422,6 +3794,10 @@
       "name": "Mole Bitters",
       "normalizedName": "mole bitters",
       "aliases": [
+        "bittermens xocolatl mole bitters",
+        "chocolate bitters",
+        "dave arnold's chocolate bitters",
+        "miracle mile chocolate chili bitters",
         "mole-bitters"
       ],
       "substituteSearchTerms": [
@@ -1430,22 +3806,125 @@
       ]
     },
     {
+      "name": "Moroccan mint tea syrup",
+      "normalizedName": "moroccan mint tea syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mountain Dew",
+      "normalizedName": "mountain dew",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mountain Dew Code Red",
+      "normalizedName": "mountain dew code red",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mountain Dew Voltage",
+      "normalizedName": "mountain dew voltage",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "MSG solution",
+      "normalizedName": "msg solution",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mustard syrup",
+      "normalizedName": "mustard syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Navy Strength Gin",
       "normalizedName": "navy strength gin",
       "aliases": [
-        "navy-strength-gin"
+        "cadenhead's old raj blue label gin",
+        "four pillars navy strength gin",
+        "gin (navy strength)",
+        "hayman's royal dock navy strength gin",
+        "leopold's navy strength american gin",
+        "martin miller westbourne strength gin",
+        "navy-strength-gin",
+        "perry's tot navy strength gin",
+        "plymouth navy strength gin",
+        "tanglin black powder navy strength gin"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Nectarine",
+      "normalizedName": "nectarine",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Neige Apple Ice Wine",
+      "normalizedName": "neige apple ice wine",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Nixta",
+      "normalizedName": "nixta",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Nutmeg",
+      "normalizedName": "nutmeg",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Oat milk",
+      "normalizedName": "oat milk",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Okolehao",
+      "normalizedName": "okolehao",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Old Fashioned tea base",
+      "normalizedName": "old fashioned tea base",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Old Tom Gin",
       "normalizedName": "old tom gin",
       "aliases": [
-        "old-tom-gin"
+        "greenhook ginsmiths old tom",
+        "hayman's old tom gin",
+        "old-tom-gin",
+        "ransom old tom",
+        "scofflaw old tom gin"
       ],
       "substituteSearchTerms": [
         "gin"
       ]
+    },
+    {
+      "name": "Olive",
+      "normalizedName": "olive",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Olive bitters",
+      "normalizedName": "olive bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
     },
     {
       "name": "Olive brine",
@@ -1456,9 +3935,22 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Olive oil",
+      "normalizedName": "olive oil",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Oloroso",
       "normalizedName": "oloroso",
-      "aliases": [],
+      "aliases": [
+        "el maestro sierra 15 year oloroso sherry",
+        "hidalgo gobernador oloroso",
+        "lustau don nuño oloroso sherry",
+        "lustau emperatriz eugenia oloroso sherry",
+        "lustau oloroso sherry",
+        "sherry (oloroso)"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -1476,17 +3968,44 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Orange bell pepper juice",
+      "normalizedName": "orange bell pepper juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Orange bitters",
       "normalizedName": "orange bitters",
       "aliases": [
-        "orange-bitters"
+        "angostura orange bitters",
+        "death & co orange bitters",
+        "fee brothers orange bitters",
+        "orange-bitters",
+        "regan's orange bitters no. 6",
+        "suze orange bitters"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange blossom water",
+      "normalizedName": "orange blossom water",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange Crush",
+      "normalizedName": "orange crush",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Orange Curaçao",
       "normalizedName": "orange curaçao",
       "aliases": [
+        "bols orange curaçao",
+        "clément créole shrubb",
+        "hamilton petite canne shrubb",
+        "marie brizard orange curaçao",
         "orange-curacao"
       ],
       "substituteSearchTerms": []
@@ -1508,6 +4027,12 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Orange sherbet",
+      "normalizedName": "orange sherbet",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Orange Soda",
       "normalizedName": "orange soda",
       "aliases": [
@@ -1516,10 +4041,24 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Orange syrup",
+      "normalizedName": "orange syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Orgeat Syrup",
       "normalizedName": "orgeat syrup",
       "aliases": [
-        "orgeat-syrup"
+        "latitude 29 orgeat",
+        "macadamia nut orgeat",
+        "oatgeat",
+        "orgeat",
+        "orgeat works ltd macadamia nut syrup",
+        "orgeat-syrup",
+        "pecan orgeat",
+        "trader vic's macadamia nut orgeat",
+        "truffles on the rocks chai winter orgeat"
       ],
       "substituteSearchTerms": []
     },
@@ -1527,22 +4066,117 @@
       "name": "Overproof Rum",
       "normalizedName": "overproof rum",
       "aliases": [
-        "overproof-rum"
+        "bacardi 151",
+        "black blended overproof rum",
+        "el dorado 151",
+        "gosling's black seal 151",
+        "hamilton 151 demerara rum",
+        "hamilton beachbum berry's navy grog blend",
+        "jamaican overproof rum",
+        "lemon hart 151",
+        "overproof-rum",
+        "planteray mister fogg navy rum",
+        "planteray oftd",
+        "pusser's gunpowder proof british navy rum",
+        "shannon mustipher's navy rum blend",
+        "wood's old navy rum",
+        "worthy park estate 109 dark rum"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pacharán",
+      "normalizedName": "pacharán",
+      "aliases": [
+        "zoco pacharán navarro"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pajarote Toronja Arandense & Romero",
+      "normalizedName": "pajarote toronja arandense & romero",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Pamplemousse Liqueur",
       "normalizedName": "pamplemousse liqueur",
       "aliases": [
+        "combier pamplemousse rose",
+        "giffard crème de pamplemousse rose",
         "pamplemousse-liqueur"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pandan Syrup",
+      "normalizedName": "pandan syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Papaya juice",
+      "normalizedName": "papaya juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Papaya Mix",
+      "normalizedName": "papaya mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Papaya Purée",
+      "normalizedName": "papaya purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Papaya Syrup",
+      "normalizedName": "papaya syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Parfait Amour",
+      "normalizedName": "parfait amour",
+      "aliases": [
+        "marie brizard parfait amour"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pasilla chile tincture",
+      "normalizedName": "pasilla chile tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Passion fruit honey syrup",
+      "normalizedName": "passion fruit honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Passion fruit vanilla syrup",
+      "normalizedName": "passion fruit vanilla syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Passionfruit cordial",
+      "normalizedName": "passionfruit cordial",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Passionfruit puree",
       "normalizedName": "passionfruit puree",
       "aliases": [
+        "passion fruit juice",
+        "passion fruit nectar",
+        "passion fruit purée",
         "passionfruit-puree"
       ],
       "substituteSearchTerms": [
@@ -1553,14 +4187,25 @@
       "name": "Passionfruit syrup",
       "normalizedName": "passionfruit syrup",
       "aliases": [
-        "passionfruit-syrup"
+        "passion fruit syrup",
+        "passion fruit syrup (reàl)",
+        "passionfruit-syrup",
+        "small hand foods passion fruit syrup"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Passionola",
+      "normalizedName": "passionola",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Passoã",
       "normalizedName": "passoã",
       "aliases": [
+        "chinola passion fruit liqueur",
+        "giffard crème de fruit de la passion",
         "passoa"
       ],
       "substituteSearchTerms": []
@@ -1572,8 +4217,28 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Pathfinder Hemp & Root",
+      "normalizedName": "pathfinder hemp & root",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Peach",
       "normalizedName": "peach",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Peach brandy",
+      "normalizedName": "peach brandy",
+      "aliases": [
+        "peach street peach brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Peach Iced Tea Cordial",
+      "normalizedName": "peach iced tea cordial",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1581,7 +4246,12 @@
       "name": "Peach liqueur",
       "normalizedName": "peach liqueur",
       "aliases": [
-        "peach-liqueur"
+        "g.e. massenez crème de pêche",
+        "giffard crème de pêche de vigne",
+        "mathilde pêche",
+        "merlet crème de pêche de vigne",
+        "peach-liqueur",
+        "rothman & winter orchard peach liqueur"
       ],
       "substituteSearchTerms": [
         "peach syrup"
@@ -1596,26 +4266,70 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Pear",
+      "normalizedName": "pear",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Pear Brandy",
       "normalizedName": "pear brandy",
       "aliases": [
-        "pear-brandy"
+        "brandy (pear)",
+        "clear creek pear brandy",
+        "clear creek williams pear brandy",
+        "pear-brandy",
+        "poire williams"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pear cider",
+      "normalizedName": "pear cider",
+      "aliases": [
+        "doc's hard pear cider"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pear Granita",
+      "normalizedName": "pear granita",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Pear liqueur",
       "normalizedName": "pear liqueur",
       "aliases": [
-        "pear-liqueur"
+        "mathilde poire",
+        "pear-liqueur",
+        "rothman & winter orchard pear liqueur",
+        "st. george spiced pear"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pear nectar",
+      "normalizedName": "pear nectar",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pear purée",
+      "normalizedName": "pear purée",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Pedro Ximénez",
       "normalizedName": "pedro ximénez",
       "aliases": [
-        "pedro-ximenez"
+        "gonzález byass nectar pedro ximénez",
+        "gonzález byass noé pedro ximénez",
+        "gonzález byass pedro ximénez",
+        "lustau pedro ximénez sherry",
+        "pedro-ximenez",
+        "px sherry"
       ],
       "substituteSearchTerms": []
     },
@@ -1626,21 +4340,44 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Pendennis Mix",
+      "normalizedName": "pendennis mix",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Pepper",
       "normalizedName": "pepper",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
+      "name": "Pepper jelly",
+      "normalizedName": "pepper jelly",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Peppermint essence",
+      "normalizedName": "peppermint essence",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Pernod",
       "normalizedName": "pernod",
-      "aliases": [],
+      "aliases": [
+        "pastis 51",
+        "ricard pastis de marseille"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Peychauds Bitters",
       "normalizedName": "peychauds bitters",
       "aliases": [
+        "death & co peychaud's bitters",
+        "peychaud's bitters",
         "peychauds-bitters"
       ],
       "substituteSearchTerms": []
@@ -1649,8 +4386,43 @@
       "name": "Pimm’s #1",
       "normalizedName": "pimm’s #1",
       "aliases": [
+        "pimm's no.1",
         "pimms-1"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple",
+      "normalizedName": "pineapple",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple amaro",
+      "normalizedName": "pineapple amaro",
+      "aliases": [
+        "heirloom pineapple amaro"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple cider",
+      "normalizedName": "pineapple cider",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple drinking vinegar",
+      "normalizedName": "pineapple drinking vinegar",
+      "aliases": [
+        "pineapple drinking vinegar (pok pok som)"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple Gum Syrup",
+      "normalizedName": "pineapple gum syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1662,10 +4434,33 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Pineapple liqueur",
+      "normalizedName": "pineapple liqueur",
+      "aliases": [
+        "giffard caribbean pineapple"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple Pulp Cordial",
+      "normalizedName": "pineapple pulp cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple purée",
+      "normalizedName": "pineapple purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Pineapple Rum",
       "normalizedName": "pineapple rum",
       "aliases": [
-        "pineapple-rum"
+        "cane pineapple-infused rum",
+        "cutwater bali hai tiki gold pineapple rum",
+        "pineapple-rum",
+        "planteray stiggins' fancy pineapple rum"
       ],
       "substituteSearchTerms": []
     },
@@ -1678,9 +4473,41 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Pineau des Charentes",
+      "normalizedName": "pineau des charentes",
+      "aliases": [
+        "gilles brisson pineau des charentes",
+        "j. navarre vieux pineau des charentes",
+        "jean-luc pasquet pineau des charentes",
+        "park pineau des charentes"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pinot Noir",
+      "normalizedName": "pinot noir",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Pisco",
       "normalizedName": "pisco",
-      "aliases": [],
+      "aliases": [
+        "alto del carmen pisco reservado",
+        "barsol acholado pisco",
+        "barsol pisco",
+        "barsol pisco primero quebranta",
+        "campo de encanto acholado",
+        "campo de encanto pisco",
+        "capurro acholado",
+        "el gobernador pisco",
+        "kappa pisco",
+        "la diablada pisco",
+        "macchu pisco",
+        "peruvian pisco",
+        "singani 63",
+        "waqar pisco"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -1692,11 +4519,52 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Plum bitters",
+      "normalizedName": "plum bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Plum Brandy",
       "normalizedName": "plum brandy",
       "aliases": [
-        "plum-brandy"
+        "clear creek blue plum brandy",
+        "clear creek mirabelle plum eau-de-vie",
+        "empirical the plum, i suppose",
+        "louis roque la vieille prune",
+        "plum-brandy",
+        "trimbach mirabelle plum eau-de-vie"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "POG juice",
+      "normalizedName": "pog juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pomegranate juice",
+      "normalizedName": "pomegranate juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pomegranate molasses",
+      "normalizedName": "pomegranate molasses",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Poppy Seed Syrup",
+      "normalizedName": "poppy seed syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Port Syrup",
+      "normalizedName": "port syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1709,11 +4577,86 @@
       ]
     },
     {
+      "name": "Pumpkin butter",
+      "normalizedName": "pumpkin butter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pumpkin purée",
+      "normalizedName": "pumpkin purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pumpkin spiced syrup (Reàl)",
+      "normalizedName": "pumpkin spiced syrup (reàl)",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Punt e Mes",
       "normalizedName": "punt e mes",
       "aliases": [
         "punt-e-mes"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Quinquina",
+      "normalizedName": "quinquina",
+      "aliases": [
+        "barolo chinato",
+        "bonal gentiane-quina",
+        "byrrh grand quinquina",
+        "cocchi americano rosa",
+        "dubonnet rouge",
+        "lillet rouge",
+        "mattei cap corse blanc quinquina",
+        "maurin quina"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Raicilla",
+      "normalizedName": "raicilla",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Raisins",
+      "normalizedName": "raisins",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rare Tea Company Genmaicha",
+      "normalizedName": "rare tea company genmaicha",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Raspberry",
+      "normalizedName": "raspberry",
+      "aliases": [
+        "raspberries"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Raspberry brandy",
+      "normalizedName": "raspberry brandy",
+      "aliases": [
+        "clear creek framboise",
+        "g.e. massenez framboise",
+        "st. george raspberry brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Raspberry shrub",
+      "normalizedName": "raspberry shrub",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1728,10 +4671,59 @@
       ]
     },
     {
+      "name": "Red bell pepper juice",
+      "normalizedName": "red bell pepper juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Red bell pepper purée",
+      "normalizedName": "red bell pepper purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Red chili flakes",
+      "normalizedName": "red chili flakes",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Red Delicious apple",
+      "normalizedName": "red delicious apple",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Red verjus syrup",
+      "normalizedName": "red verjus syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Red wine",
       "normalizedName": "red wine",
       "aliases": [
-        "red-wine"
+        "chianti",
+        "dry red wine",
+        "faussé piste garde manger syrah",
+        "red rioja wine",
+        "red-wine",
+        "saint cosme crozes-hermitage"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rhubarb bitters",
+      "normalizedName": "rhubarb bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rhubarb liqueur",
+      "normalizedName": "rhubarb liqueur",
+      "aliases": [
+        "giffard rhubarb"
       ],
       "substituteSearchTerms": []
     },
@@ -1739,8 +4731,62 @@
       "name": "Rhum agricole",
       "normalizedName": "rhum agricole",
       "aliases": [
-        "rhum-agricole"
+        "barbancourt 110 haitian proof",
+        "barbancourt 5 star",
+        "barbancourt 8 year",
+        "barbancourt white",
+        "bologne aged rhum",
+        "clairin sajous",
+        "clairin vaval",
+        "clément première canne",
+        "clément select barrel",
+        "clément vsop rhum agricole vieux",
+        "copalli white",
+        "damoiseau blanc",
+        "damoiseau pure cane 110 proof",
+        "damoiseau vsop rhum",
+        "hse blanc",
+        "kohana hawaiian agricole rum",
+        "kuleana hawaiian rum agricole",
+        "la favorite coeur d'ambre",
+        "la favorite coeur de canne",
+        "la favorite rhum agricole blanc",
+        "la favorite rhum agricole vieux",
+        "la mauny 50%",
+        "neisson rhum agricole blanc",
+        "neisson élevé sous bois",
+        "rhum agricole blanc",
+        "rhum agricole vieux",
+        "rhum j.m blanc",
+        "rhum j.m blanc 100",
+        "rhum jm vo",
+        "rhum jm vsop",
+        "rhum-agricole",
+        "saint james blanc",
+        "saint james royal ambre rhum agricole",
+        "trois rivières ambré",
+        "trois rivières blanc 50%",
+        "trois rivières cuvée de l'océan",
+        "trois rivières vsop"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ritual Tequila Alternative",
+      "normalizedName": "ritual tequila alternative",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ritual Whiskey Alternative",
+      "normalizedName": "ritual whiskey alternative",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rooibos tea",
+      "normalizedName": "rooibos tea",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1748,6 +4794,14 @@
       "normalizedName": "root beer",
       "aliases": [
         "root-beer"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rose hip liqueur",
+      "normalizedName": "rose hip liqueur",
+      "aliases": [
+        "koval rose hip liqueur"
       ],
       "substituteSearchTerms": []
     },
@@ -1774,24 +4828,72 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Rosemary honey syrup",
+      "normalizedName": "rosemary honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rosemary Sprig",
+      "normalizedName": "rosemary sprig",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Rosé wine",
       "normalizedName": "rosé wine",
       "aliases": [
+        "dry rosé wine",
         "rose-wine"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ruby port",
+      "normalizedName": "ruby port",
+      "aliases": [
+        "dow's ruby port",
+        "fonsecca bin 27 ruby port",
+        "sandeman ruby port",
+        "taylor fladgate ruby port"
       ],
       "substituteSearchTerms": []
     },
     {
       "name": "Rum",
       "normalizedName": "rum",
-      "aliases": [],
+      "aliases": [
+        "charanda",
+        "dakabend oaxacan pot still rum",
+        "hamilton beachbum berry zombie rum blend",
+        "holmes cay reunion island grand arome rum",
+        "kuleana huihui rum",
+        "kuleana nanea rum",
+        "paranubes oaxaca aguardiente de caña",
+        "ultimate mai tai rum blend",
+        "uruapan charanda blanco rum"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Rye whiskey",
       "normalizedName": "rye whiskey",
       "aliases": [
-        "rye-whiskey"
+        "george dickel rye",
+        "leopold bros. maryland rye",
+        "michter's us*1 straight rye whiskey",
+        "old forester 100 proof rye",
+        "old overholt 100 proof rye",
+        "old overholt straight rye whiskey",
+        "pikesville rye",
+        "rittenhouse rye",
+        "russell's reserve rye",
+        "rye-whiskey",
+        "sazerac straight rye whiskey",
+        "still austin cask strength rye whiskey",
+        "whiskey (rye)",
+        "wild turkey 101 rye",
+        "wild turkey rye"
       ],
       "substituteSearchTerms": [
         "bourbon whiskey",
@@ -1801,7 +4903,9 @@
     {
       "name": "Sage",
       "normalizedName": "sage",
-      "aliases": [],
+      "aliases": [
+        "sage leaves"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -1815,19 +4919,30 @@
     {
       "name": "Sake",
       "normalizedName": "sake",
-      "aliases": [],
+      "aliases": [
+        "asahiyama junmai sake",
+        "dewazakura tobiroku sparkling sake",
+        "joto junmai nigori sake",
+        "junmai sake",
+        "kamiozumi 2 year red maple sake",
+        "musashino junmai daiginjo",
+        "sho chiku bai nigori sake"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Salers",
       "normalizedName": "salers",
-      "aliases": [],
+      "aliases": [
+        "salers gentian apéritif"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Saline solution",
       "normalizedName": "saline solution",
       "aliases": [
+        "saline",
         "saline-solution"
       ],
       "substituteSearchTerms": []
@@ -1835,7 +4950,29 @@
     {
       "name": "Salt",
       "normalizedName": "salt",
+      "aliases": [
+        "kosher salt"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Salted cream",
+      "normalizedName": "salted cream",
       "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Salted honey syrup",
+      "normalizedName": "salted honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sambuca",
+      "normalizedName": "sambuca",
+      "aliases": [
+        "romana black sambuca"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -1845,11 +4982,98 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Sarsaparilla",
+      "normalizedName": "sarsaparilla",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sarsaparilla bitters",
+      "normalizedName": "sarsaparilla bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sarsaparilla Demerara Syrup",
+      "normalizedName": "sarsaparilla demerara syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sarsaparilla syrup",
+      "normalizedName": "sarsaparilla syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sauternes",
+      "normalizedName": "sauternes",
+      "aliases": [
+        "chateau la fleur d'or sauternes"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "SC Hibiscus liqueur",
+      "normalizedName": "sc hibiscus liqueur",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "SC Napa wine syrup",
+      "normalizedName": "sc napa wine syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Scarlet Glow Syrup",
+      "normalizedName": "scarlet glow syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Scotch Bonnet Simple Syrup",
+      "normalizedName": "scotch bonnet simple syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Scotch whiskey",
       "normalizedName": "scotch whiskey",
       "aliases": [
-        "scotch-whiskey"
+        "glen grant 10 year",
+        "highland park 12 year",
+        "kilkerran 12 year",
+        "macallan 15 year",
+        "macallan fine oak 10 year scotch",
+        "scotch-whiskey",
+        "springbank 10 year",
+        "whisky (scotch)"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Seedlip Spice 94",
+      "normalizedName": "seedlip spice 94",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sencha tea",
+      "normalizedName": "sencha tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sergio's hot honey syrup",
+      "normalizedName": "sergio's hot honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Serrano pepper",
+      "normalizedName": "serrano pepper",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1861,15 +5085,45 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Shannon Mustipher's spiced syrup",
+      "normalizedName": "shannon mustipher's spiced syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Sherry",
       "normalizedName": "sherry",
-      "aliases": [],
+      "aliases": [
+        "césar florido moscatel dorado",
+        "williams & humbert dry sack medium sherry"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Shiso brandy",
+      "normalizedName": "shiso brandy",
+      "aliases": [
+        "glasshouse shiso"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Shochu",
+      "normalizedName": "shochu",
+      "aliases": [
+        "beniotome shochu",
+        "mizu lemongrass shochu",
+        "st. george california rice shochu"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Simple Syrup",
       "normalizedName": "simple syrup",
       "aliases": [
+        "cane syrup",
+        "gum syrup",
+        "rock candy syrup",
         "simple-syrup"
       ],
       "substituteSearchTerms": [
@@ -1881,13 +5135,40 @@
       "name": "Sloe Gin",
       "normalizedName": "sloe gin",
       "aliases": [
+        "hayman's sloe gin",
+        "plymouth sloe gin",
+        "reisetbauer sloeberry gin",
         "sloe-gin"
       ],
       "substituteSearchTerms": []
     },
     {
+      "name": "Small hand foods raspberry gum syrup",
+      "normalizedName": "small hand foods raspberry gum syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Smoked salt",
+      "normalizedName": "smoked salt",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Soju",
       "normalizedName": "soju",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sotol",
+      "normalizedName": "sotol",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Soursop Juice",
+      "normalizedName": "soursop juice",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1910,11 +5191,32 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Sparkling rosé",
+      "normalizedName": "sparkling rosé",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Sparkling wine",
       "normalizedName": "sparkling wine",
       "aliases": [
+        "albrecht crémant d'alsace brut",
+        "cava",
+        "dry sparkling wine",
         "sparkling-wine"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spent Citrus Cordial",
+      "normalizedName": "spent citrus cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spent Coffee Grounds Syrup",
+      "normalizedName": "spent coffee grounds syrup",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1926,6 +5228,27 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Spiced Honey Syrup",
+      "normalizedName": "spiced honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spiced rum",
+      "normalizedName": "spiced rum",
+      "aliases": [
+        "alamea spiced rum",
+        "sailor jerry spiced rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spiced syrup",
+      "normalizedName": "spiced syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Spiced wine syrup",
       "normalizedName": "spiced wine syrup",
       "aliases": [
@@ -1934,8 +5257,53 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Spicy sugar and salt",
+      "normalizedName": "spicy sugar and salt",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spicy tincture",
+      "normalizedName": "spicy tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sprite",
+      "normalizedName": "sprite",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spruce beer soda extract",
+      "normalizedName": "spruce beer soda extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Squid Ink",
+      "normalizedName": "squid ink",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sriracha sauce",
+      "normalizedName": "sriracha sauce",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "St-Germain",
       "normalizedName": "st-germain",
+      "aliases": [
+        "elderflower liqueur",
+        "giffard fleur de sureau sauvage"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Stappi red bitter soda",
+      "normalizedName": "stappi red bitter soda",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1948,8 +5316,51 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Starfruit cordial",
+      "normalizedName": "starfruit cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Stiegl-Radler grapefruit beer",
+      "normalizedName": "stiegl-radler grapefruit beer",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Stone pine liqueur",
+      "normalizedName": "stone pine liqueur",
+      "aliases": [
+        "emile pernot liqueur de sapin",
+        "zirbenz stone pine liqueur of the alps"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Stout",
+      "normalizedName": "stout",
+      "aliases": [
+        "guinness",
+        "mackeson stout",
+        "new holland brewing dragon's milk"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Strawberry",
       "normalizedName": "strawberry",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry Aloe Syrup",
+      "normalizedName": "strawberry aloe syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry Basil Syrup",
+      "normalizedName": "strawberry basil syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -1959,6 +5370,21 @@
       "aliases": [
         "strawberry-jam"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry liqueur",
+      "normalizedName": "strawberry liqueur",
+      "aliases": [
+        "emile pernot fraise de bois",
+        "merlet crème de fraise des bois"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry Rhubarb Sorbet",
+      "normalizedName": "strawberry rhubarb sorbet",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -1978,6 +5404,18 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Strawberry syrup",
+      "normalizedName": "strawberry syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry-Balsamic Gastrique",
+      "normalizedName": "strawberry-balsamic gastrique",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Strega",
       "normalizedName": "strega",
       "aliases": [],
@@ -1986,10 +5424,26 @@
     {
       "name": "Sugar",
       "normalizedName": "sugar",
-      "aliases": [],
+      "aliases": [
+        "brown sugar",
+        "cane sugar",
+        "demerara sugar",
+        "demerara sugar cube",
+        "powdered sugar",
+        "sugar cube",
+        "superfine sugar",
+        "white sugar",
+        "white sugar cube"
+      ],
       "substituteSearchTerms": [
         "simple syrup"
       ]
+    },
+    {
+      "name": "Sugar mix",
+      "normalizedName": "sugar mix",
+      "aliases": [],
+      "substituteSearchTerms": []
     },
     {
       "name": "Suze",
@@ -2001,21 +5455,97 @@
       "name": "Swedish punsch",
       "normalizedName": "swedish punsch",
       "aliases": [
+        "kronan swedish punsch",
         "swedish-punsch"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sweet & Sour Cordial",
+      "normalizedName": "sweet & sour cordial",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Sweet Vermouth",
       "normalizedName": "sweet vermouth",
       "aliases": [
+        "carpano antica formula vermouth",
+        "cocchi vermouth di torino",
+        "death & co sweet vermouth",
+        "del professore vermouth rosso",
+        "dolin rouge vermouth",
+        "dolin sweet vermouth de chambéry",
+        "gonzález byass la copa vermouth",
+        "imbue bittersweet vermouth",
+        "lustau vermut rojo",
+        "martini riserva speciale ambrato vermouth di torino",
+        "ransom sweet vermouth",
         "sweet-vermouth"
       ],
       "substituteSearchTerms": []
     },
     {
+      "name": "Sweetened condensed milk",
+      "normalizedName": "sweetened condensed milk",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sweetened ginger juice",
+      "normalizedName": "sweetened ginger juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Tabasco",
       "normalizedName": "tabasco",
+      "aliases": [
+        "tabasco sauce"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tabasco Chipotle Sauce",
+      "normalizedName": "tabasco chipotle sauce",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tamarind Demerara Syrup",
+      "normalizedName": "tamarind demerara syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tamarind juice",
+      "normalizedName": "tamarind juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tamarind liqueur",
+      "normalizedName": "tamarind liqueur",
+      "aliases": [
+        "tamworth distilling von humboldt's natur wasser tamarind cordial"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tamarind purée",
+      "normalizedName": "tamarind purée",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tamarind simple syrup",
+      "normalizedName": "tamarind simple syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tangerine",
+      "normalizedName": "tangerine",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -2028,9 +5558,25 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Tarragon and agave nectar gastrique",
+      "normalizedName": "tarragon and agave nectar gastrique",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tart cherry juice",
+      "normalizedName": "tart cherry juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Tawny Port",
       "normalizedName": "tawny port",
       "aliases": [
+        "graham's 10 year tawny port",
+        "graham's 20 year tawny port",
+        "otima 10-year tawny port",
+        "port",
         "tawny-port"
       ],
       "substituteSearchTerms": []
@@ -2038,20 +5584,61 @@
     {
       "name": "Tea",
       "normalizedName": "tea",
+      "aliases": [
+        "black tea",
+        "ceylon tea",
+        "earl grey tea"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tepache",
+      "normalizedName": "tepache",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Tequila",
       "normalizedName": "tequila",
-      "aliases": [],
+      "aliases": [
+        "el tesoro añejo tequila",
+        "pueblo viejo añejo tequila",
+        "siembra azul añejo",
+        "siete leguas añejo tequila",
+        "tapatío añejo",
+        "tequila añejo",
+        "tequila cristalino"
+      ],
       "substituteSearchTerms": []
     },
     {
       "name": "Tequila Blanco",
       "normalizedName": "tequila blanco",
       "aliases": [
-        "tequila-blanco"
+        "angelisco blanco",
+        "blue nectar silver tequila",
+        "cabeza blanco tequila",
+        "cabrito blanco tequila",
+        "calle 23 blanco",
+        "cascahuin 48 plata",
+        "chinaco verde blanco tequila",
+        "cimarron blanco tequila",
+        "don julio blanco tequila",
+        "el tesoro blanco",
+        "fortaleza blanco tequila",
+        "olmeca altos blanco tequila",
+        "pueblo viejo blanco tequila",
+        "siembra azul blanco",
+        "siembra valles ancestral",
+        "siembra valles blanco",
+        "siembra valles high-proof",
+        "siete leguas blanco tequila",
+        "tapatio 110 proof blanco",
+        "tapatio blanco tequila",
+        "tequila (blanco)",
+        "tequila ocho blanco",
+        "tequila-blanco",
+        "tres agaves blanco tequila"
       ],
       "substituteSearchTerms": [
         "gin",
@@ -2062,14 +5649,152 @@
       "name": "Tequila Reposado",
       "normalizedName": "tequila reposado",
       "aliases": [
-        "tequila-reposado"
+        "calle 23 reposado",
+        "casamigos repasado tequila",
+        "cazadores reposado tequila",
+        "centinela reposado tequila",
+        "cimarron reposado tequila",
+        "corazon reposado",
+        "el tesoro reposado",
+        "fortaleza reposado tequila",
+        "la gritona reposado tequila",
+        "milagro reposado tequila",
+        "olmeca altos reposado tequila",
+        "pueblo viejo reposado tequila",
+        "siembra azul reposado",
+        "siete leguas reposado tequila",
+        "tapatio reposado",
+        "tequila ocho reposado",
+        "tequila tromba reposado",
+        "tequila-reposado",
+        "volcán de mi tierra reposado"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Terra Spice Birch Extract",
+      "normalizedName": "terra spice birch extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Terra Spice Cola Extract",
+      "normalizedName": "terra spice cola extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Terra Spice Eucalyptus Extract",
+      "normalizedName": "terra spice eucalyptus extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Terra Spice Lemongrass Extract",
+      "normalizedName": "terra spice lemongrass extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Terra Spice Root Beer Extract",
+      "normalizedName": "terra spice root beer extract",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Terra Spice Sarsaparilla Tincture",
+      "normalizedName": "terra spice sarsaparilla tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Thai basil leaves",
+      "normalizedName": "thai basil leaves",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Thai basil tincture",
+      "normalizedName": "thai basil tincture",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Thai Coconut Syrup",
+      "normalizedName": "thai coconut syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Thyme",
+      "normalizedName": "thyme",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Thyme liqueur",
+      "normalizedName": "thyme liqueur",
+      "aliases": [
+        "bigallet thyme"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tiger's Milk Batter",
+      "normalizedName": "tiger's milk batter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tiki Lovers Dark",
+      "normalizedName": "tiki lovers dark",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tiki-Ti Mai Tai Mix",
+      "normalizedName": "tiki-ti mai tai mix",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Ting",
       "normalizedName": "ting",
+      "aliases": [
+        "ting grapefruit soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Toasted Coconut Syrup",
+      "normalizedName": "toasted coconut syrup",
       "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Toasted coconut-honey syrup",
+      "normalizedName": "toasted coconut-honey syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Toby's Sour Cherry Shrub",
+      "normalizedName": "toby's sour cherry shrub",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tom & Jerry batter",
+      "normalizedName": "tom & jerry batter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tomato brandy",
+      "normalizedName": "tomato brandy",
+      "aliases": [
+        "laurent cazottes 72 tomatoes"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -2081,8 +5806,48 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Tomato water",
+      "normalizedName": "tomato water",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tomr's Tonic syrup",
+      "normalizedName": "tomr's tonic syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Tonic",
       "normalizedName": "tonic",
+      "aliases": [
+        "fever-tree tonic water",
+        "q tonic water",
+        "tonic water"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tonic Syrup",
+      "normalizedName": "tonic syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Trader Vic's Ko-Ko Kreme Coconut Syrup",
+      "normalizedName": "trader vic's ko-ko kreme coconut syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Trader Vic's Navy Grog and Punch Rum",
+      "normalizedName": "trader vic's navy grog and punch rum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tresmontaine Tabacal Rancio Sec",
+      "normalizedName": "tresmontaine tabacal rancio sec",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -2090,11 +5855,60 @@
       "name": "Triple Sec",
       "normalizedName": "triple sec",
       "aliases": [
-        "triple-sec"
+        "elixir combier",
+        "grand marnier cuvée centenaire",
+        "luxardo triplum triple sec",
+        "mandarine napoléon",
+        "orange liqueur",
+        "royal combier",
+        "santa teresa orange liqueur",
+        "solerno blood orange liqueur",
+        "triple-sec",
+        "van der hum liqueur"
       ],
       "substituteSearchTerms": [
         "cointreau"
       ]
+    },
+    {
+      "name": "Tropical berry cordial",
+      "normalizedName": "tropical berry cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tropical bitters",
+      "normalizedName": "tropical bitters",
+      "aliases": [
+        "bitter end thai bitters",
+        "bittermens' elemakule tiki bitters",
+        "dale degroff's pimento bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Truffles On The Rocks Sweet Potato & Pecan Syrup",
+      "normalizedName": "truffles on the rocks sweet potato & pecan syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Truffles On The Rocks Umami Lime Cordial",
+      "normalizedName": "truffles on the rocks umami lime cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Träkál",
+      "normalizedName": "träkál",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tsukemono Brine",
+      "normalizedName": "tsukemono brine",
+      "aliases": [],
+      "substituteSearchTerms": []
     },
     {
       "name": "Tucupi-infused gin",
@@ -2105,9 +5919,19 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Turbinado syrup",
+      "normalizedName": "turbinado syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Umeshu",
       "normalizedName": "umeshu",
-      "aliases": [],
+      "aliases": [
+        "choya kokuto umeshu",
+        "tozai blossom of peace",
+        "umenoyado umeshu"
+      ],
       "substituteSearchTerms": []
     },
     {
@@ -2117,11 +5941,33 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Vanilla brandy",
+      "normalizedName": "vanilla brandy",
+      "aliases": [
+        "brandy (vanilla)"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Vanilla Extract",
       "normalizedName": "vanilla extract",
       "aliases": [
         "vanilla-extract"
       ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Vanilla liqueur",
+      "normalizedName": "vanilla liqueur",
+      "aliases": [
+        "giffard vanille de madagascar"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Vanilla paste",
+      "normalizedName": "vanilla paste",
+      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -2143,9 +5989,30 @@
       ]
     },
     {
+      "name": "Vanilla-sandalwood syrup",
+      "normalizedName": "vanilla-sandalwood syrup",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Verjus",
+      "normalizedName": "verjus",
+      "aliases": [
+        "fusion verjus blanc"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Vermouth Bianco",
       "normalizedName": "vermouth bianco",
       "aliases": [
+        "blanc vermouth",
+        "carpano bianco vermouth",
+        "contratta vermouth bianco",
+        "contratto bianco",
+        "dolin blanc vermouth de chambéry",
+        "la quintinye vermouth royal blanc",
+        "mancino sakura vermouth",
         "vermouth-bianco"
       ],
       "substituteSearchTerms": []
@@ -2153,7 +6020,19 @@
     {
       "name": "Vodka",
       "normalizedName": "vodka",
-      "aliases": [],
+      "aliases": [
+        "anchor hophead vodka",
+        "craft distillers dsp ca 162 vodka",
+        "grey goose vodka",
+        "hangar one buddha's hand vodka",
+        "monopolowa vodka",
+        "sobieski estate vodka",
+        "spring44",
+        "st. george all purpose vodka",
+        "suntory haku vodka",
+        "union horse distilling co. rider vodka",
+        "woody creek"
+      ],
       "substituteSearchTerms": [
         "vodka citron"
       ]
@@ -2162,6 +6041,9 @@
       "name": "Walnut Liqueur",
       "normalizedName": "walnut liqueur",
       "aliases": [
+        "agazzotti nocino riserva",
+        "don ciccio & figli nocino",
+        "nux alpina walnut liqueur",
         "walnut-liqueur"
       ],
       "substituteSearchTerms": []
@@ -2169,12 +6051,49 @@
     {
       "name": "Water",
       "normalizedName": "water",
+      "aliases": [
+        "boiling water",
+        "hot water"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Watermelon juice",
+      "normalizedName": "watermelon juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Watermelon syrup",
+      "normalizedName": "watermelon syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
     {
       "name": "Whiskey",
       "normalizedName": "whiskey",
+      "aliases": [
+        "amrut cask strength",
+        "barrell dovetail",
+        "bernheim original wheat whiskey",
+        "del bac distiller's cut",
+        "high west silver oat",
+        "jack daniel's tennessee whiskey",
+        "navazos palazzi overseas malt whiskey",
+        "ole smoky watermelon whiskey",
+        "westward american single malt"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Whiskey Barrel-Aged Bitters",
+      "normalizedName": "whiskey barrel-aged bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "White Chocolate & Wasabi Syrup",
+      "normalizedName": "white chocolate & wasabi syrup",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -2187,14 +6106,30 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "White port",
+      "normalizedName": "white port",
+      "aliases": [
+        "quinta do infantado white porto"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "White wine",
       "normalizedName": "white wine",
       "aliases": [
+        "charles fournier riesling",
+        "dry white wine",
         "white-wine"
       ],
       "substituteSearchTerms": [
         "red wine"
       ]
+    },
+    {
+      "name": "Wilderton Bittersweet",
+      "normalizedName": "wilderton bittersweet",
+      "aliases": [],
+      "substituteSearchTerms": []
     },
     {
       "name": "Worcestershire Sauce",
@@ -2205,14 +6140,80 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Wormwood Bitters",
+      "normalizedName": "wormwood bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Wormwood liqueur",
+      "normalizedName": "wormwood liqueur",
+      "aliases": [
+        "letherbee bësk liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Xanthan gum",
+      "normalizedName": "xanthan gum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Xila Licor de Agave",
+      "normalizedName": "xila licor de agave",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Yellow bell pepper juice",
+      "normalizedName": "yellow bell pepper juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
       "name": "Yellow Chartreuse",
       "normalizedName": "yellow chartreuse",
       "aliases": [
+        "yellow chartreuse v.e.p.",
         "yellow-chartreuse"
       ],
       "substituteSearchTerms": [
         "drambuie"
       ]
+    },
+    {
+      "name": "Yuzu bitters",
+      "normalizedName": "yuzu bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Yuzu juice",
+      "normalizedName": "yuzu juice",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Yuzu liqueur",
+      "normalizedName": "yuzu liqueur",
+      "aliases": [
+        "marie brizard yuzu liqueur",
+        "umenoyado yuzu shu"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Yuzu sake",
+      "normalizedName": "yuzu sake",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Zero to Hero Cordial",
+      "normalizedName": "zero to hero cordial",
+      "aliases": [],
+      "substituteSearchTerms": []
     }
   ]
 }

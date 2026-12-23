@@ -6,10 +6,8 @@ const os = require("node:os");
 const path = require("node:path");
 const { buildCatalogs, writeCatalogs } = require("./build-cocktails.cjs");
 const { compareCatalogs, formatReport } = require("./compare-catalogs.cjs");
-const { fetchSource, git, latestCommit, pinPath, readPin } = require("./fetch-bar-assistant.cjs");
-
-const root = path.resolve(__dirname, "..");
-const dataDir = path.join(root, "src/data");
+const { dataDir, root, sources } = require("./data-sources.cjs");
+const { fetchSource, git, latestCommit, readPin } = require("./fetch-sources.cjs");
 
 function readText(file) {
   return fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n").trim();
@@ -42,27 +40,34 @@ function main() {
     throw new Error("src/data has uncommitted changes. Commit or discard them first.");
   }
 
-  const pin = readPin();
-  const commit = latestCommit(pin);
-  if (commit === pin.commit) {
-    console.log(`Already up to date with Bar Assistant ${pin.branch} (${commit.slice(0, 7)}).`);
+  const updates = sources.map((source) => {
+    const pin = readPin(source);
+    return { source, pin, newPin: { ...pin, commit: latestCommit(pin) } };
+  });
+  const changed = updates.filter(({ pin, newPin }) => pin.commit !== newPin.commit);
+  if (changed.length === 0) {
+    console.log("Already up to date with every recipe source.");
     return;
   }
 
-  const newPin = { ...pin, commit };
-  const sourceDir = fetchSource(newPin);
-  const license = readText(path.join(sourceDir, "LICENSE"));
-  if (license !== readText(path.join(dataDir, "bar-assistant-LICENSE.txt"))) {
-    throw new Error("The Bar Assistant license has changed. Review it before updating.");
+  const folders = updates.map(({ source, newPin }) => fetchSource(source, newPin));
+  for (const [index, { source }] of updates.entries()) {
+    if (readText(path.join(folders[index], "LICENSE")) !== readText(source.licenseNotice)) {
+      throw new Error(`The ${source.name} license has changed. Review it before updating.`);
+    }
   }
 
-  const catalogs = buildCatalogs(sourceDir);
-  console.log(`Bar Assistant ${pin.commit.slice(0, 7)} -> ${commit.slice(0, 7)}\n`);
-  console.log(`${formatReport(compareCatalogs(readCatalogs(dataDir), catalogs))}\n`);
+  const catalogs = buildCatalogs(...folders);
+  for (const { source, pin, newPin } of changed) {
+    console.log(`${source.name} ${pin.commit.slice(0, 7)} -> ${newPin.commit.slice(0, 7)}`);
+  }
+  console.log(`\n${formatReport(compareCatalogs(readCatalogs(dataDir), catalogs))}\n`);
   validate(catalogs);
 
   writeCatalogs(catalogs, dataDir);
-  fs.writeFileSync(pinPath, JSON.stringify(newPin, null, 2) + "\n");
+  for (const { source, newPin } of changed) {
+    fs.writeFileSync(source.pinPath, JSON.stringify(newPin, null, 2) + "\n");
+  }
   console.log("\nUpdated src/data. Review it with git diff, run npm test, then commit or discard it.");
 }
 
