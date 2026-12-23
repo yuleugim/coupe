@@ -1,11 +1,12 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
+import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { listBarIngredients, type BarIngredientRow } from "../lib/bar";
 import { rankCocktails } from "../lib/matching";
-import { cocktailCatalog } from "../lib/recipes";
+import { cocktailCatalog, unspecified, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
   parseSort,
@@ -20,6 +21,22 @@ import { supabase } from "../lib/supabase";
 
 // Drawing thousands of cards at once makes the page slow, so show some at a time.
 const pageSize = 60;
+
+function CardDetails({ recipe }: { recipe: Cocktail }) {
+  const details = [
+    { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method] },
+    { label: "Glass", value: recipe.glass, icon: glassIcons[recipe.glass] },
+  ].filter(({ value }) => value !== unspecified);
+  if (details.length === 0) return null;
+
+  return (
+    <ul className="card-details" aria-label="Preparation and glass">
+      {details.map(({ label, value, icon }) => (
+        <li key={label}><RecipeIcon path={icon} />{value}</li>
+      ))}
+    </ul>
+  );
+}
 
 export function SuggestionsPage() {
   const { user } = useAuth();
@@ -192,11 +209,20 @@ export function SuggestionsPage() {
                   <li key={match.recipe.id}>
                     <article className="card suggestion-card">
                       <div className="suggestion-heading">
-                        <h2>{match.recipe.name}</h2>
+                        <h2>
+                          <Link
+                            className="card-link"
+                            to={`/recipes/${match.recipe.id}`}
+                            state={{ suggestionsSearch: toSearchString(view) }}
+                          >
+                            {match.recipe.name}
+                          </Link>
+                        </h2>
                         <span className={match.ready ? "status status-ready" : "status"}>
                           {match.ready ? "Ready to make" : `${match.missingRequired.length} missing required`}
                         </span>
                       </div>
+                      <CardDetails recipe={match.recipe} />
                       {match.missingRequired.length > 0 && (
                         <p><strong>Missing required:</strong> {match.missingRequired.join(", ")}</p>
                       )}
@@ -204,12 +230,6 @@ export function SuggestionsPage() {
                         <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
                       )}
                       <div className="suggestion-footer">
-                        <Link
-                          to={`/recipes/${match.recipe.id}`}
-                          state={{ suggestionsSearch: toSearchString(view) }}
-                        >
-                          View recipe and sources
-                        </Link>
                         <RecipeMarkButtons
                           recipeId={match.recipe.id}
                           recipeName={match.recipe.name}

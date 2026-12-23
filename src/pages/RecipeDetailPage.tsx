@@ -1,13 +1,13 @@
 import { Link, useLocation, useParams } from "react-router-dom";
+import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import {
   formatIngredientAmount,
   getRecipeById,
+  unspecified,
   type CocktailIngredient,
 } from "../lib/recipes";
-
-const unspecified = "Not specified";
 
 interface RecipeLocationState {
   suggestionsSearch?: string;
@@ -41,11 +41,12 @@ export function RecipeDetailPage() {
 
   const { source, attributions, references } = recipe;
   const details = [
-    ["Preparation", recipe.method],
-    ["Glass", recipe.glass],
-    ["Served", recipe.servedOn],
-    ["Garnish", recipe.garnish],
-  ].filter(([, value]) => value && value !== unspecified);
+    { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method] },
+    { label: "Glass", value: recipe.glass, icon: glassIcons[recipe.glass] },
+    { label: "Served", value: recipe.servedOn },
+    { label: "Garnish", value: recipe.garnish },
+    { label: "Makes", value: recipe.servings && `${recipe.servings} servings` },
+  ].filter(({ value }) => value && value !== unspecified);
 
   return (
     <article className="recipe-detail" aria-labelledby="recipe-title">
@@ -66,8 +67,8 @@ export function RecipeDetailPage() {
       {marksError && <p className="message message-error" role="alert">{marksError}</p>}
 
       <div className="recipe-meta">
-        {details.map(([label, value]) => (
-          <p key={label}><strong>{label}:</strong> {value}</p>
+        {details.map(({ label, value, icon }) => (
+          <p key={label}><RecipeIcon path={icon} /><strong>{label}:</strong> {value}</p>
         ))}
       </div>
 

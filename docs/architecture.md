@@ -15,7 +15,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
 - **Ingredient search:** Options come from `ingredients.json`. Exact matches are listed first, and matches that come only from a substitute are listed last.
 - **Suggestion search, filters, and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, filters to favorites or recipes not tried yet, and sorts by best match or name. Every word must match. The page draws 60 cocktails at a time. It keeps its view in the URL as `q`, `sort`, `favorites`, and `untried`.
-- **Recipe details:** Each page shows the description, preparation, glass, serving style, garnish, measurements, and steps that the source provides. Attributions (who made the drink) and references (where it was published) are separate lists, followed by the data source with its link and reuse note.
+- **Recipe details:** Each page shows the description, preparation, glass, serving style, garnish, servings, measurements, and steps that the source provides. Attributions (who made the drink) and references (where it was published) are separate lists, followed by the data source with its link and reuse note.
 
 ## Suggested structure
 
@@ -37,7 +37,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/lib/bar.ts` — bar-ingredient list, add, and remove operations.
 - `src/lib/saveApi.ts` — sends changes to the save endpoint.
 - `worker/` — the save endpoint, and the Vite plugins that give it the catalog names and run it in development.
-- `src/components/` — reusable layout, status, and recipe UI components.
+- `src/components/` — reusable layout, status, and recipe UI components. `RecipeIcon.tsx` holds an icon for each preparation and glass; a test fails when the catalog has one without an icon.
 - `src/pages/` — login, privacy policy, bar, suggestions, and recipe detail routes. Google sign-in requires the public privacy policy, so update it when the app stores something new or uses a new service.
 - `supabase/schema.sql` — schema, RLS policies, and save keys for a Supabase project.
 
@@ -75,7 +75,7 @@ Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 125 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (644 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 127 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 - **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution

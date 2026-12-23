@@ -1,6 +1,9 @@
 import catalogJson from "../data/cocktails.json";
 import ingredientsJson from "../data/ingredients.json";
 
+// How the data says that a source doesn't give a value.
+export const unspecified = "Not specified";
+
 export interface CocktailIngredient {
   name: string;
   normalizedName: string;
@@ -68,6 +71,8 @@ export interface Cocktail {
   glass: string;
   // Ice and serving style. Only Indexotica recipes have it.
   servedOn?: string;
+  // How many drinks the amounts make, when it is more than one.
+  servings?: number;
   garnish: string;
   tags: string[];
   // Who made the drink.

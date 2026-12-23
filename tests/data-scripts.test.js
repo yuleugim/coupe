@@ -126,15 +126,17 @@ describe("Indexotica recipes", () => {
     ]);
   });
 
-  it("keeps the glass, serving style, and garnish without the book's wording", () => {
+  it("keeps the glass, serving style, servings, and garnish without the book's wording", () => {
     const recipe = find("indexotica-melon-fizz");
     expect(recipe).toMatchObject({
       method: "Shake",
       glass: "Highball",
       servedOn: "Over ice cubes",
+      servings: 4,
       garnish: "Lime wheel and mint sprig",
     });
     expect(JSON.stringify(recipe)).not.toContain("Wording copied");
+    expect(find("indexotica-channel-drink")).not.toHaveProperty("servings");
     expect(find("indexotica-channel-drink").garnish).toBe("Not specified");
   });
 

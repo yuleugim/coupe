@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 125 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (644 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 127 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 

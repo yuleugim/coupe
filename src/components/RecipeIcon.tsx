@@ -1,0 +1,54 @@
+// Line drawings on a 24 by 24 grid, named after the values in cocktails.json.
+export const preparationIcons: Record<string, string> = {
+  Shake:
+    "M9.5 3h5v3h-5ZM9.5 6 7 10h10l-2.5-4M7 10l1.5 11h7L17 10M3 12.5l1.5 2-1.5 2M21 12.5l-1.5 2 1.5 2",
+  Stir: "M6 9h12l-1 12H7ZM6.4 13h11.2M12.3 16 16.5 3M12.3 16a1.4 1.4 0 1 0 .1 0Z",
+  Build: "M6 9h12l-1 12H7ZM12 2v14M9 13l3 3 3-3",
+  Muddle: "M6 10h12l-1 11H7ZM10.7 2.5h2.6v11h-2.6ZM9.5 13.5h5v3.5h-5Z",
+  Blend: "M7 3h10l-1.5 11h-7ZM8.5 14h7l1.5 7H7ZM16.8 5h3v5h-3.7M12 17.5v.01",
+  "Flash blend": "M7 3h10l-1.5 11h-7ZM8.5 14h7l1.5 7H7ZM12.8 5l-2 3.5h2.6l-2 3.5",
+  Layer: "M6 4h12l-1 17H7ZM6.3 9h11.4M6.5 13h11M6.8 17h10.4",
+  Swizzle:
+    "M12 2.5v19M12 17.5 8 20.5M12 17.5l4 3M6 7.5c0 2.2 2.7 4 6 4s6-1.8 6-4M18 7.5l-2.4 1M18 7.5l1.2 2.3",
+};
+
+export const glassIcons: Record<string, string> = {
+  Absinthe:
+    "M7 3h10l-2.5 7.5h-5ZM9.5 10.5c-2 1.5-1.5 5 2.5 5s4.5-3.5 2.5-5M12 15.5v5M8.5 20.5h7",
+  Champagne: "M9 2.5h6c.6 6-.4 11-3 11s-3.6-5-3-11ZM8.9 6.5h6.2M12 13.5v7M8.5 20.5h7",
+  Cocktail: "M3.5 4.5h17L12 13.5ZM12 13.5v7M8 20.5h8",
+  "Coconut shell":
+    "M3.5 10h17c0 6-3.8 10.5-8.5 10.5S3.5 16 3.5 10ZM13 10l2.5-7M8 14v.01M11 16.5v.01M15 14v.01",
+  Collins: "M8 6h8v15H8ZM8 10.5h8M12 10.5 14.5 2",
+  "Copper mug":
+    "M5 6h11v11c0 1.5-1 2.5-2.5 2.5h-6C6 19.5 5 18.5 5 17ZM16 8.5h1.5a2.5 2.5 0 0 1 2.5 2.5v1.5a2.5 2.5 0 0 1-2.5 2.5H16M5 9.5h11",
+  Coupe: "M3.5 5h17c0 4.5-4 7-8.5 7s-8.5-2.5-8.5-7ZM12 12v8.5M8 20.5h8",
+  Fizzio: "M8 3h8l-1.5 11h-5ZM12 14v6.5M8.5 20.5h7M11 10.5v.01M13 7v.01",
+  "Glass mug":
+    "M6 3.5h10V14c0 2-1.5 3-3 3H9c-1.5 0-3-1-3-3ZM16 6.5h3v6h-3M6 7.5h10M11 17v3.5M7.5 20.5h7",
+  Goblet: "M6 4h12v4.5c0 3.5-2.5 5.5-6 5.5s-6-2-6-5.5ZM12 14v3.5M8 20.5c0-2 2-3 4-3s4 1 4 3Z",
+  Highball: "M7 3h10l-.7 18H7.7ZM7.2 8h9.6",
+  Hurricane:
+    "M8 3h8c0 3-2 4-2 6s2.5 3 2.5 5.5-2 3.5-4.5 3.5-4.5-1-4.5-3.5S10 11 10 9 8 6 8 3ZM12 18v2.5M8.5 20.5h7",
+  Julep:
+    "M6.5 9h11l-1.8 12H8.3ZM7 12h10M12 9c0-3.5 1.5-5.5 4.5-6.5C16.7 5.5 15 8 12 9ZM12 9C11 6.5 9.5 5 7 5c.5 2.5 2.5 4 5 4Z",
+  Lowball: "M4.5 7h15l-1.2 13H5.7ZM5 11h14M9.5 13.5h4v4h-4Z",
+  Margarita:
+    "M3.5 4h17c0 3.5-3 5-5.5 5.5 0 3-1 4.5-3 4.5s-3-1.5-3-4.5C6.5 9 3.5 7.5 3.5 4ZM12 14v6.5M8 20.5h8",
+  "Nick and Nora": "M7 3.5h10c.4 6-1.6 9.5-5 9.5s-5.4-3.5-5-9.5ZM12 13v7.5M8.5 20.5h7",
+  Pilsner: "M7 3h10l-3 14h-4ZM7.7 6.5h8.6M10 17l-1.5 3.5M14 17l1.5 3.5M7.5 20.5h9",
+  Punch: "M3 9h18c0 5.5-3.5 9-9 9s-9-3.5-9-9ZM8 20.5h8M14 9l4-6.5",
+  Shot: "M7 7h10l-1.5 13h-7ZM8.2 17h7.6",
+  Snifter: "M8.5 3.5h7c3.5 4 3 10-3.5 10S5 7.5 8.5 3.5ZM6.5 9h11M12 13.5v7M8 20.5h8",
+  Tiki: "M7 3h10v18H7ZM7 5.5h10M9 9l2 1M15 9l-2 1M9.5 14h5v3.5h-5ZM12 14v3.5",
+  Wine: "M7.5 3h9c1.2 5.5-.8 10-4.5 10S6.3 8.5 7.5 3ZM7 7.5h10M12 13v7.5M8.5 20.5h7",
+};
+
+export function RecipeIcon({ path }: { path: string | undefined }) {
+  if (!path) return null;
+  return (
+    <svg className="recipe-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d={path} />
+    </svg>
+  );
+}

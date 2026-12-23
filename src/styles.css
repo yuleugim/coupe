@@ -571,7 +571,7 @@ button {
   overflow-wrap: anywhere;
 }
 
-/* Kept at the bottom, so links and buttons line up across a row of cards */
+/* Kept at the bottom, so the buttons line up across a row of cards */
 .suggestion-footer {
   display: grid;
   gap: 12px;
@@ -662,6 +662,39 @@ button {
   background: linear-gradient(160deg, rgba(94, 227, 255, 0.8), rgba(255, 79, 216, 0.4));
 }
 
+/* Stretches over the whole card, so a click anywhere opens the recipe */
+.card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.card-link,
+.card-link:hover {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.suggestion-card:hover .card-link {
+  color: var(--cyan-bright);
+}
+
+.card-link:focus-visible {
+  outline: none;
+}
+
+.card-link:focus-visible::after {
+  outline: 2px solid var(--cyan);
+  outline-offset: -2px;
+}
+
+/* Above the stretched link, so the buttons don't open the recipe */
+.suggestion-card .mark-buttons {
+  position: relative;
+  z-index: 1;
+}
+
 .suggestion-card p {
   margin-bottom: 8px;
   color: var(--muted);
@@ -669,6 +702,32 @@ button {
 
 .suggestion-card strong {
   color: var(--text);
+}
+
+.card-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.card-details li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.recipe-icon {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .suggestion-heading {
@@ -793,6 +852,11 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
+}
+
+.recipe-meta .recipe-icon {
+  margin-right: 8px;
+  vertical-align: middle;
 }
 
 .recipe-meta strong {

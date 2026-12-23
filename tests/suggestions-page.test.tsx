@@ -2,7 +2,8 @@ import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
-import { cocktails } from "../src/lib/recipes";
+import { glassIcons, preparationIcons } from "../src/components/RecipeIcon";
+import { cocktails, unspecified } from "../src/lib/recipes";
 import {
   createMockSupabase,
   makeBarRow,
@@ -70,6 +71,14 @@ describe("long lists", () => {
 });
 
 describe("suggestion cards", () => {
+  it("has an icon for every preparation and glass in the catalog", () => {
+    const missing = cocktails.flatMap(({ method, glass }) => [
+      ...(method === unspecified || preparationIcons[method] ? [] : [method]),
+      ...(glass === unspecified || glassIcons[glass] ? [] : [glass]),
+    ]);
+    expect([...new Set(missing)]).toEqual([]);
+  });
+
   it("shows each cocktail's status, missing ingredients, link and buttons", async () => {
     setup("/suggestions?q=negroni", {
       rows: ["Gin", "Campari"].map((name, index) =>
@@ -80,10 +89,15 @@ describe("suggestion cards", () => {
     const heading = await screen.findByRole("heading", { name: "Negroni" });
     const card = within(heading.closest("article")!);
     expect(card.getByText("1 missing required")).toBeInTheDocument();
+    const details = within(card.getByRole("list", { name: "Preparation and glass" }));
+    expect(details.getAllByRole("listitem").map((item) => item.textContent)).toEqual([
+      "Build",
+      "Lowball",
+    ]);
     expect(card.getByText(/^sweet vermouth$/)).toHaveTextContent(
       "Missing required: sweet vermouth",
     );
-    expect(card.getByRole("link", { name: "View recipe and sources" })).toHaveAttribute(
+    expect(card.getByRole("link", { name: "Negroni" })).toHaveAttribute(
       "href",
       "/recipes/negroni",
     );
@@ -120,7 +134,7 @@ describe("suggestion filters", () => {
     await user.click(await findFilter("Not tried"));
     expect(await findCardNames()).toEqual(["Margarita"]);
 
-    await user.click(screen.getByRole("link", { name: "View recipe and sources" }));
+    await user.click(screen.getByRole("link", { name: "Margarita" }));
     await user.click(await screen.findByRole("link", { name: "← Back to suggestions" }));
     expect(await findCardNames()).toEqual(["Margarita"]);
     expect(await findFilter("Favorites")).toHaveAttribute("aria-pressed", "true");

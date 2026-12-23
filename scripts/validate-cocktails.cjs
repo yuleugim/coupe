@@ -86,6 +86,7 @@ for (const recipe of catalog.recipes) {
     check(typeof recipe.servedOn === "string" && recipe.servedOn.length > 0, `servedOn missing: ${recipe.id}`);
     check(recipe.references?.length > 0, `references missing: ${recipe.id}`);
   }
+  check(recipe.servings === undefined || (Number.isInteger(recipe.servings) && recipe.servings > 1), `servings must be a whole number above 1: ${recipe.id}`);
   for (const { role, name, url } of recipe.attributions ?? []) {
     check(Boolean(role && name), `attribution needs a role and name: ${recipe.id}`);
     check(url === null || isUrl(url), `attribution URL is invalid: ${recipe.id}`);

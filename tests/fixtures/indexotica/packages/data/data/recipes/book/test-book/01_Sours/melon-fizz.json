@@ -3,6 +3,7 @@
   "preparation": "shaken",
   "served_on": "ice cubes",
   "glassware": "highball",
+  "servings": 4,
   "ingredients": [
     { "name": "Test Bottle No. 5", "type": "spirit", "quantity": { "amount": 1.5, "unit": "oz" } },
     { "name": "Dry gin", "type": "category", "quantity": { "amount": 0.5, "unit": "oz" } },

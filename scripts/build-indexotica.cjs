@@ -398,6 +398,8 @@ function buildRecipe(entry, resolveName) {
     steps: generated ? generateSteps(recipe, ingredients, glass) : written,
     glass,
     servedOn: served,
+    // The amounts are for this many drinks.
+    ...(recipe.servings > 1 && { servings: recipe.servings }),
     garnish: garnish ?? "Not specified",
     tags: [],
     attributions: buildAttributions(recipe),

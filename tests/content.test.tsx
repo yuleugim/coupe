@@ -112,6 +112,14 @@ describe("suggestions and recipe details with mocked data", () => {
     );
   });
 
+  it("says how many servings a batch makes", async () => {
+    setup();
+    renderAt("/recipes/indexotica-billingsley-punch");
+
+    await screen.findByRole("heading", { name: "Billingsley Punch" });
+    expect(screen.getByText("Makes:").parentElement).toHaveTextContent("Makes: 6 servings");
+  });
+
   it("leaves out sections a recipe has no data for", async () => {
     setup();
     renderAt("/recipes/margarita");
@@ -120,6 +128,7 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(screen.queryByRole("region", { name: "Attributions" })).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: "IBA" })).toBeInTheDocument();
     expect(screen.queryByText("Served:")).not.toBeInTheDocument();
+    expect(screen.queryByText("Makes:")).not.toBeInTheDocument();
   });
 
   it("handles an unknown recipe", async () => {
@@ -147,7 +156,7 @@ describe("suggestions and recipe details with mocked data", () => {
     const sorted = cardNames();
     expect(sorted).toEqual([...sorted].sort((a, b) => b!.localeCompare(a!)));
 
-    await user.click(screen.getAllByRole("link", { name: "View recipe and sources" })[0]);
+    await user.click(screen.getByRole("link", { name: sorted[0]! }));
     await user.click(await screen.findByRole("link", { name: "← Back to suggestions" }));
     expect(await screen.findByRole("searchbox", { name: "Search" })).toHaveValue("negroni campari");
     expect(cardNames()).toEqual(sorted);
