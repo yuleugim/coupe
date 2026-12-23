@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  // Cloudflare Worker that serves the built site. It has no script of its own.
+  "name": "coupe",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Serve index.html for client-side routes such as /recipes/:recipeId.
+    "not_found_handling": "single-page-application"
+  }
+}

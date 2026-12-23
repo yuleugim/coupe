@@ -86,19 +86,20 @@ These commands need Git. `npm run build` never downloads or regenerates data.
 
 `vite.config.ts` enables the React plugin and Vitest jsdom setup. There are no custom development-server proxy or production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
 
-The app uses `BrowserRouter` with `/login`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. No hosting provider has been selected or deployed.
+The app uses `BrowserRouter` with `/login`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
 
-## Static-host comparison
+## Hosting
 
-These notes reflect cached official provider documentation reviewed on 2026-12-22.
+Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker only serves the files in `dist`. `wrangler.jsonc` sets that folder and makes addresses such as `/recipes/:recipeId` open directly.
 
-| Provider | Coupe build settings | SPA routing | Plan/access notes |
-| --- | --- | --- | --- |
-| Netlify | Set the base directory to the folder containing `package.json`, build with `npm run build`, and publish `dist`. Configure the two public Vite variables in the build environment. | Add `public/_redirects` (copied into `dist`) containing `/* /index.html 200`, or the equivalent `netlify.toml` rewrite. | New Netlify accounts use credit-based plans; older Free/Starter/Pro plans are legacy. Check current plan limits before deploying. |
-| Cloudflare Pages | The React (Vite) preset uses `npm run build` and output `dist`. Set the root directory for a monorepo and configure variables under Settings → Variables and Secrets. | Pages falls back to root `index.html` when no asset or custom top-level `404.html` matches. Do not add a top-level `404.html`, because that disables this SPA fallback. | Static asset requests are free and unlimited on free and paid plans. Pages Functions have separate quotas, but Coupe needs no Functions for this fallback. |
-| GitHub Pages | Use a GitHub Actions workflow to run `npm ci` and `npm run build`, then deploy `dist`; publishing a prebuilt branch/folder is also supported. Supply the public Vite variables to the build step. | GitHub Pages has no native rewrite setting. A custom `404.html` can handle missing paths but is not equivalent to a clean SPA rewrite and may return a 404 status. | Publishing requires repository/Pages access. Public repositories are available with GitHub Free; private-repository availability depends on the GitHub plan. |
+Cloudflare's build settings for the `coupe` Worker:
 
-Netlify and Cloudflare Pages are the simplest fits for the current `BrowserRouter` setup. GitHub Pages needs an additional SPA-routing decision.
+- Repository `yuleugim/coupe`, branch `main`
+- Build command `npm run build`
+- Deploy command `npx wrangler deploy`
+- `VITE_SOURCE_CODE_URL`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_ANON_KEY` under **Settings → Build → Build variables and secrets**
+
+Vite writes those values into the JavaScript during the build. Values under the Worker's regular **Variables and Secrets** have no effect, and a changed value needs a new build. Don't commit the values to this repository.
 
 ## Current status and blockers
 
@@ -106,7 +107,6 @@ Checked on 2026-12-22 using Supabase API requests:
 
 - **Verified:** Supabase auth settings returned HTTP 200; the supplied test user's password login returned HTTP 200; an authenticated read of `public.bar_ingredients` returned HTTP 200. The remote table therefore exists and is readable by that user.
 - **Not verified:** UI signup/login/logout, UI bar list/add/remove operations, live suggestions and recipe-link flows, and cross-user RLS isolation. No second authorized user was used. The data layer supports list, add, and remove, but there is no update operation.
-- **Deployment blocker:** no hosted URL is verified or deployed. `NETLIFY_AUTH_TOKEN`, `CLOUDFLARE_API_TOKEN`, `GITHUB_TOKEN`, and `GH_TOKEN` are not set in this environment. Deployment requires appropriate hosting credentials and project access.
 
 The schema file defines RLS policies, but a successful table read is not proof that every policy or cross-user isolation check works. No remote schema changes were made during this handoff; project/SQL administration access remains unestablished, so the full schema/RLS deployment state is not verified. No additional users or deployment were made during the documentation update.
 

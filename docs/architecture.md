@@ -65,13 +65,7 @@ VITE_SUPABASE_ANON_KEY=your-public-anon-key
 
 The app uses `BrowserRouter` with `/login`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
 
-- **Netlify:** set the base directory to the folder containing `package.json`, use build command `npm run build`, and publish `dist`. Configure the two public Vite variables in the build environment. Add `public/_redirects` (copied into `dist`) containing `/* /index.html 200`, or the equivalent `netlify.toml` rewrite.
-- **Cloudflare Pages:** the React (Vite) preset uses `npm run build` and output `dist`; set the root directory for a monorepo and configure variables under Settings → Variables and Secrets. Pages falls back to root `index.html` when no asset or custom top-level `404.html` matches. Do not add a top-level `404.html`, because that disables this SPA fallback.
-- **GitHub Pages:** use a GitHub Actions workflow to run `npm ci` and `npm run build`, supply the public Vite variables to that step, and deploy `dist`; publishing a prebuilt branch/folder is also supported. GitHub Pages has no native rewrite setting. A custom top-level `404.html` can handle missing paths but is not equivalent to a clean SPA rewrite and may return a 404 status; direct `BrowserRouter` deep links need an explicit routing strategy or a provider with fallback.
-
-Netlify and Cloudflare Pages are the simplest fits for the current router. No provider has been selected or deployed.
-
-Provider notes reflect cached official documentation reviewed on 2026-12-22. Netlify new accounts use credit-based plans, with older plans treated as legacy; Cloudflare static asset requests are free and unlimited, while Functions have separate quotas; GitHub Pages publishing requires repository/Pages access and its availability depends on repository and GitHub plan.
+Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `index.html` for addresses that don't match a file. The Worker has no script. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
 
 ## Current status and blockers
 
@@ -80,7 +74,6 @@ Local checks were run on 2026-12-23, and the remote checks on 2026-12-22:
 - **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 10 test files and 65 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 - **Remote table and auth:** Supabase auth settings returned HTTP 200; the supplied test user's password login returned HTTP 200; an authenticated read of `public.bar_ingredients` returned HTTP 200. This verifies that the remote table exists and is readable by that user. No remote schema changes were made during this handoff; project/SQL administration access remains unestablished, so the full schema/RLS deployment state is not verified.
 - **Not verified:** UI signup/login/logout, UI bar list/add/remove operations, live suggestions and recipe-link flows, and cross-user RLS isolation. The API login and read do not prove those UI flows or every policy work. No second authorized user was used.
-- **Deployment:** no hosted URL is verified or deployed. `NETLIFY_AUTH_TOKEN`, `CLOUDFLARE_API_TOKEN`, `GITHUB_TOKEN`, and `GH_TOKEN` are not set in this environment. Deployment requires appropriate hosting credentials and project access.
 
 The schema file defines RLS policies, but a successful table read is not proof of cross-user isolation. No additional users or deployment were made during the documentation update.
 
