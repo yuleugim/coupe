@@ -10,7 +10,7 @@ Coupe is a local-first MVP for finding cocktails from a personal ingredient bar.
    npm install
    ```
 
-2. Create a Supabase project and enable **Email** authentication under Authentication → Providers.
+2. Create a Supabase project and enable **Email** authentication under Authentication → Providers. For the Google button, also set up **Google**; see **Signing in** below.
 3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), and their Row Level Security policies. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
 4. Copy `.env.example` to `.env.local`. On Windows PowerShell:
 
@@ -48,7 +48,7 @@ npm run preview
 - `build` runs `tsc --noEmit` followed by `vite build`, producing static output in `dist`.
 - `preview` runs `vite preview` against that output; it is not a hosted deployment.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 10 test files and 65 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 12 test files and 74 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -81,6 +81,16 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
 
 These commands need Git. `npm run build` never downloads or regenerates data.
+
+## Signing in
+
+People log in with Google, or with email and a password if they already have an email account. New accounts can only be made with Google: Supabase's built-in email service sends confirmation emails only to the project's team members, so the app doesn't offer email sign-up.
+
+To set up Google for a Supabase project:
+
+1. In Google Auth Platform, create an OAuth client of type **Web application**. Add the app's address as an authorized JavaScript origin, and `https://your-project.supabase.co/auth/v1/callback` as an authorized redirect URI. Request only `openid`, `userinfo.email`, and `userinfo.profile`, and publish the app so anyone can use it.
+2. In Supabase, under Authentication → Providers → Google, switch it on and add the client ID and secret. The secret belongs only there, never in this repository.
+3. In Supabase, under Authentication → URL Configuration, set the Site URL to the app's address and add that address followed by `/**` to the redirect URLs. For local development, also add `http://localhost:5173/**`. Without it, people come back to the Site URL instead of the page they asked for.
 
 ## Vite and client-side routes
 

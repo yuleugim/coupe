@@ -8,7 +8,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 
 - **Frontend:** Vite, React, and TypeScript. `npm run dev` starts the development server. `vite.config.ts` enables the React plugin and Vitest jsdom setup; there is no custom development-server proxy or production chunk-size configuration.
 - **Recipe catalog:** `src/data/cocktails.json` and `src/data/ingredients.json` are generated from pinned commits of the Bar Assistant and Indexotica data and imported directly by the frontend. The pages that need them load on demand, so the login page does not wait for the catalog. There is no separate recipe API in the MVP.
-- **Authentication and user data:** Supabase email/password authentication. The public URL and anon key come from `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; no service-role key is used by the frontend.
+- **Authentication and user data:** Google sign-in through Supabase, plus email/password login for existing email accounts. New accounts are made only with Google, because Supabase's built-in email service can't send confirmations to the public. See **Signing in** in the README. The public URL and anon key come from `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; no service-role key is used by the frontend.
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
@@ -50,7 +50,7 @@ npm run build
 npm run preview
 ```
 
-For a new Supabase project, enable Email authentication and run `supabase/schema.sql` in the SQL editor. Copy `.env.example` to `.env.local` (use `Copy-Item .env.example .env.local` in PowerShell, or `cp .env.example .env.local` on macOS/Linux), then replace the placeholders with:
+For a new Supabase project, enable Email and Google authentication and run `supabase/schema.sql` in the SQL editor. Copy `.env.example` to `.env.local` (use `Copy-Item .env.example .env.local` in PowerShell, or `cp .env.example .env.local` on macOS/Linux), then replace the placeholders with:
 
 ```text
 VITE_SUPABASE_URL=https://your-project.supabase.co
@@ -71,7 +71,7 @@ Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `
 
 Local checks were run on 2026-12-23, and the remote checks on 2026-12-22:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 10 test files and 65 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 12 test files and 74 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 - **Remote table and auth:** Supabase auth settings returned HTTP 200; the supplied test user's password login returned HTTP 200; an authenticated read of `public.bar_ingredients` returned HTTP 200. This verifies that the remote table exists and is readable by that user. No remote schema changes were made during this handoff; project/SQL administration access remains unestablished, so the full schema/RLS deployment state is not verified.
 - **Not verified:** UI signup/login/logout, UI bar list/add/remove operations, live suggestions and recipe-link flows, and cross-user RLS isolation. The API login and read do not prove those UI flows or every policy work. No second authorized user was used.
 

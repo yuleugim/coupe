@@ -15,16 +15,28 @@ interface AuthContextValue {
   error: string | null;
   isConfigured: boolean;
   signIn: (email: string, password: string) => Promise<void>;
-  signUp: (email: string, password: string) => Promise<void>;
+  signInWithGoogle: (returnPath: string) => Promise<void>;
   signOut: () => Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextValue | undefined>(undefined);
 
+// When Google sign-in fails or is cancelled, Supabase sends the person back
+// with the reason in the address.
+function readSignInError(): string | null {
+  for (const part of [window.location.hash, window.location.search]) {
+    const params = new URLSearchParams(part.slice(1));
+    if (params.has("error")) {
+      return params.get("error_description") ?? "Google sign-in did not finish. Please try again.";
+    }
+  }
+  return null;
+}
+
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(readSignInError);
 
   useEffect(() => {
     if (!supabase) {
@@ -55,7 +67,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     } = supabase.auth.onAuthStateChange((_event, nextSession) => {
       if (!active) return;
       setSession(nextSession);
-      setError(null);
+      // Keep a sign-in error visible until someone is signed in.
+      if (nextSession) setError(null);
       setLoading(false);
     });
 
@@ -74,9 +87,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (authError) throw authError;
   }
 
-  async function signUp(email: string, password: string) {
+  async function signInWithGoogle(returnPath: string) {
     if (!supabase) throw new Error("Supabase is not configured.");
-    const { error: authError } = await supabase.auth.signUp({ email, password });
+    const { error: authError } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: { redirectTo: `${window.location.origin}${returnPath}` },
+    });
     if (authError) throw authError;
   }
 
@@ -93,7 +109,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     error,
     isConfigured: isSupabaseConfigured,
     signIn,
-    signUp,
+    signInWithGoogle,
     signOut,
   };
 

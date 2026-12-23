@@ -74,20 +74,48 @@ describe("authentication UI with a synthetic Supabase user", () => {
     expect(mock.client.auth.signOut).toHaveBeenCalledOnce();
   });
 
-  it("shows signup confirmation without creating a real account", async () => {
+  it("starts Google sign-in and asks to return to the requested page", async () => {
     const user = userEvent.setup();
     const mock = setup(null);
+    renderAt("/bar");
+
+    await user.click(await screen.findByRole("button", { name: "Continue with Google" }));
+
+    expect(mock.client.auth.signInWithOAuth).toHaveBeenCalledWith({
+      provider: "google",
+      options: { redirectTo: `${window.location.origin}/bar` },
+    });
+  });
+
+  it("shows an error when Google sign-in can't start", async () => {
+    const user = userEvent.setup();
+    const mock = setup(null);
+    mock.client.auth.signInWithOAuth.mockResolvedValueOnce({
+      data: { provider: "google", url: "" },
+      error: new Error("Unsupported provider: provider is not enabled"),
+    });
     renderAt("/login");
 
-    await user.click(await screen.findByRole("button", { name: "Need an account? Sign up" }));
-    await user.type(screen.getByLabelText("Email"), mockUser.email);
-    await user.type(screen.getByLabelText("Password"), mockPassword);
-    await user.click(screen.getByRole("button", { name: "Sign up" }));
+    const button = await screen.findByRole("button", { name: "Continue with Google" });
+    await user.click(button);
 
-    expect(await screen.findByRole("status")).toHaveTextContent("Account created");
-    expect(mock.client.auth.signUp).toHaveBeenCalledWith({
-      email: mockUser.email,
-      password: mockPassword,
-    });
+    expect(await screen.findByRole("alert")).toHaveTextContent("provider is not enabled");
+    expect(button).toBeEnabled();
+  });
+
+  it("shows why Google sign-in failed after the redirect back", async () => {
+    setup(null);
+    renderAt("/bar#error=access_denied&error_description=The+user+denied+access");
+
+    expect(await screen.findByRole("alert")).toHaveTextContent("The user denied access");
+    expect(window.location.pathname).toBe("/login");
+  });
+
+  it("does not offer email sign-up, because confirmation emails can't be sent", async () => {
+    setup(null);
+    renderAt("/login");
+
+    await screen.findByRole("button", { name: "Log in" });
+    expect(screen.queryByRole("button", { name: /sign up/i })).not.toBeInTheDocument();
   });
 });

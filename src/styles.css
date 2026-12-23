@@ -728,6 +728,24 @@ button {
   margin-bottom: 10px;
 }
 
+.google-button {
+  gap: 10px;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.auth-note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.auth-divider {
+  margin: 24px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line-strong);
+}
+
 .privacy-page {
   max-width: 760px;
   margin: 0 auto;

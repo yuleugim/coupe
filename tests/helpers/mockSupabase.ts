@@ -218,10 +218,12 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
         emit("SIGNED_IN", mockSession);
         return { data: { user: mockUser, session: mockSession }, error: null };
       }),
-      signUp: vi.fn(async () => ({
-        data: { user: null, session: null },
-        error: null,
-      })),
+      signInWithOAuth: vi.fn(
+        async (_options: { provider: string; options?: { redirectTo?: string } }) => ({
+          data: { provider: "google", url: "https://accounts.example.test" },
+          error: null as Error | null,
+        }),
+      ),
       signOut: vi.fn(async () => {
         state.session = null;
         emit("SIGNED_OUT", null);
