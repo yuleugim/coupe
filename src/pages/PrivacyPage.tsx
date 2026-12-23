@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { sourceCodeUrl } from "../lib/sourceCode";
 
 export function PrivacyPage() {
   return (
@@ -9,8 +8,9 @@ export function PrivacyPage() {
         <h1>Privacy policy</h1>
         <p>Last updated December 23, 2026</p>
         <p>
-          Coupe is a small, non-commercial app that suggests cocktails from the ingredients you
-          own. It has no ads and no analytics, and it does not sell your data.
+          Coupe is a personal hobby project, not a commercial product or service. It suggests
+          cocktails from the ingredients you own. It has no ads and no analytics, and it does not
+          sell your data.
         </p>
 
         <h2>What Coupe stores</h2>
@@ -48,23 +48,9 @@ export function PrivacyPage() {
           services, under their own privacy policies. Your data is not shared with anyone else.
         </p>
 
-        <h2>Deleting your data</h2>
+        <h2>Google access</h2>
         <p>
-          Your data is kept until you ask for your account to be deleted, which also deletes your
-          saved ingredients and recipes. To ask, or to get a copy of your data, use the contact
-          email shown when you choose Coupe's name on Google's sign-in screen.
-          {sourceCodeUrl && (
-            <>
-              {" "}You can also{" "}
-              <a href={`${sourceCodeUrl}/issues`} target="_blank" rel="noreferrer">
-                open an issue on GitHub
-              </a>
-              . Issues are public, so leave your email address out of them.
-            </>
-          )}
-        </p>
-        <p>
-          You can also remove Coupe's access in your{" "}
+          You can remove Coupe's access in your{" "}
           <a href="https://myaccount.google.com/connections" target="_blank" rel="noreferrer">
             Google account settings
           </a>
