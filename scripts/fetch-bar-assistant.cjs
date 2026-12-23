@@ -70,26 +70,25 @@ function fetchSource(pin) {
   if (isComplete(target, pin.commit)) return target;
 
   console.log(`Downloading Bar Assistant data at ${pin.commit.slice(0, 7)}...`);
-  const partial = `${target}.partial`;
-  removeDir(partial);
-  fs.mkdirSync(partial, { recursive: true });
+  // Download straight into the final folder: Windows can refuse to rename a
+  // folder that was just written. isComplete rejects an interrupted download.
+  removeDir(target);
+  fs.mkdirSync(target, { recursive: true });
   try {
-    git(["init", "--quiet", "--template=", partial]);
-    gitIn(partial, ["config", "core.autocrlf", "false"]);
-    gitIn(partial, ["remote", "add", "origin", pin.repository]);
-    gitIn(partial, ["config", "core.sparseCheckout", "true"]);
-    fs.mkdirSync(path.join(partial, ".git", "info"), { recursive: true });
+    git(["init", "--quiet", "--template=", target]);
+    gitIn(target, ["config", "core.autocrlf", "false"]);
+    gitIn(target, ["remote", "add", "origin", pin.repository]);
+    gitIn(target, ["config", "core.sparseCheckout", "true"]);
+    fs.mkdirSync(path.join(target, ".git", "info"), { recursive: true });
     fs.writeFileSync(
-      path.join(partial, ".git", "info", "sparse-checkout"),
+      path.join(target, ".git", "info", "sparse-checkout"),
       sparsePaths.join("\n") + "\n"
     );
-    gitIn(partial, ["fetch", "--quiet", "--depth=1", "--filter=blob:none", "origin", pin.commit]);
-    gitIn(partial, ["checkout", "--quiet", "--detach", pin.commit]);
-    if (!isComplete(partial, pin.commit)) throw new Error("The download is incomplete.");
-    removeDir(target);
-    fs.renameSync(partial, target);
+    gitIn(target, ["fetch", "--quiet", "--depth=1", "--filter=blob:none", "origin", pin.commit]);
+    gitIn(target, ["checkout", "--quiet", "--detach", pin.commit]);
+    if (!isComplete(target, pin.commit)) throw new Error("The download is incomplete.");
   } catch (error) {
-    removeDir(partial);
+    removeDir(target);
     throw error;
   }
 
