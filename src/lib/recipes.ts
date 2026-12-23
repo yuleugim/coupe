@@ -1,4 +1,5 @@
 import catalogJson from "../data/cocktails.json";
+import ingredientsJson from "../data/ingredients.json";
 
 export interface CocktailIngredient {
   name: string;
@@ -11,6 +12,20 @@ export interface CocktailIngredient {
   garnish: boolean;
   note: string | null;
   substitutes?: string[];
+}
+
+export interface CanonicalIngredient {
+  name: string;
+  normalizedName: string;
+  aliases: string[];
+  // Substitutes merged from every recipe. For search only: whether one is
+  // acceptable depends on the recipe, so matching must not use these.
+  substituteSearchTerms: string[];
+}
+
+export interface IngredientCatalog {
+  version: number;
+  ingredients: CanonicalIngredient[];
 }
 
 export interface IngredientOption {
@@ -61,42 +76,23 @@ export interface CocktailCatalog {
 
 export const cocktailCatalog = catalogJson as CocktailCatalog;
 export const cocktails = cocktailCatalog.recipes;
+export const ingredientCatalog = ingredientsJson as IngredientCatalog;
 
 export function normalizeIngredientName(value: string): string {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
 }
 
-const ingredientOptionsByName = new Map<string, IngredientOption>();
-
-for (const cocktail of cocktails) {
-  for (const ingredient of cocktail.ingredients) {
-    const value = normalizeIngredientName(ingredient.normalizedName);
-    const names = [ingredient.name, ingredient.normalizedName, ...ingredient.aliases]
-      .map(normalizeIngredientName)
-      .filter(Boolean);
-    const searchTerms = [
-      ...names,
-      ...(ingredient.substitutes ?? []).map(normalizeIngredientName).filter(Boolean),
-    ];
-    const existing = ingredientOptionsByName.get(value);
-
-    if (existing) {
-      existing.names = [...new Set([...existing.names, ...names])];
-      existing.searchTerms = [...new Set([...existing.searchTerms, ...searchTerms])];
-    } else {
-      ingredientOptionsByName.set(value, {
-        value,
-        label: ingredient.name,
-        names: [...new Set(names)],
-        searchTerms: [...new Set(searchTerms)],
-      });
-    }
-  }
-}
-
-export const ingredientOptions = [...ingredientOptionsByName.values()].sort(
-  (a, b) => a.label.localeCompare(b.label) || a.value.localeCompare(b.value),
-);
+export const ingredientOptions: IngredientOption[] = ingredientCatalog.ingredients
+  .map(({ name, normalizedName, aliases, substituteSearchTerms }) => {
+    const names = [normalizedName, ...aliases];
+    return {
+      value: normalizedName,
+      label: name,
+      names,
+      searchTerms: [...names, ...substituteSearchTerms],
+    };
+  })
+  .sort((a, b) => a.label.localeCompare(b.label) || a.value.localeCompare(b.value));
 
 // Lower ranks come first. Matches that come only from a substitute rank last,
 // so "gin" does not put Tequila Blanco next to Gin.

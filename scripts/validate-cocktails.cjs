@@ -5,7 +5,15 @@ const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) =>
   JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
 
-const catalog = readJson("src/data/cocktails.json");
+// An update is checked in its own folder before it replaces src/data.
+const dataDirIndex = process.argv.indexOf("--data-dir");
+const dataDir = dataDirIndex === -1 ? "src/data" : process.argv[dataDirIndex + 1];
+const readGenerated = (name) =>
+  JSON.parse(fs.readFileSync(path.resolve(root, dataDir, name), "utf8"));
+
+const catalog = readGenerated("cocktails.json");
+const ingredientCatalog = readGenerated("ingredients.json");
+const pin = readJson("src/data/bar-assistant-source.json");
 const fixtures = readJson("tests/cocktail-validation-fixtures.json");
 const audit = readJson("src/data/cocktail-source-audit.json");
 const errors = [];
@@ -86,42 +94,57 @@ check(licenseNotice.includes("Copyright (c) 2026 Bar Assistant"), "Bar Assistant
 check(licenseNotice.includes("Permission is hereby granted"), "Bar Assistant permission notice missing");
 check(audit.sources.some((source) => source.name === "Bar Assistant data" && source.decision === "JSON seed allowed"), "Bar Assistant seed decision missing from audit");
 
-function ingredientNames(ingredient) {
-  return [ingredient.name, ingredient.normalizedName, ...ingredient.aliases]
-    .map(normalize);
+check(/^[0-9a-f]{40}$/.test(pin.commit), "bar-assistant-source.json: commit must be a full 40-character hash");
+
+const isStringArray = (value) =>
+  Array.isArray(value) && value.every((entry) => typeof entry === "string" && entry.length > 0);
+
+check(Number.isInteger(ingredientCatalog.version), "ingredients.json: version must be an integer");
+check(Array.isArray(ingredientCatalog.ingredients), "ingredients.json: ingredients must be an array");
+
+const canonicalNames = new Set();
+const canonicalNameByAlias = new Map();
+for (const ingredient of ingredientCatalog.ingredients) {
+  const { name, normalizedName, aliases, substituteSearchTerms } = ingredient;
+  const label = `ingredient ${normalizedName}`;
+  check(typeof normalizedName === "string" && normalizedName.length > 0, `${label}: normalizedName missing`);
+  check(typeof name === "string" && normalize(name) === normalizedName, `${label}: name must normalize to normalizedName`);
+  check(!canonicalNames.has(normalizedName), `${label}: duplicate normalizedName`);
+  canonicalNames.add(normalizedName);
+  check(isStringArray(aliases), `${label}: aliases must be strings`);
+  check(isStringArray(substituteSearchTerms), `${label}: substituteSearchTerms must be strings`);
+  for (const alias of [normalizedName, ...aliases]) {
+    const other = canonicalNameByAlias.get(alias);
+    check(other === undefined || other === normalizedName, `${label}: "${alias}" also points to ${other}`);
+    canonicalNameByAlias.set(alias, normalizedName);
+  }
 }
 
-const aliasToCanonical = new Map();
-for (const recipe of catalog.recipes) {
-  for (const ingredient of recipe.ingredients) {
-    for (const name of ingredientNames(ingredient)) {
-      if (!aliasToCanonical.has(name)) aliasToCanonical.set(name, new Set());
-      aliasToCanonical.get(name).add(ingredient.normalizedName);
-    }
-  }
+const recipeIngredientNames = new Set(
+  catalog.recipes.flatMap((recipe) => recipe.ingredients.map((ingredient) => ingredient.normalizedName))
+);
+for (const name of recipeIngredientNames) {
+  check(canonicalNames.has(name), `ingredients.json is missing: ${name}`);
+}
+for (const name of canonicalNames) {
+  check(recipeIngredientNames.has(name), `ingredients.json has an ingredient no recipe uses: ${name}`);
+}
+
+function toCanonicalName(value) {
+  const name = normalize(value);
+  return canonicalNameByAlias.get(name) ?? name;
 }
 
 function makeBarSet(barIngredients) {
-  const bar = new Set();
-  for (const ingredient of barIngredients) {
-    const name = normalize(ingredient);
-    const canonicalNames = aliasToCanonical.get(name);
-    if (canonicalNames) {
-      for (const canonicalName of canonicalNames) bar.add(canonicalName);
-    } else {
-      bar.add(name);
-    }
-  }
-  return bar;
+  return new Set(barIngredients.map(toCanonicalName));
 }
 
 // Substitutes apply only to the recipe that lists them (see src/lib/matching.ts).
 function isAvailable(ingredient, bar) {
-  if (bar.has(ingredient.normalizedName)) return true;
-  return (ingredient.substitutes || []).some((substitute) => {
-    const name = normalize(substitute);
-    return [...(aliasToCanonical.get(name) || [name])].some((canonicalName) => bar.has(canonicalName));
-  });
+  return (
+    bar.has(ingredient.normalizedName) ||
+    (ingredient.substitutes || []).some((substitute) => bar.has(toCanonicalName(substitute)))
+  );
 }
 
 function evaluate(recipe, bar) {
@@ -195,5 +218,5 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Validated ${catalog.recipes.length} recipes, ${catalog.sources.length} source, and ${fixtures.cases.length} fixture cases.`);
+console.log(`Validated ${catalog.recipes.length} recipes, ${canonicalNames.size} ingredients, ${catalog.sources.length} source, and ${fixtures.cases.length} fixture cases.`);
 console.log("All schema, attribution, alias, ingredient-flag, and deterministic-ranking checks passed.");

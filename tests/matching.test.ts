@@ -75,4 +75,12 @@ describe("deterministic cocktail matching", () => {
     expect(readyWith(withGinForTequila("margarita"), "margarita")).toBe(false);
     expect(readyWith(requiredFor("margarita"), "margarita")).toBe(true);
   });
+
+  it("does not need a garnish for a Negroni to be ready", () => {
+    const negroni = rankCocktails(catalog, ["gin", "campari", "sweet vermouth"]).find(
+      (match) => match.recipe.id === "negroni",
+    );
+
+    expect(negroni).toMatchObject({ ready: true, missingRequired: [] });
+  });
 });
