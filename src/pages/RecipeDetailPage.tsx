@@ -65,8 +65,6 @@ export function RecipeDetailPage() {
       </header>
       {marksError && <p className="message message-error" role="alert">{marksError}</p>}
 
-      {recipe.description && <p className="recipe-description">{recipe.description}</p>}
-
       <div className="recipe-meta">
         {details.map(([label, value]) => (
           <p key={label}><strong>{label}:</strong> {value}</p>
@@ -99,6 +97,10 @@ export function RecipeDetailPage() {
           {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
         </ol>
       </section>
+
+      {recipe.description && (
+        <blockquote className="recipe-description">{recipe.description}</blockquote>
+      )}
 
       {attributions.length > 0 && (
         <section aria-labelledby="attributions-title">

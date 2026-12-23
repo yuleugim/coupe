@@ -781,6 +781,11 @@ button {
 
 .recipe-description {
   max-width: 70ch;
+  margin: 0;
+  padding: 4px 0 4px 18px;
+  border-left: 2px solid var(--magenta);
+  color: var(--muted);
+  font-style: italic;
   white-space: pre-line;
 }
 

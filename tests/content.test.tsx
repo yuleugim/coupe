@@ -78,7 +78,10 @@ describe("suggestions and recipe details with mocked data", () => {
     renderAt("/recipes/amaro-daiquiri");
 
     expect(await screen.findByRole("heading", { name: "Amaro Daiquiri" })).toBeInTheDocument();
-    expect(screen.getByText(/^Winterize a warm-weather classic/)).toBeInTheDocument();
+    const description = screen.getByText(/^Winterize a warm-weather classic/);
+    expect(description.tagName).toBe("BLOCKQUOTE");
+    const steps = screen.getByRole("region", { name: "Steps" });
+    expect(steps.compareDocumentPosition(description)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
     expect(screen.getByRole("region", { name: "Attributions" })).toHaveTextContent("Created by Paul McGee");
     expect(screen.getByRole("link", { name: "Direct source" })).toHaveAttribute(
       "href",
