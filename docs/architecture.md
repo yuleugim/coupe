@@ -37,7 +37,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/lib/bar.ts` — bar-ingredient list, add, and remove operations.
 - `src/lib/saveApi.ts` — sends changes to the save endpoint.
 - `worker/` — the save endpoint, and the Vite plugins that give it the catalog names and run it in development.
-- `src/components/` — reusable layout, status, and recipe UI components. `RecipeIcon.tsx` holds an icon for each preparation and glass; a test fails when the catalog has one without an icon.
+- `src/components/` — reusable layout, status, and recipe UI components. `RecipeIcon.tsx` holds an icon for each preparation and glass; a test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `src/pages/` — login, privacy policy, bar, suggestions, and recipe detail routes. Google sign-in requires the public privacy policy, so update it when the app stores something new or uses a new service.
 - `supabase/schema.sql` — schema, RLS policies, and save keys for a Supabase project.
 

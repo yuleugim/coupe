@@ -15,6 +15,7 @@
   --magenta: #ff4fd8;
   --magenta-strong: #ff8ae7;
   --amber: #ffc46b;
+  --icon: var(--cyan);
   --danger: #ff6b81;
   --success: #6cf2c0;
   --glow-cyan: 0 0 18px rgba(94, 227, 255, 0.18);
@@ -724,7 +725,7 @@ button {
   width: 24px;
   height: 24px;
   fill: none;
-  stroke: var(--cyan);
+  stroke: var(--icon);
   stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;

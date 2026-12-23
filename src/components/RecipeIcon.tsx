@@ -9,7 +9,7 @@ export const preparationIcons: Record<string, string> = {
   "Flash blend": "M7 3h10l-1.5 11h-7ZM8.5 14h7l1.5 7H7ZM12.8 5l-2 3.5h2.6l-2 3.5",
   Layer: "M6 4h12l-1 17H7ZM6.3 9h11.4M6.5 13h11M6.8 17h10.4",
   Swizzle:
-    "M12 2.5v19M12 17.5 8 20.5M12 17.5l4 3M6 7.5c0 2.2 2.7 4 6 4s6-1.8 6-4M18 7.5l-2.4 1M18 7.5l1.2 2.3",
+    "M6.5 9.5h11l-.9 12H7.4ZM12 1.5V19M12 16l-3 2.5M12 16l3 2.5M5.5 2.5c0 2.3 2.9 4 6.5 4 2.6 0 4.9-.9 5.9-2.3M15.7 3.6l2.5.2.6 2.6",
 };
 
 export const glassIcons: Record<string, string> = {
