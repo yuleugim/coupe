@@ -54,7 +54,7 @@ export function BarPage() {
     setSaving(true);
     setError(null);
     try {
-      await addBarIngredient(supabase, userId, selectedIngredient.label);
+      await addBarIngredient(supabase, selectedIngredient.value);
       setIngredientInput("");
       setSelectedIngredient(null);
       await loadIngredients();

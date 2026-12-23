@@ -1,0 +1,127 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { cocktails, ingredientCatalog } from "../src/lib/recipes";
+import { handleRequest } from "../worker/handleRequest";
+
+const config = {
+  supabaseUrl: "https://supabase.example.test",
+  supabaseAnonKey: "anon-key",
+  saveKey: "save-key",
+};
+const database = vi.fn<typeof fetch>();
+
+beforeEach(() => {
+  database.mockReset().mockImplementation(async () => new Response(null, { status: 201 }));
+  vi.stubGlobal("fetch", database);
+});
+afterEach(() => {
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+});
+
+function send(method: string, path: string, body?: unknown, authorization = "Bearer user-token") {
+  const request = new Request(`https://coupe.example.test/api/${path}`, {
+    method,
+    headers: authorization ? { authorization } : {},
+    body: typeof body === "string" ? body : JSON.stringify(body),
+  });
+  return handleRequest(request, config);
+}
+
+function sentToDatabase() {
+  expect(database).toHaveBeenCalledTimes(1);
+  const [url, init] = database.mock.calls[0];
+  return {
+    url: String(url),
+    method: init?.method,
+    headers: new Headers(init?.headers),
+    body: init?.body ? JSON.parse(String(init.body)) : undefined,
+  };
+}
+
+describe("save endpoint", () => {
+  it("saves a known ingredient as the person who sent it", async () => {
+    expect((await send("POST", "bar-ingredients", { ingredient: "lime juice" })).status).toBe(204);
+
+    const { url, method, headers, body } = sentToDatabase();
+    expect(method).toBe("POST");
+    expect(url).toBe(
+      "https://supabase.example.test/rest/v1/bar_ingredients?on_conflict=user_id,normalized_name",
+    );
+    expect(body).toEqual({ name: "Lime juice", normalized_name: "lime juice" });
+    expect(headers.get("authorization")).toBe("Bearer user-token");
+    expect(headers.get("apikey")).toBe("anon-key");
+    expect(headers.get("x-coupe-save-key")).toBe("save-key");
+  });
+
+  it("sends only the mark that changed", async () => {
+    const change = { recipeId: "negroni", mark: "favorite", value: true };
+    expect((await send("PUT", "recipe-marks", change)).status).toBe(204);
+    expect(sentToDatabase().body).toEqual({ recipe_id: "negroni", favorite: true });
+  });
+
+  it("removes one ingredient by its id", async () => {
+    const id = "00000000-0000-4000-8000-000000000001";
+    expect((await send("DELETE", `bar-ingredients/${id}`)).status).toBe(204);
+    const { url, method } = sentToDatabase();
+    expect(method).toBe("DELETE");
+    expect(url).toBe(`https://supabase.example.test/rest/v1/bar_ingredients?id=eq.${id}`);
+  });
+
+  it("ignores extra fields, such as another person's id", async () => {
+    await send("POST", "bar-ingredients", {
+      ingredient: "gin",
+      name: "junk",
+      user_id: "someone-else",
+    });
+    expect(sentToDatabase().body).toEqual({ name: "Gin", normalized_name: "gin" });
+  });
+
+  it.each([
+    ["an unknown ingredient", "POST", "bar-ingredients", { ingredient: "junk" }, 400],
+    ["a built-in object name", "POST", "bar-ingredients", { ingredient: "constructor" }, 400],
+    ["an ingredient that is not text", "POST", "bar-ingredients", { ingredient: ["gin"] }, 400],
+    ["an unknown recipe", "PUT", "recipe-marks", { recipeId: "junk", mark: "tried", value: true }, 400],
+    ["an unknown mark", "PUT", "recipe-marks", { recipeId: "negroni", mark: "user_id", value: true }, 400],
+    ["a mark that is not true or false", "PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: "yes" }, 400],
+    ["an id that adds a filter", "DELETE", "bar-ingredients/1&or=(id.neq.1)", undefined, 400],
+    ["invalid JSON", "POST", "bar-ingredients", "{", 400],
+    ["JSON that is not an object", "POST", "bar-ingredients", "null", 400],
+    ["a huge request", "POST", "bar-ingredients", { ingredient: "x".repeat(2_000) }, 413],
+    ["an unknown address", "POST", "users", {}, 404],
+    ["removing every ingredient", "DELETE", "bar-ingredients", undefined, 404],
+  ])("refuses %s", async (_name, method, path, body, status) => {
+    expect((await send(method, path, body)).status).toBe(status);
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("refuses a request without a login", async () => {
+    const response = await send("POST", "bar-ingredients", { ingredient: "gin" }, "");
+    expect(response.status).toBe(401);
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("reports an expired login", async () => {
+    database.mockImplementation(async () => new Response(null, { status: 401 }));
+    expect((await send("POST", "bar-ingredients", { ingredient: "gin" })).status).toBe(401);
+  });
+
+  it("hides database errors from the browser", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    database.mockImplementation(async () => new Response("secret detail", { status: 403 }));
+    const response = await send("POST", "bar-ingredients", { ingredient: "gin" });
+    expect(response.status).toBe(502);
+    expect(await response.json()).toEqual({ error: "Could not save the change." });
+  });
+
+  it("accepts every ingredient and recipe in the catalogs", async () => {
+    const responses = await Promise.all([
+      ...ingredientCatalog.ingredients.map(({ normalizedName }) =>
+        send("POST", "bar-ingredients", { ingredient: normalizedName }),
+      ),
+      ...cocktails.map(({ id }) =>
+        send("PUT", "recipe-marks", { recipeId: id, mark: "tried", value: true }),
+      ),
+    ]);
+    expect(responses.filter(({ status }) => status !== 204)).toEqual([]);
+  });
+});

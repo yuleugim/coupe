@@ -6,9 +6,10 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 
 ## Stack and data flow
 
-- **Frontend:** Vite, React, and TypeScript. `npm run dev` starts the development server. `vite.config.ts` enables the React plugin and Vitest jsdom setup; there is no custom development-server proxy or production chunk-size configuration.
+- **Frontend:** Vite, React, and TypeScript. `npm run dev` starts the development server. `vite.config.ts` enables the React plugin and Vitest jsdom setup; it also runs the save endpoint in development. There is no custom production chunk-size configuration.
 - **Recipe catalog:** `src/data/cocktails.json` and `src/data/ingredients.json` are generated from pinned commits of the Bar Assistant and Indexotica data and imported directly by the frontend. The pages that need them load on demand, so the login page does not wait for the catalog. There is no separate recipe API in the MVP.
 - **Authentication and user data:** Google sign-in through Supabase, which is the only login. See **Signing in** in the README. The public URL and anon key come from `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; no service-role key is used by the frontend.
+- **Saving:** The browser reads its own rows from Supabase but can't write to it. Changes go to an endpoint in the Cloudflare Worker (`worker/`), which accepts only ingredients and recipes in the catalogs. It forwards them with the person's own login and a save key, and the database policies require both. This was chosen over a service-role key, because a bug or leak in the endpoint can't expose or change other people's data, and over copying the lists into the database, because the copy would need updating with every recipe change. See **Saving changes** in the README.
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
@@ -32,10 +33,12 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/lib/recipes.ts` — catalog types, JSON loading, and ingredient normalization.
 - `src/lib/matching.ts` — deterministic ranking and missing-ingredient calculation.
 - `src/lib/recipeMarks.ts` — loads and saves tried and favorite marks.
-- `src/lib/bar.ts` — Supabase bar-ingredient list, add, and remove operations.
+- `src/lib/bar.ts` — bar-ingredient list, add, and remove operations.
+- `src/lib/saveApi.ts` — sends changes to the save endpoint.
+- `worker/` — the save endpoint, and the Vite plugins that give it the catalog names and run it in development.
 - `src/components/` — reusable layout, status, and recipe UI components.
 - `src/pages/` — login, privacy policy, bar, suggestions, and recipe detail routes. Google sign-in requires the public privacy policy, so update it when the app stores something new or uses a new service.
-- `supabase/schema.sql` — schema and RLS policies for a new Supabase project.
+- `supabase/schema.sql` — schema, RLS policies, and save keys for a Supabase project.
 
 ## Setup and reproduction commands
 
@@ -59,20 +62,20 @@ VITE_SUPABASE_ANON_KEY=your-public-anon-key
 
 `.env.local` is gitignored. The URL and anon key are public browser configuration. Never put a Supabase service-role key, test-user password, or hosting token in frontend code or a `VITE_` variable. Run `npm run build` before `npm run preview`; preview is a local production-build server, not a hosted deployment.
 
-`validate:cocktails` runs `scripts/validate-cocktails.cjs`. `build` runs `tsc --noEmit && vite build` and writes static output to `dist`. The Vite development server normally uses `http://localhost:5173`.
+`validate:cocktails` runs `scripts/validate-cocktails.cjs`. `build` runs `tsc --noEmit`, then writes the site to `dist` and the save endpoint to `dist-worker`. The Vite development server normally uses `http://localhost:5173`.
 
 ## Vite output and SPA hosting
 
 The app uses `BrowserRouter` with `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
 
-Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `index.html` for addresses that don't match a file. The Worker has no script. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
+Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `index.html` for addresses that don't match a file. It runs the save endpoint only for `/api/` addresses. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
 
 ## Current status and blockers
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 12 test files and 74 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
-- **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was not tested.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 108 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+- **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution
 

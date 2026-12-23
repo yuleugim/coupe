@@ -189,4 +189,17 @@ describe("bar UI with mocked Supabase queries", () => {
     expect(await screen.findByText("Could not remove the ingredient.")).toHaveAttribute("role", "alert");
     expect(mock.state.rows).toHaveLength(1);
   });
+
+  it("asks to log in again when the session has expired", async () => {
+    const user = userEvent.setup();
+    const mock = setup({ rows: [makeBarRow()] });
+    renderBar();
+
+    const remove = await screen.findByRole("button", { name: "Remove lime juice" });
+    mock.state.session = { ...mockSession, access_token: "" };
+    await user.click(remove);
+
+    expect(await screen.findByRole("alert")).toHaveTextContent("Please log in again.");
+    expect(mock.state.rows).toHaveLength(1);
+  });
 });

@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { normalizeIngredientName } from "./recipes";
+import { saveChange } from "./saveApi";
 
 export interface BarIngredientRow {
   id: string;
@@ -25,31 +25,18 @@ export async function listBarIngredients(
 
 export async function addBarIngredient(
   client: SupabaseClient,
-  userId: string,
-  name: string,
-): Promise<BarIngredientRow> {
-  const trimmedName = name.trim();
-  const normalizedName = normalizeIngredientName(trimmedName);
-  if (!normalizedName) throw new Error("Enter an ingredient name.");
-
-  const { data, error } = await client
-    .from("bar_ingredients")
-    .insert({
-      user_id: userId,
-      name: trimmedName,
-      normalized_name: normalizedName,
-    })
-    .select(barColumns)
-    .single();
-
-  if (error) throw error;
-  return data as BarIngredientRow;
+  normalizedName: string,
+): Promise<void> {
+  await saveChange(client, "POST", "bar-ingredients", "Could not add the ingredient.", {
+    ingredient: normalizedName,
+  });
 }
 
-export async function removeBarIngredient(
-  client: SupabaseClient,
-  id: string,
-): Promise<void> {
-  const { error } = await client.from("bar_ingredients").delete().eq("id", id);
-  if (error) throw error;
+export async function removeBarIngredient(client: SupabaseClient, id: string): Promise<void> {
+  await saveChange(
+    client,
+    "DELETE",
+    `bar-ingredients/${encodeURIComponent(id)}`,
+    "Could not remove the ingredient.",
+  );
 }

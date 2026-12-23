@@ -1,8 +1,10 @@
 node_modules/
 dist/
+dist-worker/
 .env
 .env.local
 .env.*.local
 *.log
 .cache/
 .wrangler/
+.dev.vars

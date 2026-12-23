@@ -10,15 +10,18 @@ describe("Cloudflare config", () => {
     expect(config.assets).toEqual({
       directory: "./dist",
       not_found_handling: "single-page-application",
+      run_worker_first: ["/api/*"],
     });
   });
 
-  it("has no script of its own", () => {
-    expect(config.main).toBeUndefined();
+  it("runs the endpoint that the build creates", () => {
+    const { scripts } = JSON.parse(readFileSync(resolve(process.cwd(), "package.json"), "utf8"));
+    expect(config.main).toBe("./dist-worker/index.js");
+    expect(scripts.build).toContain("--ssr worker/index.ts --outDir dist-worker");
   });
 
   it("does not contain the site's settings", () => {
-    expect(text).not.toMatch(/VITE_|supabase/i);
+    expect(text).not.toMatch(/VITE_|supabase|COUPE_SAVE_KEY/i);
     expect(config.vars).toBeUndefined();
   });
 });

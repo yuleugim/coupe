@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { saveChange } from "./saveApi";
 
 export type RecipeMark = "tried" | "favorite";
 
@@ -29,19 +30,15 @@ export async function listRecipeMarks(client: SupabaseClient): Promise<RecipeMar
   );
 }
 
-// Sends only the mark being changed, so saving one never overwrites the other.
 export async function saveRecipeMark(
   client: SupabaseClient,
-  userId: string,
   recipeId: string,
   mark: RecipeMark,
   value: boolean,
 ): Promise<void> {
-  const { error } = await client
-    .from("recipe_marks")
-    .upsert(
-      { user_id: userId, recipe_id: recipeId, [mark]: value },
-      { onConflict: "user_id,recipe_id" },
-    );
-  if (error) throw error;
+  await saveChange(client, "PUT", "recipe-marks", "Could not save that change.", {
+    recipeId,
+    mark,
+    value,
+  });
 }

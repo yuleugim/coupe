@@ -1,4 +1,5 @@
 import { vi } from "vitest";
+import { handleRequest } from "../../worker/handleRequest";
 
 export const mockUser = {
   id: "00000000-0000-0000-0000-000000000001",
@@ -45,7 +46,7 @@ interface MockState {
 
 export function makeBarRow(overrides: Partial<BarRow> = {}): BarRow {
   return {
-    id: "mock-row-1",
+    id: "00000000-0000-4000-8000-000000000001",
     user_id: mockUser.id,
     name: "lime juice",
     normalized_name: "lime juice",
@@ -54,128 +55,95 @@ export function makeBarRow(overrides: Partial<BarRow> = {}): BarRow {
   };
 }
 
-class FakeBarQuery {
-  private operation: "select" | "insert" | "delete" = "select";
-  private payload: Partial<BarRow> | null = null;
-  private id: string | null = null;
-
-  constructor(
-    private state: MockState,
-    private options: MockSupabaseOptions,
-  ) {}
-
-  select(_columns: string) {
-    return this;
-  }
-
-  order(_column: string, _options?: { ascending?: boolean }) {
-    return this;
-  }
-
-  insert(payload: Partial<BarRow>) {
-    this.operation = "insert";
-    this.payload = payload;
-    return this;
-  }
-
-  delete() {
-    this.operation = "delete";
-    return this;
-  }
-
-  eq(column: string, value: string) {
-    if (column === "id") this.id = value;
-    return this;
-  }
-
-  single() {
-    return this;
-  }
-
-  then(
-    onfulfilled?: (value: unknown) => unknown,
-    onrejected?: (reason: unknown) => unknown,
-  ) {
-    return Promise.resolve(this.execute()).then(onfulfilled, onrejected);
-  }
-
-  private execute() {
-    if (this.operation === "select") {
-      if (this.options.listError) {
-        return { data: null, error: { message: this.options.listError } };
-      }
-      const rows = this.state.rows
-        .filter((row) => row.user_id === this.state.session?.user.id)
-        .sort((a, b) => a.name.localeCompare(b.name));
-      return { data: rows, error: null };
-    }
-
-    if (this.operation === "insert") {
-      if (this.options.insertError) {
-        return { data: null, error: { message: this.options.insertError } };
-      }
-      const payload = this.payload;
-      if (!payload || payload.user_id !== this.state.session?.user.id) {
-        return { data: null, error: { message: "Insert denied for another user" } };
-      }
-      const userId = payload.user_id;
-      const name = payload.name;
-      const normalizedName = payload.normalized_name;
-      if (!userId || !name || !normalizedName) {
-        return { data: null, error: { message: "Ingredient name is required" } };
-      }
-      const row: BarRow = {
-        id: `mock-row-${this.state.rows.length + 1}`,
-        user_id: userId,
-        name,
-        normalized_name: normalizedName,
-        created_at: "2026-01-02T00:00:00.000Z",
-      };
-      this.state.rows.push(row);
-      return { data: row, error: null };
-    }
-
-    if (this.options.deleteError) {
-      return { error: { message: this.options.deleteError } };
-    }
-    this.state.rows = this.state.rows.filter(
-      (row) => !(row.id === this.id && row.user_id === this.state.session?.user.id),
-    );
-    return { error: null };
-  }
+function fakeBarTable(state: MockState, options: MockSupabaseOptions) {
+  return {
+    select: (_columns: string) => ({
+      order: async (_column: string, _options?: { ascending?: boolean }) =>
+        options.listError
+          ? { data: null, error: { message: options.listError } }
+          : {
+              data: state.rows
+                .filter((row) => row.user_id === state.session?.user.id)
+                .sort((a, b) => a.name.localeCompare(b.name)),
+              error: null,
+            },
+    }),
+  };
 }
 
 function fakeMarksTable(state: MockState, options: MockSupabaseOptions) {
-  const userId = state.session?.user.id;
   return {
     select: async (_columns: string) =>
       options.marksListError
         ? { data: null, error: { message: options.marksListError } }
-        : { data: state.marks.filter((row) => row.user_id === userId), error: null },
-    // Like the real API, an upsert leaves columns it was not given unchanged.
-    upsert: async (payload: Partial<MarkRow>, _options: { onConflict: string }) => {
-      if (options.marksSaveError) return { error: { message: options.marksSaveError } };
-      const { recipe_id: recipeId } = payload;
-      if (!recipeId || !userId || payload.user_id !== userId) {
-        return { error: { message: "Upsert denied" } };
-      }
-      const existing = state.marks.find(
-        (row) => row.user_id === userId && row.recipe_id === recipeId,
-      );
-      if (existing) {
-        Object.assign(existing, payload);
-      } else {
-        state.marks.push({
-          tried: false,
-          favorite: false,
-          ...payload,
-          user_id: userId,
-          recipe_id: recipeId,
-        });
-      }
-      return { error: null };
-    },
+        : {
+            data: state.marks.filter((row) => row.user_id === state.session?.user.id),
+            error: null,
+          },
   };
+}
+
+const databaseUrl = "https://supabase.example.test";
+
+// Runs the app's changes through the real endpoint code, which then writes to
+// the fake database below.
+function fakeFetch(state: MockState, options: MockSupabaseOptions) {
+  return async (input: string | URL, init?: RequestInit): Promise<Response> => {
+    const url = new URL(input, "https://coupe.example.test");
+    if (url.origin !== databaseUrl) {
+      return handleRequest(new Request(url, init), {
+        supabaseUrl: databaseUrl,
+        supabaseAnonKey: "mock-anon-key",
+        saveKey: "mock-save-key",
+      });
+    }
+    return writeToDatabase(state, options, url, init);
+  };
+}
+
+function writeToDatabase(
+  state: MockState,
+  options: MockSupabaseOptions,
+  url: URL,
+  init?: RequestInit,
+): Response {
+  const headers = new Headers(init?.headers);
+  const userId = state.session?.user.id;
+  if (!userId || headers.get("authorization") !== `Bearer ${state.session?.access_token}`) {
+    return new Response(null, { status: 401 });
+  }
+  if (headers.get("x-coupe-save-key") !== "mock-save-key") {
+    return new Response(null, { status: 403 });
+  }
+
+  const operation = `${init?.method} ${url.pathname.replace("/rest/v1/", "")}`;
+  const failure = {
+    "POST bar_ingredients": options.insertError,
+    "DELETE bar_ingredients": options.deleteError,
+    "POST recipe_marks": options.marksSaveError,
+  }[operation];
+  if (failure) return new Response(failure, { status: 500 });
+
+  if (operation === "DELETE bar_ingredients") {
+    const id = url.searchParams.get("id")?.replace("eq.", "");
+    state.rows = state.rows.filter((row) => !(row.id === id && row.user_id === userId));
+    return new Response(null, { status: 204 });
+  }
+
+  const payload = JSON.parse(String(init?.body));
+  if (operation === "POST bar_ingredients") {
+    state.rows.push(
+      makeBarRow({ id: crypto.randomUUID(), ...payload, user_id: userId }),
+    );
+  } else {
+    // Like the real API, this leaves columns it was not given unchanged.
+    const existing = state.marks.find(
+      (row) => row.user_id === userId && row.recipe_id === payload.recipe_id,
+    );
+    if (existing) Object.assign(existing, payload);
+    else state.marks.push({ user_id: userId, tried: false, favorite: false, ...payload });
+  }
+  return new Response(null, { status: 201 });
 }
 
 export function createMockSupabase(options: MockSupabaseOptions = {}) {
@@ -220,10 +188,11 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
     from: vi.fn((table: string) => {
       if (table === "recipe_marks") return fakeMarksTable(state, options);
       if (table !== "bar_ingredients") throw new Error(`Unexpected table: ${table}`);
-      return new FakeBarQuery(state, options);
+      return fakeBarTable(state, options);
     }),
   };
 
+  vi.stubGlobal("fetch", vi.fn(fakeFetch(state, options)));
   return { client, state };
 }
 

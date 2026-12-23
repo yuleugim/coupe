@@ -11,7 +11,7 @@ Coupe is a local-first MVP for finding cocktails from a personal ingredient bar.
    ```
 
 2. Create a Supabase project and set up **Google** login; see **Signing in** below.
-3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), and their Row Level Security policies. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
+3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), their Row Level Security policies, and the save keys described in **Saving changes**. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
 4. Copy `.env.example` to `.env.local`. On Windows PowerShell:
 
    ```powershell
@@ -24,6 +24,8 @@ Coupe is a local-first MVP for finding cocktails from a personal ingredient bar.
    VITE_SUPABASE_URL=https://your-project.supabase.co
    VITE_SUPABASE_ANON_KEY=your-public-anon-key
    ```
+
+   To save changes while developing, also set `COUPE_SAVE_KEY`; see **Saving changes** below.
 
    `.env.local` is gitignored. The URL and anon key are public browser configuration; never put a Supabase service-role key, test-user password, or hosting token in frontend code or a `VITE_` variable.
 5. Start the app:
@@ -45,10 +47,10 @@ npm run preview
 
 - `validate:cocktails` runs `scripts/validate-cocktails.cjs`. It checks both catalogs: schema, aliases, that `ingredients.json` covers exactly the ingredients the recipes use, ingredient flags, deterministic-ranking fixtures, attribution, source URLs, and the Bar Assistant license notice.
 - `test` runs Vitest with a jsdom environment and `tests/setup.ts`.
-- `build` runs `tsc --noEmit` followed by `vite build`, producing static output in `dist`.
-- `preview` runs `vite preview` against that output; it is not a hosted deployment.
+- `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
+- `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 12 test files and 74 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 108 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 4.7 MB (525 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -82,6 +84,26 @@ To change how a name is matched, edit `scripts/indexotica-names.json` and run `n
 
 These commands need Git. `npm run build` never downloads or regenerates data.
 
+## Saving changes
+
+The app reads from Supabase directly, but saves through an endpoint in the same Cloudflare Worker that serves the site. The code is in `worker/`.
+
+| Request | Saves |
+| --- | --- |
+| `POST /api/bar-ingredients` with `{ "ingredient": "lime juice" }` | An ingredient, by its normalized name |
+| `DELETE /api/bar-ingredients/:id` | The removal of an ingredient |
+| `PUT /api/recipe-marks` with `{ "recipeId": "negroni", "mark": "tried", "value": true }` | A tried or favorite mark |
+
+The endpoint accepts only ingredients and recipes in `src/data`. The build takes that list from the same files as the app, so there is nothing extra to update. It then forwards the change to Supabase with the person's own login and a **save key**. The database accepts a change only with both, and only to that person's rows. The save key alone gives no access to anyone's data, so the endpoint needs no service-role key.
+
+To create a save key, run this in the Supabase SQL editor. It shows the key once and stores only a hash:
+
+```sql
+select private.new_save_key('cloudflare');
+```
+
+Add it to the Worker as a secret named `COUPE_SAVE_KEY`; see **Hosting**. For local development, create another with `new_save_key('local')` and put it in `.env.local`. Running the same line again replaces that key.
+
 ## Signing in
 
 Google is the only way to log in, and the first login creates the account.
@@ -94,13 +116,13 @@ To set up Google for a Supabase project:
 
 ## Vite and client-side routes
 
-`vite.config.ts` enables the React plugin and Vitest jsdom setup. There are no custom development-server proxy or production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
+`vite.config.ts` enables the React plugin and Vitest jsdom setup. It also gives the endpoint its list of ingredients and recipes, and runs the endpoint inside `npm run dev`. There are no custom production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
 
 The app uses `BrowserRouter` with `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
 
 ## Hosting
 
-Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker only serves the files in `dist`. `wrangler.jsonc` sets that folder and makes addresses such as `/recipes/:recipeId` open directly.
+Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker serves the files in `dist` and runs the save endpoint for addresses under `/api/`. `wrangler.jsonc` sets both and makes addresses such as `/recipes/:recipeId` open directly.
 
 Cloudflare's build settings for the `coupe` Worker:
 
@@ -109,14 +131,16 @@ Cloudflare's build settings for the `coupe` Worker:
 - Deploy command `npx wrangler deploy`
 - `VITE_SOURCE_CODE_URL`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_ANON_KEY` under **Settings → Build → Build variables and secrets**
 
-Vite writes those values into the JavaScript during the build. Values under the Worker's regular **Variables and Secrets** have no effect, and a changed value needs a new build. Don't commit the values to this repository.
+Vite writes those values into the JavaScript during the build. Setting them under the Worker's regular **Variables and Secrets** has no effect, and a changed value needs a new build. Don't commit the values to this repository.
+
+`COUPE_SAVE_KEY` is the opposite: add it under **Settings → Variables and Secrets** with the type **Secret**, not as a build variable.
 
 ## Current status and blockers
 
 Checked on 2026-12-23:
 
 - **Verified:** Google login works on the live site. Row Level Security keeps accounts apart when reading: in the live database, one account sees none of another account's ingredients or recipe marks.
-- **Not verified:** that one account can't change another account's rows. The policies in `supabase/schema.sql` forbid it.
+- **Verified locally:** with the built Worker, Postgres 16, and PostgREST 14, saving works, unknown items are refused, one account can't remove another's ingredient, and changes sent straight to the database are refused. `npm test` checks the endpoint, but only checks the text of the database rules.
 
 ## License
 

@@ -56,7 +56,7 @@ export function useRecipeMarks() {
       saving.current.add(key);
       setError(null);
       apply(value);
-      saveRecipeMark(supabase, userId, recipeId, mark, value)
+      saveRecipeMark(supabase, recipeId, mark, value)
         .catch(() => {
           apply(!value);
           setError("Could not save that change. Please try again.");
