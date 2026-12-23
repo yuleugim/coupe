@@ -20,17 +20,28 @@ export interface BarRow {
   created_at: string;
 }
 
+export interface MarkRow {
+  user_id: string;
+  recipe_id: string;
+  tried: boolean;
+  favorite: boolean;
+}
+
 export interface MockSupabaseOptions {
   session?: typeof mockSession | null;
   rows?: BarRow[];
   listError?: string;
   insertError?: string;
   deleteError?: string;
+  marks?: MarkRow[];
+  marksListError?: string;
+  marksSaveError?: string;
 }
 
 interface MockState {
   session: typeof mockSession | null;
   rows: BarRow[];
+  marks: MarkRow[];
   listeners: Set<(event: string, session: typeof mockSession | null) => void>;
 }
 
@@ -136,10 +147,44 @@ class FakeBarQuery {
   }
 }
 
+function fakeMarksTable(state: MockState, options: MockSupabaseOptions) {
+  const userId = state.session?.user.id;
+  return {
+    select: async (_columns: string) =>
+      options.marksListError
+        ? { data: null, error: { message: options.marksListError } }
+        : { data: state.marks.filter((row) => row.user_id === userId), error: null },
+    // Like the real API, an upsert leaves columns it was not given unchanged.
+    upsert: async (payload: Partial<MarkRow>, _options: { onConflict: string }) => {
+      if (options.marksSaveError) return { error: { message: options.marksSaveError } };
+      const { recipe_id: recipeId } = payload;
+      if (!recipeId || !userId || payload.user_id !== userId) {
+        return { error: { message: "Upsert denied" } };
+      }
+      const existing = state.marks.find(
+        (row) => row.user_id === userId && row.recipe_id === recipeId,
+      );
+      if (existing) {
+        Object.assign(existing, payload);
+      } else {
+        state.marks.push({
+          tried: false,
+          favorite: false,
+          ...payload,
+          user_id: userId,
+          recipe_id: recipeId,
+        });
+      }
+      return { error: null };
+    },
+  };
+}
+
 export function createMockSupabase(options: MockSupabaseOptions = {}) {
   const state: MockState = {
     session: options.session === undefined ? mockSession : options.session,
     rows: [...(options.rows ?? [])],
+    marks: [...(options.marks ?? [])],
     listeners: new Set(),
   };
 
@@ -184,6 +229,7 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
       }),
     },
     from: vi.fn((table: string) => {
+      if (table === "recipe_marks") return fakeMarksTable(state, options);
       if (table !== "bar_ingredients") throw new Error(`Unexpected table: ${table}`);
       return new FakeBarQuery(state, options);
     }),

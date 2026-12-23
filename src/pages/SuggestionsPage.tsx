@@ -1,6 +1,8 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
+import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
+import { useRecipeMarks } from "../components/useRecipeMarks";
 import { listBarIngredients, type BarIngredientRow } from "../lib/bar";
 import { rankCocktails } from "../lib/matching";
 import { cocktailCatalog } from "../lib/recipes";
@@ -27,6 +29,7 @@ export function SuggestionsPage() {
   const [ingredients, setIngredients] = useState<BarIngredientRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
   const location = useLocation();
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<SuggestionSort>("match");
@@ -99,6 +102,7 @@ export function SuggestionsPage() {
       </div>
 
       {error && <p className="message message-error" role="alert">{error}</p>}
+      {marksError && <p className="message message-error" role="alert">{marksError}</p>}
       {loading ? (
         <p>Loading your suggestions…</p>
       ) : (
@@ -167,12 +171,22 @@ export function SuggestionsPage() {
                     {match.missingOptional.length > 0 && (
                       <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
                     )}
-                    <Link
-                      to={`/recipes/${match.recipe.id}`}
-                      state={{ suggestionsSearch: toSearchString(query, sort) }}
-                    >
-                      View recipe and sources
-                    </Link>
+                    <div className="suggestion-footer">
+                      <Link
+                        to={`/recipes/${match.recipe.id}`}
+                        state={{ suggestionsSearch: toSearchString(query, sort) }}
+                      >
+                        View recipe and sources
+                      </Link>
+                      <RecipeMarkButtons
+                        recipeId={match.recipe.id}
+                        recipeName={match.recipe.name}
+                        tried={marks.get(match.recipe.id)?.tried ?? false}
+                        favorite={marks.get(match.recipe.id)?.favorite ?? false}
+                        disabled={!marksReady}
+                        onToggle={setMark}
+                      />
+                    </div>
                   </article>
                 </li>
               ))}

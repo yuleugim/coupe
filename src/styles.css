@@ -551,10 +551,78 @@ button {
   overflow-wrap: anywhere;
 }
 
-/* Keeps the link at the bottom, so it lines up across a row of cards */
-.suggestion-card > a {
+/* Kept at the bottom, so links and buttons line up across a row of cards */
+.suggestion-footer {
+  display: grid;
+  gap: 12px;
   margin-top: auto;
   padding-top: 8px;
+}
+
+.mark-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recipe-header .mark-buttons {
+  margin-top: 14px;
+}
+
+.mark-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  clip-path: var(--clip-sm);
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.mark-button svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.mark-button:hover:enabled {
+  border-color: var(--cyan);
+  color: var(--cyan-bright);
+}
+
+.mark-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.mark-tried[aria-pressed="true"] {
+  border-color: var(--success);
+  background: rgba(108, 242, 192, 0.12);
+  color: var(--success);
+}
+
+.mark-tried[aria-pressed="true"] svg {
+  stroke-width: 3.5;
+}
+
+.mark-favorite[aria-pressed="true"] {
+  border-color: var(--magenta);
+  background: rgba(255, 79, 216, 0.14);
+  color: var(--magenta-strong);
+}
+
+.mark-favorite[aria-pressed="true"] svg {
+  fill: currentColor;
 }
 
 .suggestion-card:hover::before {

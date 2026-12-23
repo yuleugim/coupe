@@ -11,7 +11,7 @@ Coupe is a local-first MVP for finding cocktails from a personal ingredient bar.
    ```
 
 2. Create a Supabase project and enable **Email** authentication under Authentication → Providers.
-3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, an index, and Row Level Security policies. The current remote table is readable; see **Current status** below.
+3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), and their Row Level Security policies. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
 4. Copy `.env.example` to `.env.local`. On Windows PowerShell:
 
    ```powershell
@@ -48,7 +48,7 @@ npm run preview
 - `build` runs `tsc --noEmit` followed by `vite build`, producing static output in `dist`.
 - `preview` runs `vite preview` against that output; it is not a hosted deployment.
 
-Checked on 2026-12-23: validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 7 test files and 41 tests passed; the build passed. Vite still warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
+Checked on 2026-12-23: validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 8 test files and 45 tests passed; the build passed. Vite still warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
 
 ## Recipe data
 

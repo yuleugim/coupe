@@ -1,4 +1,6 @@
 import { Link, useLocation, useParams } from "react-router-dom";
+import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
+import { useRecipeMarks } from "../components/useRecipeMarks";
 import {
   formatIngredientAmount,
   getRecipeById,
@@ -20,6 +22,7 @@ function ingredientFlags(ingredient: CocktailIngredient): string[] {
 export function RecipeDetailPage() {
   const { recipeId } = useParams();
   const location = useLocation();
+  const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
   const search = (location.state as RecipeLocationState | null)?.suggestionsSearch ?? "";
   const suggestionsPath = `/suggestions${search}`;
   const recipe = getRecipeById(recipeId);
@@ -43,7 +46,16 @@ export function RecipeDetailPage() {
         <p className="eyebrow">Cocktail recipe</p>
         <h1 id="recipe-title">{recipe.name}</h1>
         {recipe.tags.length > 0 && <p className="tag-list">{recipe.tags.join(" · ")}</p>}
+        <RecipeMarkButtons
+          recipeId={recipe.id}
+          recipeName={recipe.name}
+          tried={marks.get(recipe.id)?.tried ?? false}
+          favorite={marks.get(recipe.id)?.favorite ?? false}
+          disabled={!marksReady}
+          onToggle={setMark}
+        />
       </header>
+      {marksError && <p className="message message-error" role="alert">{marksError}</p>}
 
       <div className="recipe-meta">
         {recipe.glass && recipe.glass !== "Not specified" && (
