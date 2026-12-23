@@ -1,0 +1,77 @@
+{
+  "reviewedOn": "2026-12-20",
+  "sources": [
+    {
+      "name": "IBA official cocktail catalog",
+      "publisher": "International Bartenders Association",
+      "coverage": "Official IBA cocktail names, ingredients, measures, and methods",
+      "canonicalUrl": "https://iba-world.com/cocktails/",
+      "termsUrl": "https://iba-world.com/cocktails/",
+      "termsDate": null,
+      "decision": "reference/link",
+      "permittedUse": "Link to IBA as an authoritative reference; do not copy its catalog into the seed.",
+      "attribution": "Credit and link IBA when used as a reference.",
+      "restrictions": "The site displays an all-rights-reserved notice; no open reuse license was assumed."
+    },
+    {
+      "name": "TheCocktailDB",
+      "publisher": "TheCocktailDB",
+      "coverage": "Cocktail API and recipe data",
+      "canonicalUrl": "https://www.thecocktaildb.com/",
+      "termsUrl": "https://www.thecocktaildb.com/terms_of_use.php",
+      "termsDate": "2025-07-01",
+      "decision": "API use under stated conditions",
+      "permittedUse": "Use official API endpoints only under the stated development/educational and production conditions.",
+      "attribution": "Preserve notices and link back where appropriate.",
+      "restrictions": "No website scraping; the full database listing is Premium-only, and public production use may require Premium."
+    },
+    {
+      "name": "Difford's Guide",
+      "publisher": "Difford's Guide / Odd Firm of Sin Ltd",
+      "coverage": "Cocktail guides and recipes",
+      "canonicalUrl": "https://www.diffordsguide.com/",
+      "termsUrl": "https://www.diffordsguide.com/g/1097/diffords-guide/terms",
+      "termsDate": "2019-09-09",
+      "decision": "reference/link",
+      "permittedUse": "Use as a linked reference only.",
+      "attribution": "Link and credit Difford's Guide when referenced.",
+      "restrictions": "Terms restrict copying, derivative works, and exploitation of its content."
+    },
+    {
+      "name": "cocktail.glass",
+      "publisher": "Joost de Valk",
+      "coverage": "500 cocktail recipes and related content",
+      "canonicalUrl": "https://cocktail.glass/",
+      "termsUrl": "https://cocktail.glass/terms-of-service/",
+      "termsDate": "2026-05-21",
+      "decision": "reference/link",
+      "permittedUse": "Reference only; no catalog data was copied into the seed.",
+      "attribution": "Credit the source if referenced.",
+      "restrictions": "Terms prohibit copying or redistributing the catalog and building a competing database or product from it."
+    },
+    {
+      "name": "SBoudrias/cocktails",
+      "publisher": "SBoudrias",
+      "coverage": "Community cocktail recipe repository",
+      "canonicalUrl": "https://github.com/SBoudrias/cocktails",
+      "termsUrl": "https://github.com/SBoudrias/cocktails",
+      "termsDate": null,
+      "decision": "reference/link",
+      "permittedUse": "Not selected for the MVP seed.",
+      "attribution": "No attribution is needed because no content was copied.",
+      "restrictions": "AGPL-3.0 copyleft and possible source-specific recipe rights; not used."
+    },
+    {
+      "name": "Bar Assistant data",
+      "publisher": "Bar Assistant",
+      "coverage": "Public default cocktail data in the v5 repository",
+      "canonicalUrl": "https://github.com/bar-assistant/data/tree/v5/data/cocktails",
+      "termsUrl": "https://github.com/bar-assistant/data/blob/v5/LICENSE",
+      "termsDate": null,
+      "decision": "JSON seed allowed",
+      "permittedUse": "Seed the curated recipes and expand the personal catalog from the MIT-licensed v5 data.",
+      "attribution": "Retain the Bar Assistant copyright and MIT permission notice and original source URLs.",
+      "restrictions": "Descriptions and images are omitted; Mixel content is not used."
+    }
+  ]
+}

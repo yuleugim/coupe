@@ -1,0 +1,47 @@
+import { useState } from "react";
+import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import { useAuth } from "./AuthProvider";
+
+export function Layout() {
+  const { user, signOut } = useAuth();
+  const navigate = useNavigate();
+  const [error, setError] = useState<string | null>(null);
+
+  async function handleSignOut() {
+    setError(null);
+    try {
+      await signOut();
+      navigate("/login", { replace: true });
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Could not log out.");
+    }
+  }
+
+  return (
+    <div className="app-shell">
+      <header className="app-header">
+        <NavLink to="/suggestions" className="brand" aria-label="Coupe suggestions">
+          Coupe
+        </NavLink>
+        {user && (
+          <nav className="main-nav" aria-label="Main navigation">
+            <NavLink to="/suggestions">Suggestions</NavLink>
+            <NavLink to="/bar">My bar</NavLink>
+          </nav>
+        )}
+        {user && (
+          <button className="button button-secondary" type="button" onClick={handleSignOut}>
+            Log out
+          </button>
+        )}
+      </header>
+      {error && <p className="message message-error" role="alert">{error}</p>}
+      <main className="app-main">
+        <Outlet />
+      </main>
+      <footer className="app-footer">
+        Recipe data and attribution are provided by the sources linked on each recipe.
+      </footer>
+    </div>
+  );
+}

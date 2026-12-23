@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "id": "aliases-and-missing-optional-garnish",
+      "bar": ["blanco tequila", "orange liqueur", "fresh lime juice"],
+      "checks": [
+        {
+          "recipe": "margarita",
+          "ready": true,
+          "missingRequired": [],
+          "missingOptional": ["agave syrup", "salt"]
+        },
+        {
+          "recipe": "negroni",
+          "ready": false,
+          "missingRequired": ["gin", "campari", "sweet vermouth", "orange slice"]
+        },
+        {
+          "recipe": "old-fashioned",
+          "ready": false,
+          "missingRequired": ["bourbon whiskey", "simple syrup", "angostura aromatic bitters", "orange slice", "cocktail cherry"],
+          "missingOptional": ["orange bitters"]
+        }
+      ],
+      "rankingRecipes": ["margarita", "negroni", "old-fashioned"],
+      "ranking": ["margarita", "negroni", "old-fashioned"]
+    },
+    {
+      "id": "missing-required-and-fewest-missing-first",
+      "bar": ["bourbon", "simple syrup", "orange slice", "cocktail cherry"],
+      "checks": [
+        {
+          "recipe": "old-fashioned",
+          "ready": false,
+          "missingRequired": ["angostura aromatic bitters"],
+          "missingOptional": ["orange bitters"]
+        },
+        {
+          "recipe": "margarita",
+          "ready": false,
+          "missingRequired": ["tequila blanco", "triple sec", "lime juice"]
+        },
+        {
+          "recipe": "negroni",
+          "ready": false,
+          "missingRequired": ["gin", "campari", "sweet vermouth"]
+        }
+      ],
+      "rankingRecipes": ["old-fashioned", "margarita", "negroni"],
+      "ranking": ["old-fashioned", "margarita", "negroni"]
+    },
+    {
+      "id": "ready-cocktails-use-stable-name-tie-break",
+      "bar": ["tequila blanco", "triple sec", "lime juice", "gin", "campari", "red vermouth", "half orange slice"],
+      "checks": [
+        {
+          "recipe": "margarita",
+          "ready": true,
+          "missingRequired": [],
+          "missingOptional": ["agave syrup", "salt"]
+        },
+        {
+          "recipe": "negroni",
+          "ready": true,
+          "missingRequired": [],
+          "missingOptional": []
+        },
+        {
+          "recipe": "old-fashioned",
+          "ready": false,
+          "missingRequired": ["bourbon whiskey", "simple syrup", "angostura aromatic bitters", "cocktail cherry"],
+          "missingOptional": ["orange bitters"]
+        }
+      ],
+      "rankingRecipes": ["margarita", "negroni", "old-fashioned"],
+      "ranking": ["margarita", "negroni", "old-fashioned"]
+    }
+  ]
+}
