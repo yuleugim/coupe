@@ -43,12 +43,35 @@ npm run build
 npm run preview
 ```
 
-- `validate:cocktails` runs `scripts/validate-cocktails.cjs`. It checks catalog schema, aliases, ingredient flags, deterministic-ranking fixtures, attribution, source URLs, and the Bar Assistant license notice.
+- `validate:cocktails` runs `scripts/validate-cocktails.cjs`. It checks both catalogs: schema, aliases, that `ingredients.json` covers exactly the ingredients the recipes use, ingredient flags, deterministic-ranking fixtures, attribution, source URLs, and the Bar Assistant license notice.
 - `test` runs Vitest with a jsdom environment and `tests/setup.ts`.
 - `build` runs `tsc --noEmit` followed by `vite build`, producing static output in `dist`.
 - `preview` runs `vite preview` against that output; it is not a hosted deployment.
 
-Checked on 2026-12-22: validation passed for 800 recipes, 1 source, and 3 fixture cases; all 4 test files and 19 tests passed; the build passed. Vite still warns that the main JavaScript chunk is 1,585.91 kB (273.98 kB gzip), above its 500 kB warning threshold.
+Checked on 2026-12-23: validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 6 test files and 32 tests passed; the build passed. Vite still warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
+
+## Recipe data
+
+The app reads two generated files. Don't edit them by hand, because the next rebuild would overwrite the edits.
+
+| File in `src/data` | Contents |
+| --- | --- |
+| `cocktails.json` | Every recipe, with its own amounts, flags, and substitutes |
+| `ingredients.json` | Each ingredient once, with its aliases and search terms |
+| `bar-assistant-source.json` | The Bar Assistant repository, branch, and commit the files were built from |
+
+```sh
+npm run build:data
+npm run update:data
+```
+
+- `build:data` rebuilds both files from the pinned commit. It downloads the source (about 11 MB, no images) into the gitignored `.cache/` folder the first time, and works offline after that. To use your own copy of the source, run `npm run build:data -- --source <path>` or set `BAR_ASSISTANT_DATA_DIR`.
+- `update:data` moves to the newest commit on the branch. It lists the recipes, ingredients, and substitutes that changed, validates the new files, and then replaces the old ones. It stops without changing anything if `src/data` has uncommitted changes, validation fails, or the Bar Assistant license has changed.
+- `fetch:data` only downloads the source.
+
+After an update, read the report and `git diff`, run `npm test`, and then commit or discard the changes. Check removed ingredients in particular: anyone who saved one keeps it in their bar, but it no longer matches a recipe.
+
+These commands need Git. `npm run build` never downloads or regenerates data.
 
 ## Vite and client-side routes
 
@@ -80,7 +103,7 @@ The schema file defines RLS policies, but a successful table read is not proof t
 
 ## Catalog attribution and license
 
-The 800-recipe catalog was seeded from the [MIT-licensed Bar Assistant v5 JSON data](https://github.com/bar-assistant/data/tree/v5/data/cocktails). Retain:
+The 800-recipe catalog is generated from the [MIT-licensed Bar Assistant v5 JSON data](https://github.com/bar-assistant/data/tree/v5/data/cocktails). Retain:
 
 - the [Bar Assistant MIT license](https://github.com/bar-assistant/data/blob/v5/LICENSE) and `src/data/bar-assistant-LICENSE.txt`, including the Bar Assistant copyright and MIT permission notice;
 - the source registry and per-recipe direct/original source links in `src/data/cocktails.json`;
