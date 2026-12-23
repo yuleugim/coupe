@@ -16,9 +16,8 @@ export function PrivacyPage() {
         <h2>What Coupe stores</h2>
         <ul>
           <li>
-            <strong>Your account.</strong> If you sign in with Google, Coupe receives your name,
-            email address, profile picture address, and Google account ID. If you log in with
-            email, it stores your email address and a scrambled (hashed) password.
+            <strong>Your account.</strong> When you sign in with Google, Coupe receives
+            and stores your name, email address, profile picture address, and Google account ID.
           </li>
           <li>
             <strong>What you save.</strong> The ingredients in your bar, and the recipes you mark

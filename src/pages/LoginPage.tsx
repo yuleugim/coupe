@@ -1,5 +1,5 @@
-import { useState, type FormEvent } from "react";
-import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
+import { useState } from "react";
+import { Link, Navigate, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { LicenseNotice } from "../components/LicenseNotice";
 
@@ -19,11 +19,8 @@ function GoogleLogo() {
 }
 
 export function LoginPage() {
-  const { user, loading, error: authError, isConfigured, signIn, signInWithGoogle } = useAuth();
+  const { user, loading, error: authError, isConfigured, signInWithGoogle } = useAuth();
   const location = useLocation();
-  const navigate = useNavigate();
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -39,24 +36,10 @@ export function LoginPage() {
     setError(null);
     setSubmitting(true);
     try {
-      // The browser leaves for Google here, so the buttons stay disabled.
+      // The browser leaves for Google here, so the button stays disabled.
       await signInWithGoogle(from);
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Authentication failed.");
-      setSubmitting(false);
-    }
-  }
-
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    setError(null);
-    setSubmitting(true);
-    try {
-      await signIn(email, password);
-      navigate(from, { replace: true });
-    } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Authentication failed.");
-    } finally {
       setSubmitting(false);
     }
   }
@@ -88,37 +71,6 @@ export function LoginPage() {
           Continue with Google
         </button>
         <p className="auth-note">New to Coupe? This creates your account.</p>
-
-        <p className="auth-divider">Or log in with email</p>
-
-        <form onSubmit={handleSubmit} className="form-stack">
-          <label htmlFor="email">Email</label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            autoComplete="email"
-            value={email}
-            onChange={(event) => setEmail(event.target.value)}
-            required
-            disabled={!isConfigured || submitting}
-          />
-          <label htmlFor="password">Password</label>
-          <input
-            id="password"
-            name="password"
-            type="password"
-            autoComplete="current-password"
-            value={password}
-            onChange={(event) => setPassword(event.target.value)}
-            required
-            minLength={6}
-            disabled={!isConfigured || submitting}
-          />
-          <button className="button" type="submit" disabled={!isConfigured || submitting}>
-            {submitting ? "Please wait…" : "Log in"}
-          </button>
-        </form>
       </section>
       <footer className="login-notice">
         <LicenseNotice />

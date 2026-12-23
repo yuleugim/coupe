@@ -10,8 +10,6 @@ export const mockSession = {
   access_token: "mock-access-token",
 };
 
-export const mockPassword = "mock-password";
-
 export interface BarRow {
   id: string;
   user_id: string;
@@ -207,17 +205,6 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
           };
         },
       ),
-      signInWithPassword: vi.fn(async ({ email, password }: { email: string; password: string }) => {
-        if (email !== mockUser.email || password !== mockPassword) {
-          return {
-            data: { user: null, session: null },
-            error: new Error("Invalid login credentials"),
-          };
-        }
-        state.session = mockSession;
-        emit("SIGNED_IN", mockSession);
-        return { data: { user: mockUser, session: mockSession }, error: null };
-      }),
       signInWithOAuth: vi.fn(
         async (_options: { provider: string; options?: { redirectTo?: string } }) => ({
           data: { provider: "google", url: "https://accounts.example.test" },

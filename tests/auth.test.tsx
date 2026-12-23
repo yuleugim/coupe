@@ -4,9 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import {
   createMockSupabase,
-  mockPassword,
   mockSession,
-  mockUser,
   setMockClient,
 } from "./helpers/mockSupabase";
 
@@ -39,39 +37,25 @@ describe("authentication UI with a synthetic Supabase user", () => {
     expect(window.location.pathname).toBe("/login");
   });
 
-  it("shows the mocked invalid-credentials error", async () => {
+  it("returns to login after logging out", async () => {
     const user = userEvent.setup();
-    setup(null);
-    renderAt("/login");
-
-    await user.type(await screen.findByLabelText("Email"), "wrong@example.test");
-    await user.type(screen.getByLabelText("Password"), "wrong-password");
-    await user.click(screen.getByRole("button", { name: "Log in" }));
-
-    expect(await screen.findByRole("alert")).toHaveTextContent("Invalid login credentials");
-  });
-
-  it("signs in, returns to the requested bar page, and signs out", async () => {
-    const user = userEvent.setup();
-    const mock = setup(null);
+    const mock = setup(mockSession);
     renderAt("/bar");
 
-    await user.type(await screen.findByLabelText("Email"), mockUser.email);
-    await user.type(screen.getByLabelText("Password"), mockPassword);
-    await user.click(screen.getByRole("button", { name: "Log in" }));
-
     expect(await screen.findByRole("heading", { name: "Ingredients I have" })).toBeInTheDocument();
-    expect(window.location.pathname).toBe("/bar");
-    expect(mock.client.auth.signInWithPassword).toHaveBeenCalledWith({
-      email: mockUser.email,
-      password: mockPassword,
-    });
-
     await user.click(screen.getByRole("button", { name: "Log out" }));
 
     expect(await screen.findByRole("heading", { name: "Log in" })).toBeInTheDocument();
     expect(window.location.pathname).toBe("/login");
     expect(mock.client.auth.signOut).toHaveBeenCalledOnce();
+  });
+
+  it("skips the login page when already logged in", async () => {
+    setup(mockSession);
+    renderAt("/login");
+
+    expect(await screen.findByRole("button", { name: "Log out" })).toBeInTheDocument();
+    expect(window.location.pathname).toBe("/suggestions");
   });
 
   it("starts Google sign-in and asks to return to the requested page", async () => {
@@ -111,11 +95,12 @@ describe("authentication UI with a synthetic Supabase user", () => {
     expect(window.location.pathname).toBe("/login");
   });
 
-  it("does not offer email sign-up, because confirmation emails can't be sent", async () => {
+  it("offers only Google sign-in", async () => {
     setup(null);
     renderAt("/login");
 
-    await screen.findByRole("button", { name: "Log in" });
-    expect(screen.queryByRole("button", { name: /sign up/i })).not.toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: "Continue with Google" })).toBeEnabled();
+    expect(screen.getAllByRole("button")).toHaveLength(1);
+    expect(screen.queryByLabelText("Password")).not.toBeInTheDocument();
   });
 });

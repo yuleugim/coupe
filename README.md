@@ -10,7 +10,7 @@ Coupe is a local-first MVP for finding cocktails from a personal ingredient bar.
    npm install
    ```
 
-2. Create a Supabase project and enable **Email** authentication under Authentication → Providers. For the Google button, also set up **Google**; see **Signing in** below.
+2. Create a Supabase project and set up **Google** login; see **Signing in** below.
 3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), and their Row Level Security policies. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
 4. Copy `.env.example` to `.env.local`. On Windows PowerShell:
 
@@ -84,12 +84,12 @@ These commands need Git. `npm run build` never downloads or regenerates data.
 
 ## Signing in
 
-People log in with Google, or with email and a password if they already have an email account. New accounts can only be made with Google: Supabase's built-in email service sends confirmation emails only to the project's team members, so the app doesn't offer email sign-up.
+Google is the only way to log in, and the first login creates the account.
 
 To set up Google for a Supabase project:
 
 1. In Google Auth Platform, create an OAuth client of type **Web application**. Add the app's address as an authorized JavaScript origin, and `https://your-project.supabase.co/auth/v1/callback` as an authorized redirect URI. Request only `openid`, `userinfo.email`, and `userinfo.profile`, and publish the app so anyone can use it.
-2. In Supabase, under Authentication → Providers → Google, switch it on and add the client ID and secret. The secret belongs only there, never in this repository.
+2. In Supabase, under Authentication → Providers → Google, switch it on and add the client ID and secret. The secret belongs only there, never in this repository. Switch the **Email** provider off, because the app doesn't use it.
 3. In Supabase, under Authentication → URL Configuration, set the Site URL to the app's address and add that address followed by `/**` to the redirect URLs. For local development, also add `http://localhost:5173/**`. Without it, people come back to the Site URL instead of the page they asked for.
 
 ## Vite and client-side routes
@@ -113,12 +113,10 @@ Vite writes those values into the JavaScript during the build. Values under the 
 
 ## Current status and blockers
 
-Checked on 2026-12-22 using Supabase API requests:
+Checked on 2026-12-23:
 
-- **Verified:** Supabase auth settings returned HTTP 200; the supplied test user's password login returned HTTP 200; an authenticated read of `public.bar_ingredients` returned HTTP 200. The remote table therefore exists and is readable by that user.
-- **Not verified:** UI signup/login/logout, UI bar list/add/remove operations, live suggestions and recipe-link flows, and cross-user RLS isolation. No second authorized user was used. The data layer supports list, add, and remove, but there is no update operation.
-
-The schema file defines RLS policies, but a successful table read is not proof that every policy or cross-user isolation check works. No remote schema changes were made during this handoff; project/SQL administration access remains unestablished, so the full schema/RLS deployment state is not verified. No additional users or deployment were made during the documentation update.
+- **Verified:** Google login works on the live site. Row Level Security keeps accounts apart when reading: in the live database, one account sees none of another account's ingredients or recipe marks.
+- **Not verified:** that one account can't change another account's rows. The policies in `supabase/schema.sql` forbid it.
 
 ## License
 

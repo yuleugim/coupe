@@ -14,7 +14,6 @@ interface AuthContextValue {
   loading: boolean;
   error: string | null;
   isConfigured: boolean;
-  signIn: (email: string, password: string) => Promise<void>;
   signInWithGoogle: (returnPath: string) => Promise<void>;
   signOut: () => Promise<void>;
 }
@@ -78,15 +77,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  async function signIn(email: string, password: string) {
-    if (!supabase) throw new Error("Supabase is not configured.");
-    const { error: authError } = await supabase.auth.signInWithPassword({
-      email,
-      password,
-    });
-    if (authError) throw authError;
-  }
-
   async function signInWithGoogle(returnPath: string) {
     if (!supabase) throw new Error("Supabase is not configured.");
     const { error: authError } = await supabase.auth.signInWithOAuth({
@@ -108,7 +98,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     loading,
     error,
     isConfigured: isSupabaseConfigured,
-    signIn,
     signInWithGoogle,
     signOut,
   };
