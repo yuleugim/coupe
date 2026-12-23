@@ -87,7 +87,7 @@ check(licenseNotice.includes("Permission is hereby granted"), "Bar Assistant per
 check(audit.sources.some((source) => source.name === "Bar Assistant data" && source.decision === "JSON seed allowed"), "Bar Assistant seed decision missing from audit");
 
 function ingredientNames(ingredient) {
-  return [ingredient.name, ingredient.normalizedName, ...ingredient.aliases, ...(ingredient.substitutes || [])]
+  return [ingredient.name, ingredient.normalizedName, ...ingredient.aliases]
     .map(normalize);
 }
 
@@ -115,11 +115,20 @@ function makeBarSet(barIngredients) {
   return bar;
 }
 
+// Substitutes apply only to the recipe that lists them (see src/lib/matching.ts).
+function isAvailable(ingredient, bar) {
+  if (bar.has(ingredient.normalizedName)) return true;
+  return (ingredient.substitutes || []).some((substitute) => {
+    const name = normalize(substitute);
+    return [...(aliasToCanonical.get(name) || [name])].some((canonicalName) => bar.has(canonicalName));
+  });
+}
+
 function evaluate(recipe, bar) {
   const missingRequired = [];
   const missingOptional = [];
   for (const ingredient of recipe.ingredients) {
-    const available = bar.has(ingredient.normalizedName);
+    const available = isAvailable(ingredient, bar);
     if (available) continue;
     if (ingredient.required && !ingredient.optional) missingRequired.push(ingredient.normalizedName);
     if (ingredient.optional) missingOptional.push(ingredient.normalizedName);

@@ -12,20 +12,18 @@ export interface RecipeMatch {
   missingOptional: string[];
 }
 
+type AliasMap = Map<string, Set<string>>;
+
 function ingredientNames(ingredient: CocktailIngredient): string[] {
   return [
     ingredient.name,
     ingredient.normalizedName,
     ...ingredient.aliases,
-    ...(ingredient.substitutes ?? []),
   ].map(normalizeIngredientName);
 }
 
-function makeBarSet(
-  catalog: CocktailCatalog,
-  barIngredients: string[],
-): Set<string> {
-  const aliasToCanonical = new Map<string, Set<string>>();
+function makeAliasMap(catalog: CocktailCatalog): AliasMap {
+  const aliasToCanonical: AliasMap = new Map();
 
   for (const recipe of catalog.recipes) {
     for (const ingredient of recipe.ingredients) {
@@ -37,6 +35,13 @@ function makeBarSet(
     }
   }
 
+  return aliasToCanonical;
+}
+
+function makeBarSet(
+  aliasToCanonical: AliasMap,
+  barIngredients: string[],
+): Set<string> {
   const bar = new Set<string>();
   for (const ingredient of barIngredients) {
     const name = normalizeIngredientName(ingredient);
@@ -53,12 +58,32 @@ function makeBarSet(
   return bar;
 }
 
-function evaluateRecipe(recipe: Cocktail, bar: ReadonlySet<string>): RecipeMatch {
+// A substitute only applies to the recipe that lists it: gin can stand in for
+// tequila in an Old Salt, but not in a Margarita.
+function isAvailable(
+  ingredient: CocktailIngredient,
+  bar: ReadonlySet<string>,
+  aliasToCanonical: AliasMap,
+): boolean {
+  if (bar.has(ingredient.normalizedName)) return true;
+
+  return (ingredient.substitutes ?? []).some((substitute) => {
+    const name = normalizeIngredientName(substitute);
+    const canonicalNames = aliasToCanonical.get(name) ?? [name];
+    return [...canonicalNames].some((canonicalName) => bar.has(canonicalName));
+  });
+}
+
+function evaluateRecipe(
+  recipe: Cocktail,
+  bar: ReadonlySet<string>,
+  aliasToCanonical: AliasMap,
+): RecipeMatch {
   const missingRequired: string[] = [];
   const missingOptional: string[] = [];
 
   for (const ingredient of recipe.ingredients) {
-    if (bar.has(ingredient.normalizedName)) continue;
+    if (isAvailable(ingredient, bar, aliasToCanonical)) continue;
 
     if (ingredient.required && !ingredient.optional) {
       missingRequired.push(ingredient.normalizedName);
@@ -85,10 +110,11 @@ export function rankCocktails(
   catalog: CocktailCatalog,
   barIngredients: string[],
 ): RecipeMatch[] {
-  const bar = makeBarSet(catalog, barIngredients);
+  const aliasToCanonical = makeAliasMap(catalog);
+  const bar = makeBarSet(aliasToCanonical, barIngredients);
 
   return catalog.recipes
-    .map((recipe) => evaluateRecipe(recipe, bar))
+    .map((recipe) => evaluateRecipe(recipe, bar, aliasToCanonical))
     .sort((a, b) => {
       if (a.ready !== b.ready) return a.ready ? -1 : 1;
       if (a.missingRequired.length !== b.missingRequired.length) {

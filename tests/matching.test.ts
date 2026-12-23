@@ -59,4 +59,20 @@ describe("deterministic cocktail matching", () => {
     expect(margarita?.missingRequired).toEqual(["tequila blanco", "triple sec", "lime juice"]);
     expect(margarita?.missingOptional).toEqual(["agave syrup", "salt"]);
   });
+
+  it("applies a substitute only to the recipe that lists it", () => {
+    const readyWith = (bar: string[], id: string) =>
+      rankCocktails(catalog, bar).find((match) => match.recipe.id === id)?.ready;
+    const requiredFor = (id: string) =>
+      catalog.recipes
+        .find((recipe) => recipe.id === id)!
+        .ingredients.filter((ingredient) => ingredient.required && !ingredient.optional)
+        .map((ingredient) => ingredient.normalizedName);
+    const withGinForTequila = (id: string) =>
+      requiredFor(id).map((name) => (name === "tequila blanco" ? "gin" : name));
+
+    expect(readyWith(withGinForTequila("old-salt"), "old-salt")).toBe(true);
+    expect(readyWith(withGinForTequila("margarita"), "margarita")).toBe(false);
+    expect(readyWith(requiredFor("margarita"), "margarita")).toBe(true);
+  });
 });
