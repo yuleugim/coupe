@@ -63,7 +63,7 @@ describe("bar UI with mocked Supabase queries", () => {
     const addButton = screen.getByRole("button", { name: "Add" });
     expect(addButton).toBeDisabled();
 
-    await user.type(input, "fresh lime juice");
+    await user.type(input, "lime-juice");
     const option = screen.getByRole("option", { name: "Lime juice" });
     expect(screen.getAllByRole("option")).toHaveLength(1);
     expect(addButton).toBeDisabled();
@@ -92,14 +92,14 @@ describe("bar UI with mocked Supabase queries", () => {
 
     await screen.findByRole("heading", { name: "Your bar is empty" });
     const input = screen.getByRole("combobox", { name: "Add an ingredient" });
-    await user.type(input, "london dry gin");
-    const option = screen.getByRole("option", { name: "Gin" });
+    await user.type(input, "navy-strength-gin");
+    const option = screen.getByRole("option", { name: "Navy Strength Gin" });
 
     await user.keyboard("{ArrowDown}");
     expect(input).toHaveAttribute("aria-activedescendant", option.id);
     await user.keyboard("{Enter}");
 
-    expect(input).toHaveValue("Gin");
+    expect(input).toHaveValue("Navy Strength Gin");
     expect(screen.getByRole("button", { name: "Add" })).toBeEnabled();
     expect(screen.queryByRole("listbox")).not.toBeInTheDocument();
   });
@@ -142,7 +142,7 @@ describe("bar UI with mocked Supabase queries", () => {
 
     await screen.findByRole("list", { name: "Your bar ingredients" });
     const input = screen.getByRole("combobox", { name: "Add an ingredient" });
-    await user.type(input, "fresh lime juice");
+    await user.type(input, "lime-juice");
     const option = screen.getByRole("option", { name: /Lime juice/ });
 
     expect(option).toHaveAttribute("aria-disabled", "true");
@@ -151,7 +151,7 @@ describe("bar UI with mocked Supabase queries", () => {
     await user.click(option);
     await user.keyboard("{Enter}");
 
-    expect(input).toHaveValue("fresh lime juice");
+    expect(input).toHaveValue("lime-juice");
     expect(mock.state.rows).toHaveLength(1);
   });
 

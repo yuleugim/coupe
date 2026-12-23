@@ -1,0 +1,2218 @@
+{
+  "version": 1,
+  "ingredients": [
+    {
+      "name": "Absinthe",
+      "normalizedName": "absinthe",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Activated charcoal",
+      "normalizedName": "activated charcoal",
+      "aliases": [
+        "activated-charcoal"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Agave Syrup",
+      "normalizedName": "agave syrup",
+      "aliases": [
+        "agave-syrup"
+      ],
+      "substituteSearchTerms": [
+        "honey syrup"
+      ]
+    },
+    {
+      "name": "Allspice dram",
+      "normalizedName": "allspice dram",
+      "aliases": [
+        "allspice-dram"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaretto",
+      "normalizedName": "amaretto",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amargo-Vallet",
+      "normalizedName": "amargo-vallet",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro",
+      "normalizedName": "amaro",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro Averna",
+      "normalizedName": "amaro averna",
+      "aliases": [
+        "amaro-averna"
+      ],
+      "substituteSearchTerms": [
+        "pelinkovac"
+      ]
+    },
+    {
+      "name": "Amaro CioCiaro",
+      "normalizedName": "amaro ciociaro",
+      "aliases": [
+        "amaro-ciociaro"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro di Angostura",
+      "normalizedName": "amaro di angostura",
+      "aliases": [
+        "amaro-di-angostura"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro Lazzaroni",
+      "normalizedName": "amaro lazzaroni",
+      "aliases": [
+        "amaro-lazzaroni"
+      ],
+      "substituteSearchTerms": [
+        "cynar"
+      ]
+    },
+    {
+      "name": "Amaro Lucano",
+      "normalizedName": "amaro lucano",
+      "aliases": [
+        "amaro-lucano"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro Meletti",
+      "normalizedName": "amaro meletti",
+      "aliases": [
+        "amaro-meletti"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro Montenegro",
+      "normalizedName": "amaro montenegro",
+      "aliases": [
+        "amaro-montenegro"
+      ],
+      "substituteSearchTerms": [
+        "amaro averna",
+        "pelinkovac"
+      ]
+    },
+    {
+      "name": "Amaro Nonino",
+      "normalizedName": "amaro nonino",
+      "aliases": [
+        "amaro-nonino"
+      ],
+      "substituteSearchTerms": [
+        "pelinkovac"
+      ]
+    },
+    {
+      "name": "Amaro Ramazzotti",
+      "normalizedName": "amaro ramazzotti",
+      "aliases": [
+        "amaro-ramazzotti"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Amaro Sibilla",
+      "normalizedName": "amaro sibilla",
+      "aliases": [
+        "amaro-sibilla"
+      ],
+      "substituteSearchTerms": [
+        "fernet branca"
+      ]
+    },
+    {
+      "name": "Ancho Reyes",
+      "normalizedName": "ancho reyes",
+      "aliases": [
+        "ancho-reyes"
+      ],
+      "substituteSearchTerms": [
+        "tabasco"
+      ]
+    },
+    {
+      "name": "Angostura aromatic bitters",
+      "normalizedName": "angostura aromatic bitters",
+      "aliases": [
+        "angostura-aromatic-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Angostura cocoa bitters",
+      "normalizedName": "angostura cocoa bitters",
+      "aliases": [
+        "angostura-cocoa-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Aperitivo Cappelletti",
+      "normalizedName": "aperitivo cappelletti",
+      "aliases": [
+        "aperitivo-cappelletti"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Aperol",
+      "normalizedName": "aperol",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple",
+      "normalizedName": "apple",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple bitters",
+      "normalizedName": "apple bitters",
+      "aliases": [
+        "apple-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple Brandy",
+      "normalizedName": "apple brandy",
+      "aliases": [
+        "apple-brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple celery soda",
+      "normalizedName": "apple celery soda",
+      "aliases": [
+        "apple-celery-soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple Cider",
+      "normalizedName": "apple cider",
+      "aliases": [
+        "apple-cider"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple cider vinegar",
+      "normalizedName": "apple cider vinegar",
+      "aliases": [
+        "apple-cider-vinegar"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apple Juice",
+      "normalizedName": "apple juice",
+      "aliases": [
+        "apple-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apricot Brandy",
+      "normalizedName": "apricot brandy",
+      "aliases": [
+        "apricot-brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Apricot liqueur",
+      "normalizedName": "apricot liqueur",
+      "aliases": [
+        "apricot-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Aquafaba",
+      "normalizedName": "aquafaba",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "egg white"
+      ]
+    },
+    {
+      "name": "Aquavit",
+      "normalizedName": "aquavit",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Arrack",
+      "normalizedName": "arrack",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Arugula",
+      "normalizedName": "arugula",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Avéze",
+      "normalizedName": "avéze",
+      "aliases": [
+        "aveze"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bacon Fat-Infused bourbon",
+      "normalizedName": "bacon fat-infused bourbon",
+      "aliases": [
+        "bacon-fat-infused-bourbon"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Baileys Irish Cream",
+      "normalizedName": "baileys irish cream",
+      "aliases": [
+        "baileys-irish-cream"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Balsamic vinegar",
+      "normalizedName": "balsamic vinegar",
+      "aliases": [
+        "balsamic-vinegar"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Banana",
+      "normalizedName": "banana",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Barbados Rum",
+      "normalizedName": "barbados rum",
+      "aliases": [
+        "barbados-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Basil",
+      "normalizedName": "basil",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Batter",
+      "normalizedName": "batter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Becherovka",
+      "normalizedName": "becherovka",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Beer",
+      "normalizedName": "beer",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Beet juice",
+      "normalizedName": "beet juice",
+      "aliases": [
+        "beet-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bigallet China China",
+      "normalizedName": "bigallet china china",
+      "aliases": [
+        "bigallet-china-china"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bitters",
+      "normalizedName": "bitters",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blackberries",
+      "normalizedName": "blackberries",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blended Scotch Whisky",
+      "normalizedName": "blended scotch whisky",
+      "aliases": [
+        "blended-scotch-whisky"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Blood Orange Juice",
+      "normalizedName": "blood orange juice",
+      "aliases": [
+        "blood-orange-juice"
+      ],
+      "substituteSearchTerms": [
+        "orange juice"
+      ]
+    },
+    {
+      "name": "Blue Curaçao",
+      "normalizedName": "blue curaçao",
+      "aliases": [
+        "blue-curacao"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Boker's bitters",
+      "normalizedName": "boker's bitters",
+      "aliases": [
+        "bokers-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bouquet bitters",
+      "normalizedName": "bouquet bitters",
+      "aliases": [
+        "bouquet-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bourbon Whiskey",
+      "normalizedName": "bourbon whiskey",
+      "aliases": [
+        "bourbon-whiskey"
+      ],
+      "substituteSearchTerms": [
+        "rye whiskey"
+      ]
+    },
+    {
+      "name": "Brandy",
+      "normalizedName": "brandy",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "dark rum",
+        "plum brandy"
+      ]
+    },
+    {
+      "name": "Brown Rum",
+      "normalizedName": "brown rum",
+      "aliases": [
+        "brown-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Bénédictine",
+      "normalizedName": "bénédictine",
+      "aliases": [
+        "benedictine"
+      ],
+      "substituteSearchTerms": [
+        "drambuie"
+      ]
+    },
+    {
+      "name": "Cachaça",
+      "normalizedName": "cachaça",
+      "aliases": [
+        "cachaca"
+      ],
+      "substituteSearchTerms": [
+        "rhum agricole",
+        "vodka"
+      ]
+    },
+    {
+      "name": "Campari",
+      "normalizedName": "campari",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Candied Ginger",
+      "normalizedName": "candied ginger",
+      "aliases": [
+        "candied-ginger"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cardamom bitters",
+      "normalizedName": "cardamom bitters",
+      "aliases": [
+        "cardamom-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Carrot juice",
+      "normalizedName": "carrot juice",
+      "aliases": [
+        "carrot-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cask-Proof Whiskey",
+      "normalizedName": "cask-proof whiskey",
+      "aliases": [
+        "cask-proof-whiskey"
+      ],
+      "substituteSearchTerms": [
+        "bourbon whiskey"
+      ]
+    },
+    {
+      "name": "Celery",
+      "normalizedName": "celery",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Celery bitters",
+      "normalizedName": "celery bitters",
+      "aliases": [
+        "celery-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Chambord",
+      "normalizedName": "chambord",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "grenadine syrup"
+      ]
+    },
+    {
+      "name": "Chamomile Liqueur",
+      "normalizedName": "chamomile liqueur",
+      "aliases": [
+        "chamomile-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Champagne",
+      "normalizedName": "champagne",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "prosecco"
+      ]
+    },
+    {
+      "name": "Cherry heering",
+      "normalizedName": "cherry heering",
+      "aliases": [
+        "cherry-heering"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cherry juice",
+      "normalizedName": "cherry juice",
+      "aliases": [
+        "cherry-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Chilli Pepper",
+      "normalizedName": "chilli pepper",
+      "aliases": [
+        "chilli-pepper"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Chinola (Passionfruit)",
+      "normalizedName": "chinola (passionfruit)",
+      "aliases": [
+        "chinola-passionfruit"
+      ],
+      "substituteSearchTerms": [
+        "passoã"
+      ]
+    },
+    {
+      "name": "Cilantro",
+      "normalizedName": "cilantro",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cinnamon",
+      "normalizedName": "cinnamon",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cinnamon syrup",
+      "normalizedName": "cinnamon syrup",
+      "aliases": [
+        "cinnamon-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Citrus-Basil Syrup",
+      "normalizedName": "citrus-basil syrup",
+      "aliases": [
+        "citrus-basil-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Clamato juice",
+      "normalizedName": "clamato juice",
+      "aliases": [
+        "clamato-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Clove",
+      "normalizedName": "clove",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Club soda",
+      "normalizedName": "club soda",
+      "aliases": [
+        "club-soda"
+      ],
+      "substituteSearchTerms": [
+        "ginger beer"
+      ]
+    },
+    {
+      "name": "Cocchi Aperitivo Americano",
+      "normalizedName": "cocchi aperitivo americano",
+      "aliases": [
+        "cocchi-aperitivo-americano"
+      ],
+      "substituteSearchTerms": [
+        "dry vermouth"
+      ]
+    },
+    {
+      "name": "Cocktail cherry",
+      "normalizedName": "cocktail cherry",
+      "aliases": [
+        "cocktail-cherry"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut milk",
+      "normalizedName": "coconut milk",
+      "aliases": [
+        "coconut-milk"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut Rum",
+      "normalizedName": "coconut rum",
+      "aliases": [
+        "coconut-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut Syrup",
+      "normalizedName": "coconut syrup",
+      "aliases": [
+        "coconut-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coconut water",
+      "normalizedName": "coconut water",
+      "aliases": [
+        "coconut-water"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coffee",
+      "normalizedName": "coffee",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Coffee liqueur",
+      "normalizedName": "coffee liqueur",
+      "aliases": [
+        "coffee-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cognac",
+      "normalizedName": "cognac",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cointreau",
+      "normalizedName": "cointreau",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cola",
+      "normalizedName": "cola",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cold brew coffee",
+      "normalizedName": "cold brew coffee",
+      "aliases": [
+        "cold-brew-coffee"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cranberries",
+      "normalizedName": "cranberries",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cranberry juice",
+      "normalizedName": "cranberry juice",
+      "aliases": [
+        "cranberry-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream",
+      "normalizedName": "cream",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cream of Coconut",
+      "normalizedName": "cream of coconut",
+      "aliases": [
+        "cream-of-coconut"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crushed ice",
+      "normalizedName": "crushed ice",
+      "aliases": [
+        "crushed-ice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de banane",
+      "normalizedName": "crème de banane",
+      "aliases": [
+        "creme-de-banane"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de Cacao (Dark)",
+      "normalizedName": "crème de cacao (dark)",
+      "aliases": [
+        "creme-de-cacao-dark"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de Cacao (White)",
+      "normalizedName": "crème de cacao (white)",
+      "aliases": [
+        "creme-de-cacao-white"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de cassis",
+      "normalizedName": "crème de cassis",
+      "aliases": [
+        "creme-de-cassis"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de menthe",
+      "normalizedName": "crème de menthe",
+      "aliases": [
+        "creme-de-menthe"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de mûre",
+      "normalizedName": "crème de mûre",
+      "aliases": [
+        "creme-de-mure"
+      ],
+      "substituteSearchTerms": [
+        "crème de cassis"
+      ]
+    },
+    {
+      "name": "Crème de Pêche",
+      "normalizedName": "crème de pêche",
+      "aliases": [
+        "creme-de-peche"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Crème de Violette",
+      "normalizedName": "crème de violette",
+      "aliases": [
+        "creme-de-violette"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cucumber",
+      "normalizedName": "cucumber",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Curry-turmeric cordial",
+      "normalizedName": "curry-turmeric cordial",
+      "aliases": [
+        "curry-turmeric-cordial"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Cynar",
+      "normalizedName": "cynar",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Dark Rum",
+      "normalizedName": "dark rum",
+      "aliases": [
+        "dark-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Demerara Rum",
+      "normalizedName": "demerara rum",
+      "aliases": [
+        "demerara-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Demerara Syrup",
+      "normalizedName": "demerara syrup",
+      "aliases": [
+        "demerara-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Domaine La Bohème Gentiane Extra Bitter Aperitif",
+      "normalizedName": "domaine la bohème gentiane extra bitter aperitif",
+      "aliases": [
+        "domaine-la-boheme-gentiane-extra-bitter-aperitif"
+      ],
+      "substituteSearchTerms": [
+        "suze"
+      ]
+    },
+    {
+      "name": "Donn's Mix",
+      "normalizedName": "donn's mix",
+      "aliases": [
+        "donns-mix"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Drambuie",
+      "normalizedName": "drambuie",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Dry Curaçao",
+      "normalizedName": "dry curaçao",
+      "aliases": [
+        "dry-curacao"
+      ],
+      "substituteSearchTerms": [
+        "grand marnier"
+      ]
+    },
+    {
+      "name": "Dry Vermouth",
+      "normalizedName": "dry vermouth",
+      "aliases": [
+        "dry-vermouth"
+      ],
+      "substituteSearchTerms": [
+        "lillet blanc"
+      ]
+    },
+    {
+      "name": "Egg",
+      "normalizedName": "egg",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Egg White",
+      "normalizedName": "egg white",
+      "aliases": [
+        "egg-white"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Elixir Végétal de la Grande-Chartreuse",
+      "normalizedName": "elixir végétal de la grande-chartreuse",
+      "aliases": [
+        "elixir-vegetal-de-la-grande-chartreuse"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Espresso",
+      "normalizedName": "espresso",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Falernum",
+      "normalizedName": "falernum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fernet Branca",
+      "normalizedName": "fernet branca",
+      "aliases": [
+        "fernet-branca"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fig jam",
+      "normalizedName": "fig jam",
+      "aliases": [
+        "fig-jam"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fig-infused mezcal",
+      "normalizedName": "fig-infused mezcal",
+      "aliases": [
+        "fig-infused-mezcal"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fino",
+      "normalizedName": "fino",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fish sauce",
+      "normalizedName": "fish sauce",
+      "aliases": [
+        "fish-sauce"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Fish sauce syrup",
+      "normalizedName": "fish sauce syrup",
+      "aliases": [
+        "fish-sauce-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Galliano",
+      "normalizedName": "galliano",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "drambuie"
+      ]
+    },
+    {
+      "name": "Gardenia Mix",
+      "normalizedName": "gardenia mix",
+      "aliases": [
+        "gardenia-mix"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Garlic falernum",
+      "normalizedName": "garlic falernum",
+      "aliases": [
+        "garlic-falernum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Gentian Liqueur",
+      "normalizedName": "gentian liqueur",
+      "aliases": [
+        "gentian-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Gin",
+      "normalizedName": "gin",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "old tom gin"
+      ]
+    },
+    {
+      "name": "Ginger",
+      "normalizedName": "ginger",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ginger beer",
+      "normalizedName": "ginger beer",
+      "aliases": [
+        "ginger-beer"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ginger syrup",
+      "normalizedName": "ginger syrup",
+      "aliases": [
+        "ginger-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Gran Classico Bitter",
+      "normalizedName": "gran classico bitter",
+      "aliases": [
+        "gran-classico-bitter"
+      ],
+      "substituteSearchTerms": [
+        "campari"
+      ]
+    },
+    {
+      "name": "Grand Marnier",
+      "normalizedName": "grand marnier",
+      "aliases": [
+        "grand-marnier"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapefruit",
+      "normalizedName": "grapefruit",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapefruit bitters",
+      "normalizedName": "grapefruit bitters",
+      "aliases": [
+        "grapefruit-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapefruit juice",
+      "normalizedName": "grapefruit juice",
+      "aliases": [
+        "grapefruit-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapefruit soda",
+      "normalizedName": "grapefruit soda",
+      "aliases": [
+        "grapefruit-soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grapes",
+      "normalizedName": "grapes",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grappa",
+      "normalizedName": "grappa",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Green Chartreuse",
+      "normalizedName": "green chartreuse",
+      "aliases": [
+        "green-chartreuse"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Grenadine Syrup",
+      "normalizedName": "grenadine syrup",
+      "aliases": [
+        "grenadine-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Guava juice",
+      "normalizedName": "guava juice",
+      "aliases": [
+        "guava-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Génépy",
+      "normalizedName": "génépy",
+      "aliases": [
+        "genepy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Honey",
+      "normalizedName": "honey",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Honey ginger syrup",
+      "normalizedName": "honey ginger syrup",
+      "aliases": [
+        "honey-ginger-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Honey liqueur",
+      "normalizedName": "honey liqueur",
+      "aliases": [
+        "honey-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Honey Syrup",
+      "normalizedName": "honey syrup",
+      "aliases": [
+        "honey-syrup"
+      ],
+      "substituteSearchTerms": [
+        "ginger syrup",
+        "simple syrup"
+      ]
+    },
+    {
+      "name": "Horseradish",
+      "normalizedName": "horseradish",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hot chocolate",
+      "normalizedName": "hot chocolate",
+      "aliases": [
+        "hot-chocolate"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Hot honey-clove syrup",
+      "normalizedName": "hot honey-clove syrup",
+      "aliases": [
+        "hot-honey-clove-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ice cream",
+      "normalizedName": "ice cream",
+      "aliases": [
+        "ice-cream"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Irish whiskey",
+      "normalizedName": "irish whiskey",
+      "aliases": [
+        "irish-whiskey"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Islay Scotch Whiskey",
+      "normalizedName": "islay scotch whiskey",
+      "aliases": [
+        "islay-scotch-whiskey"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Italicus Rosolio di Bergamotto",
+      "normalizedName": "italicus rosolio di bergamotto",
+      "aliases": [
+        "italicus-rosolio-di-bergamotto"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jamaican Rum",
+      "normalizedName": "jamaican rum",
+      "aliases": [
+        "jamaican-rum"
+      ],
+      "substituteSearchTerms": [
+        "dark rum"
+      ]
+    },
+    {
+      "name": "Japanese Whiskey",
+      "normalizedName": "japanese whiskey",
+      "aliases": [
+        "japanese-whiskey"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Jägermeister",
+      "normalizedName": "jägermeister",
+      "aliases": [
+        "jagermeister"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Kiwi",
+      "normalizedName": "kiwi",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lavender syrup",
+      "normalizedName": "lavender syrup",
+      "aliases": [
+        "lavender-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemon",
+      "normalizedName": "lemon",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemon juice",
+      "normalizedName": "lemon juice",
+      "aliases": [
+        "lemon-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lemon soda",
+      "normalizedName": "lemon soda",
+      "aliases": [
+        "lemon-soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Licor 43",
+      "normalizedName": "licor 43",
+      "aliases": [
+        "licor-43"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Light Rum",
+      "normalizedName": "light rum",
+      "aliases": [
+        "light-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lillet Blanc",
+      "normalizedName": "lillet blanc",
+      "aliases": [
+        "lillet-blanc"
+      ],
+      "substituteSearchTerms": [
+        "cocchi aperitivo americano",
+        "vermouth bianco"
+      ]
+    },
+    {
+      "name": "Lillet Rose",
+      "normalizedName": "lillet rose",
+      "aliases": [
+        "lillet-rose"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lime",
+      "normalizedName": "lime",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lime cordial",
+      "normalizedName": "lime cordial",
+      "aliases": [
+        "lime-cordial"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Lime juice",
+      "normalizedName": "lime juice",
+      "aliases": [
+        "lime-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Limoncello",
+      "normalizedName": "limoncello",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Malört",
+      "normalizedName": "malört",
+      "aliases": [
+        "malort"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mango puree",
+      "normalizedName": "mango puree",
+      "aliases": [
+        "mango-puree"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Manzanilla sherry",
+      "normalizedName": "manzanilla sherry",
+      "aliases": [
+        "manzanilla-sherry"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Maple syrup",
+      "normalizedName": "maple syrup",
+      "aliases": [
+        "maple-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Maraschino",
+      "normalizedName": "maraschino",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Marmalade",
+      "normalizedName": "marmalade",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mezcal",
+      "normalizedName": "mezcal",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Milk",
+      "normalizedName": "milk",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mint",
+      "normalizedName": "mint",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Mole Bitters",
+      "normalizedName": "mole bitters",
+      "aliases": [
+        "mole-bitters"
+      ],
+      "substituteSearchTerms": [
+        "angostura aromatic bitters",
+        "angostura cocoa bitters"
+      ]
+    },
+    {
+      "name": "Navy Strength Gin",
+      "normalizedName": "navy strength gin",
+      "aliases": [
+        "navy-strength-gin"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Old Tom Gin",
+      "normalizedName": "old tom gin",
+      "aliases": [
+        "old-tom-gin"
+      ],
+      "substituteSearchTerms": [
+        "gin"
+      ]
+    },
+    {
+      "name": "Olive brine",
+      "normalizedName": "olive brine",
+      "aliases": [
+        "olive-brine"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Oloroso",
+      "normalizedName": "oloroso",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Onion brine",
+      "normalizedName": "onion brine",
+      "aliases": [
+        "onion-brine"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange",
+      "normalizedName": "orange",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange bitters",
+      "normalizedName": "orange bitters",
+      "aliases": [
+        "orange-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange Curaçao",
+      "normalizedName": "orange curaçao",
+      "aliases": [
+        "orange-curacao"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange Flower Water",
+      "normalizedName": "orange flower water",
+      "aliases": [
+        "orange-flower-water"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange juice",
+      "normalizedName": "orange juice",
+      "aliases": [
+        "orange-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orange Soda",
+      "normalizedName": "orange soda",
+      "aliases": [
+        "orange-soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Orgeat Syrup",
+      "normalizedName": "orgeat syrup",
+      "aliases": [
+        "orgeat-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Overproof Rum",
+      "normalizedName": "overproof rum",
+      "aliases": [
+        "overproof-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pamplemousse Liqueur",
+      "normalizedName": "pamplemousse liqueur",
+      "aliases": [
+        "pamplemousse-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Passionfruit puree",
+      "normalizedName": "passionfruit puree",
+      "aliases": [
+        "passionfruit-puree"
+      ],
+      "substituteSearchTerms": [
+        "passionfruit syrup"
+      ]
+    },
+    {
+      "name": "Passionfruit syrup",
+      "normalizedName": "passionfruit syrup",
+      "aliases": [
+        "passionfruit-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Passoã",
+      "normalizedName": "passoã",
+      "aliases": [
+        "passoa"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pasubio",
+      "normalizedName": "pasubio",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Peach",
+      "normalizedName": "peach",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Peach liqueur",
+      "normalizedName": "peach liqueur",
+      "aliases": [
+        "peach-liqueur"
+      ],
+      "substituteSearchTerms": [
+        "peach syrup"
+      ]
+    },
+    {
+      "name": "Peach syrup",
+      "normalizedName": "peach syrup",
+      "aliases": [
+        "peach-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pear Brandy",
+      "normalizedName": "pear brandy",
+      "aliases": [
+        "pear-brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pear liqueur",
+      "normalizedName": "pear liqueur",
+      "aliases": [
+        "pear-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pedro Ximénez",
+      "normalizedName": "pedro ximénez",
+      "aliases": [
+        "pedro-ximenez"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pelinkovac",
+      "normalizedName": "pelinkovac",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pepper",
+      "normalizedName": "pepper",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pernod",
+      "normalizedName": "pernod",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Peychauds Bitters",
+      "normalizedName": "peychauds bitters",
+      "aliases": [
+        "peychauds-bitters"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pimm’s #1",
+      "normalizedName": "pimm’s #1",
+      "aliases": [
+        "pimms-1"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple juice",
+      "normalizedName": "pineapple juice",
+      "aliases": [
+        "pineapple-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple Rum",
+      "normalizedName": "pineapple rum",
+      "aliases": [
+        "pineapple-rum"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pineapple Syrup",
+      "normalizedName": "pineapple syrup",
+      "aliases": [
+        "pineapple-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pisco",
+      "normalizedName": "pisco",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Pistachio cream liqueur",
+      "normalizedName": "pistachio cream liqueur",
+      "aliases": [
+        "pistachio-cream-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Plum Brandy",
+      "normalizedName": "plum brandy",
+      "aliases": [
+        "plum-brandy"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Prosecco",
+      "normalizedName": "prosecco",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "champagne",
+        "white wine"
+      ]
+    },
+    {
+      "name": "Punt e Mes",
+      "normalizedName": "punt e mes",
+      "aliases": [
+        "punt-e-mes"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Raspberry Syrup",
+      "normalizedName": "raspberry syrup",
+      "aliases": [
+        "raspberry-syrup"
+      ],
+      "substituteSearchTerms": [
+        "chambord",
+        "grenadine syrup"
+      ]
+    },
+    {
+      "name": "Red wine",
+      "normalizedName": "red wine",
+      "aliases": [
+        "red-wine"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rhum agricole",
+      "normalizedName": "rhum agricole",
+      "aliases": [
+        "rhum-agricole"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Root beer",
+      "normalizedName": "root beer",
+      "aliases": [
+        "root-beer"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rose syrup",
+      "normalizedName": "rose syrup",
+      "aliases": [
+        "rose-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rose water",
+      "normalizedName": "rose water",
+      "aliases": [
+        "rose-water"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rosemary",
+      "normalizedName": "rosemary",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rosé wine",
+      "normalizedName": "rosé wine",
+      "aliases": [
+        "rose-wine"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rum",
+      "normalizedName": "rum",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Rye whiskey",
+      "normalizedName": "rye whiskey",
+      "aliases": [
+        "rye-whiskey"
+      ],
+      "substituteSearchTerms": [
+        "bourbon whiskey",
+        "cognac"
+      ]
+    },
+    {
+      "name": "Sage",
+      "normalizedName": "sage",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sage-infused vodka",
+      "normalizedName": "sage-infused vodka",
+      "aliases": [
+        "sage-infused-vodka"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sake",
+      "normalizedName": "sake",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Salers",
+      "normalizedName": "salers",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Saline solution",
+      "normalizedName": "saline solution",
+      "aliases": [
+        "saline-solution"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Salt",
+      "normalizedName": "salt",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sanbitter",
+      "normalizedName": "sanbitter",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Scotch whiskey",
+      "normalizedName": "scotch whiskey",
+      "aliases": [
+        "scotch-whiskey"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sesame oil",
+      "normalizedName": "sesame oil",
+      "aliases": [
+        "sesame-oil"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sherry",
+      "normalizedName": "sherry",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Simple Syrup",
+      "normalizedName": "simple syrup",
+      "aliases": [
+        "simple-syrup"
+      ],
+      "substituteSearchTerms": [
+        "cinnamon syrup",
+        "sugar"
+      ]
+    },
+    {
+      "name": "Sloe Gin",
+      "normalizedName": "sloe gin",
+      "aliases": [
+        "sloe-gin"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Soju",
+      "normalizedName": "soju",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Southern Comfort",
+      "normalizedName": "southern comfort",
+      "aliases": [
+        "southern-comfort"
+      ],
+      "substituteSearchTerms": [
+        "drambuie"
+      ]
+    },
+    {
+      "name": "Soy sauce",
+      "normalizedName": "soy sauce",
+      "aliases": [
+        "soy-sauce"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sparkling wine",
+      "normalizedName": "sparkling wine",
+      "aliases": [
+        "sparkling-wine"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spiced brown nectar",
+      "normalizedName": "spiced brown nectar",
+      "aliases": [
+        "spiced-brown-nectar"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Spiced wine syrup",
+      "normalizedName": "spiced wine syrup",
+      "aliases": [
+        "spiced-wine-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "St-Germain",
+      "normalizedName": "st-germain",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Star anise",
+      "normalizedName": "star anise",
+      "aliases": [
+        "star-anise"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry",
+      "normalizedName": "strawberry",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry jam",
+      "normalizedName": "strawberry jam",
+      "aliases": [
+        "strawberry-jam"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry shrub syrup",
+      "normalizedName": "strawberry shrub syrup",
+      "aliases": [
+        "strawberry-shrub-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strawberry soda",
+      "normalizedName": "strawberry soda",
+      "aliases": [
+        "strawberry-soda"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Strega",
+      "normalizedName": "strega",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sugar",
+      "normalizedName": "sugar",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "simple syrup"
+      ]
+    },
+    {
+      "name": "Suze",
+      "normalizedName": "suze",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Swedish punsch",
+      "normalizedName": "swedish punsch",
+      "aliases": [
+        "swedish-punsch"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Sweet Vermouth",
+      "normalizedName": "sweet vermouth",
+      "aliases": [
+        "sweet-vermouth"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tabasco",
+      "normalizedName": "tabasco",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tangerine juice",
+      "normalizedName": "tangerine juice",
+      "aliases": [
+        "tangerine-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tawny Port",
+      "normalizedName": "tawny port",
+      "aliases": [
+        "tawny-port"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tea",
+      "normalizedName": "tea",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tequila",
+      "normalizedName": "tequila",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tequila Blanco",
+      "normalizedName": "tequila blanco",
+      "aliases": [
+        "tequila-blanco"
+      ],
+      "substituteSearchTerms": [
+        "gin",
+        "mezcal"
+      ]
+    },
+    {
+      "name": "Tequila Reposado",
+      "normalizedName": "tequila reposado",
+      "aliases": [
+        "tequila-reposado"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Ting",
+      "normalizedName": "ting",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tomato juice",
+      "normalizedName": "tomato juice",
+      "aliases": [
+        "tomato-juice"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Tonic",
+      "normalizedName": "tonic",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Triple Sec",
+      "normalizedName": "triple sec",
+      "aliases": [
+        "triple-sec"
+      ],
+      "substituteSearchTerms": [
+        "cointreau"
+      ]
+    },
+    {
+      "name": "Tucupi-infused gin",
+      "normalizedName": "tucupi-infused gin",
+      "aliases": [
+        "tucupi-infused-gin"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Umeshu",
+      "normalizedName": "umeshu",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Underberg",
+      "normalizedName": "underberg",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Vanilla Extract",
+      "normalizedName": "vanilla extract",
+      "aliases": [
+        "vanilla-extract"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Vanilla syrup",
+      "normalizedName": "vanilla syrup",
+      "aliases": [
+        "vanilla-syrup"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Vanilla Vodka",
+      "normalizedName": "vanilla vodka",
+      "aliases": [
+        "vanilla-vodka"
+      ],
+      "substituteSearchTerms": [
+        "vodka"
+      ]
+    },
+    {
+      "name": "Vermouth Bianco",
+      "normalizedName": "vermouth bianco",
+      "aliases": [
+        "vermouth-bianco"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Vodka",
+      "normalizedName": "vodka",
+      "aliases": [],
+      "substituteSearchTerms": [
+        "vodka citron"
+      ]
+    },
+    {
+      "name": "Walnut Liqueur",
+      "normalizedName": "walnut liqueur",
+      "aliases": [
+        "walnut-liqueur"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Water",
+      "normalizedName": "water",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Whiskey",
+      "normalizedName": "whiskey",
+      "aliases": [],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "White Peach Puree",
+      "normalizedName": "white peach puree",
+      "aliases": [
+        "white-peach-puree"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "White wine",
+      "normalizedName": "white wine",
+      "aliases": [
+        "white-wine"
+      ],
+      "substituteSearchTerms": [
+        "red wine"
+      ]
+    },
+    {
+      "name": "Worcestershire Sauce",
+      "normalizedName": "worcestershire sauce",
+      "aliases": [
+        "worcestershire-sauce"
+      ],
+      "substituteSearchTerms": []
+    },
+    {
+      "name": "Yellow Chartreuse",
+      "normalizedName": "yellow chartreuse",
+      "aliases": [
+        "yellow-chartreuse"
+      ],
+      "substituteSearchTerms": [
+        "drambuie"
+      ]
+    }
+  ]
+}

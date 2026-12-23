@@ -2,290 +2,6 @@
   "version": 1,
   "recipes": [
     {
-      "id": "margarita",
-      "name": "Margarita",
-      "ingredients": [
-        {
-          "name": "Tequila Blanco",
-          "normalizedName": "tequila blanco",
-          "aliases": [
-            "blanco tequila",
-            "white tequila",
-            "silver tequila"
-          ],
-          "amount": 60,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Triple Sec",
-          "normalizedName": "triple sec",
-          "aliases": [
-            "orange liqueur"
-          ],
-          "amount": 22.5,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Lime juice",
-          "normalizedName": "lime juice",
-          "aliases": [
-            "fresh lime juice",
-            "fresh lime"
-          ],
-          "amount": 22.5,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Agave Syrup",
-          "normalizedName": "agave syrup",
-          "aliases": [
-            "agave nectar"
-          ],
-          "amount": 1,
-          "unit": "barspoon",
-          "required": false,
-          "optional": true,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Salt",
-          "normalizedName": "salt",
-          "aliases": [
-            "salt rim",
-            "half salt rim"
-          ],
-          "amount": null,
-          "unit": null,
-          "required": false,
-          "optional": true,
-          "garnish": true,
-          "note": "Half salt rim (Optional)"
-        }
-      ],
-      "method": "Shake",
-      "steps": [
-        "Add all ingredients into a shaker with ice.",
-        "Shake and strain into a chilled cocktail glass"
-      ],
-      "glass": "Margarita",
-      "garnish": "Half salt rim (Optional)",
-      "tags": [
-        "Contemporary Classics",
-        "IBA Cocktail",
-        "Margarita"
-      ],
-      "source": {
-        "id": "bar-assistant-data",
-        "name": "Bar Assistant data",
-        "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/margarita/data.json",
-        "recipeUrl": "https://iba-world.com/margarita/",
-        "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
-        "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
-      }
-    },
-    {
-      "id": "negroni",
-      "name": "Negroni",
-      "ingredients": [
-        {
-          "name": "Gin",
-          "normalizedName": "gin",
-          "aliases": [
-            "london dry gin"
-          ],
-          "amount": 30,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Campari",
-          "normalizedName": "campari",
-          "aliases": [],
-          "amount": 30,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Sweet Vermouth",
-          "normalizedName": "sweet vermouth",
-          "aliases": [
-            "red vermouth",
-            "sweet red vermouth"
-          ],
-          "amount": 30,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Orange slice",
-          "normalizedName": "orange slice",
-          "aliases": [
-            "half orange slice",
-            "orange wedge"
-          ],
-          "amount": null,
-          "unit": null,
-          "required": true,
-          "optional": false,
-          "garnish": true,
-          "note": "Garnish with a half orange slice."
-        }
-      ],
-      "method": "Build",
-      "steps": [
-        "Pour all ingredients directly into a chilled old fashioned glass filled with ice, Stir gently."
-      ],
-      "glass": "Lowball",
-      "garnish": "Garnish with a half orange slice.",
-      "tags": [
-        "IBA Cocktail",
-        "The Unforgettables",
-        "Negroni",
-        "Bitter"
-      ],
-      "source": {
-        "id": "bar-assistant-data",
-        "name": "Bar Assistant data",
-        "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/negroni/data.json",
-        "recipeUrl": "https://iba-world.com/negroni/",
-        "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
-        "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
-      }
-    },
-    {
-      "id": "old-fashioned",
-      "name": "Old Fashioned",
-      "ingredients": [
-        {
-          "name": "Bourbon Whiskey",
-          "normalizedName": "bourbon whiskey",
-          "aliases": [
-            "bourbon"
-          ],
-          "amount": 60,
-          "unit": "ml",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Simple Syrup",
-          "normalizedName": "simple syrup",
-          "aliases": [
-            "sugar syrup"
-          ],
-          "amount": 1,
-          "unit": "barspoon",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null,
-          "substitutes": [
-            "sugar"
-          ]
-        },
-        {
-          "name": "Angostura aromatic bitters",
-          "normalizedName": "angostura aromatic bitters",
-          "aliases": [
-            "angostura bitters",
-            "aromatic bitters",
-            "angostura"
-          ],
-          "amount": 2,
-          "unit": "dashes",
-          "required": true,
-          "optional": false,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Orange bitters",
-          "normalizedName": "orange bitters",
-          "aliases": [
-            "orange aromatic bitters"
-          ],
-          "amount": 1,
-          "unit": "dashes",
-          "required": false,
-          "optional": true,
-          "garnish": false,
-          "note": null
-        },
-        {
-          "name": "Orange slice or zest",
-          "normalizedName": "orange slice",
-          "aliases": [
-            "orange zest"
-          ],
-          "amount": null,
-          "unit": null,
-          "required": true,
-          "optional": false,
-          "garnish": true,
-          "note": "Garnish with an orange slice or zest, and a cocktail cherry."
-        },
-        {
-          "name": "Cocktail cherry",
-          "normalizedName": "cocktail cherry",
-          "aliases": [
-            "cocktail cherries"
-          ],
-          "amount": null,
-          "unit": null,
-          "required": true,
-          "optional": false,
-          "garnish": true,
-          "note": "Garnish with an orange slice or zest, and a cocktail cherry."
-        }
-      ],
-      "method": "Build",
-      "steps": [
-        "Add syrup and bitters to a glass",
-        "Swirl syrup and bitters",
-        "Fill the glass with ice cubes and add whiskey",
-        "Stir gently"
-      ],
-      "glass": "Lowball",
-      "garnish": "Garnish with an orange slice or zest, and a cocktail cherry.",
-      "tags": [
-        "IBA Cocktail",
-        "The Unforgettables",
-        "Old Fashioned"
-      ],
-      "source": {
-        "id": "bar-assistant-data",
-        "name": "Bar Assistant data",
-        "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/old-fashioned/data.json",
-        "recipeUrl": "https://iba-world.com/old-fashioned/",
-        "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
-        "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
-      }
-    },
-    {
       "id": "100-year-old-cigar",
       "name": "100 Year Old Cigar",
       "ingredients": [
@@ -34702,6 +34418,84 @@
       }
     },
     {
+      "id": "margarita",
+      "name": "Margarita",
+      "ingredients": [
+        {
+          "name": "Tequila Blanco",
+          "normalizedName": "tequila blanco",
+          "aliases": [
+            "tequila-blanco"
+          ],
+          "amount": 60,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Triple Sec",
+          "normalizedName": "triple sec",
+          "aliases": [
+            "triple-sec"
+          ],
+          "amount": 22.5,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Lime juice",
+          "normalizedName": "lime juice",
+          "aliases": [
+            "lime-juice"
+          ],
+          "amount": 22.5,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Agave Syrup",
+          "normalizedName": "agave syrup",
+          "aliases": [
+            "agave-syrup"
+          ],
+          "amount": 1,
+          "unit": "barspoon",
+          "required": false,
+          "optional": true,
+          "garnish": false,
+          "note": null
+        }
+      ],
+      "method": "Shake",
+      "steps": [
+        "Add all ingredients into a shaker with ice.",
+        "Shake and strain into a chilled cocktail glass"
+      ],
+      "glass": "Margarita",
+      "garnish": "Half salt rim (Optional)",
+      "tags": [
+        "Contemporary Classics",
+        "IBA Cocktail",
+        "Margarita"
+      ],
+      "source": {
+        "id": "bar-assistant-data",
+        "name": "Bar Assistant data",
+        "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/margarita/data.json",
+        "recipeUrl": "https://iba-world.com/margarita/",
+        "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
+        "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
+      }
+    },
+    {
       "id": "margarita-soda",
       "name": "Margarita Soda",
       "ingredients": [
@@ -38916,6 +38710,67 @@
       }
     },
     {
+      "id": "negroni",
+      "name": "Negroni",
+      "ingredients": [
+        {
+          "name": "Gin",
+          "normalizedName": "gin",
+          "aliases": [],
+          "amount": 30,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Campari",
+          "normalizedName": "campari",
+          "aliases": [],
+          "amount": 30,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Sweet Vermouth",
+          "normalizedName": "sweet vermouth",
+          "aliases": [
+            "sweet-vermouth"
+          ],
+          "amount": 30,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        }
+      ],
+      "method": "Build",
+      "steps": [
+        "Pour all ingredients directly into a chilled old fashioned glass filled with ice, Stir gently."
+      ],
+      "glass": "Lowball",
+      "garnish": "Garnish with a half orange slice.",
+      "tags": [
+        "IBA Cocktail",
+        "The Unforgettables",
+        "Negroni",
+        "Bitter"
+      ],
+      "source": {
+        "id": "bar-assistant-data",
+        "name": "Bar Assistant data",
+        "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/negroni/data.json",
+        "recipeUrl": "https://iba-world.com/negroni/",
+        "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
+        "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
+      }
+    },
+    {
       "id": "negroni-sbagliato",
       "name": "Negroni Sbagliato",
       "ingredients": [
@@ -40611,6 +40466,89 @@
         "name": "Bar Assistant data",
         "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/old-cuban/data.json",
         "recipeUrl": "https://iba-world.com/old-cuban/",
+        "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
+        "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
+      }
+    },
+    {
+      "id": "old-fashioned",
+      "name": "Old Fashioned",
+      "ingredients": [
+        {
+          "name": "Bourbon Whiskey",
+          "normalizedName": "bourbon whiskey",
+          "aliases": [
+            "bourbon-whiskey"
+          ],
+          "amount": 60,
+          "unit": "ml",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Simple Syrup",
+          "normalizedName": "simple syrup",
+          "aliases": [
+            "simple-syrup"
+          ],
+          "amount": 1,
+          "unit": "barspoon",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null,
+          "substitutes": [
+            "sugar"
+          ]
+        },
+        {
+          "name": "Angostura aromatic bitters",
+          "normalizedName": "angostura aromatic bitters",
+          "aliases": [
+            "angostura-aromatic-bitters"
+          ],
+          "amount": 2,
+          "unit": "dashes",
+          "required": true,
+          "optional": false,
+          "garnish": false,
+          "note": null
+        },
+        {
+          "name": "Orange bitters",
+          "normalizedName": "orange bitters",
+          "aliases": [
+            "orange-bitters"
+          ],
+          "amount": 1,
+          "unit": "dashes",
+          "required": false,
+          "optional": true,
+          "garnish": false,
+          "note": null
+        }
+      ],
+      "method": "Build",
+      "steps": [
+        "Add syrup and bitters to a glass",
+        "Swirl syrup and bitters",
+        "Fill the glass with ice cubes and add whiskey",
+        "Stir gently"
+      ],
+      "glass": "Lowball",
+      "garnish": "Garnish with an orange slice or zest, and a cocktail cherry.",
+      "tags": [
+        "IBA Cocktail",
+        "The Unforgettables",
+        "Old Fashioned"
+      ],
+      "source": {
+        "id": "bar-assistant-data",
+        "name": "Bar Assistant data",
+        "url": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/old-fashioned/data.json",
+        "recipeUrl": "https://iba-world.com/old-fashioned/",
         "attribution": "Recipe data from Bar Assistant (MIT); original source: IBA.",
         "reuseNote": "Seeded from the v5 data; descriptions and images omitted."
       }

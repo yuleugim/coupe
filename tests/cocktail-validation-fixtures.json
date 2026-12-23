@@ -1,24 +1,24 @@
 {
   "cases": [
     {
-      "id": "aliases-and-missing-optional-garnish",
-      "bar": ["blanco tequila", "orange liqueur", "fresh lime juice"],
+      "id": "aliases-and-missing-optional-ingredient",
+      "bar": ["tequila-blanco", "triple-sec", "lime-juice"],
       "checks": [
         {
           "recipe": "margarita",
           "ready": true,
           "missingRequired": [],
-          "missingOptional": ["agave syrup", "salt"]
+          "missingOptional": ["agave syrup"]
         },
         {
           "recipe": "negroni",
           "ready": false,
-          "missingRequired": ["gin", "campari", "sweet vermouth", "orange slice"]
+          "missingRequired": ["gin", "campari", "sweet vermouth"]
         },
         {
           "recipe": "old-fashioned",
           "ready": false,
-          "missingRequired": ["bourbon whiskey", "simple syrup", "angostura aromatic bitters", "orange slice", "cocktail cherry"],
+          "missingRequired": ["bourbon whiskey", "simple syrup", "angostura aromatic bitters"],
           "missingOptional": ["orange bitters"]
         }
       ],
@@ -27,7 +27,7 @@
     },
     {
       "id": "missing-required-and-fewest-missing-first",
-      "bar": ["bourbon", "simple syrup", "orange slice", "cocktail cherry"],
+      "bar": ["bourbon-whiskey", "simple syrup"],
       "checks": [
         {
           "recipe": "old-fashioned",
@@ -51,13 +51,13 @@
     },
     {
       "id": "ready-cocktails-use-stable-name-tie-break",
-      "bar": ["tequila blanco", "triple sec", "lime juice", "gin", "campari", "red vermouth", "half orange slice"],
+      "bar": ["tequila blanco", "triple sec", "lime juice", "gin", "campari", "sweet-vermouth"],
       "checks": [
         {
           "recipe": "margarita",
           "ready": true,
           "missingRequired": [],
-          "missingOptional": ["agave syrup", "salt"]
+          "missingOptional": ["agave syrup"]
         },
         {
           "recipe": "negroni",
@@ -68,7 +68,7 @@
         {
           "recipe": "old-fashioned",
           "ready": false,
-          "missingRequired": ["bourbon whiskey", "simple syrup", "angostura aromatic bitters", "cocktail cherry"],
+          "missingRequired": ["bourbon whiskey", "simple syrup", "angostura aromatic bitters"],
           "missingOptional": ["orange bitters"]
         }
       ],

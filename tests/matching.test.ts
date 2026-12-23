@@ -57,7 +57,7 @@ describe("deterministic cocktail matching", () => {
 
     expect(margarita?.ready).toBe(false);
     expect(margarita?.missingRequired).toEqual(["tequila blanco", "triple sec", "lime juice"]);
-    expect(margarita?.missingOptional).toEqual(["agave syrup", "salt"]);
+    expect(margarita?.missingOptional).toEqual(["agave syrup"]);
   });
 
   it("applies a substitute only to the recipe that lists it", () => {

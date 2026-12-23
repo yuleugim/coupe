@@ -51,7 +51,7 @@ describe("suggestions and recipe details with mocked data", () => {
 
   it("marks a synthetic complete bar as ready to make", async () => {
     setup({
-      rows: rowsFor(["blanco tequila", "orange liqueur", "fresh lime juice"]),
+      rows: rowsFor(["Tequila Blanco", "Triple Sec", "Lime juice"]),
     });
     renderAt("/suggestions");
 
@@ -59,8 +59,8 @@ describe("suggestions and recipe details with mocked data", () => {
     const card = heading.closest("article");
     expect(card).not.toBeNull();
     expect(within(card as HTMLElement).getByText("Ready to make")).toBeInTheDocument();
-    expect(within(card as HTMLElement).getByText(/agave syrup, salt/)).toHaveTextContent(
-      "Optional missing: agave syrup, salt",
+    expect(within(card as HTMLElement).getByText(/agave syrup/)).toHaveTextContent(
+      /^Optional missing: agave syrup$/,
     );
   });
 
