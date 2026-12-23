@@ -1,10 +1,25 @@
-import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { listBarIngredients, type BarIngredientRow } from "../lib/bar";
 import { rankCocktails } from "../lib/matching";
 import { cocktailCatalog } from "../lib/recipes";
+import {
+  parseSort,
+  searchMatches,
+  sortMatches,
+  sortOptions,
+  type SuggestionSort,
+} from "../lib/suggestions";
 import { supabase } from "../lib/supabase";
+
+function toSearchString(query: string, sort: SuggestionSort): string {
+  const params = new URLSearchParams();
+  if (query.trim()) params.set("q", query.trim());
+  if (sort !== "match") params.set("sort", sort);
+  const search = params.toString();
+  return search ? `?${search}` : "";
+}
 
 export function SuggestionsPage() {
   const { user } = useAuth();
@@ -12,6 +27,29 @@ export function SuggestionsPage() {
   const [ingredients, setIngredients] = useState<BarIngredientRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const location = useLocation();
+  const [query, setQuery] = useState("");
+  const [sort, setSort] = useState<SuggestionSort>("match");
+  const deferredQuery = useDeferredValue(query);
+
+  // Opening the page, or clicking its link again, starts from what the URL says.
+  useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    setQuery(params.get("q") ?? "");
+    setSort(parseSort(params.get("sort")));
+  }, [location.key, location.search]);
+
+  function updateView(nextQuery: string, nextSort: SuggestionSort) {
+    setQuery(nextQuery);
+    setSort(nextSort);
+    // Written directly because a router navigation on each keystroke would make
+    // typing lag. Going back to this page still restores the search.
+    window.history.replaceState(
+      window.history.state,
+      "",
+      `${location.pathname}${toSearchString(nextQuery, nextSort)}`,
+    );
+  }
 
   useEffect(() => {
     let active = true;
@@ -45,6 +83,10 @@ export function SuggestionsPage() {
     () => rankCocktails(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
     [ingredients],
   );
+  const visibleMatches = useMemo(
+    () => sortMatches(searchMatches(matches, deferredQuery), sort),
+    [matches, deferredQuery, sort],
+  );
 
   return (
     <section aria-labelledby="suggestions-title">
@@ -66,11 +108,51 @@ export function SuggestionsPage() {
               Your bar is empty. Add ingredients to get ready-to-make suggestions; cocktails with fewer missing required ingredients appear first.
             </div>
           )}
-          {matches.length === 0 ? (
-            <div className="empty-state"><h2>No cocktails found</h2><p>Try adding more ingredients.</p></div>
+          <form className="suggestion-controls" role="search" onSubmit={(event) => event.preventDefault()}>
+            <div className="field field-grow">
+              <label htmlFor="suggestion-search">Search</label>
+              <input
+                id="suggestion-search"
+                type="search"
+                value={query}
+                onChange={(event) => updateView(event.target.value, sort)}
+                placeholder="Cocktail or ingredient…"
+                autoComplete="off"
+              />
+            </div>
+            <div className="field">
+              <label htmlFor="suggestion-sort">Sort by</label>
+              <select
+                id="suggestion-sort"
+                value={sort}
+                onChange={(event) => updateView(query, parseSort(event.target.value))}
+              >
+                {sortOptions.map((option) => (
+                  <option key={option.value} value={option.value}>{option.label}</option>
+                ))}
+              </select>
+            </div>
+          </form>
+          <p className="result-count" aria-live="polite">
+            {visibleMatches.length === matches.length
+              ? `${matches.length} cocktails`
+              : `${visibleMatches.length} of ${matches.length} cocktails`}
+          </p>
+          {visibleMatches.length === 0 ? (
+            <div className="empty-state">
+              <h2>No cocktails found</h2>
+              <p>Nothing matches “{deferredQuery.trim()}”.</p>
+              <button
+                className="button button-secondary"
+                type="button"
+                onClick={() => updateView("", sort)}
+              >
+                Clear search
+              </button>
+            </div>
           ) : (
             <ul className="suggestion-list" aria-label="Cocktail suggestions">
-              {matches.map((match) => (
+              {visibleMatches.map((match) => (
                 <li key={match.recipe.id}>
                   <article className="card suggestion-card">
                     <div className="suggestion-heading">
@@ -85,7 +167,12 @@ export function SuggestionsPage() {
                     {match.missingOptional.length > 0 && (
                       <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
                     )}
-                    <Link to={`/recipes/${match.recipe.id}`}>View recipe and sources</Link>
+                    <Link
+                      to={`/recipes/${match.recipe.id}`}
+                      state={{ suggestionsSearch: toSearchString(query, sort) }}
+                    >
+                      View recipe and sources
+                    </Link>
                   </article>
                 </li>
               ))}

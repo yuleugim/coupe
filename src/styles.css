@@ -275,7 +275,8 @@ a:hover {
   margin: 18px 0;
 }
 
-.form-stack label {
+.form-stack label,
+.field label {
   color: var(--muted);
   font-family: var(--mono);
   font-size: 11px;
@@ -289,7 +290,8 @@ a:hover {
   gap: 10px;
 }
 
-input {
+input,
+select {
   width: 100%;
   min-height: 42px;
   padding: 10px 12px;
@@ -300,12 +302,22 @@ input {
   font: inherit;
 }
 
+select {
+  color-scheme: dark;
+  cursor: pointer;
+}
+
+input[type="search"] {
+  color-scheme: dark;
+}
+
 input::placeholder {
   color: var(--muted);
 }
 
 /* Inset, because clip-path would cut off an outline drawn outside the box */
 input:focus-visible,
+select:focus-visible,
 button:focus-visible,
 a:focus-visible {
   outline: 2px solid var(--cyan);
@@ -491,10 +503,36 @@ button {
   text-align: center;
 }
 
+.empty-state .button {
+  margin-top: 16px;
+}
+
 .empty-state h1,
 .empty-state h2 {
   margin-bottom: 8px;
   color: var(--text);
+}
+
+.suggestion-controls {
+  display: flex;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.field-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.result-count {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .suggestion-list {
@@ -683,7 +721,8 @@ button {
   }
 
   .page-heading,
-  .form-row {
+  .form-row,
+  .suggestion-controls {
     flex-direction: column;
     align-items: stretch;
   }

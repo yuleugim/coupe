@@ -48,7 +48,7 @@ npm run preview
 - `build` runs `tsc --noEmit` followed by `vite build`, producing static output in `dist`.
 - `preview` runs `vite preview` against that output; it is not a hosted deployment.
 
-Checked on 2026-12-23: validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 6 test files and 32 tests passed; the build passed. Vite still warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
+Checked on 2026-12-23: validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 7 test files and 41 tests passed; the build passed. Vite still warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
 
 ## Recipe data
 

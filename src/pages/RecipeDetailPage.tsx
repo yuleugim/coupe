@@ -1,9 +1,13 @@
-import { Link, useParams } from "react-router-dom";
+import { Link, useLocation, useParams } from "react-router-dom";
 import {
   formatIngredientAmount,
   getRecipeById,
   type CocktailIngredient,
 } from "../lib/recipes";
+
+interface RecipeLocationState {
+  suggestionsSearch?: string;
+}
 
 function ingredientFlags(ingredient: CocktailIngredient): string[] {
   const flags: string[] = [];
@@ -15,6 +19,9 @@ function ingredientFlags(ingredient: CocktailIngredient): string[] {
 
 export function RecipeDetailPage() {
   const { recipeId } = useParams();
+  const location = useLocation();
+  const search = (location.state as RecipeLocationState | null)?.suggestionsSearch ?? "";
+  const suggestionsPath = `/suggestions${search}`;
   const recipe = getRecipeById(recipeId);
 
   if (!recipe) {
@@ -22,7 +29,7 @@ export function RecipeDetailPage() {
       <section className="empty-state">
         <h1>Recipe not found</h1>
         <p>The requested cocktail is not in the Coupe catalog.</p>
-        <Link to="/suggestions">Back to suggestions</Link>
+        <Link to={suggestionsPath}>Back to suggestions</Link>
       </section>
     );
   }
@@ -31,7 +38,7 @@ export function RecipeDetailPage() {
 
   return (
     <article className="recipe-detail" aria-labelledby="recipe-title">
-      <Link to="/suggestions" className="back-link">← Back to suggestions</Link>
+      <Link to={suggestionsPath} className="back-link">← Back to suggestions</Link>
       <header className="recipe-header">
         <p className="eyebrow">Cocktail recipe</p>
         <h1 id="recipe-title">{recipe.name}</h1>

@@ -1,4 +1,5 @@
 import { render, screen, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import {
@@ -92,5 +93,43 @@ describe("suggestions and recipe details with mocked data", () => {
     renderAt("/recipes/not-a-recipe");
 
     expect(await screen.findByRole("heading", { name: "Recipe not found" })).toBeInTheDocument();
+  });
+
+  it("searches, sorts, and keeps both after opening a recipe", async () => {
+    const user = userEvent.setup();
+    setup({ rows: rowsFor(["Gin", "Campari", "Sweet Vermouth"]) });
+    renderAt("/suggestions");
+    const cardNames = () =>
+      within(screen.getByRole("list", { name: "Cocktail suggestions" }))
+        .getAllByRole("heading")
+        .map((heading) => heading.textContent);
+
+    const search = await screen.findByRole("searchbox", { name: "Search" });
+    await user.type(search, "negroni campari");
+    expect(cardNames()[0]).toBe("Negroni");
+    expect(screen.getByText(/^\d+ of 800 cocktails$/)).toBeInTheDocument();
+
+    await user.selectOptions(screen.getByRole("combobox", { name: "Sort by" }), "Name (Z–A)");
+    const sorted = cardNames();
+    expect(sorted).toEqual([...sorted].sort((a, b) => b!.localeCompare(a!)));
+
+    await user.click(screen.getAllByRole("link", { name: "View recipe and sources" })[0]);
+    await user.click(screen.getByRole("link", { name: "← Back to suggestions" }));
+    expect(await screen.findByRole("searchbox", { name: "Search" })).toHaveValue("negroni campari");
+    expect(cardNames()).toEqual(sorted);
+
+    await user.click(screen.getByRole("link", { name: "Suggestions" }));
+    expect(screen.getByRole("searchbox", { name: "Search" })).toHaveValue("");
+    expect(screen.getByText("800 cocktails")).toBeInTheDocument();
+  });
+
+  it("offers to clear a search that finds nothing", async () => {
+    const user = userEvent.setup();
+    setup();
+    renderAt("/suggestions?q=zzzz");
+
+    expect(await screen.findByRole("heading", { name: "No cocktails found" })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Clear search" }));
+    expect(screen.getByText("800 cocktails")).toBeInTheDocument();
   });
 });
