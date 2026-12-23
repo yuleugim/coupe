@@ -16,6 +16,7 @@ export interface CocktailIngredient {
 export interface IngredientOption {
   value: string;
   label: string;
+  names: string[];
   searchTerms: string[];
 }
 
@@ -70,22 +71,23 @@ const ingredientOptionsByName = new Map<string, IngredientOption>();
 for (const cocktail of cocktails) {
   for (const ingredient of cocktail.ingredients) {
     const value = normalizeIngredientName(ingredient.normalizedName);
-    const searchTerms = [
-      ingredient.name,
-      ingredient.normalizedName,
-      ...ingredient.aliases,
-      ...(ingredient.substitutes ?? []),
-    ]
+    const names = [ingredient.name, ingredient.normalizedName, ...ingredient.aliases]
       .map(normalizeIngredientName)
       .filter(Boolean);
+    const searchTerms = [
+      ...names,
+      ...(ingredient.substitutes ?? []).map(normalizeIngredientName).filter(Boolean),
+    ];
     const existing = ingredientOptionsByName.get(value);
 
     if (existing) {
+      existing.names = [...new Set([...existing.names, ...names])];
       existing.searchTerms = [...new Set([...existing.searchTerms, ...searchTerms])];
     } else {
       ingredientOptionsByName.set(value, {
         value,
         label: ingredient.name,
+        names: [...new Set(names)],
         searchTerms: [...new Set(searchTerms)],
       });
     }
@@ -96,13 +98,25 @@ export const ingredientOptions = [...ingredientOptionsByName.values()].sort(
   (a, b) => a.label.localeCompare(b.label) || a.value.localeCompare(b.value),
 );
 
+// Lower ranks come first. Matches that come only from a substitute rank last,
+// so "gin" does not put Tequila Blanco next to Gin.
+function searchRank(option: IngredientOption, query: string): number {
+  if (option.value === query) return 0;
+  if (option.names.includes(query)) return 1;
+  if (option.value.startsWith(query)) return 2;
+  if (option.names.some((name) => ` ${name}`.includes(` ${query}`))) return 3;
+  if (option.names.some((name) => name.includes(query))) return 4;
+  return 5;
+}
+
 export function filterIngredientOptions(query: string): IngredientOption[] {
   const normalizedQuery = normalizeIngredientName(query);
   if (!normalizedQuery) return ingredientOptions;
 
-  return ingredientOptions.filter((option) =>
-    option.searchTerms.some((term) => term.includes(normalizedQuery)),
-  );
+  // The sort is stable, so options with the same rank stay alphabetical.
+  return ingredientOptions
+    .filter((option) => option.searchTerms.some((term) => term.includes(normalizedQuery)))
+    .sort((a, b) => searchRank(a, normalizedQuery) - searchRank(b, normalizedQuery));
 }
 
 export function getRecipeById(id: string | undefined): Cocktail | undefined {

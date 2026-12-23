@@ -104,6 +104,20 @@ describe("bar UI with mocked Supabase queries", () => {
     expect(screen.queryByRole("listbox")).not.toBeInTheDocument();
   });
 
+  it("lists an exact match first and selects it with Enter", async () => {
+    const user = userEvent.setup();
+    setup();
+    renderBar();
+
+    await screen.findByRole("heading", { name: "Your bar is empty" });
+    const input = screen.getByRole("combobox", { name: "Add an ingredient" });
+    await user.type(input, "gin");
+    expect(screen.getAllByRole("option")[0]).toHaveTextContent(/^Gin$/);
+
+    await user.keyboard("{Enter}");
+    expect(input).toHaveValue("Gin");
+  });
+
   it("shows a no-results message and closes the dropdown with Escape", async () => {
     const user = userEvent.setup();
     setup();
