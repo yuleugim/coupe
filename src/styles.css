@@ -498,7 +498,25 @@ button {
 }
 
 .suggestion-list {
-  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.suggestion-list > li {
+  display: grid;
+}
+
+.suggestion-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow-wrap: anywhere;
+}
+
+/* Keeps the link at the bottom, so it lines up across a row of cards */
+.suggestion-card > a {
+  margin-top: auto;
+  padding-top: 8px;
 }
 
 .suggestion-card:hover::before {
@@ -515,10 +533,9 @@ button {
 }
 
 .suggestion-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  display: grid;
+  justify-items: start;
+  gap: 10px;
   margin-bottom: 10px;
 }
 
@@ -637,6 +654,12 @@ button {
   color: var(--muted);
 }
 
+@media (max-width: 960px) {
+  .suggestion-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 720px) {
   .app-header {
     flex-wrap: wrap;
@@ -664,10 +687,11 @@ button {
     flex-direction: column;
     align-items: stretch;
   }
+}
 
-  .suggestion-heading {
-    flex-direction: column;
-    align-items: flex-start;
+@media (max-width: 600px) {
+  .suggestion-list {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
