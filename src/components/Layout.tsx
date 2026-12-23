@@ -1,10 +1,11 @@
 import { Suspense, useState } from "react";
-import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
+import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthProvider";
 import { LicenseNotice } from "./LicenseNotice";
 
 export function Layout() {
-  const { user, signOut } = useAuth();
+  const { user, isGuest, transferError, signOut } = useAuth();
+  const location = useLocation();
   const navigate = useNavigate();
   const [error, setError] = useState<string | null>(null);
 
@@ -24,19 +25,24 @@ export function Layout() {
         <NavLink to="/suggestions" className="brand" aria-label="Coupe suggestions">
           Coupe
         </NavLink>
-        {user && (
-          <nav className="main-nav" aria-label="Main navigation">
-            <NavLink to="/suggestions">Suggestions</NavLink>
-            <NavLink to="/bar">My bar</NavLink>
-          </nav>
-        )}
+        <nav className="main-nav" aria-label="Main navigation">
+          <NavLink to="/suggestions">Suggestions</NavLink>
+          <NavLink to="/bar">My bar</NavLink>
+        </nav>
         {user && (
           <button className="button button-secondary" type="button" onClick={handleSignOut}>
             Log out
           </button>
         )}
+        {isGuest && (
+          <Link className="button button-secondary" to="/login" state={{ from: location }}>
+            Sign in
+          </Link>
+        )}
       </header>
-      {error && <p className="message message-error" role="alert">{error}</p>}
+      {(error || transferError) && (
+        <p className="message message-error" role="alert">{error ?? transferError}</p>
+      )}
       <main className="app-main">
         <Suspense fallback={<p>Loading recipes…</p>}>
           <Outlet />

@@ -1,30 +1,23 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import {
-  listRecipeMarks,
-  noMarks,
-  saveRecipeMark,
-  type RecipeMark,
-  type RecipeMarksById,
-} from "../lib/recipeMarks";
-import { supabase } from "../lib/supabase";
-import { useAuth } from "./AuthProvider";
+import { noMarks, type RecipeMark, type RecipeMarksById } from "../lib/recipeMarks";
+import { useSavedData } from "./useSavedData";
 
 export type ToggleRecipeMark = (recipeId: string, mark: RecipeMark, value: boolean) => void;
 
 export function useRecipeMarks() {
-  const { user } = useAuth();
-  const userId = user?.id;
+  const savedData = useSavedData();
   const [marks, setMarks] = useState<RecipeMarksById>(new Map());
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const saving = useRef(new Set<string>());
 
   useEffect(() => {
-    if (!supabase || !userId) return;
+    if (!savedData) return;
 
     let active = true;
     setReady(false);
-    listRecipeMarks(supabase)
+    savedData
+      .listMarks()
       .then((loaded) => {
         if (!active) return;
         setMarks(loaded);
@@ -37,13 +30,13 @@ export function useRecipeMarks() {
     return () => {
       active = false;
     };
-  }, [userId]);
+  }, [savedData]);
 
   // Shows the change right away and undoes it if saving fails.
   const setMark = useCallback<ToggleRecipeMark>(
     (recipeId, mark, value) => {
       const key = `${mark}:${recipeId}`;
-      if (!supabase || !userId || saving.current.has(key)) return;
+      if (!savedData || saving.current.has(key)) return;
 
       const apply = (nextValue: boolean) =>
         setMarks((current) =>
@@ -56,14 +49,15 @@ export function useRecipeMarks() {
       saving.current.add(key);
       setError(null);
       apply(value);
-      saveRecipeMark(supabase, recipeId, mark, value)
+      savedData
+        .saveMark(recipeId, mark, value)
         .catch(() => {
           apply(!value);
           setError("Could not save that change. Please try again.");
         })
         .finally(() => saving.current.delete(key));
     },
-    [userId],
+    [savedData],
   );
 
   return { marks, ready, error, setMark };

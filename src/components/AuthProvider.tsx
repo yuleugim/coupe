@@ -6,16 +6,22 @@ import {
   type ReactNode,
 } from "react";
 import type { Session, User } from "@supabase/supabase-js";
+import { readGuestRecord, updateGuestRecord } from "../lib/guestStorage";
+import { moveGuestDataToAccount } from "../lib/guestTransfer";
+import { accountData } from "../lib/savedData";
 import { isSupabaseConfigured, supabase } from "../lib/supabase";
 
 interface AuthContextValue {
   session: Session | null;
   user: User | null;
+  isGuest: boolean;
   loading: boolean;
   error: string | null;
+  transferError: string | null;
   isConfigured: boolean;
   signInWithGoogle: (returnPath: string) => Promise<void>;
   signOut: () => Promise<void>;
+  continueAsGuest: () => void;
 }
 
 const AuthContext = createContext<AuthContextValue | undefined>(undefined);
@@ -36,6 +42,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(readSignInError);
+  const [guestActive, setGuestActive] = useState(() => readGuestRecord().active);
+  const [transferError, setTransferError] = useState<string | null>(null);
+  const userId = session?.user.id;
 
   useEffect(() => {
     if (!supabase) {
@@ -77,6 +86,33 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
+  // Pages wait for this, so they never show an account before a guest's data is in it.
+  useEffect(() => {
+    if (!supabase || !userId || !guestActive) return;
+
+    let active = true;
+    setTransferError(null);
+    moveGuestDataToAccount(accountData(supabase), userId)
+      .catch(() => {
+        if (active) {
+          setTransferError(
+            "Could not copy everything saved in this browser to your account. Reload the page to try again.",
+          );
+        }
+      })
+      .finally(() => {
+        if (active) setGuestActive(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [userId, guestActive]);
+
+  function continueAsGuest() {
+    updateGuestRecord(() => ({ active: true }));
+    setGuestActive(true);
+  }
+
   async function signInWithGoogle(returnPath: string) {
     if (!supabase) throw new Error("Supabase is not configured.");
     const { error: authError } = await supabase.auth.signInWithOAuth({
@@ -95,11 +131,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const value: AuthContextValue = {
     session,
     user: session?.user ?? null,
-    loading,
+    isGuest: guestActive && !session,
+    loading: loading || (guestActive && Boolean(session)),
     error,
+    transferError,
     isConfigured: isSupabaseConfigured,
     signInWithGoogle,
     signOut,
+    continueAsGuest,
   };
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

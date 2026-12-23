@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, Navigate, useLocation } from "react-router-dom";
+import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { LicenseNotice } from "../components/LicenseNotice";
 
@@ -19,7 +19,16 @@ function GoogleLogo() {
 }
 
 export function LoginPage() {
-  const { user, loading, error: authError, isConfigured, signInWithGoogle } = useAuth();
+  const {
+    user,
+    isGuest,
+    loading,
+    error: authError,
+    isConfigured,
+    signInWithGoogle,
+    continueAsGuest,
+  } = useAuth();
+  const navigate = useNavigate();
   const location = useLocation();
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -41,6 +50,16 @@ export function LoginPage() {
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Authentication failed.");
       setSubmitting(false);
+    }
+  }
+
+  function handleGuest() {
+    setError(null);
+    try {
+      continueAsGuest();
+      navigate(from, { replace: true });
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Could not continue without an account.");
     }
   }
 
@@ -71,6 +90,23 @@ export function LoginPage() {
           Continue with Google
         </button>
         <p className="auth-note">New to Coupe? This creates your account.</p>
+        {isGuest && (
+          <p className="auth-note">
+            A new account starts with the bar and marks saved in this browser. An account that
+            already has its own keeps those instead.
+          </p>
+        )}
+        <button
+          className="button button-secondary guest-button"
+          type="button"
+          onClick={handleGuest}
+          disabled={submitting}
+        >
+          Continue without an account
+        </button>
+        <p className="auth-note">
+          Your bar is then saved only in this browser. Sign in to use it on all your devices.
+        </p>
       </section>
       <footer className="login-notice">
         <LicenseNotice />

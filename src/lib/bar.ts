@@ -1,26 +1,22 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { saveChange } from "./saveApi";
 
-export interface BarIngredientRow {
+export interface BarIngredient {
   id: string;
-  user_id: string;
   name: string;
   normalized_name: string;
-  created_at: string;
 }
-
-const barColumns = "id, user_id, name, normalized_name, created_at";
 
 export async function listBarIngredients(
   client: SupabaseClient,
-): Promise<BarIngredientRow[]> {
+): Promise<BarIngredient[]> {
   const { data, error } = await client
     .from("bar_ingredients")
-    .select(barColumns)
+    .select("id, name, normalized_name")
     .order("name", { ascending: true });
 
   if (error) throw error;
-  return (data ?? []) as BarIngredientRow[];
+  return (data ?? []) as BarIngredient[];
 }
 
 export async function addBarIngredient(

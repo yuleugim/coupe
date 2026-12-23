@@ -1,10 +1,10 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { useAuth } from "../components/AuthProvider";
 import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { useRecipeMarks } from "../components/useRecipeMarks";
-import { listBarIngredients, type BarIngredientRow } from "../lib/bar";
+import { useSavedData } from "../components/useSavedData";
+import type { BarIngredient } from "../lib/bar";
 import { rankCocktails } from "../lib/matching";
 import { cocktailCatalog, unspecified, type Cocktail } from "../lib/recipes";
 import {
@@ -17,7 +17,6 @@ import {
   toSearchString,
   type SuggestionView,
 } from "../lib/suggestions";
-import { supabase } from "../lib/supabase";
 
 // Drawing thousands of cards at once makes the page slow, so show some at a time.
 const pageSize = 60;
@@ -39,9 +38,8 @@ function CardDetails({ recipe }: { recipe: Cocktail }) {
 }
 
 export function SuggestionsPage() {
-  const { user } = useAuth();
-  const userId = user?.id;
-  const [ingredients, setIngredients] = useState<BarIngredientRow[]>([]);
+  const savedData = useSavedData();
+  const [ingredients, setIngredients] = useState<BarIngredient[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
@@ -75,7 +73,7 @@ export function SuggestionsPage() {
     let active = true;
 
     async function loadBar() {
-      if (!supabase || !userId) {
+      if (!savedData) {
         if (active) {
           setError("Your session is not available. Please log in again.");
           setLoading(false);
@@ -84,7 +82,7 @@ export function SuggestionsPage() {
       }
 
       try {
-        const rows = await listBarIngredients(supabase);
+        const rows = await savedData.listIngredients();
         if (active) setIngredients(rows);
       } catch (cause) {
         if (active) setError(cause instanceof Error ? cause.message : "Could not load your bar.");
@@ -97,7 +95,7 @@ export function SuggestionsPage() {
     return () => {
       active = false;
     };
-  }, [userId]);
+  }, [savedData]);
 
   const matches = useMemo(
     () => rankCocktails(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),

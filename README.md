@@ -1,6 +1,6 @@
 # Coupe
 
-Coupe is a local-first MVP for finding cocktails from a personal ingredient bar. It uses Vite, React, TypeScript, a curated JSON catalog, and Supabase for authentication and user-specific bar data.
+Coupe is a local-first MVP for finding cocktails from a personal ingredient bar. It uses Vite, React, TypeScript, a curated JSON catalog, and Supabase for authentication and user-specific bar data. It also works without an account, with the bar saved in the browser.
 
 ## Local setup
 
@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 14 test files and 127 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after login. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 15 test files and 137 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the login page. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -108,13 +108,22 @@ Add it to the Worker as a secret named `COUPE_SAVE_KEY`; see **Hosting**. For lo
 
 ## Signing in
 
-Google is the only way to log in, and the first login creates the account.
+Google is the only way to log in, and the first login creates the account. People can also choose **Continue without an account**; see **Using Coupe without an account**.
 
 To set up Google for a Supabase project:
 
 1. In Google Auth Platform, create an OAuth client of type **Web application**. Add the app's address as an authorized JavaScript origin, and `https://your-project.supabase.co/auth/v1/callback` as an authorized redirect URI. Request only `openid`, `userinfo.email`, and `userinfo.profile`, and publish the app so anyone can use it.
 2. In Supabase, under Authentication → Providers → Google, switch it on and add the client ID and secret. The secret belongs only there, never in this repository. Switch the **Email** provider off, because the app doesn't use it.
 3. In Supabase, under Authentication → URL Configuration, set the Site URL to the app's address and add that address followed by `/**` to the redirect URLs. For local development, also add `http://localhost:5173/**`. Without it, people come back to the Site URL instead of the page they asked for.
+
+## Using Coupe without an account
+
+Guests get every page. Their bar and marks stay in the browser's local storage, under the key `coupe-guest`, and never reach the endpoint or the database.
+
+An account comes before data in the browser. When a guest signs in:
+
+- If the account has a bar or marks, Coupe uses those. The guest's data stays in the browser, unused, until someone continues without an account there again.
+- If the account is empty, Coupe copies the guest's data into it through the save endpoint and then removes it from the browser. If the copy is interrupted, it continues on the next visit.
 
 ## Vite and client-side routes
 

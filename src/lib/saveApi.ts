@@ -1,5 +1,14 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 
+export class SaveError extends Error {
+  constructor(
+    message: string,
+    readonly status: number,
+  ) {
+    super(message);
+  }
+}
+
 // Sends a change to Coupe's endpoint (see worker/), which checks it before
 // saving. The database does not accept changes sent to it directly.
 export async function saveChange(
@@ -24,5 +33,5 @@ export async function saveChange(
     throw new Error(errorMessage);
   }
   if (response.status === 401) throw new Error("Your session has expired. Please log in again.");
-  if (!response.ok) throw new Error(errorMessage);
+  if (!response.ok) throw new SaveError(errorMessage, response.status);
 }

@@ -95,12 +95,13 @@ describe("authentication UI with a synthetic Supabase user", () => {
     expect(window.location.pathname).toBe("/login");
   });
 
-  it("offers only Google sign-in", async () => {
+  it("offers Google sign-in or no account, and no password", async () => {
     setup(null);
     renderAt("/login");
 
     expect(await screen.findByRole("button", { name: "Continue with Google" })).toBeEnabled();
-    expect(screen.getAllByRole("button")).toHaveLength(1);
+    expect(screen.getByRole("button", { name: "Continue without an account" })).toBeEnabled();
+    expect(screen.getAllByRole("button")).toHaveLength(2);
     expect(screen.queryByLabelText("Password")).not.toBeInTheDocument();
   });
 });
