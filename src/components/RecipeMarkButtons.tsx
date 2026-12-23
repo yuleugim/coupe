@@ -35,7 +35,7 @@ export const RecipeMarkButtons = memo(function RecipeMarkButtons({
       {buttons.map(({ mark, label, icon }) => (
         <button
           key={mark}
-          className={`mark-button mark-${mark}`}
+          className={`toggle-button mark-${mark}`}
           type="button"
           aria-label={`${label}: ${recipeName}`}
           aria-pressed={values[mark]}

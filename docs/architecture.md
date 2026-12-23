@@ -13,7 +13,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
 - **Ingredient search:** Options come from `ingredients.json`. Exact matches are listed first, and matches that come only from a substitute are listed last.
-- **Suggestion search and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, and sorts by best match or name. Every word must match. The page keeps the search and sort order in its URL as `q` and `sort`.
+- **Suggestion search, filters, and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, filters to favorites or recipes not tried yet, and sorts by best match or name. Every word must match. The page keeps its view in the URL as `q`, `sort`, `favorites`, and `untried`.
 - **Recipe details:** Measurements, preparation steps, glass, and garnish information are shown with the source name, direct source URL, original recipe URL, attribution, and reuse note.
 
 ## Suggested structure
@@ -74,7 +74,7 @@ Provider notes reflect cached official documentation reviewed on 2026-12-22. Net
 
 Local checks were run on 2026-12-23, and the remote checks on 2026-12-22:
 
-- **Local checks:** catalog validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 8 test files and 45 tests passed; the build passed. Vite warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
+- **Local checks:** catalog validation passed for 800 recipes, 286 ingredients, 1 source, and 3 fixture cases; all 9 test files and 57 tests passed; the build passed. Vite warns that the main JavaScript chunk is about 1.6 MB (280 kB gzip), above its 500 kB warning threshold.
 - **Remote table and auth:** Supabase auth settings returned HTTP 200; the supplied test user's password login returned HTTP 200; an authenticated read of `public.bar_ingredients` returned HTTP 200. This verifies that the remote table exists and is readable by that user. No remote schema changes were made during this handoff; project/SQL administration access remains unestablished, so the full schema/RLS deployment state is not verified.
 - **Not verified:** UI signup/login/logout, UI bar list/add/remove operations, live suggestions and recipe-link flows, and cross-user RLS isolation. The API login and read do not prove those UI flows or every policy work. No second authorized user was used.
 - **Deployment:** no hosted URL is verified or deployed. `NETLIFY_AUTH_TOKEN`, `CLOUDFLARE_API_TOKEN`, `GITHUB_TOKEN`, and `GH_TOKEN` are not set in this environment. Deployment requires appropriate hosting credentials and project access.

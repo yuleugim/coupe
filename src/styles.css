@@ -565,11 +565,18 @@ button {
   gap: 8px;
 }
 
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
 .recipe-header .mark-buttons {
   margin-top: 14px;
 }
 
-.mark-button {
+.toggle-button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -587,7 +594,7 @@ button {
   transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
 }
 
-.mark-button svg {
+.toggle-button svg {
   width: 16px;
   height: 16px;
   fill: none;
@@ -595,14 +602,20 @@ button {
   stroke-width: 2;
 }
 
-.mark-button:hover:enabled {
+.toggle-button:hover:enabled {
   border-color: var(--cyan);
   color: var(--cyan-bright);
 }
 
-.mark-button:disabled {
+.toggle-button:disabled {
   cursor: not-allowed;
   opacity: 0.5;
+}
+
+.toggle-button[aria-pressed="true"] {
+  border-color: var(--cyan);
+  background: rgba(94, 227, 255, 0.14);
+  color: var(--cyan-bright);
 }
 
 .mark-tried[aria-pressed="true"] {

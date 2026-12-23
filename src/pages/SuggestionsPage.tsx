@@ -7,21 +7,16 @@ import { listBarIngredients, type BarIngredientRow } from "../lib/bar";
 import { rankCocktails } from "../lib/matching";
 import { cocktailCatalog } from "../lib/recipes";
 import {
+  filterMatches,
   parseSort,
+  parseView,
   searchMatches,
   sortMatches,
   sortOptions,
-  type SuggestionSort,
+  toSearchString,
+  type SuggestionView,
 } from "../lib/suggestions";
 import { supabase } from "../lib/supabase";
-
-function toSearchString(query: string, sort: SuggestionSort): string {
-  const params = new URLSearchParams();
-  if (query.trim()) params.set("q", query.trim());
-  if (sort !== "match") params.set("sort", sort);
-  const search = params.toString();
-  return search ? `?${search}` : "";
-}
 
 export function SuggestionsPage() {
   const { user } = useAuth();
@@ -31,26 +26,25 @@ export function SuggestionsPage() {
   const [error, setError] = useState<string | null>(null);
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
   const location = useLocation();
-  const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<SuggestionSort>("match");
+  const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
+  const { query, sort, favoritesOnly, untriedOnly } = view;
   const deferredQuery = useDeferredValue(query);
+  const filtering = favoritesOnly || untriedOnly;
 
-  // Opening the page, or clicking its link again, starts from what the URL says.
+  // Clicking the page's link again starts over from what the URL says.
   useEffect(() => {
-    const params = new URLSearchParams(location.search);
-    setQuery(params.get("q") ?? "");
-    setSort(parseSort(params.get("sort")));
+    setView(parseView(location.search));
   }, [location.key, location.search]);
 
-  function updateView(nextQuery: string, nextSort: SuggestionSort) {
-    setQuery(nextQuery);
-    setSort(nextSort);
+  function updateView(changes: Partial<SuggestionView>) {
+    const nextView = { ...view, ...changes };
+    setView(nextView);
     // Written directly because a router navigation on each keystroke would make
     // typing lag. Going back to this page still restores the search.
     window.history.replaceState(
       window.history.state,
       "",
-      `${location.pathname}${toSearchString(nextQuery, nextSort)}`,
+      `${location.pathname}${toSearchString(nextView)}`,
     );
   }
 
@@ -87,8 +81,15 @@ export function SuggestionsPage() {
     [ingredients],
   );
   const visibleMatches = useMemo(
-    () => sortMatches(searchMatches(matches, deferredQuery), sort),
-    [matches, deferredQuery, sort],
+    () => {
+      const found = searchMatches(matches, deferredQuery);
+      // If marks could not be loaded, show everything instead of an empty list.
+      const filtered = marksReady
+        ? filterMatches(found, marks, { favoritesOnly, untriedOnly })
+        : found;
+      return sortMatches(filtered, sort);
+    },
+    [matches, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
   );
 
   return (
@@ -103,7 +104,7 @@ export function SuggestionsPage() {
 
       {error && <p className="message message-error" role="alert">{error}</p>}
       {marksError && <p className="message message-error" role="alert">{marksError}</p>}
-      {loading ? (
+      {loading || (filtering && !marksReady && !marksError) ? (
         <p>Loading your suggestions…</p>
       ) : (
         <>
@@ -119,7 +120,7 @@ export function SuggestionsPage() {
                 id="suggestion-search"
                 type="search"
                 value={query}
-                onChange={(event) => updateView(event.target.value, sort)}
+                onChange={(event) => updateView({ query: event.target.value })}
                 placeholder="Cocktail or ingredient…"
                 autoComplete="off"
               />
@@ -129,7 +130,7 @@ export function SuggestionsPage() {
               <select
                 id="suggestion-sort"
                 value={sort}
-                onChange={(event) => updateView(query, parseSort(event.target.value))}
+                onChange={(event) => updateView({ sort: parseSort(event.target.value) })}
               >
                 {sortOptions.map((option) => (
                   <option key={option.value} value={option.value}>{option.label}</option>
@@ -137,6 +138,26 @@ export function SuggestionsPage() {
               </select>
             </div>
           </form>
+          <div className="filter-buttons" role="group" aria-label="Show only">
+            <button
+              className="toggle-button"
+              type="button"
+              aria-pressed={favoritesOnly}
+              disabled={!marksReady}
+              onClick={() => updateView({ favoritesOnly: !favoritesOnly })}
+            >
+              Favorites
+            </button>
+            <button
+              className="toggle-button"
+              type="button"
+              aria-pressed={untriedOnly}
+              disabled={!marksReady}
+              onClick={() => updateView({ untriedOnly: !untriedOnly })}
+            >
+              Not tried
+            </button>
+          </div>
           <p className="result-count" aria-live="polite">
             {visibleMatches.length === matches.length
               ? `${matches.length} cocktails`
@@ -145,13 +166,17 @@ export function SuggestionsPage() {
           {visibleMatches.length === 0 ? (
             <div className="empty-state">
               <h2>No cocktails found</h2>
-              <p>Nothing matches “{deferredQuery.trim()}”.</p>
+              <p>
+                {deferredQuery.trim()
+                  ? `Nothing matches “${deferredQuery.trim()}”${filtering ? " with these filters" : ""}.`
+                  : "Nothing matches these filters."}
+              </p>
               <button
                 className="button button-secondary"
                 type="button"
-                onClick={() => updateView("", sort)}
+                onClick={() => updateView({ query: "", favoritesOnly: false, untriedOnly: false })}
               >
-                Clear search
+                {filtering ? "Clear search and filters" : "Clear search"}
               </button>
             </div>
           ) : (
@@ -174,7 +199,7 @@ export function SuggestionsPage() {
                     <div className="suggestion-footer">
                       <Link
                         to={`/recipes/${match.recipe.id}`}
-                        state={{ suggestionsSearch: toSearchString(query, sort) }}
+                        state={{ suggestionsSearch: toSearchString(view) }}
                       >
                         View recipe and sources
                       </Link>

@@ -1,7 +1,9 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
+import { saveRecipeMark } from "../src/lib/recipeMarks";
 import {
   createMockSupabase,
   mockSession,
@@ -87,5 +89,31 @@ describe("tried and favorite recipes", () => {
       "Could not load your tried and favorite recipes.",
     );
     expect(await screen.findByRole("button", { name: "Tried: Margarita" })).toBeDisabled();
+  });
+
+  it("keeps saved marks when the app is opened again", async () => {
+    const user = userEvent.setup();
+    setup("/recipes/negroni");
+    await user.click(await findEnabledButton("Tried: Negroni"));
+    await user.click(await findEnabledButton("Favorite: Negroni"));
+
+    cleanup();
+    render(<App />);
+
+    expect(await findEnabledButton("Tried: Negroni")).toHaveAttribute("aria-pressed", "true");
+    expect(await findEnabledButton("Favorite: Negroni")).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("sends only the mark that changed", async () => {
+    const upsert = vi.fn(async () => ({ error: null }));
+    const client = { from: vi.fn(() => ({ upsert })) } as unknown as SupabaseClient;
+
+    await saveRecipeMark(client, "user-1", "negroni", "favorite", true);
+
+    expect(client.from).toHaveBeenCalledWith("recipe_marks");
+    expect(upsert).toHaveBeenCalledWith(
+      { user_id: "user-1", recipe_id: "negroni", favorite: true },
+      { onConflict: "user_id,recipe_id" },
+    );
   });
 });

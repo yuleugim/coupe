@@ -1,4 +1,5 @@
 import type { RecipeMatch } from "./matching";
+import { noMarks, type RecipeMarksById } from "./recipeMarks";
 import type { Cocktail } from "./recipes";
 
 export const sortOptions = [
@@ -11,6 +12,34 @@ export type SuggestionSort = (typeof sortOptions)[number]["value"];
 
 export function parseSort(value: string | null): SuggestionSort {
   return sortOptions.find((option) => option.value === value)?.value ?? "match";
+}
+
+export interface SuggestionView {
+  query: string;
+  sort: SuggestionSort;
+  favoritesOnly: boolean;
+  untriedOnly: boolean;
+}
+
+export function parseView(search: string): SuggestionView {
+  const params = new URLSearchParams(search);
+  return {
+    query: params.get("q") ?? "",
+    sort: parseSort(params.get("sort")),
+    favoritesOnly: params.get("favorites") === "1",
+    untriedOnly: params.get("untried") === "1",
+  };
+}
+
+export function toSearchString(view: SuggestionView): string {
+  const params = new URLSearchParams();
+  const query = view.query.trim();
+  if (query) params.set("q", query);
+  if (view.sort !== "match") params.set("sort", view.sort);
+  if (view.favoritesOnly) params.set("favorites", "1");
+  if (view.untriedOnly) params.set("untried", "1");
+  const search = params.toString();
+  return search ? `?${search}` : "";
 }
 
 // Ignores case, accents, and punctuation, so "creme" finds "Crème" and
@@ -69,6 +98,19 @@ export function searchMatches(matches: RecipeMatch[], query: string): RecipeMatc
       );
     }, entries)
     .map(({ match }) => match);
+}
+
+// With both filters on, a recipe has to pass both.
+export function filterMatches(
+  matches: RecipeMatch[],
+  marks: RecipeMarksById,
+  { favoritesOnly, untriedOnly }: Pick<SuggestionView, "favoritesOnly" | "untriedOnly">,
+): RecipeMatch[] {
+  if (!favoritesOnly && !untriedOnly) return matches;
+  return matches.filter(({ recipe }) => {
+    const { tried, favorite } = marks.get(recipe.id) ?? noMarks;
+    return (!favoritesOnly || favorite) && (!untriedOnly || !tried);
+  });
 }
 
 // Expects matches in rankCocktails order, which is the "match" order.

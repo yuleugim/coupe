@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { rankCocktails } from "../src/lib/matching";
 import { cocktailCatalog } from "../src/lib/recipes";
-import { parseSort, searchMatches, sortMatches } from "../src/lib/suggestions";
+import {
+  filterMatches,
+  parseSort,
+  parseView,
+  searchMatches,
+  sortMatches,
+  toSearchString,
+} from "../src/lib/suggestions";
 
 const matches = rankCocktails(cocktailCatalog, ["gin", "campari", "sweet vermouth"]);
 const search = (query: string) => searchMatches(matches, query).map(({ recipe }) => recipe);
@@ -57,5 +64,35 @@ describe("suggestion search and sorting", () => {
   it("falls back to best match for an unknown sort", () => {
     expect(parseSort("oops")).toBe("match");
     expect(parseSort(null)).toBe("match");
+  });
+
+  it("filters by favorite, by not tried, and by both together", () => {
+    const marks = new Map([
+      ["negroni", { tried: true, favorite: true }],
+      ["margarita", { tried: false, favorite: true }],
+      ["americano", { tried: true, favorite: false }],
+    ]);
+    const filter = (favoritesOnly: boolean, untriedOnly: boolean) =>
+      filterMatches(matches, marks, { favoritesOnly, untriedOnly }).map(({ recipe }) => recipe.id);
+
+    expect(filter(true, false)).toEqual(["negroni", "margarita"]);
+    expect(filter(true, true)).toEqual(["margarita"]);
+    const untried = filter(false, true);
+    expect(untried).toHaveLength(matches.length - 2);
+    expect(untried).not.toContain("negroni");
+    expect(untried).not.toContain("americano");
+    expect(filter(false, false)).toHaveLength(matches.length);
+  });
+
+  it("reads back the view it writes to the URL", () => {
+    const view = {
+      query: "gin & lime",
+      sort: "name-desc",
+      favoritesOnly: true,
+      untriedOnly: true,
+    } as const;
+
+    expect(parseView(toSearchString(view))).toEqual(view);
+    expect(toSearchString(parseView(""))).toBe("");
   });
 });
