@@ -66,6 +66,7 @@ for (const recipe of catalog.recipes) {
     const label = `${recipe.id} ingredient ${index + 1}`;
     check(typeof ingredient.name === "string" && ingredient.name.length > 0, `${label}: name missing`);
     check(typeof ingredient.normalizedName === "string" && ingredient.normalizedName.length > 0, `${label}: normalizedName missing`);
+    check(ingredient.variant === undefined || (typeof ingredient.variant === "string" && ingredient.variant.length > 0), `${label}: variant must be text`);
     check(Array.isArray(ingredient.aliases) && ingredient.aliases.every((alias) => typeof alias === "string"), `${label}: aliases must be strings`);
     for (const flag of ["required", "optional", "garnish"]) {
       check(typeof ingredient[flag] === "boolean", `${label}: ${flag} must be explicit`);
@@ -129,13 +130,14 @@ check(Array.isArray(ingredientCatalog.ingredients), "ingredients.json: ingredien
 const canonicalNames = new Set();
 const canonicalNameByAlias = new Map();
 for (const ingredient of ingredientCatalog.ingredients) {
-  const { name, normalizedName, aliases, substituteSearchTerms } = ingredient;
+  const { name, normalizedName, aliases, substituteSearchTerms, formerNames = [] } = ingredient;
   const label = `ingredient ${normalizedName}`;
   check(typeof normalizedName === "string" && normalizedName.length > 0, `${label}: normalizedName missing`);
   check(typeof name === "string" && normalize(name) === normalizedName, `${label}: name must normalize to normalizedName`);
   check(!canonicalNames.has(normalizedName), `${label}: duplicate normalizedName`);
   canonicalNames.add(normalizedName);
   check(isStringArray(aliases), `${label}: aliases must be strings`);
+  check(isStringArray(formerNames) && formerNames.every((former) => aliases.includes(normalize(former))), `${label}: formerNames must also be aliases`);
   check(isStringArray(substituteSearchTerms), `${label}: substituteSearchTerms must be strings`);
   for (const alias of [normalizedName, ...aliases]) {
     const other = canonicalNameByAlias.get(alias);

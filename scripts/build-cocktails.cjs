@@ -5,6 +5,7 @@ const path = require("node:path");
 const { buildIndexoticaRecipes, indexoticaSource } = require("./build-indexotica.cjs");
 const { barAssistant, indexotica } = require("./data-sources.cjs");
 const { fetchSource } = require("./fetch-sources.cjs");
+const { addFormerNames, mergeIngredients } = require("./merge-ingredients.cjs");
 
 const defaultOutputDir = path.resolve(__dirname, "../src/data");
 const unspecified = "Not specified";
