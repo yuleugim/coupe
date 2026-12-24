@@ -1085,6 +1085,40 @@ button {
   gap: 8px;
 }
 
+.next-ingredients {
+  margin-bottom: 20px;
+}
+
+.next-ingredients h2 {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-family: var(--label);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Ingredient names, so written as names and not in capitals like the filters */
+.next-ingredients .toggle-button {
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0;
+  text-align: left;
+  text-transform: none;
+}
+
+.next-ingredients .toggle-button span {
+  color: var(--accent);
+}
+
+.next-ingredients-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .recipe-header .mark-buttons {
   margin-top: 14px;
 }

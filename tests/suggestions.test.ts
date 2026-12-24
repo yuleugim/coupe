@@ -88,6 +88,7 @@ describe("suggestion search and sorting", () => {
       sort: "name-desc",
       favoritesOnly: true,
       untriedOnly: true,
+      nextIngredient: "rye whiskey",
       shown: 120,
     } as const;
 

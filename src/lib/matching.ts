@@ -31,12 +31,18 @@ export function toCanonicalName(value: string): string {
   return canonicalNameByAlias.get(name) ?? name;
 }
 
+export function toBarNames(barIngredients: string[]): Set<string> {
+  return new Set(barIngredients.map(toCanonicalName).filter(Boolean));
+}
+
 // A substitute only applies to the recipe that lists it: gin can stand in for
 // tequila in an Old Salt, but not in a Margarita.
+export function getAcceptedNames({ normalizedName, substitutes = [] }: MatchableIngredient): string[] {
+  return [normalizedName, ...substitutes.map(toCanonicalName)];
+}
+
 function findInBar(ingredient: MatchableIngredient, bar: ReadonlySet<string>): string | undefined {
-  return [ingredient.normalizedName, ...(ingredient.substitutes ?? []).map(toCanonicalName)].find(
-    (name) => bar.has(name),
-  );
+  return getAcceptedNames(ingredient).find((name) => bar.has(name));
 }
 
 function evaluateRecipe<Recipe extends MatchableRecipe>(
@@ -77,7 +83,7 @@ export function rankCocktails<Recipe extends MatchableRecipe>(
   catalog: { recipes: Recipe[] },
   barIngredients: string[],
 ): RecipeMatch<Recipe>[] {
-  const bar = new Set(barIngredients.map(toCanonicalName).filter(Boolean));
+  const bar = toBarNames(barIngredients);
 
   return catalog.recipes
     .map((recipe) => evaluateRecipe(recipe, bar))

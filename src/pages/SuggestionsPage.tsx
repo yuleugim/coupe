@@ -4,6 +4,7 @@ import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
 import { HomeIntro } from "../components/HomeIntro";
 import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
+import { NextIngredients } from "../components/NextIngredients";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
 import { CardTastingNotes } from "../components/TastingNotes";
@@ -11,6 +12,7 @@ import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { rankCocktails } from "../lib/matching";
+import { findNextIngredients } from "../lib/nextIngredients";
 import { pages } from "../lib/pages";
 import { getPanelRecipeId, isPlainClick, type PanelState } from "../lib/recipePanel";
 import { cocktailCatalog, getRecipeById, unspecified, type Cocktail } from "../lib/recipes";
@@ -101,16 +103,26 @@ export function SuggestionsPage() {
     () => rankCocktails(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
     [ingredients],
   );
+  const nextIngredients = useMemo(
+    () => findNextIngredients(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
+    [ingredients],
+  );
+  // Nothing once it is in the bar, so the whole list comes back.
+  const selectedNext = nextIngredients.find(({ value }) => value === view.nextIngredient);
+  const narrowed = filtering || selectedNext !== undefined;
   const visibleMatches = useMemo(
     () => {
-      const found = searchMatches(matches, deferredQuery);
+      const possible = selectedNext
+        ? matches.filter(({ recipe }) => selectedNext.recipeIds.has(recipe.id))
+        : matches;
+      const found = searchMatches(possible, deferredQuery);
       // If marks could not be loaded, show everything instead of an empty list.
       const filtered = marksReady
         ? filterMatches(found, marks, { favoritesOnly, untriedOnly })
         : found;
       return sortMatches(filtered, sort);
     },
-    [matches, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
+    [matches, selectedNext, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
   );
 
   const foundCount = visibleMatches.length;
@@ -153,6 +165,11 @@ export function SuggestionsPage() {
               Your bar is empty. Add what you have at home to see the cocktails you can make first, then those that use the most of your bar.
             </div>
           )}
+          <NextIngredients
+            ingredients={nextIngredients}
+            selected={selectedNext}
+            onSelect={(nextIngredient) => updateView({ nextIngredient })}
+          />
           <form className="suggestion-controls" role="search" onSubmit={(event) => event.preventDefault()}>
             <div className="field field-grow">
               <label htmlFor="suggestion-search">Search</label>
@@ -214,15 +231,15 @@ export function SuggestionsPage() {
               <h2>No cocktails found</h2>
               <p>
                 {deferredQuery.trim()
-                  ? `Nothing matches “${deferredQuery.trim()}”${filtering ? " with these filters" : ""}.`
+                  ? `Nothing matches “${deferredQuery.trim()}”${narrowed ? " with these filters" : ""}.`
                   : "Nothing matches these filters."}
               </p>
               <button
                 className="button button-secondary"
                 type="button"
-                onClick={() => updateView({ query: "", favoritesOnly: false, untriedOnly: false })}
+                onClick={() => updateView({ query: "", favoritesOnly: false, untriedOnly: false, nextIngredient: null })}
               >
-                {filtering ? "Clear search and filters" : "Clear search"}
+                {narrowed ? "Clear search and filters" : "Clear search"}
               </button>
             </div>
           ) : (

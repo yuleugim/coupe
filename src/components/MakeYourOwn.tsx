@@ -3,7 +3,9 @@ import type { CocktailIngredient } from "../lib/recipes";
 
 // Under an ingredient that people can make instead of buying. Short recipes fit
 // in the subtitle; longer ones open below it.
-export function MakeYourOwn({ ingredient }: { ingredient: CocktailIngredient }) {
+export function MakeYourOwn({ ingredient }: {
+  ingredient: Pick<CocktailIngredient, "name" | "normalizedName">;
+}) {
   const recipe = getIngredientRecipe(ingredient);
   if (!recipe) return null;
   const { summary, parts, steps, notes, allergens, credit, video } = recipe;

@@ -3,6 +3,7 @@ import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import { glassIcons, preparationIcons } from "../src/components/RecipeIcon";
+import { updateGuestRecord } from "../src/lib/guestStorage";
 import { cocktails, unspecified } from "../src/lib/recipes";
 import {
   createMockSupabase,
@@ -169,6 +170,89 @@ describe("suggestion filters", () => {
 
     expect(await screen.findByText("Showing all cocktails")).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Favorites" })).toBeDisabled();
+  });
+});
+
+describe("what to get next", () => {
+  const negroniBar = {
+    rows: ["Gin", "Campari"].map((name, index) =>
+      makeBarRow({ id: `row-${index}`, name, normalized_name: name.toLowerCase() }),
+    ),
+  };
+  const findSection = async () =>
+    within(await screen.findByRole("region", { name: "What to get next" }));
+
+  it("shows the cocktails an ingredient would make possible, without adding it", async () => {
+    const user = userEvent.setup();
+    const { state } = setup("/suggestions", negroniBar);
+
+    const section = await findSection();
+    expect(section.getAllByRole("button")).toHaveLength(3);
+    const vermouth = section.getByRole("button", { name: /^Sweet Vermouth \d+ more$/i });
+    const promised = Number(vermouth.textContent!.match(/\d+/)![0]);
+    await user.click(vermouth);
+
+    expect(vermouth).toHaveAttribute("aria-pressed", "true");
+    expect(section.getByText(/It isn't in your bar yet/)).toBeInTheDocument();
+    const names = await findCardNames();
+    expect(names).toHaveLength(promised);
+    expect(names).toContain("Negroni");
+    expect(screen.getAllByText("1 missing")).toHaveLength(promised);
+    expect(screen.queryByText("Ready to make")).not.toBeInTheDocument();
+    expect(window.location.search).toBe("?next=sweet+vermouth");
+    expect(state.rows).toHaveLength(2);
+
+    await user.click(vermouth);
+    expect(await findCardNames()).toHaveLength(60);
+    expect(window.location.search).toBe("");
+  });
+
+  it("combines with the search, and clears with it", async () => {
+    const user = userEvent.setup();
+    setup("/suggestions?next=sweet+vermouth&q=negroni", negroniBar);
+
+    expect(await findCardNames()).toContain("Negroni");
+    await user.type(screen.getByRole("searchbox", { name: "Search" }), "zzzz");
+    await user.click(screen.getByRole("button", { name: "Clear search and filters" }));
+    expect(await findCardNames()).toHaveLength(60);
+    expect(window.location.search).toBe("");
+  });
+
+  it("says how to make an ingredient that people can make at home", async () => {
+    setup("/suggestions?next=simple+syrup", {
+      rows: [makeBarRow({ name: "Bourbon whiskey", normalized_name: "bourbon whiskey" })].concat(
+        makeBarRow({ id: "b", name: "Lemon juice", normalized_name: "lemon juice" }),
+      ),
+    });
+
+    expect((await findSection()).getByText("Make your own:")).toBeInTheDocument();
+  });
+
+  it("shows everything again once the ingredient is in the bar", async () => {
+    setup("/suggestions?next=gin", negroniBar);
+
+    expect(await findCardNames()).toHaveLength(60);
+    expect(screen.queryByText(/isn't in your bar yet/)).not.toBeInTheDocument();
+  });
+
+  it.each<[string, MockSupabaseOptions]>([
+    ["someone signed in", {}],
+    ["a guest", { session: null }],
+  ])("stays away while the bar is empty, for %s", async (_who, options) => {
+    setup("/suggestions", options);
+
+    expect(await findCardNames()).toHaveLength(60);
+    expect(screen.queryByText("What to get next")).not.toBeInTheDocument();
+  });
+
+  it("works for guests", async () => {
+    updateGuestRecord(() => ({
+      active: true,
+      ingredients: [{ id: "gin", name: "Gin", normalized_name: "gin" }],
+    }));
+    setup("/", { session: null });
+
+    expect((await findSection()).getAllByRole("button")).toHaveLength(3);
   });
 });
 
