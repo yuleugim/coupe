@@ -1,10 +1,12 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { useAuth } from "../components/AuthProvider";
+import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
+import { HomeIntro } from "../components/HomeIntro";
 import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { useRecipeMarks } from "../components/useRecipeMarks";
-import { useSavedData } from "../components/useSavedData";
-import type { BarIngredient } from "../lib/bar";
+import { useBar } from "../components/useBar";
 import { rankCocktails } from "../lib/matching";
 import { cocktailCatalog, unspecified, type Cocktail } from "../lib/recipes";
 import {
@@ -38,10 +40,9 @@ function CardDetails({ recipe }: { recipe: Cocktail }) {
 }
 
 export function SuggestionsPage() {
-  const savedData = useSavedData();
-  const [ingredients, setIngredients] = useState<BarIngredient[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const { isGuest } = useAuth();
+  const bar = useBar();
+  const { ingredients, loading, error } = bar;
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
   const location = useLocation();
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
@@ -69,34 +70,6 @@ export function SuggestionsPage() {
     );
   }
 
-  useEffect(() => {
-    let active = true;
-
-    async function loadBar() {
-      if (!savedData) {
-        if (active) {
-          setError("Your session is not available. Please log in again.");
-          setLoading(false);
-        }
-        return;
-      }
-
-      try {
-        const rows = await savedData.listIngredients();
-        if (active) setIngredients(rows);
-      } catch (cause) {
-        if (active) setError(cause instanceof Error ? cause.message : "Could not load your bar.");
-      } finally {
-        if (active) setLoading(false);
-      }
-    }
-
-    void loadBar();
-    return () => {
-      active = false;
-    };
-  }, [savedData]);
-
   const matches = useMemo(
     () => rankCocktails(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
     [ingredients],
@@ -115,13 +88,29 @@ export function SuggestionsPage() {
 
   return (
     <section aria-labelledby="suggestions-title">
-      <div className="page-heading">
-        <div>
-          <p className="eyebrow">Made from your bar</p>
-          <h1 id="suggestions-title">Cocktail suggestions</h1>
+      {isGuest ? (
+        <>
+          <HomeIntro />
+          <AddIngredientForm bar={bar} />
+          {ingredients.length > 0 && (
+            <>
+              <BarIngredientList bar={bar} compact />
+              <p className="home-note">
+                Saved only in this browser. <Link to="/login" state={{ from: location }}>Sign in</Link>{" "}
+                to keep your bar and use it on all your devices.
+              </p>
+            </>
+          )}
+        </>
+      ) : (
+        <div className="page-heading">
+          <div>
+            <p className="eyebrow">Made from your bar</p>
+            <h1 id="suggestions-title">Cocktail suggestions</h1>
+          </div>
+          <Link className="button button-secondary" to="/bar">Edit my bar</Link>
         </div>
-        <Link className="button button-secondary" to="/bar">Edit my bar</Link>
-      </div>
+      )}
 
       {error && <p className="message message-error" role="alert">{error}</p>}
       {marksError && <p className="message message-error" role="alert">{marksError}</p>}
@@ -129,7 +118,7 @@ export function SuggestionsPage() {
         <p>Loading your suggestions…</p>
       ) : (
         <>
-          {ingredients.length === 0 && (
+          {!isGuest && ingredients.length === 0 && (
             <div className="message message-warning" role="status">
               Your bar is empty. Add ingredients to get ready-to-make suggestions; cocktails with fewer missing required ingredients appear first.
             </div>

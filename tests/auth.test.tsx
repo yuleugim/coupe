@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
@@ -29,12 +29,13 @@ function renderAt(path: string) {
 }
 
 describe("authentication UI with a synthetic Supabase user", () => {
-  it("redirects a signed-out user from a protected page to login", async () => {
+  it("opens a page without asking a signed-out user to log in", async () => {
     setup(null);
     renderAt("/bar");
 
-    expect(await screen.findByRole("heading", { name: "Log in" })).toBeInTheDocument();
-    expect(window.location.pathname).toBe("/login");
+    expect(await screen.findByRole("heading", { name: "Ingredients I have" })).toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "Sign in" })[0]).toBeInTheDocument();
+    expect(window.location.pathname).toBe("/bar");
   });
 
   it("returns to login after logging out", async () => {
@@ -63,6 +64,7 @@ describe("authentication UI with a synthetic Supabase user", () => {
     const mock = setup(null);
     renderAt("/bar");
 
+    await user.click(within(await screen.findByRole("banner")).getByRole("link", { name: "Sign in" }));
     await user.click(await screen.findByRole("button", { name: "Continue with Google" }));
 
     expect(mock.client.auth.signInWithOAuth).toHaveBeenCalledWith({
@@ -93,6 +95,9 @@ describe("authentication UI with a synthetic Supabase user", () => {
 
     expect(await screen.findByRole("alert")).toHaveTextContent("The user denied access");
     expect(window.location.pathname).toBe("/login");
+
+    await userEvent.setup().click(screen.getByRole("button", { name: "Continue without an account" }));
+    expect(await screen.findByRole("heading", { name: "Ingredients I have" })).toBeInTheDocument();
   });
 
   it("offers Google sign-in or no account, and no password", async () => {

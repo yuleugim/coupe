@@ -2,7 +2,8 @@ import type { BarIngredient } from "./bar";
 import { noMarks, type RecipeMark, type RecipeMarks } from "./recipeMarks";
 
 export interface GuestRecord {
-  // Whether someone is using Coupe without an account in this browser.
+  // Whether the next account to sign in may get this data. Off once an account
+  // had its own, so emptying that account later doesn't bring this back.
   active: boolean;
   // The account this data is being copied to, kept so an interrupted copy can finish.
   copyingTo?: string;
@@ -37,12 +38,28 @@ export function updateGuestRecord(change: (record: GuestRecord) => Partial<Guest
   }
 }
 
+export function hasGuestData({ ingredients, marks }: GuestRecord = readGuestRecord()): boolean {
+  return ingredients.length > 0 || Object.keys(marks).length > 0;
+}
+
+// Runs when someone uses Coupe signed out, since they can see this data again.
+export function offerGuestDataToNextAccount(): void {
+  const record = readGuestRecord();
+  if (record.active || !hasGuestData(record)) return;
+  try {
+    updateGuestRecord(() => ({ active: true }));
+  } catch {
+    // Storage is blocked. Saving something shows the error.
+  }
+}
+
 export function clearGuestRecord(): void {
   localStorage.removeItem(storageKey);
 }
 
 export function addGuestIngredient(name: string, normalizedName: string): void {
   updateGuestRecord(({ ingredients }) => ({
+    active: true,
     ingredients: [
       ...ingredients.filter((ingredient) => ingredient.id !== normalizedName),
       { id: normalizedName, name, normalized_name: normalizedName },
@@ -60,6 +77,9 @@ export function saveGuestMark(recipeId: string, mark: RecipeMark, value: boolean
   updateGuestRecord(({ marks }) => {
     const { [recipeId]: current, ...others } = marks;
     const next = { ...(current ?? noMarks), [mark]: value };
-    return { marks: next.tried || next.favorite ? { ...others, [recipeId]: next } : others };
+    return {
+      active: true,
+      marks: next.tried || next.favorite ? { ...others, [recipeId]: next } : others,
+    };
   });
 }

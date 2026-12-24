@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Coupe — find cocktails from your personal ingredient bar." />
+    <meta name="description" content="Find out what cocktails you can make with the ingredients in your home bar. Free, no account needed." />
     <meta name="theme-color" content="#05080f" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <title>Coupe</title>
+    <title>Coupe: what cocktails can I make from my home bar?</title>
     <script>
       // Sets the theme before the page first draws, so another one doesn't flash.
       // src/lib/theme.ts takes over from here; keep the key and names the same.
@@ -21,11 +21,29 @@
           theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         }
         document.documentElement.dataset.theme = theme;
+        // Every address gets this file, but the introduction below is for the home page.
+        if (location.pathname !== "/") document.documentElement.dataset.innerPage = "";
       })();
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- The same markup as HomePlaceholder in src/components/HomeIntro.tsx, which replaces it. -->
+    <div id="root">
+      <div class="app-shell home-placeholder">
+        <header class="app-header"><a class="brand" href="/">Coupe</a></header>
+        <main class="app-main">
+          <div class="home-intro">
+            <p class="eyebrow">Your home bar</p>
+            <h1 id="suggestions-title">What cocktails can I make?</h1>
+            <p>
+              Add the bottles and mixers you have at home. Coupe shows the cocktail recipes you can
+              make right now, and what you're missing for the rest. It's free, and you don't need an
+              account.
+            </p>
+          </div>
+        </main>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

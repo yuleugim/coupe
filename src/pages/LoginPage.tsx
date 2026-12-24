@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { LicenseNotice } from "../components/LicenseNotice";
+import { hasGuestData } from "../lib/guestStorage";
 
 interface LoginLocationState {
   from?: { pathname?: string };
@@ -21,7 +22,6 @@ function GoogleLogo() {
 export function LoginPage() {
   const {
     user,
-    isGuest,
     loading,
     error: authError,
     isConfigured,
@@ -33,7 +33,7 @@ export function LoginPage() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const from = (location.state as LoginLocationState | null)?.from?.pathname ?? "/suggestions";
+  const from = (location.state as LoginLocationState | null)?.from?.pathname ?? "/";
 
   if (loading) {
     return <main className="app-main"><p>Loading your session…</p></main>;
@@ -54,13 +54,8 @@ export function LoginPage() {
   }
 
   function handleGuest() {
-    setError(null);
-    try {
-      continueAsGuest();
-      navigate(from, { replace: true });
-    } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Could not continue without an account.");
-    }
+    continueAsGuest();
+    navigate(from, { replace: true });
   }
 
   return (
@@ -90,7 +85,7 @@ export function LoginPage() {
           Continue with Google
         </button>
         <p className="auth-note">New to Coupe? This creates your account.</p>
-        {isGuest && (
+        {hasGuestData() && (
           <p className="auth-note">
             A new account starts with the bar and marks saved in this browser. An account that
             already has its own keeps those instead.

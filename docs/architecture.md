@@ -8,9 +8,10 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 
 - **Frontend:** Vite, React, and TypeScript. `npm run dev` starts the development server. `vite.config.ts` enables the React plugin and Vitest jsdom setup; it also runs the save endpoint in development. There is no custom production chunk-size configuration.
 - **Recipe catalog:** `src/data/cocktails.json` and `src/data/ingredients.json` are generated from pinned commits of the Bar Assistant and Indexotica data and imported directly by the frontend. The pages that need them load on demand, so the login page does not wait for the catalog. There is no separate recipe API in the MVP.
-- **Authentication and user data:** Google sign-in through Supabase, which is the only login. An account is optional. See **Signing in** in the README. The public URL and anon key come from `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; no service-role key is used by the frontend.
+- **Authentication and user data:** Google sign-in through Supabase, which is the only login. An account is optional, and nobody has to pass the login page. See **Signing in** in the README. The public URL and anon key come from `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; no service-role key is used by the frontend.
 - **Saving:** The browser reads its own rows from Supabase but can't write to it. Changes go to an endpoint in the Cloudflare Worker (`worker/`), which accepts only ingredients and recipes in the catalogs. It forwards them with the person's own login and a save key, and the database policies require both. This was chosen over a service-role key, because a bug or leak in the endpoint can't expose or change other people's data, and over copying the lists into the database, because the copy would need updating with every recipe change. See **Saving changes** in the README.
 - **Without an account:** Guests' bars and marks are kept in local storage. IndexedDB would add complexity without a benefit for a short list. Pages use the `SavedData` interface, so they don't need to know which place is in use. An account with saved data always wins over the browser's; only an empty account gets a copy. This avoids merging two bars. See **Using Coupe without an account** in the README.
+- **Home page:** Guests' suggestions double as the home page, instead of a separate landing page, so new visitors can try the real app right away. Its introduction is repeated in `index.html` for search engines and AI tools that don't run JavaScript. See **Using Coupe without an account** in the README.
 - **Theme:** Kept in local storage for everyone, not in the account. It works for guests, can differ between devices, and is available before the page first draws; a database setting would arrive after the wrong theme had already shown. A small script in `index.html` sets it first, and `src/lib/theme.ts` takes over. See **Themes** in the README.
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
@@ -40,6 +41,9 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/lib/savedData.ts` — one interface for a bar and marks, kept in an account or in the browser.
 - `src/lib/guestStorage.ts` — reads and changes a guest's data in local storage.
 - `src/lib/guestTransfer.ts` — decides what happens to a guest's data at sign-in.
+- `src/components/SessionGate.tsx` — waits for the session, and sends a failed sign-in to the login page.
+- `src/components/HomeIntro.tsx` — the home page's introduction, repeated in `index.html`.
+- `src/components/useBar.ts` and `src/components/BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
 - `src/lib/theme.ts` — saves and applies the theme, and follows the device's light or dark setting.
 - `src/lib/saveApi.ts` — sends changes to the save endpoint.
 - `worker/` — the save endpoint, and the Vite plugins that give it the catalog names and run it in development.
@@ -74,7 +78,7 @@ VITE_SUPABASE_ANON_KEY=your-public-anon-key
 
 ## Vite output and SPA hosting
 
-The app uses `BrowserRouter` with `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
+The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
 
 Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `index.html` for addresses that don't match a file. It runs the save endpoint only for `/api/` addresses. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
 
@@ -82,7 +86,7 @@ Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 16 test files and 149 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the login page. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 17 test files and 158 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 - **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution

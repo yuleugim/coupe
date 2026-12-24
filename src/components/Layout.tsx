@@ -1,6 +1,7 @@
 import { Suspense, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthProvider";
+import { HomeIntro } from "./HomeIntro";
 import { LicenseNotice } from "./LicenseNotice";
 import { Settings } from "./Settings";
 
@@ -9,6 +10,7 @@ export function Layout() {
   const location = useLocation();
   const navigate = useNavigate();
   const [error, setError] = useState<string | null>(null);
+  const suggestionsPath = isGuest ? "/" : "/suggestions";
 
   async function handleSignOut() {
     setError(null);
@@ -23,11 +25,11 @@ export function Layout() {
   return (
     <div className="app-shell">
       <header className="app-header">
-        <NavLink to="/suggestions" className="brand" aria-label="Coupe suggestions">
+        <NavLink to={suggestionsPath} className="brand" aria-label="Coupe suggestions">
           Coupe
         </NavLink>
         <nav className="main-nav" aria-label="Main navigation">
-          <NavLink to="/suggestions">Suggestions</NavLink>
+          <NavLink to={suggestionsPath}>Suggestions</NavLink>
           <NavLink to="/bar">My bar</NavLink>
         </nav>
         <div className="header-actions">
@@ -48,7 +50,14 @@ export function Layout() {
         <p className="message message-error" role="alert">{error ?? transferError}</p>
       )}
       <main className="app-main">
-        <Suspense fallback={<p>Loading recipes…</p>}>
+        <Suspense
+          fallback={
+            <>
+              {location.pathname === "/" && <HomeIntro />}
+              <p>Loading recipes…</p>
+            </>
+          }
+        >
           <Outlet />
         </Suspense>
       </main>

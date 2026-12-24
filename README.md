@@ -1,6 +1,6 @@
 # Coupe
 
-Coupe is a local-first MVP for finding cocktails from a personal ingredient bar. It uses Vite, React, TypeScript, a curated JSON catalog, and Supabase for authentication and user-specific bar data. It also works without an account, with the bar saved in the browser.
+Coupe is a local-first MVP for finding cocktails from a personal ingredient bar. It uses Vite, React, TypeScript, a curated JSON catalog, and Supabase for authentication and user-specific bar data. New visitors start without an account, with the bar saved in the browser.
 
 ## Local setup
 
@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 16 test files and 149 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the login page. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 17 test files and 158 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -108,7 +108,7 @@ Add it to the Worker as a secret named `COUPE_SAVE_KEY`; see **Hosting**. For lo
 
 ## Signing in
 
-Google is the only way to log in, and the first login creates the account. People can also choose **Continue without an account**; see **Using Coupe without an account**.
+Google is the only way to log in, and the first login creates the account. It is optional; see **Using Coupe without an account**.
 
 To set up Google for a Supabase project:
 
@@ -118,11 +118,15 @@ To set up Google for a Supabase project:
 
 ## Using Coupe without an account
 
-Guests get every page. Their bar and marks stay in the browser's local storage, under the key `coupe-guest`, and never reach the endpoint or the database.
+Everyone who isn't signed in is a guest, and gets every page without passing the login page. For guests, the suggestions are the home page at `/`, with a short introduction and the ingredient picker on top. Signed-in people go from `/` to `/suggestions`.
+
+The introduction is also in `index.html`, so visitors, search engines, and AI tools see it before any JavaScript runs. A test fails when it differs from `src/components/HomeIntro.tsx`, so change both. Cloudflare serves that file for every address, so a small script hides the introduction on the other pages.
+
+Their bar and marks stay in the browser's local storage, under the key `coupe-guest`, and never reach the endpoint or the database.
 
 An account comes before data in the browser. When a guest signs in:
 
-- If the account has a bar or marks, Coupe uses those. The guest's data stays in the browser, unused, until someone continues without an account there again.
+- If the account has a bar or marks, Coupe uses those. The guest's data stays in the browser, unused, until someone uses Coupe signed out there again.
 - If the account is empty, Coupe copies the guest's data into it through the save endpoint and then removes it from the browser. If the copy is interrupted, it continues on the next visit.
 
 ## Themes
@@ -137,7 +141,7 @@ Each theme is one block of tokens at the top of `src/styles.css`. To add another
 
 `vite.config.ts` enables the React plugin and Vitest jsdom setup. It also gives the endpoint its list of ingredients and recipes, and runs the endpoint inside `npm run dev`. There are no custom production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
 
-The app uses `BrowserRouter` with `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
+The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
 
 ## Hosting
 

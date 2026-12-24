@@ -1,5 +1,6 @@
 import {
   clearGuestRecord,
+  hasGuestData,
   readGuestRecord,
   removeGuestIngredient,
   saveGuestMark,
@@ -14,12 +15,12 @@ const savesAtOnce = 6;
 // and the guest's data stays in the browser unused. An empty account gets a
 // copy of it, which is then removed from the browser.
 export async function moveGuestDataToAccount(account: SavedData, userId: string): Promise<void> {
-  const { active, ingredients, marks } = readGuestRecord();
-  if (!active) return;
+  const record = readGuestRecord();
+  if (!record.active) return;
 
-  if (ingredients.length > 0 || Object.keys(marks).length > 0) {
+  if (hasGuestData(record)) {
     // A copy that stopped halfway leaves the account no longer empty.
-    if (readGuestRecord().copyingTo !== userId) {
+    if (record.copyingTo !== userId) {
       const [savedIngredients, savedMarks] = await Promise.all([
         account.listIngredients(),
         account.listMarks(),

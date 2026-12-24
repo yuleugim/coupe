@@ -2,11 +2,12 @@ import {
   createContext,
   useContext,
   useEffect,
+  useRef,
   useState,
   type ReactNode,
 } from "react";
 import type { Session, User } from "@supabase/supabase-js";
-import { readGuestRecord, updateGuestRecord } from "../lib/guestStorage";
+import { offerGuestDataToNextAccount, readGuestRecord } from "../lib/guestStorage";
 import { moveGuestDataToAccount } from "../lib/guestTransfer";
 import { accountData } from "../lib/savedData";
 import { isSupabaseConfigured, supabase } from "../lib/supabase";
@@ -14,6 +15,7 @@ import { isSupabaseConfigured, supabase } from "../lib/supabase";
 interface AuthContextValue {
   session: Session | null;
   user: User | null;
+  // Everyone who isn't signed in uses Coupe as a guest.
   isGuest: boolean;
   loading: boolean;
   error: string | null;
@@ -42,9 +44,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(readSignInError);
-  const [guestActive, setGuestActive] = useState(() => readGuestRecord().active);
+  const [transferPending, setTransferPending] = useState(false);
   const [transferError, setTransferError] = useState<string | null>(null);
+  const sessionUserId = useRef<string | null>(null);
   const userId = session?.user.id;
+  const isGuest = !loading && !session && !error;
 
   useEffect(() => {
     if (!supabase) {
@@ -53,6 +57,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
 
     let active = true;
+
+    function applySession(nextSession: Session | null) {
+      const nextUserId = nextSession?.user.id ?? null;
+      // The same session is reported several times, but its data moves only once.
+      if (nextUserId !== sessionUserId.current) {
+        sessionUserId.current = nextUserId;
+        setTransferPending(nextUserId !== null && readGuestRecord().active);
+      }
+      setSession(nextSession);
+    }
+
     supabase.auth
       .getSession()
       .then(({ data, error: sessionError }) => {
@@ -60,7 +75,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (sessionError) {
           setError(sessionError.message);
         } else {
-          setSession(data.session);
+          applySession(data.session);
         }
         setLoading(false);
       })
@@ -74,7 +89,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_event, nextSession) => {
       if (!active) return;
-      setSession(nextSession);
+      applySession(nextSession);
       // Keep a sign-in error visible until someone is signed in.
       if (nextSession) setError(null);
       setLoading(false);
@@ -88,7 +103,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   // Pages wait for this, so they never show an account before a guest's data is in it.
   useEffect(() => {
-    if (!supabase || !userId || !guestActive) return;
+    if (!supabase || !userId || !transferPending) return;
 
     let active = true;
     setTransferError(null);
@@ -101,16 +116,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         }
       })
       .finally(() => {
-        if (active) setGuestActive(false);
+        if (active) setTransferPending(false);
       });
     return () => {
       active = false;
     };
-  }, [userId, guestActive]);
+  }, [userId, transferPending]);
+
+  useEffect(() => {
+    if (isGuest) offerGuestDataToNextAccount();
+  }, [isGuest]);
 
   function continueAsGuest() {
-    updateGuestRecord(() => ({ active: true }));
-    setGuestActive(true);
+    setError(null);
   }
 
   async function signInWithGoogle(returnPath: string) {
@@ -131,8 +149,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const value: AuthContextValue = {
     session,
     user: session?.user ?? null,
-    isGuest: guestActive && !session,
-    loading: loading || (guestActive && Boolean(session)),
+    isGuest,
+    loading: loading || transferPending,
     error,
     transferError,
     isConfigured: isSupabaseConfigured,

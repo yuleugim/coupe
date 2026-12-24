@@ -1,7 +1,10 @@
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
+import { HomePlaceholder } from "../src/components/HomeIntro";
 import { readGuestRecord, updateGuestRecord, type GuestRecord } from "../src/lib/guestStorage";
 import {
   createMockSupabase,
@@ -54,7 +57,6 @@ describe("using Coupe without an account", () => {
   it("saves the bar in the browser and never contacts the database", async () => {
     const user = userEvent.setup();
     const mock = open("/bar");
-    await user.click(await screen.findByRole("button", { name: "Continue without an account" }));
 
     expect(await screen.findByRole("note")).toHaveTextContent("saved only in this browser");
     await addIngredient("Lime juice");
@@ -103,15 +105,80 @@ describe("using Coupe without an account", () => {
   });
 
   it("explains when the browser blocks storage", async () => {
-    const user = userEvent.setup();
-    open("/login");
     const blocked = vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
       throw new Error("blocked");
     });
+    try {
+      open("/bar");
+      await addIngredient("Lime juice");
+      expect(await screen.findByRole("alert")).toHaveTextContent("did not allow Coupe to save");
+    } finally {
+      blocked.mockRestore();
+    }
+  });
+});
 
-    await user.click(await screen.findByRole("button", { name: "Continue without an account" }));
-    expect(await screen.findByRole("alert")).toHaveTextContent("did not allow Coupe to save");
-    blocked.mockRestore();
+describe("the home page", () => {
+  const homeTitle = { name: "What cocktails can I make?" };
+
+  it("lets a new visitor add ingredients and see matches right away", async () => {
+    const mock = open("/");
+
+    expect(await screen.findByRole("list", { name: "Cocktail suggestions" })).toBeInTheDocument();
+    expect(screen.getAllByRole("heading", homeTitle)).toHaveLength(1);
+    expect(localStorage.getItem("coupe-guest")).toBeNull();
+
+    for (const name of ["Gin", "Campari", "Sweet Vermouth"]) await addIngredient(name);
+    expect(await findBarItems()).toEqual(["Campari", "Gin", "Sweet Vermouth"]);
+    const negroni = (await screen.findByRole("heading", { name: "Negroni" })).closest("article")!;
+    expect(within(negroni).getByText("Ready to make")).toBeInTheDocument();
+    expect(window.location.pathname).toBe("/");
+    expect(mock.client.from).not.toHaveBeenCalled();
+    expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it("copies a new visitor's bar to their new account", async () => {
+    open("/");
+    await addIngredient("Lime juice");
+    expect(await findBarItems()).toEqual(["Lime juice"]);
+
+    cleanup();
+    const mock = open("/", { session: mockSession });
+    expect(await screen.findByRole("heading", { name: "Cocktail suggestions" })).toBeInTheDocument();
+    expect(mock.state.rows.map((row) => row.name)).toEqual(["Lime juice"]);
+    expect(readGuestRecord().ingredients).toEqual([]);
+  });
+
+  it("takes someone who is signed in to their suggestions", async () => {
+    open("/", { session: mockSession });
+
+    expect(await screen.findByRole("link", { name: "Edit my bar" })).toBeInTheDocument();
+    expect(window.location.pathname).toBe("/suggestions");
+    expect(screen.queryByRole("heading", homeTitle)).not.toBeInTheDocument();
+  });
+
+  it("is where a guest's suggestions link leads, with its search", async () => {
+    open("/suggestions?q=gimlet");
+
+    expect(await screen.findByRole("searchbox", { name: "Search" })).toHaveValue("gimlet");
+    expect(window.location.pathname + window.location.search).toBe("/?q=gimlet");
+  });
+
+  it("is skipped by a link to a recipe, which opens without logging in", async () => {
+    open("/recipes/negroni");
+
+    expect(await screen.findByRole("heading", { name: "Negroni" })).toBeInTheDocument();
+    expect(window.location.pathname).toBe("/recipes/negroni");
+  });
+
+  it("has its introduction in index.html, for before Coupe loads", () => {
+    const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
+    const page = new DOMParser().parseFromString(html, "text/html");
+    const { container } = render(<HomePlaceholder />);
+    const tidy = (markup: string) =>
+      markup.replace(/\s+/g, " ").replace(/ ?(<[^>]+>) ?/g, "$1").trim();
+
+    expect(tidy(page.getElementById("root")!.innerHTML)).toBe(tidy(container.innerHTML));
   });
 });
 
@@ -151,6 +218,16 @@ describe("signing in after using Coupe without an account", () => {
 
     expect(await screen.findByRole("heading", { name: "Your bar is empty" })).toBeInTheDocument();
     expect(mock.state.rows).toEqual([]);
+  });
+
+  it("offers the browser's bar again after logging out", async () => {
+    const user = userEvent.setup();
+    updateGuestRecord(() => ({ ...savedAsGuest, active: false }));
+    open("/bar", { session: mockSession });
+    await user.click(await screen.findByRole("button", { name: "Log out" }));
+
+    expect(await screen.findByText(/A new account starts with the bar/)).toBeInTheDocument();
+    await waitFor(() => expect(readGuestRecord().active).toBe(true));
   });
 
   it("keeps what could not be copied and finishes on the next visit", async () => {
