@@ -1,13 +1,17 @@
-import {
-  ingredientCatalog,
-  normalizeIngredientName,
-  type Cocktail,
-  type CocktailCatalog,
-  type CocktailIngredient,
-} from "./recipes";
+import { ingredientCatalog, normalizeIngredientName } from "./ingredients";
+import type { Cocktail, CocktailIngredient } from "./recipes";
 
-export interface RecipeMatch {
-  recipe: Cocktail;
+// What matching reads from a recipe, so the endpoint can use a smaller list.
+export type MatchableIngredient = Pick<
+  CocktailIngredient,
+  "normalizedName" | "optional" | "substitutes"
+>;
+export type MatchableRecipe = Pick<Cocktail, "id" | "name"> & {
+  ingredients: MatchableIngredient[];
+};
+
+export interface RecipeMatch<Recipe extends MatchableRecipe = Cocktail> {
+  recipe: Recipe;
   ready: boolean;
   missingRequired: string[];
   missingOptional: string[];
@@ -20,21 +24,24 @@ const canonicalNameByAlias = new Map(
 );
 
 // Names outside the catalog are kept as they are.
-function toCanonicalName(value: string): string {
+export function toCanonicalName(value: string): string {
   const name = normalizeIngredientName(value);
   return canonicalNameByAlias.get(name) ?? name;
 }
 
 // A substitute only applies to the recipe that lists it: gin can stand in for
 // tequila in an Old Salt, but not in a Margarita.
-function isAvailable(ingredient: CocktailIngredient, bar: ReadonlySet<string>): boolean {
+function isAvailable(ingredient: MatchableIngredient, bar: ReadonlySet<string>): boolean {
   return (
     bar.has(ingredient.normalizedName) ||
     (ingredient.substitutes ?? []).some((substitute) => bar.has(toCanonicalName(substitute)))
   );
 }
 
-function evaluateRecipe(recipe: Cocktail, bar: ReadonlySet<string>): RecipeMatch {
+function evaluateRecipe<Recipe extends MatchableRecipe>(
+  recipe: Recipe,
+  bar: ReadonlySet<string>,
+): RecipeMatch<Recipe> {
   const missingRequired: string[] = [];
   const missingOptional: string[] = [];
 
@@ -59,10 +66,10 @@ function compareText(a: string, b: string): number {
   return a < b ? -1 : 1;
 }
 
-export function rankCocktails(
-  catalog: CocktailCatalog,
+export function rankCocktails<Recipe extends MatchableRecipe>(
+  catalog: { recipes: Recipe[] },
   barIngredients: string[],
-): RecipeMatch[] {
+): RecipeMatch<Recipe>[] {
   const bar = new Set(barIngredients.map(toCanonicalName).filter(Boolean));
 
   return catalog.recipes

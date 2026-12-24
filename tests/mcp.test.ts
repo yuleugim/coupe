@@ -1,0 +1,146 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { cocktails } from "../src/lib/recipes";
+import { toAgentRecipe } from "../worker/agentRecipe";
+import worker from "../worker/index";
+
+const readFile = vi.fn(async (url: URL) => {
+  const id = /^\/recipe-data\/(.+)\.json$/.exec(url.pathname)?.[1];
+  const recipe = cocktails.find((item) => item.id === id);
+  return recipe ? Response.json(toAgentRecipe(recipe)) : new Response(null, { status: 404 });
+});
+
+afterEach(() => {
+  readFile.mockClear();
+  vi.restoreAllMocks();
+});
+
+function post(body: unknown) {
+  return worker.fetch(
+    new Request("https://coupe.example.test/mcp", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        accept: "application/json, text/event-stream",
+        "mcp-protocol-version": "2025-11-25",
+      },
+      body: JSON.stringify(body),
+    }),
+    { ASSETS: { fetch: readFile } },
+  );
+}
+
+async function request(method: string, params: object = {}) {
+  const response = await post({ jsonrpc: "2.0", id: 1, method, params });
+  const text = await response.text();
+  return JSON.parse(/^data: (.+)$/m.exec(text)?.[1] ?? text);
+}
+
+async function callTool(name: string, args: object) {
+  const { result } = await request("tools/call", { name, arguments: args });
+  const text: string = result.content[0].text;
+  return { isError: Boolean(result.isError), text, data: result.isError ? null : JSON.parse(text) };
+}
+
+describe("endpoint for AI agents", () => {
+  it("offers two tools that only read", async () => {
+    const { result } = await request("tools/list");
+    expect(result.tools).toMatchObject([
+      { name: "find_cocktails", annotations: { readOnlyHint: true } },
+      { name: "get_recipe", annotations: { readOnlyHint: true } },
+    ]);
+  });
+
+  it("finds cocktails without a login", async () => {
+    const { data } = await callTool("find_cocktails", {
+      ingredients: ["rum", "limes", "sugar", "mint", "soda water"],
+      max_missing: 0,
+      limit: 25,
+    });
+    expect(data.can_make).toBe(data.cocktails.length);
+    expect(data.cocktails.map(({ id }: { id: string }) => id)).toContain("mojito");
+  });
+
+  it("tells agents to have the person turn sugar into syrup first", async () => {
+    const { result } = await request("tools/list");
+    expect(result.tools[0].description).toMatch(/turn it into syrup first/);
+    expect(result.tools[1].description).toMatch(/make the syrup first/);
+
+    const { data } = await callTool("get_recipe", { id: "daiquiri" });
+    expect(data.if_they_only_have_sugar.make_first).toMatchObject({ item: "simple syrup", from: "sugar" });
+  });
+
+  it("returns a full recipe with its credits", async () => {
+    const { data } = await callTool("get_recipe", { id: "mojito" });
+    expect(data).toMatchObject({
+      name: "Mojito",
+      glass: "Highball",
+      published_in: [{ title: "IBA" }],
+      source: { name: "Bar Assistant data" },
+    });
+    expect(data.ingredients).toHaveLength(5);
+  });
+
+  it("links to the source code in every answer", async () => {
+    vi.resetModules();
+    vi.stubEnv("VITE_SOURCE_CODE_URL", "https://example.test/coupe");
+    const { handleMcp } = await import("../worker/mcp");
+    for (const params of [
+      { name: "find_cocktails", arguments: { ingredients: ["gin"] } },
+      { name: "get_recipe", arguments: { id: "mojito" } },
+    ]) {
+      const response = await handleMcp(
+        new Request("https://coupe.example.test/mcp", {
+          method: "POST",
+          headers: { "content-type": "application/json", accept: "application/json, text/event-stream" },
+          body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params }),
+        }),
+        (path) => readFile(new URL(path, "https://coupe.example.test")),
+      );
+      expect(await response.text()).toContain("https://example.test/coupe");
+    }
+    vi.unstubAllEnvs();
+  });
+
+  it("refuses unknown recipes without looking for a file", async () => {
+    for (const id of ["unknown", "../index", "mojito.json"]) {
+      expect(await callTool("get_recipe", { id })).toMatchObject({ isError: true });
+    }
+    expect(readFile).not.toHaveBeenCalled();
+  });
+
+  it("says so when a recipe file can't be read", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    readFile.mockResolvedValueOnce(new Response(null, { status: 404 }));
+    expect((await callTool("get_recipe", { id: "mojito" })).text).toMatch(/Try again later/);
+  });
+
+  it.each([
+    ["too many ingredients", { ingredients: Array(101).fill("gin") }],
+    ["no ingredients", { ingredients: [] }],
+    ["a very long ingredient", { ingredients: ["x".repeat(81)] }],
+    ["too many missing", { ingredients: ["gin"], max_missing: 4 }],
+    ["too many results", { ingredients: ["gin"], limit: 26 }],
+  ])("refuses %s", async (_case, args) => {
+    expect((await callTool("find_cocktails", args)).isError).toBe(true);
+  });
+
+  it("accepts the longest allowed list and refuses larger requests", async () => {
+    const search = (ingredients: string[]) =>
+      post({
+        jsonrpc: "2.0",
+        id: 1,
+        method: "tools/call",
+        params: { name: "find_cocktails", arguments: { ingredients } },
+      });
+    expect((await search(Array(100).fill("x".repeat(80)))).status).toBe(200);
+    expect((await search(["x".repeat(20_000)])).status).toBe(413);
+  });
+
+  it("leaves saving to the other endpoint", async () => {
+    const response = await worker.fetch(
+      new Request("https://coupe.example.test/api/bar-ingredients", { method: "POST" }),
+      { ASSETS: { fetch: readFile } },
+    );
+    expect(response.status).toBe(401);
+  });
+});

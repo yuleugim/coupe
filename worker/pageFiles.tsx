@@ -108,7 +108,7 @@ export function createPageFiles(indexHtml: string): PageFile[] {
   });
   files.push({
     fileName: "robots.txt",
-    source: `User-agent: *\nDisallow: /api/\n\nSitemap: ${siteAddress}/sitemap.xml\n`,
+    source: `User-agent: *\nDisallow: /api/\nDisallow: /mcp\nDisallow: /recipe-data/\n\nSitemap: ${siteAddress}/sitemap.xml\n`,
   });
   return files;
 }

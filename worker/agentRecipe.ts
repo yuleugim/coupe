@@ -1,0 +1,48 @@
+import { siteAddress } from "../src/lib/pages.ts";
+import type { Cocktail, CocktailIngredient } from "../src/lib/recipes";
+import { makeSimpleSyrup } from "./simpleSyrup.ts";
+
+export function recipeUrl(id: string): string {
+  return `${siteAddress}/recipes/${id}`;
+}
+
+// Leaves out what the source doesn't give, so agents don't repeat
+// "Not specified" as if it were part of the recipe.
+const given = (value: string | undefined) =>
+  value && value !== "Not specified" ? value : undefined;
+
+function toAgentIngredient(ingredient: CocktailIngredient) {
+  const { name, amount, unit, optional, garnish, note, substitutes } = ingredient;
+  return {
+    name,
+    amount: amount ?? undefined,
+    unit: unit ?? undefined,
+    optional: optional || undefined,
+    garnish: garnish || undefined,
+    note: note ?? undefined,
+    substitutes: substitutes?.length ? substitutes : undefined,
+  };
+}
+
+// The full recipe as agents receive it. JSON leaves out undefined values.
+export function toAgentRecipe(recipe: Cocktail) {
+  const syrup = recipe.ingredients.find(({ normalizedName }) => normalizedName === "simple syrup");
+  return {
+    id: recipe.id,
+    name: recipe.name,
+    url: recipeUrl(recipe.id),
+    description: recipe.description,
+    // The tool doesn't know what the person has, so this is a condition.
+    if_they_only_have_sugar: syrup && { make_first: makeSimpleSyrup(syrup) },
+    ingredients: recipe.ingredients.map(toAgentIngredient),
+    method: given(recipe.method),
+    steps: recipe.steps,
+    glass: given(recipe.glass),
+    served_on: given(recipe.servedOn),
+    servings: recipe.servings,
+    garnish: given(recipe.garnish),
+    created_by: recipe.attributions,
+    published_in: recipe.references,
+    source: recipe.source,
+  };
+}

@@ -3,8 +3,11 @@ import type { IncomingMessage } from "node:http";
 import { fileURLToPath } from "node:url";
 import { loadEnv, runnerImport, type Plugin } from "vite";
 import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
+import { toAgentRecipe } from "./agentRecipe.ts";
+import { toIndexedRecipe } from "./recipeIndex.ts";
 
 const moduleId = "virtual:saveable-items";
+const recipeIndexId = "virtual:recipe-index";
 const readData = (file: string) =>
   JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), "utf8"));
 
@@ -47,6 +50,44 @@ export function pageFiles(): Plugin {
           else this.emitFile({ type: "asset", fileName, source });
         }
       },
+    },
+  };
+}
+
+// Gives the endpoint for agents only what matching needs from each recipe.
+export function recipeIndex(): Plugin {
+  return {
+    name: "coupe-recipe-index",
+    resolveId: (id) => (id === recipeIndexId ? `\0${recipeIndexId}` : undefined),
+    load(id) {
+      if (id !== `\0${recipeIndexId}`) return;
+      const { recipes } = readData("cocktails.json") as CocktailCatalog;
+      return `export const recipes = ${JSON.stringify(recipes.map(toIndexedRecipe))};`;
+    },
+  };
+}
+
+// Writes each full recipe to its own file next to the site. The endpoint sends
+// one of them at a time, because reading the whole catalog would take longer
+// than a request may on Cloudflare's free plan.
+export function recipeFiles(): Plugin {
+  let isSiteBuild = false;
+  return {
+    name: "coupe-recipe-files",
+    apply: "build",
+    configResolved(config) {
+      isSiteBuild = !config.build.ssr;
+    },
+    generateBundle() {
+      if (!isSiteBuild) return;
+      const { recipes } = readData("cocktails.json") as CocktailCatalog;
+      for (const recipe of recipes) {
+        this.emitFile({
+          type: "asset",
+          fileName: `recipe-data/${recipe.id}.json`,
+          source: JSON.stringify(toAgentRecipe(recipe)),
+        });
+      }
     },
   };
 }

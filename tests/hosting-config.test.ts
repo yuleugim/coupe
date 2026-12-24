@@ -9,8 +9,9 @@ describe("Cloudflare config", () => {
   it("serves the built site and answers unknown addresses with the not found page", () => {
     expect(config.assets).toEqual({
       directory: "./dist",
+      binding: "ASSETS",
       not_found_handling: "404-page",
-      run_worker_first: ["/api/*"],
+      run_worker_first: ["/api/*", "/mcp"],
     });
   });
 

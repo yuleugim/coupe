@@ -47,10 +47,10 @@ npm run preview
 
 - `validate:cocktails` runs `scripts/validate-cocktails.cjs`. It checks both catalogs: schema, aliases, that `ingredients.json` covers exactly the ingredients the recipes use, ingredient flags, deterministic-ranking fixtures, attribution, source URLs, and the Bar Assistant license notice.
 - `test` runs Vitest with a jsdom environment and `tests/setup.ts`.
-- `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
+- `build` runs `tsc --noEmit`, then builds the site into `dist` and the Worker with both endpoints into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 18 test files and 169 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-24: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 20 test files and 232 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -106,6 +106,24 @@ select private.new_save_key('cloudflare');
 
 Add it to the Worker as a secret named `COUPE_SAVE_KEY`; see **Hosting**. For local development, create another with `new_save_key('local')` and put it in `.env.local`. Running the same line again replaces that key.
 
+## AI agents
+
+AI agents can ask Coupe what someone can make, over the [Model Context Protocol](https://modelcontextprotocol.io) (MCP). The address is `https://coupe.migueluy.workers.dev/mcp`. In Claude, add it as a custom connector without sign-in; in Claude Code, run `claude mcp add --transport http coupe https://coupe.migueluy.workers.dev/mcp`.
+
+| Tool | What it does |
+| --- | --- |
+| `find_cocktails` | Takes a list of ingredients and returns cocktails, those with the fewest missing ingredients first |
+| `get_recipe` | Takes a recipe id and returns the full recipe with its credits |
+
+Anyone can use it without an account. It only reads the public recipes and can't see anyone's bar or marks. Every answer links to `VITE_SOURCE_CODE_URL`.
+
+- **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. Each answer says how every ingredient was read. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
+- **Sugar and simple syrup:** sugar counts as simple syrup, but every affected drink says that the person has to make the syrup first, and how.
+- **Recipe files:** the build writes each recipe to `dist/recipe-data/`, because reading the whole catalog would take longer than a request may on Cloudflare's free plan.
+- **Limits:** 100 ingredients and 25 cocktails per request. There is no rate limit: a refused request would count toward the Worker's daily limit just the same. If agents use up that limit, saving stops until midnight UTC while the pages keep working. To switch agents off, remove `/mcp` from `run_worker_first` in `wrangler.jsonc` and push.
+
+`npm run dev` doesn't run this endpoint. To try it, run `npm run build` and `npx wrangler dev`, then connect to `http://localhost:8787/mcp`.
+
 ## Signing in
 
 Google is the only way to log in, and the first login creates the account. It is optional; see **Using Coupe without an account**.
@@ -155,7 +173,7 @@ The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestio
 
 ## Hosting
 
-Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker serves the files in `dist` and runs the save endpoint for addresses under `/api/`. `wrangler.jsonc` sets both. Pages are plain files, so opening them doesn't count toward the Worker's daily request limit; only saves do.
+Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker serves the files in `dist` and runs the save endpoint for addresses under `/api/` and the one for AI agents at `/mcp`. `wrangler.jsonc` sets all of this. Pages are plain files, so opening them doesn't count toward the Worker's daily request limit; only saves and AI agents do.
 
 Cloudflare's build settings for the `coupe` Worker:
 

@@ -10,7 +10,7 @@ export function PrivacyPage() {
       <article className="card privacy-page">
         <p className="eyebrow">Coupe</p>
         <h1>Privacy policy</h1>
-        <p>Last updated December 23, 2026</p>
+        <p>Last updated December 24, 2026</p>
         <p>
           Coupe is a personal hobby project, not a commercial product or service. It suggests
           cocktails from the ingredients you own. It has no ads and no analytics, and it does not
@@ -41,6 +41,11 @@ export function PrivacyPage() {
             your browser's storage. If you then sign in to an account with nothing saved, they are
             copied to it and removed from your browser. Otherwise they stay there until you clear
             your browser data.
+          </li>
+          <li>
+            <strong>Through an AI agent.</strong> When an AI agent asks Coupe for cocktails, the
+            ingredients it sends are used only to answer. Coupe doesn't store them, and agents
+            can't see your saved bar or your account.
           </li>
         </ul>
 

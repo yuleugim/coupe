@@ -1,14 +1,17 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  // Cloudflare Worker that serves the built site and the endpoint that saves changes.
+  // Cloudflare Worker that serves the built site, the endpoint that saves changes, and
+  // the one for AI agents.
   "name": "coupe",
   "main": "./dist-worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
+    // Lets the endpoint for agents read the recipe files.
+    "binding": "ASSETS",
     // The build makes a file for every page, so any other address is not found.
     "not_found_handling": "404-page",
-    // Everything else is served without running the endpoint.
-    "run_worker_first": ["/api/*"]
+    // Everything else is served without running the Worker.
+    "run_worker_first": ["/api/*", "/mcp"]
   }
 }

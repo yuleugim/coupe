@@ -7,9 +7,10 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 ## Stack and data flow
 
 - **Frontend:** Vite, React, and TypeScript. `npm run dev` starts the development server. `vite.config.ts` enables the React plugin and Vitest jsdom setup; it also runs the save endpoint in development. There is no custom production chunk-size configuration.
-- **Recipe catalog:** `src/data/cocktails.json` and `src/data/ingredients.json` are generated from pinned commits of the Bar Assistant and Indexotica data and imported directly by the frontend. The pages that need them load on demand, so the login page does not wait for the catalog. There is no separate recipe API in the MVP.
+- **Recipe catalog:** `src/data/cocktails.json` and `src/data/ingredients.json` are generated from pinned commits of the Bar Assistant and Indexotica data and imported directly by the frontend. The pages that need them load on demand, so the login page does not wait for the catalog. Only AI agents get recipes from an endpoint.
 - **Authentication and user data:** Google sign-in through Supabase, which is the only login. An account is optional, and nobody has to pass the login page. See **Signing in** in the README. The public URL and anon key come from `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`; no service-role key is used by the frontend.
 - **Saving:** The browser reads its own rows from Supabase but can't write to it. Changes go to an endpoint in the Cloudflare Worker (`worker/`), which accepts only ingredients and recipes in the catalogs. It forwards them with the person's own login and a save key, and the database policies require both. This was chosen over a service-role key, because a bug or leak in the endpoint can't expose or change other people's data, and over copying the lists into the database, because the copy would need updating with every recipe change. See **Saving changes** in the README.
+- **AI agents:** The same Worker answers MCP requests at `/mcp`, without a login and without access to user data. It uses the official MCP server package, which needs no session storage. It shares the matching module with the site, over a smaller list of recipes that the build makes, because parsing the full catalog takes longer than the free plan's 10 ms per request. Broad words such as "rum" are resolved only here; loosening the site's matching would change what people's saved bars mean. See **AI agents** in the README.
 - **Without an account:** Guests' bars and marks are kept in local storage. IndexedDB would add complexity without a benefit for a short list. Pages use the `SavedData` interface, so they don't need to know which place is in use. An account with saved data always wins over the browser's; only an empty account gets a copy. This avoids merging two bars. See **Using Coupe without an account** in the README.
 - **Home page:** Guests' suggestions double as the home page, instead of a separate landing page, so new visitors can try the real app right away. Its introduction is repeated in `index.html` for search engines and AI tools that don't run JavaScript. See **Using Coupe without an account** in the README.
 - **Page files:** The build writes each page's title, description, and text to its own file, because many AI crawlers and link previews don't run JavaScript. This was chosen over building pages in the Worker, because files are free to serve and don't use up the daily requests that saves need. Only well-known recipes may be listed by search engines. See **Titles, search engines, and link previews** in the README.
@@ -35,7 +36,8 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `scripts/update-sources.cjs` — moves to the newest commits and reports the changes (`npm run update:data`).
 - `scripts/validate-cocktails.cjs` — checks both catalogs. It repeats the matching rules in `src/lib/matching.ts`, so change them together.
 - `src/lib/supabase.ts` — public Supabase client and configuration detection.
-- `src/lib/recipes.ts` — catalog types, JSON loading, and ingredient normalization.
+- `src/lib/recipes.ts` — recipe types, JSON loading, and ingredient search options.
+- `src/lib/ingredients.ts` — ingredient catalog and name normalization, kept apart so the Worker can use them without the recipes.
 - `src/lib/matching.ts` — deterministic ranking and missing-ingredient calculation.
 - `src/lib/recipeMarks.ts` — loads and saves tried and favorite marks.
 - `src/lib/bar.ts` — bar-ingredient list, add, and remove operations.
@@ -50,7 +52,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/components/useBar.ts` and `src/components/BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
 - `src/lib/theme.ts` — saves and applies the theme, and follows the device's light or dark setting.
 - `src/lib/saveApi.ts` — sends changes to the save endpoint.
-- `worker/` — the save endpoint, and the Vite plugins that give it the catalog names and run it in development.
+- `worker/` — the save endpoint, the endpoint for AI agents (`mcp.ts`, with its word list in `ingredientWords.ts`), and the Vite plugins that give it the catalog names and run it in development.
 - `src/components/` — reusable layout, status, and recipe UI components. `RecipeIcon.tsx` holds an icon for each preparation and glass; a test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `public/` — the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. It repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
 - `src/pages/` — login, privacy policy, bar, suggestions, and recipe detail routes. Google sign-in requires the public privacy policy, so update it when the app stores something new or uses a new service.
@@ -90,7 +92,7 @@ Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 18 test files and 169 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 20 test files and 232 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 - **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution

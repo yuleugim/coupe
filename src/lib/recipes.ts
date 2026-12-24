@@ -1,5 +1,8 @@
 import catalogJson from "../data/cocktails.json";
-import ingredientsJson from "../data/ingredients.json";
+import { ingredientCatalog, normalizeIngredientName } from "./ingredients";
+
+export { ingredientCatalog, normalizeIngredientName };
+export type { CanonicalIngredient, IngredientCatalog } from "./ingredients";
 
 // How the data says that a source doesn't give a value.
 export const unspecified = "Not specified";
@@ -15,20 +18,6 @@ export interface CocktailIngredient {
   garnish: boolean;
   note: string | null;
   substitutes?: string[];
-}
-
-export interface CanonicalIngredient {
-  name: string;
-  normalizedName: string;
-  aliases: string[];
-  // Substitutes merged from every recipe. For search only: whether one is
-  // acceptable depends on the recipe, so matching must not use these.
-  substituteSearchTerms: string[];
-}
-
-export interface IngredientCatalog {
-  version: number;
-  ingredients: CanonicalIngredient[];
 }
 
 export interface IngredientOption {
@@ -102,11 +91,6 @@ export interface CocktailCatalog {
 
 export const cocktailCatalog = catalogJson as CocktailCatalog;
 export const cocktails = cocktailCatalog.recipes;
-export const ingredientCatalog = ingredientsJson as IngredientCatalog;
-
-export function normalizeIngredientName(value: string): string {
-  return value.trim().toLowerCase().replace(/\s+/g, " ");
-}
 
 export const ingredientOptions: IngredientOption[] = ingredientCatalog.ingredients
   .map(({ name, normalizedName, aliases, substituteSearchTerms }) => {
