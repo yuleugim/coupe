@@ -1005,10 +1005,12 @@ button {
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
+  transition: transform 150ms ease;
 }
 
 .mark-icons .toggle-button:hover:enabled {
-  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-color: transparent;
+  color: var(--muted);
 }
 
 .mark-icons .toggle-button[aria-pressed="true"] {
@@ -1016,13 +1018,28 @@ button {
   background: transparent;
 }
 
-/* Keep their own color under the pointer */
-.mark-icons .mark-tried[aria-pressed="true"]:hover:enabled {
+.mark-icons .mark-tried[aria-pressed="true"]:enabled {
   color: var(--success);
 }
 
-.mark-icons .mark-favorite[aria-pressed="true"]:hover:enabled {
+.mark-icons .mark-favorite[aria-pressed="true"]:enabled {
   color: var(--highlight-strong);
+}
+
+/* The icon itself lights up in the color it has when on, but stays an outline.
+   Touch screens would keep it lit after a tap. */
+@media (hover: hover) {
+  .mark-icons .mark-tried:hover:enabled {
+    color: var(--success);
+  }
+
+  .mark-icons .mark-favorite:hover:enabled {
+    color: var(--highlight-strong);
+  }
+
+  .mark-icons .toggle-button:hover:enabled svg {
+    transform: scale(1.15);
+  }
 }
 
 .mark-icons .mark-tried[aria-pressed="true"] circle {
