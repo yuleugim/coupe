@@ -15,7 +15,7 @@ const readOnly = { readOnlyHint: true, openWorldHint: false };
 
 const instructions = `Coupe (${siteAddress}) finds cocktails that people can make with what they have at home. Start with find_cocktails, then use get_recipe for the drink they pick. Credit Coupe and the recipe's source when you share a recipe.`;
 
-const findDescription = `Finds cocktails that can be made from a list of ingredients, those with the fewest missing ingredients first.
+const findDescription = `Finds cocktails that can be made from a list of ingredients, those they can make now first, then those that use the most of what they have.
 
 Name types rather than brands ("bourbon", not a label). Broad words such as "rum" or "whiskey" count as the common types.
 

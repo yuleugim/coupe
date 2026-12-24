@@ -13,6 +13,8 @@ export type MatchableRecipe = Pick<Cocktail, "id" | "name"> & {
 export interface RecipeMatch<Recipe extends MatchableRecipe = Cocktail> {
   recipe: Recipe;
   ready: boolean;
+  // How many different things from the bar it uses, optional ones included.
+  usedCount: number;
   missingRequired: string[];
   missingOptional: string[];
 }
@@ -31,10 +33,9 @@ export function toCanonicalName(value: string): string {
 
 // A substitute only applies to the recipe that lists it: gin can stand in for
 // tequila in an Old Salt, but not in a Margarita.
-function isAvailable(ingredient: MatchableIngredient, bar: ReadonlySet<string>): boolean {
-  return (
-    bar.has(ingredient.normalizedName) ||
-    (ingredient.substitutes ?? []).some((substitute) => bar.has(toCanonicalName(substitute)))
+function findInBar(ingredient: MatchableIngredient, bar: ReadonlySet<string>): string | undefined {
+  return [ingredient.normalizedName, ...(ingredient.substitutes ?? []).map(toCanonicalName)].find(
+    (name) => bar.has(name),
   );
 }
 
@@ -44,9 +45,14 @@ function evaluateRecipe<Recipe extends MatchableRecipe>(
 ): RecipeMatch<Recipe> {
   const missingRequired: string[] = [];
   const missingOptional: string[] = [];
+  const used = new Set<string>();
 
   for (const ingredient of recipe.ingredients) {
-    if (isAvailable(ingredient, bar)) continue;
+    const owned = findInBar(ingredient, bar);
+    if (owned !== undefined) {
+      used.add(owned);
+      continue;
+    }
 
     // A recipe can list one ingredient twice, such as two brands of rum.
     const missing = ingredient.optional ? missingOptional : missingRequired;
@@ -56,6 +62,7 @@ function evaluateRecipe<Recipe extends MatchableRecipe>(
   return {
     recipe,
     ready: missingRequired.length === 0,
+    usedCount: used.size,
     missingRequired,
     missingOptional,
   };
@@ -76,6 +83,8 @@ export function rankCocktails<Recipe extends MatchableRecipe>(
     .map((recipe) => evaluateRecipe(recipe, bar))
     .sort((a, b) => {
       if (a.ready !== b.ready) return a.ready ? -1 : 1;
+      // Before the number missing, or a small bar gets short recipes that use nothing in it.
+      if (a.usedCount !== b.usedCount) return b.usedCount - a.usedCount;
       if (a.missingRequired.length !== b.missingRequired.length) {
         return a.missingRequired.length - b.missingRequired.length;
       }

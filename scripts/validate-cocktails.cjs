@@ -164,19 +164,21 @@ function makeBarSet(barIngredients) {
 }
 
 // Substitutes apply only to the recipe that lists them (see src/lib/matching.ts).
-function isAvailable(ingredient, bar) {
-  return (
-    bar.has(ingredient.normalizedName) ||
-    (ingredient.substitutes || []).some((substitute) => bar.has(toCanonicalName(substitute)))
-  );
+function findInBar(ingredient, bar) {
+  return [ingredient.normalizedName, ...(ingredient.substitutes || []).map(toCanonicalName)]
+    .find((name) => bar.has(name));
 }
 
 function evaluate(recipe, bar) {
   const missingRequired = [];
   const missingOptional = [];
+  const used = new Set();
   for (const ingredient of recipe.ingredients) {
-    const available = isAvailable(ingredient, bar);
-    if (available) continue;
+    const owned = findInBar(ingredient, bar);
+    if (owned !== undefined) {
+      used.add(owned);
+      continue;
+    }
     // A recipe can list one ingredient twice, such as two brands of rum.
     const missing = ingredient.optional ? missingOptional : missingRequired;
     if (!missing.includes(ingredient.normalizedName)) missing.push(ingredient.normalizedName);
@@ -185,6 +187,7 @@ function evaluate(recipe, bar) {
     id: recipe.id,
     name: recipe.name,
     ready: missingRequired.length === 0,
+    usedCount: used.size,
     missingRequired,
     missingOptional
   };
@@ -196,6 +199,7 @@ function rank(catalogData, barIngredients) {
     .map((recipe) => evaluate(recipe, bar))
     .sort((a, b) => {
       if (a.ready !== b.ready) return a.ready ? -1 : 1;
+      if (a.usedCount !== b.usedCount) return b.usedCount - a.usedCount;
       if (a.missingRequired.length !== b.missingRequired.length) {
         return a.missingRequired.length - b.missingRequired.length;
       }

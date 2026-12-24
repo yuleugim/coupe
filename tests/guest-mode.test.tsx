@@ -6,6 +6,7 @@ import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import { HomePlaceholder } from "../src/components/HomeIntro";
 import { readGuestRecord, updateGuestRecord, type GuestRecord } from "../src/lib/guestStorage";
+import { cocktails } from "../src/lib/recipes";
 import {
   createMockSupabase,
   makeBarRow,
@@ -135,6 +136,21 @@ describe("the home page", () => {
     expect(window.location.pathname).toBe("/");
     expect(mock.client.from).not.toHaveBeenCalled();
     expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it("shows the cocktails that use a guest's only ingredient first", async () => {
+    open("/");
+    await addIngredient("Tea");
+
+    const count = await screen.findByText(/use something from your bar/);
+    const teaCount = Number(count.textContent?.match(/\d+/)?.[0]);
+    expect(teaCount).toBeGreaterThan(0);
+    const list = screen.getByRole("list", { name: "Cocktail suggestions" });
+    const names = within(list).getAllByRole("heading").slice(0, teaCount);
+    for (const { textContent } of names) {
+      const recipe = cocktails.find(({ name }) => name === textContent)!;
+      expect(recipe.ingredients.map(({ normalizedName }) => normalizedName)).toContain("tea");
+    }
   });
 
   it("copies a new visitor's bar to their new account", async () => {

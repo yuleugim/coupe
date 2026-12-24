@@ -112,7 +112,7 @@ AI agents can ask Coupe what someone can make, over the [Model Context Protocol]
 
 | Tool | What it does |
 | --- | --- |
-| `find_cocktails` | Takes a list of ingredients and returns cocktails, those with the fewest missing ingredients first |
+| `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use the most of the list |
 | `get_recipe` | Takes a recipe id and returns the full recipe with its credits |
 
 The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so keep its steps for Claude and ChatGPT up to date. The home page and the footer link to it.

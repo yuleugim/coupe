@@ -85,6 +85,38 @@ describe("deterministic cocktail matching", () => {
     expect(readyWith(requiredFor("margarita"), "margarita")).toBe(true);
   });
 
+  it("puts recipes that use the bar before shorter ones that don't", () => {
+    const matches = rankCocktails(catalog, ["tea"]);
+    const usesTea = matches.map(({ recipe }) =>
+      recipe.ingredients.some((ingredient) => ingredient.normalizedName === "tea"),
+    );
+    const teaCount = usesTea.filter(Boolean).length;
+
+    expect(teaCount).toBeGreaterThan(0);
+    expect(usesTea.lastIndexOf(true)).toBe(teaCount - 1);
+    expect(matches.map((match) => match.usedCount)).toEqual(usesTea.map(Number));
+    // Shorter recipes without tea exist, so the number missing alone would put them first.
+    expect(matches[teaCount].missingRequired.length).toBeLessThan(
+      matches[0].missingRequired.length,
+    );
+  });
+
+  it("puts ready cocktails first, then those that use the most of the bar", () => {
+    const matches = rankCocktails(catalog, ["gin", "campari", "sweet vermouth"]);
+    const place = (id: string) => matches.findIndex((match) => match.recipe.id === id);
+
+    expect(matches[place("negroni")]).toMatchObject({ ready: true, usedCount: 3 });
+    expect(matches[0].usedCount).toBe(3);
+    // Ready with one of the three, so after the Negroni but before what isn't ready.
+    expect(place("indexotica-campari-shakerato")).toBeGreaterThan(place("negroni"));
+    const readyCount = matches.filter((match) => match.ready).length;
+    expect(matches.slice(0, readyCount).every((match) => match.ready)).toBe(true);
+    const others = matches.slice(readyCount).map((match) => match.usedCount);
+    expect(others).toEqual([...others].sort((a, b) => b - a));
+    expect(others[0]).toBe(3);
+    expect(matches).toHaveLength(catalog.recipes.length);
+  });
+
   it("does not need a garnish for a Negroni to be ready", () => {
     const negroni = rankCocktails(catalog, ["gin", "campari", "sweet vermouth"]).find(
       (match) => match.recipe.id === "negroni",

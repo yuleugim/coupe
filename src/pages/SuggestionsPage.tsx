@@ -89,6 +89,8 @@ export function SuggestionsPage() {
     [matches, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
   );
 
+  const usingBarCount = visibleMatches.filter((match) => match.usedCount > 0).length;
+
   return (
     <section aria-labelledby="suggestions-title">
       {isGuest ? (
@@ -175,6 +177,9 @@ export function SuggestionsPage() {
             {visibleMatches.length === matches.length
               ? `${matches.length} cocktails`
               : `${visibleMatches.length} of ${matches.length} cocktails`}
+            {ingredients.length > 0 && visibleMatches.length > 0 && (
+              <span>{` · ${usingBarCount} ${usingBarCount === 1 ? "uses" : "use"} something from your bar`}</span>
+            )}
           </p>
           {visibleMatches.length === 0 ? (
             <div className="empty-state">
