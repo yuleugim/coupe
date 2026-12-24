@@ -2,7 +2,6 @@ import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
-import { cocktails } from "../src/lib/recipes";
 import {
   createMockSupabase,
   makeBarRow,
@@ -150,7 +149,7 @@ describe("suggestions and recipe details with mocked data", () => {
     const search = await screen.findByRole("searchbox", { name: "Search" });
     await user.type(search, "negroni campari");
     expect(cardNames()[0]).toBe("Negroni");
-    expect(screen.getByText(new RegExp(`^\\d+ of ${cocktails.length} cocktails$`))).toBeInTheDocument();
+    expect(screen.getByText(/^\d+ cocktails?$/)).toBeVisible();
 
     await user.selectOptions(screen.getByRole("combobox", { name: "Sort by" }), "Name (Z–A)");
     const sorted = cardNames();
@@ -164,7 +163,7 @@ describe("suggestions and recipe details with mocked data", () => {
 
     await user.click(screen.getByRole("link", { name: "Suggestions" }));
     expect(screen.getByRole("searchbox", { name: "Search" })).toHaveValue("");
-    expect(screen.getByText(`${cocktails.length} cocktails`)).toBeInTheDocument();
+    expect(screen.getByText("Showing all cocktails")).toBeInTheDocument();
   });
 
   it("offers to clear a search that finds nothing", async () => {
@@ -174,6 +173,6 @@ describe("suggestions and recipe details with mocked data", () => {
 
     expect(await screen.findByRole("heading", { name: "No cocktails found" })).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Clear search" }));
-    expect(screen.getByText(`${cocktails.length} cocktails`)).toBeInTheDocument();
+    expect(screen.getByText("Showing all cocktails")).toBeInTheDocument();
   });
 });

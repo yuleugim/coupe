@@ -886,9 +886,20 @@ button {
 }
 
 .result-count {
-  margin: 12px 0;
+  margin: 0 0 0 auto;
   color: var(--muted);
   font-size: 14px;
+}
+
+/* Read by screen readers only */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .suggestion-list {
@@ -921,11 +932,19 @@ button {
   gap: 8px;
 }
 
+.filter-row {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 14px 0 16px;
+}
+
 .filter-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 14px;
 }
 
 .recipe-header .mark-buttons {

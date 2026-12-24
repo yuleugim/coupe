@@ -112,7 +112,8 @@ export function SuggestionsPage() {
     [matches, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
   );
 
-  const usingBarCount = visibleMatches.filter((match) => match.usedCount > 0).length;
+  const foundCount = visibleMatches.length;
+  const showsAll = foundCount === matches.length;
 
   return (
     <section aria-labelledby="suggestions-title">
@@ -176,35 +177,38 @@ export function SuggestionsPage() {
               </select>
             </div>
           </form>
-          <div className="filter-buttons" role="group" aria-label="Show only">
-            <button
-              className="toggle-button"
-              type="button"
-              aria-pressed={favoritesOnly}
-              disabled={!marksReady}
-              onClick={() => updateView({ favoritesOnly: !favoritesOnly })}
+          <div className="filter-row">
+            <div className="filter-buttons" role="group" aria-label="Show only">
+              <button
+                className="toggle-button"
+                type="button"
+                aria-pressed={favoritesOnly}
+                disabled={!marksReady}
+                onClick={() => updateView({ favoritesOnly: !favoritesOnly })}
+              >
+                Favorites
+              </button>
+              <button
+                className="toggle-button"
+                type="button"
+                aria-pressed={untriedOnly}
+                disabled={!marksReady}
+                onClick={() => updateView({ untriedOnly: !untriedOnly })}
+              >
+                Not tried
+              </button>
+            </div>
+            {/* Always here, so screen readers announce every change to the list. */}
+            <p
+              className={showsAll || foundCount === 0 ? "visually-hidden" : "result-count"}
+              aria-live="polite"
             >
-              Favorites
-            </button>
-            <button
-              className="toggle-button"
-              type="button"
-              aria-pressed={untriedOnly}
-              disabled={!marksReady}
-              onClick={() => updateView({ untriedOnly: !untriedOnly })}
-            >
-              Not tried
-            </button>
+              {showsAll
+                ? "Showing all cocktails"
+                : `${foundCount} ${foundCount === 1 ? "cocktail" : "cocktails"}`}
+            </p>
           </div>
-          <p className="result-count" aria-live="polite">
-            {visibleMatches.length === matches.length
-              ? `${matches.length} cocktails`
-              : `${visibleMatches.length} of ${matches.length} cocktails`}
-            {ingredients.length > 0 && visibleMatches.length > 0 && (
-              <span>{` · ${usingBarCount} ${usingBarCount === 1 ? "uses" : "use"} something from your bar`}</span>
-            )}
-          </p>
-          {visibleMatches.length === 0 ? (
+          {foundCount === 0 ? (
             <div className="empty-state">
               <h2>No cocktails found</h2>
               <p>
@@ -256,7 +260,7 @@ export function SuggestionsPage() {
                   </li>
                 ))}
               </ul>
-              {visibleMatches.length > shown && (
+              {foundCount > shown && (
                 <button
                   className="button button-secondary show-more"
                   type="button"

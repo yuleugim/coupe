@@ -142,8 +142,10 @@ describe("the home page", () => {
     open("/");
     await addIngredient("Tea");
 
-    const count = await screen.findByText(/use something from your bar/);
-    const teaCount = Number(count.textContent?.match(/\d+/)?.[0]);
+    expect(await findBarItems()).toEqual(["Tea"]);
+    const teaCount = cocktails.filter(({ ingredients }) =>
+      ingredients.some(({ normalizedName }) => normalizedName === "tea"),
+    ).length;
     expect(teaCount).toBeGreaterThan(0);
     const list = screen.getByRole("list", { name: "Cocktail suggestions" });
     const names = within(list).getAllByRole("heading").slice(0, teaCount);
