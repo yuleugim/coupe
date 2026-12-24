@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Cocktail } from "../lib/recipes";
 import { RecipeBasics } from "./RecipeBasics";
+import { TastingNotes } from "./TastingNotes";
 
 interface RecipeArticleProps {
   recipe: Cocktail;
@@ -19,6 +20,7 @@ export function RecipeArticle({ recipe, backLink, markButtons, error }: RecipeAr
       <header className="recipe-header">
         <p className="eyebrow">Cocktail recipe</p>
         <h1 id="recipe-title">{recipe.name}</h1>
+        <TastingNotes notes={recipe.tastingNotes} />
         {recipe.tags.length > 0 && <p className="tag-list">{recipe.tags.join(" · ")}</p>}
         {markButtons}
       </header>

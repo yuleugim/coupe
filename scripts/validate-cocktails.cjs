@@ -1,6 +1,8 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
+const { noteNames } = require("./tasting-notes.cjs");
+
 const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) =>
   JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
@@ -80,6 +82,11 @@ for (const recipe of catalog.recipes) {
       check(typeof ingredient.unit === "string" && ingredient.unit.length > 0, `${label}: unit missing`);
     }
   }
+
+  check(Array.isArray(recipe.tastingNotes), `tastingNotes must be an array: ${recipe.id}`);
+  const notes = recipe.tastingNotes ?? [];
+  check(notes.every(({ name, estimated }) => noteNames.includes(name) && typeof estimated === "boolean"), `unknown tasting note: ${recipe.id}`);
+  check(new Set(notes.map(({ name }) => name)).size === notes.length, `duplicate tasting note: ${recipe.id}`);
 
   check(Array.isArray(recipe.attributions), `attributions must be an array: ${recipe.id}`);
   check(Array.isArray(recipe.references), `references must be an array: ${recipe.id}`);

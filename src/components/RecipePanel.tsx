@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import type { RecipePageState } from "../lib/recipePanel";
 import type { Cocktail } from "../lib/recipes";
 import { RecipeBasics } from "./RecipeBasics";
+import { TastingNotes } from "./TastingNotes";
 
 interface RecipePanelProps {
   recipe: Cocktail;
@@ -63,6 +64,7 @@ export function RecipePanel({ recipe, suggestionsSearch, markButtons, error }: R
           </button>
         </header>
         <div className="recipe-panel-body">
+          <TastingNotes notes={recipe.tastingNotes} />
           {recipe.tags.length > 0 && <p className="tag-list">{recipe.tags.join(" · ")}</p>}
           {markButtons}
           {error && <p className="message message-error" role="alert">{error}</p>}

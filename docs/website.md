@@ -25,7 +25,7 @@ The settings button in the header opens a panel with four themes: **Match my dev
 
 The choice is kept in the browser's local storage, under the key `coupe-theme`, for guests and accounts alike. Each device can therefore have its own, and it applies before the page first draws. It never reaches the database.
 
-Each theme is a block of tokens at the top of `src/styles.css`; Light and Dark also share one. To add another, add a block there and its name in `src/lib/theme.ts`, `src/components/Settings.tsx`, and the script in `index.html`. `tests/theme.test.tsx` checks that the text in Light and Dark is readable. It doesn't check Cyberpunk, so add a new theme to that test.
+Each theme is a block of tokens at the top of `src/styles.css`; Light and Dark also share one. To add another, add a block there and its name in `src/lib/theme.ts`, `src/components/Settings.tsx`, and the script in `index.html`. `tests/theme.test.tsx` checks that the text in Light and Dark is readable. It doesn't check Cyberpunk, so add a new theme to that test. Tasting notes share one lightness per theme, `--note-lightness`, and `tests/build-tasting-notes.test.js` checks them in all three.
 
 ## Hosting
 

@@ -51,6 +51,12 @@ export interface RecipeReference {
   url: string | null;
 }
 
+export interface TastingNote {
+  name: string;
+  // Worked out from the ingredients, because the source doesn't give it.
+  estimated: boolean;
+}
+
 export interface Cocktail {
   id: string;
   name: string;
@@ -65,7 +71,10 @@ export interface Cocktail {
   // How many drinks the amounts make, when it is more than one.
   servings?: number;
   garnish: string;
+  // Other than tasting notes, such as "IBA Cocktail".
   tags: string[];
+  // The source's own notes come first.
+  tastingNotes: TastingNote[];
   // Who made the drink.
   attributions: RecipeAttribution[];
   // Where the recipe was published.

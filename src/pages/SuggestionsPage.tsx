@@ -6,6 +6,7 @@ import { HomeIntro } from "../components/HomeIntro";
 import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
+import { CardTastingNotes } from "../components/TastingNotes";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
@@ -240,6 +241,7 @@ export function SuggestionsPage() {
                           {match.ready ? "Ready to make" : `${match.missingRequired.length} missing required`}
                         </span>
                       </div>
+                      <CardTastingNotes notes={match.recipe.tastingNotes} />
                       <CardDetails recipe={match.recipe} />
                       {match.missingRequired.length > 0 && (
                         <p><strong>Missing required:</strong> {match.missingRequired.join(", ")}</p>

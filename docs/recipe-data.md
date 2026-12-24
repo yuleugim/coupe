@@ -50,6 +50,16 @@ A brand that is a version of a common ingredient is listed as that ingredient, s
 - Brands that are products of their own, such as Campari, Bénédictine, Chartreuse, and each amaro, stay ingredients. Merging them would suggest drinks that people can't really make. Alcohol-free versions never merge with the real spirit.
 - `ingredients.json` keeps the replaced names as `formerNames`. Bars saved with one keep showing it and it counts as the ingredient, so don't remove names from the list.
 
+## Tasting notes
+
+Every recipe has up to three tasting notes, or more when its source gives more. There are 14: Citrusy, Fruity, Tropical, Sweet, Bitter, Herbal, Spicy, Smoky, Floral, Nutty, Creamy, Coffee, Savory, and Boozy. `scripts/tasting-notes.cjs` adds them when the data is built.
+
+- **From the source:** 513 Bar Assistant recipes have tags that are tasting notes. The build moves those from `tags` to `tastingNotes`, under one name each: "Smokey" becomes Smoky, "Sour" becomes Citrusy. Indexotica has none.
+- **Estimated:** the rest come from what is in the drink and how much of it, and have `estimated` set to `true`. The source's notes always stay and come first. The recipe page and panel say which notes are estimated; cards don't.
+- **Sweet** depends on how much of the drink is sugar, less what its citrus and bitter ingredients balance, so a normal sour isn't Sweet. **Boozy** means nearly all spirits, with next to nothing to lengthen them.
+- **How good they are:** where the source gives at least two notes, about three in four estimated notes are among them. The source is uneven, so this is a rough guide. Boozy can't be checked this way.
+- **To change them:** edit the lists of ingredients or the thresholds in the script and run `npm run build:data`. A new ingredient gets its notes from the words in its name; if those mislead, add it to `exceptions`. A new note also needs a color in `src/styles.css`, which a test checks.
+
 ## Ingredients to make at home
 
 A recipe shows how to make an ingredient under its name, for ingredients that are simple to make instead of buying. This doesn't change which cocktails count as ready to make.
