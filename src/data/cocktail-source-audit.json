@@ -50,18 +50,6 @@
       "restrictions": "Terms prohibit copying or redistributing the catalog and building a competing database or product from it."
     },
     {
-      "name": "SBoudrias/cocktails",
-      "publisher": "SBoudrias",
-      "coverage": "Community cocktail recipe repository",
-      "canonicalUrl": "https://github.com/SBoudrias/cocktails",
-      "termsUrl": "https://github.com/SBoudrias/cocktails",
-      "termsDate": null,
-      "decision": "reference/link",
-      "permittedUse": "Not selected for the MVP seed.",
-      "attribution": "No attribution is needed because no content was copied.",
-      "restrictions": "AGPL-3.0 copyleft and possible source-specific recipe rights; not used."
-    },
-    {
       "name": "Bar Assistant data",
       "publisher": "Bar Assistant",
       "coverage": "Public default cocktail data in the v5 repository",
