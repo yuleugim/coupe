@@ -1,4 +1,5 @@
 import { formerIngredients, ingredients, recipeIds } from "virtual:saveable-items";
+import { maxNoteLength, maxRating } from "../src/lib/recipeMarks";
 import {
   isAgentToken,
   LoginError,
@@ -8,7 +9,8 @@ import {
   type SaveConfig,
 } from "./database";
 
-const maxBodyLength = 1_000;
+// Fits the longest note when each of its characters takes several bytes.
+const maxBodyLength = 4_000;
 const uuidPattern = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 // Former names are still accepted, because a guest who saved one before it was
 // merged takes it along to their account.
@@ -76,7 +78,7 @@ async function readChange(request: Request): Promise<DatabaseRequest> {
     if (typeof recipeId !== "string" || !knownRecipeIds.has(recipeId)) {
       throw new RequestError(400, "Unknown recipe.");
     }
-    if ((mark !== "tried" && mark !== "favorite") || typeof value !== "boolean") {
+    if (typeof mark !== "string" || !isValidMark(mark, value)) {
       throw new RequestError(400, "Invalid mark.");
     }
     // Sends only the mark being changed, so saving one never overwrites the other.
@@ -89,6 +91,23 @@ async function readChange(request: Request): Promise<DatabaseRequest> {
   }
 
   throw new RequestError(404, "Not found.");
+}
+
+function isValidMark(mark: string, value: unknown): boolean {
+  switch (mark) {
+    case "tried":
+    case "favorite":
+      return typeof value === "boolean";
+    case "rating":
+      return (
+        value === null || (Number.isInteger(value) && Number(value) >= 1 && Number(value) <= maxRating)
+      );
+    case "note":
+      // The database can't store a null character.
+      return typeof value === "string" && value.length <= maxNoteLength && !value.includes("\0");
+    default:
+      return false;
+  }
 }
 
 async function readBody(request: Request): Promise<Record<string, unknown>> {

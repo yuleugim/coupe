@@ -24,6 +24,8 @@ export interface MarkRow {
   recipe_id: string;
   tried: boolean;
   favorite: boolean;
+  rating?: number | null;
+  note?: string;
 }
 
 export interface ChangeRow {
@@ -101,7 +103,9 @@ function fakeMarksTable(state: MockState, options: MockSupabaseOptions) {
       options.marksListError
         ? { data: null, error: { message: options.marksListError } }
         : {
-            data: state.marks.filter((row) => row.user_id === state.session?.user.id),
+            data: state.marks
+              .filter((row) => row.user_id === state.session?.user.id)
+              .map((row) => ({ rating: null, note: "", ...row })),
             error: null,
           },
   };

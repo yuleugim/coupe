@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
 import { HomeIntro } from "../components/HomeIntro";
+import { OwnNotes } from "../components/OwnNotes";
 import { RecipeCard } from "../components/RecipeCard";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
@@ -33,7 +34,7 @@ export function SuggestionsPage() {
   usePageTitle(pages[isGuest ? "/" : "/suggestions"].title);
   const bar = useBar();
   const { ingredients, loading, error } = bar;
-  const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
+  const { marks, ready: marksReady, error: marksError, noteStates, setMark } = useRecipeMarks();
   const location = useLocation();
   const navigate = useNavigate();
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
@@ -261,6 +262,16 @@ export function SuggestionsPage() {
             steps: 2,
           }}
           markButtons={markButtons(panelRecipe)}
+          ownNotes={
+            <OwnNotes
+              key={panelRecipe.id}
+              recipeId={panelRecipe.id}
+              marks={marks.get(panelRecipe.id)}
+              ready={marksReady}
+              noteState={noteStates.get(panelRecipe.id)}
+              onChange={setMark}
+            />
+          }
           error={marksError}
         />
       )}

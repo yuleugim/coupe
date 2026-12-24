@@ -136,7 +136,8 @@ create policy "Agents need Coupe's tools and a connection"
   using ((select private.allow_connected_agent()))
   with check ((select private.allow_connected_agent()));
 
--- Which recipes each person has tried or marked as a favorite.
+-- Which recipes each person has tried or marked as a favorite, with their own
+-- rating and note.
 create table if not exists public.recipe_marks (
   user_id uuid not null references auth.users(id) on delete cascade default auth.uid(),
   recipe_id text not null,
@@ -145,6 +146,12 @@ create table if not exists public.recipe_marks (
   created_at timestamptz not null default now(),
   primary key (user_id, recipe_id)
 );
+
+-- What the person thought of the drink. Added later, so existing projects get
+-- them too. The rules below cover every column.
+alter table public.recipe_marks
+  add column if not exists rating smallint check (rating between 1 and 5),
+  add column if not exists note text not null default '' check (char_length(note) <= 500);
 
 alter table public.recipe_marks enable row level security;
 

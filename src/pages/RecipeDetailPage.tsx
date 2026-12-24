@@ -1,4 +1,5 @@
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
+import { OwnNotes } from "../components/OwnNotes";
 import { RecipeArticle } from "../components/RecipeArticle";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { usePageTitle } from "../components/usePageTitle";
@@ -11,7 +12,7 @@ export function RecipeDetailPage() {
   const { recipeId } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
-  const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
+  const { marks, ready: marksReady, error: marksError, noteStates, setMark } = useRecipeMarks();
   const openedFrom = getOpenedFrom(location.state);
   const { path: backPath, name: backName } = openedFrom ?? {
     path: "/suggestions",
@@ -55,6 +56,16 @@ export function RecipeDetailPage() {
           favorite={marks.get(recipe.id)?.favorite ?? false}
           disabled={!marksReady}
           onToggle={setMark}
+        />
+      }
+      ownNotes={
+        <OwnNotes
+          key={recipe.id}
+          recipeId={recipe.id}
+          marks={marks.get(recipe.id)}
+          ready={marksReady}
+          noteState={noteStates.get(recipe.id)}
+          onChange={setMark}
         />
       }
       error={marksError}

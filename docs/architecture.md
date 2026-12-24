@@ -4,7 +4,7 @@
 
 This document says why Coupe is built the way it is, and what each file does. For how to set up, change, or run something, see the other documents listed in the [README](../README.md#documentation).
 
-Coupe is a small app for saving a personal ingredient bar and finding cocktails that can be made from it. The recipe catalog is static; user data is only the personal bar, recipe marks, and notes of what AI agents changed.
+Coupe is a small app for saving a personal ingredient bar and finding cocktails that can be made from it. The recipe catalog is static; user data is only the personal bar, recipe marks with ratings and notes, and a record of what AI agents changed.
 
 ## Decisions
 
@@ -21,6 +21,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Measurements:** Amounts are converted when a recipe is drawn, not in the recipe data, so the source's amounts are kept and rounding never adds up. The choice is kept in local storage, like the theme. The default is each recipe's own amounts, so Coupe doesn't have to guess from a language or location. See [Measurements](website.md#measurements).
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails. Cards show the marks as icon buttons whose tooltips say what a click does; the recipe panel and page label them, which also explains the icons on touch screens, where tooltips never open.
+- **Ratings and notes:** Columns of `recipe_marks` instead of a table of their own, so the same access rules cover them and they load with the marks. They come up on a recipe once it is marked as tried, and stay if that is undone while there is something in them. A note saves by itself, a second after typing stops and when the box or the recipe is left, so closing the panel never loses it. If saving fails, the note stays in the box with a button to try again, while other marks go back to what was saved. A page waits for saves that are still going on before it loads the marks. AI agents can't see or change any of it. Cards don't show ratings.
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails that use the most ingredients from the bar, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
 - **Water and ice:** Everyone is assumed to have plain water and any kind of ice. Matching skips them, so they are never missing and don't change the order, and nobody can add them to a bar. Recipes still list them. Bars that already hold water keep it in the database, unseen, so nothing had to be migrated. Soda water, coconut water, and the like are ordinary ingredients. The names are in `src/lib/always-available.json`, which the validation script also reads.
 - **Ingredient search:** Options come from `ingredients.json`, without water and ice. Exact matches are listed first, and matches that come only from a substitute are listed last.
@@ -60,6 +61,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `HomeIntro.tsx` — the home page's introduction, repeated in `index.html`.
   - `useBar.ts` and `BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
   - `RecipeArticle.tsx` — a recipe's text, used by the app and by the recipe pages' files.
+  - `OwnNotes.tsx` — a person's rating and note on a recipe. `useRecipeMarks.ts` loads and saves them with the other marks.
   - `RecipePanel.tsx` — the panel that shows a recipe over the suggestions. `RecipeBasics.tsx` is the part it shares with the full page.
   - `TastingNotes.tsx` — the notes on cards and recipes, and which are estimated.
   - `SuggestionFilters.tsx` — the menu of filters, and the ones that are on.
@@ -85,7 +87,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `recipePanel.ts` — what the browser's history keeps about an open panel, and which clicks open it.
 - `scrollPositions.ts` — keeps scroll positions for the tab.
 - `savedData.ts` — one interface for a bar and marks, kept in an account or in the browser.
-- `bar.ts` and `recipeMarks.ts` — an account's ingredients, and its tried and favorite marks.
+- `bar.ts` and `recipeMarks.ts` — an account's ingredients, and its tried and favorite marks, ratings, and notes.
 - `guestStorage.ts` and `guestTransfer.ts` — a guest's data in local storage, and what happens to it at sign-in.
 - `saveApi.ts` — sends changes to the save endpoint.
 - `supabase.ts` — public Supabase client and configuration detection.

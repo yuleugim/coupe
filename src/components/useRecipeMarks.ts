@@ -1,26 +1,45 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { noMarks, type RecipeMark, type RecipeMarksById } from "../lib/recipeMarks";
+import {
+  noMarks,
+  type RecipeMark,
+  type RecipeMarks,
+  type RecipeMarksById,
+} from "../lib/recipeMarks";
 import { useSavedData } from "./useSavedData";
 
-export type ToggleRecipeMark = (recipeId: string, mark: RecipeMark, value: boolean) => void;
+export type SetRecipeMark = <Mark extends RecipeMark>(
+  recipeId: string,
+  mark: Mark,
+  value: RecipeMarks[Mark],
+) => void;
+
+export type NoteState = "saved" | "failed";
+
+// The last save of each mark that is still going on. Kept outside the pages, so
+// the next page waits for a note that is saved while leaving this one.
+const saves = new Map<string, Promise<void>>();
 
 export function useRecipeMarks() {
   const savedData = useSavedData();
   const [marks, setMarks] = useState<RecipeMarksById>(new Map());
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const saving = useRef(new Set<string>());
+  const [noteStates, setNoteStates] = useState<ReadonlyMap<string, NoteState>>(new Map());
+  // The marks as they are saved, to go back to when a change can't be.
+  const saved = useRef(new Map<string, RecipeMarks>());
 
   useEffect(() => {
     if (!savedData) return;
 
     let active = true;
     setReady(false);
-    savedData
-      .listMarks()
+    Promise.allSettled(saves.values())
+      .then(() => savedData.listMarks())
       .then((loaded) => {
         if (!active) return;
+        saved.current = new Map(loaded);
         setMarks(loaded);
+        setNoteStates(new Map());
         setError(null);
         setReady(true);
       })
@@ -32,33 +51,62 @@ export function useRecipeMarks() {
     };
   }, [savedData]);
 
-  // Shows the change right away and undoes it if saving fails.
-  const setMark = useCallback<ToggleRecipeMark>(
+  // Shows the change right away. If saving fails, it is undone, except for a
+  // note, because nobody wants to write that again.
+  const setMark = useCallback<SetRecipeMark>(
     (recipeId, mark, value) => {
-      const key = `${mark}:${recipeId}`;
-      if (!savedData || saving.current.has(key)) return;
+      if (!savedData) return;
 
-      const apply = (nextValue: boolean) =>
-        setMarks((current) =>
-          new Map(current).set(recipeId, {
-            ...(current.get(recipeId) ?? noMarks),
-            [mark]: nextValue,
-          }),
-        );
+      const change = (current: RecipeMarksById, nextValue: typeof value) =>
+        new Map(current).set(recipeId, {
+          ...(current.get(recipeId) ?? noMarks),
+          [mark]: nextValue,
+        });
+      const showNoteState = (state?: NoteState) => {
+        if (mark !== "note") return;
+        setNoteStates((current) => {
+          const next = new Map(current);
+          if (state) next.set(recipeId, state);
+          else next.delete(recipeId);
+          return next;
+        });
+      };
 
-      saving.current.add(key);
       setError(null);
-      apply(value);
-      savedData
-        .saveMark(recipeId, mark, value)
-        .catch(() => {
-          apply(!value);
-          setError("Could not save that change. Please try again.");
-        })
-        .finally(() => saving.current.delete(key));
+      setMarks((current) => change(current, value));
+      showNoteState();
+
+      // One at a time, so an earlier change never replaces a later one.
+      const key = `${mark}:${recipeId}`;
+      const save = (saves.get(key) ?? Promise.resolve())
+        .catch(() => {})
+        .then(() => savedData.saveMark(recipeId, mark, value));
+      saves.set(key, save);
+      const isLast = () => saves.get(key) === save;
+      save
+        .then(
+          () => {
+            saved.current = change(saved.current, value);
+            if (isLast()) showNoteState("saved");
+          },
+          () => {
+            if (!isLast()) return;
+            if (mark === "note") {
+              showNoteState("failed");
+              setError("Could not save your note.");
+              return;
+            }
+            const before = (saved.current.get(recipeId) ?? noMarks)[mark];
+            setMarks((current) => change(current, before));
+            setError("Could not save that change. Please try again.");
+          },
+        )
+        .finally(() => {
+          if (isLast()) saves.delete(key);
+        });
     },
     [savedData],
   );
 
-  return { marks, ready, error, setMark };
+  return { marks, ready, error, noteStates, setMark };
 }

@@ -10,6 +10,7 @@ import {
 } from "../lib/recipePanel";
 import { cocktailCatalog, cocktails, getRecipeById, type Cocktail } from "../lib/recipes";
 import { MakeYourOwn } from "./MakeYourOwn";
+import { OwnNotes } from "./OwnNotes";
 import { RecipeCard } from "./RecipeCard";
 import { RecipeMarkButtons } from "./RecipeMarkButtons";
 import { FullRecipeLink, PanelRecipe } from "./RecipePanel";
@@ -68,7 +69,7 @@ function NextIngredientPanel({ ingredient, barNames }: {
 }) {
   const { pathname, state } = useLocation();
   const navigate = useNavigate();
-  const { marks, ready, error, setMark } = useRecipeMarks();
+  const { marks, ready, error, noteStates, setMark } = useRecipeMarks();
   const list = useRef<HTMLUListElement>(null);
   const recipe = getRecipeById(getPanelRecipeId(state));
 
@@ -129,7 +130,21 @@ function NextIngredientPanel({ ingredient, barNames }: {
           />
         }
       >
-        <PanelRecipe recipe={recipe} markButtons={markButtons(recipe)} error={error} />
+        <PanelRecipe
+          recipe={recipe}
+          markButtons={markButtons(recipe)}
+          ownNotes={
+            <OwnNotes
+              key={recipe.id}
+              recipeId={recipe.id}
+              marks={marks.get(recipe.id)}
+              ready={ready}
+              noteState={noteStates.get(recipe.id)}
+              onChange={setMark}
+            />
+          }
+          error={error}
+        />
       </SidePanel>
     );
   }

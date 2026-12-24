@@ -27,6 +27,15 @@ describe("privacy policy", () => {
     expect(window.location.pathname).toBe("/privacy");
   });
 
+  it("says that ratings and notes are stored, with and without an account", async () => {
+    renderAt("/privacy", null);
+
+    const items = (await screen.findAllByRole("listitem")).map((item) => item.textContent);
+    for (const start of ["What you save.", "Without an account."]) {
+      expect(items.find((text) => text?.startsWith(start))).toMatch(/ratings and notes/);
+    }
+  });
+
   it("is linked from the login page", async () => {
     const user = userEvent.setup();
     renderAt("/login", null);

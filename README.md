@@ -25,7 +25,7 @@ You need Node.js 22.22.2 or later in version 22, 24.15 or later in version 24, o
    ```
 
 2. Create a Supabase project and set up Google login; see [Signing in](docs/accounts.md#signing-in).
-3. Run `supabase/schema.sql` in the Supabase SQL editor. It creates the tables for bars, tried and favorite recipes, and what AI agents changed, together with their access rules. It is safe to run again on an existing project.
+3. Run `supabase/schema.sql` in the Supabase SQL editor. It creates the tables for bars, tried and favorite recipes with ratings and notes, and what AI agents changed, together with their access rules. It is safe to run again on an existing project.
 4. Copy `.env.example` to `.env.local`. On Windows PowerShell:
 
    ```powershell

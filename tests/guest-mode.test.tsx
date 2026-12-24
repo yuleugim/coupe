@@ -213,6 +213,25 @@ describe("signing in after using Coupe without an account", () => {
     expect(readGuestRecord()).toMatchObject({ active: false, ingredients: [], marks: {} });
   });
 
+  it("copies ratings and notes, also of a drink that isn't marked", async () => {
+    const marks = {
+      negroni: { tried: true, rating: 4, note: "Less syrup next time" },
+      margarita: { note: "Ask Sam about this one" },
+    };
+    updateGuestRecord(() => ({ active: true, marks }));
+    const mock = open("/bar", { session: mockSession });
+
+    expect(await screen.findByRole("heading", { name: "Your bar is empty" })).toBeInTheDocument();
+    expect(mock.state.marks).toHaveLength(2);
+    expect(mock.state.marks).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ user_id: mockUser.id, recipe_id: "negroni", ...marks.negroni }),
+        expect.objectContaining({ user_id: mockUser.id, recipe_id: "margarita", ...marks.margarita }),
+      ]),
+    );
+    expect(readGuestRecord()).toMatchObject({ active: false, marks: {} });
+  });
+
   it.each<[string, MockSupabaseOptions]>([
     ["a bar", { rows: [makeBarRow({ name: "Rum", normalized_name: "rum" })] }],
     [

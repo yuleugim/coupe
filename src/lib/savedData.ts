@@ -9,8 +9,10 @@ import {
 } from "./guestStorage";
 import {
   listRecipeMarks,
+  noMarks,
   saveRecipeMark,
   type RecipeMark,
+  type RecipeMarks,
   type RecipeMarksById,
 } from "./recipeMarks";
 
@@ -21,7 +23,11 @@ export interface SavedData {
   addIngredient(name: string, normalizedName: string): Promise<void>;
   removeIngredient(id: string): Promise<void>;
   listMarks(): Promise<RecipeMarksById>;
-  saveMark(recipeId: string, mark: RecipeMark, value: boolean): Promise<void>;
+  saveMark<Mark extends RecipeMark>(
+    recipeId: string,
+    mark: Mark,
+    value: RecipeMarks[Mark],
+  ): Promise<void>;
 }
 
 // Water and ice could be saved before Coupe took them for granted. They stay
@@ -46,6 +52,9 @@ export const guestData: SavedData = {
     ),
   addIngredient: async (name, normalizedName) => addGuestIngredient(name, normalizedName),
   removeIngredient: async (id) => removeGuestIngredient(id),
-  listMarks: async () => new Map(Object.entries(readGuestRecord().marks)),
+  listMarks: async () =>
+    new Map(
+      Object.entries(readGuestRecord().marks).map(([id, marks]) => [id, { ...noMarks, ...marks }]),
+    ),
   saveMark: async (recipeId, mark, value) => saveGuestMark(recipeId, mark, value),
 };

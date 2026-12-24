@@ -8,10 +8,11 @@ interface RecipeArticleProps {
   // What only works once Coupe has loaded. The recipe files leave these out.
   backLink?: ReactNode;
   markButtons?: ReactNode;
+  ownNotes?: ReactNode;
   error?: string | null;
 }
 
-export function RecipeArticle({ recipe, backLink, markButtons, error }: RecipeArticleProps) {
+export function RecipeArticle({ recipe, backLink, markButtons, ownNotes, error }: RecipeArticleProps) {
   const { source, attributions, references } = recipe;
 
   return (
@@ -25,6 +26,7 @@ export function RecipeArticle({ recipe, backLink, markButtons, error }: RecipeAr
         {markButtons}
       </header>
       {error && <p className="message message-error" role="alert">{error}</p>}
+      {ownNotes}
 
       <RecipeBasics recipe={recipe} heading="h2" />
 

@@ -24,8 +24,8 @@ export function PrivacyPage() {
             and stores your name, email address, profile picture address, and Google account ID.
           </li>
           <li>
-            <strong>What you save.</strong> The ingredients in your bar, and the recipes you mark
-            as tried or favorite.
+            <strong>What you save.</strong> The ingredients in your bar, the recipes you mark
+            as tried or favorite, and the ratings and notes you give them.
           </li>
           <li>
             <strong>Login records.</strong> When you log in, the login service records the time,
@@ -37,8 +37,8 @@ export function PrivacyPage() {
             are also kept there, and stay until you clear your browser data.
           </li>
           <li>
-            <strong>Without an account.</strong> Your bar and the recipes you mark are kept only in
-            your browser's storage. If you then sign in to an account with nothing saved, they are
+            <strong>Without an account.</strong> Your bar, the recipes you mark, and your ratings and
+            notes are kept only in your browser's storage. If you then sign in to an account with nothing saved, they are
             copied to it and removed from your browser. Otherwise they stay there until you clear
             your browser data.
           </li>
@@ -58,7 +58,7 @@ export function PrivacyPage() {
         <h2>How it is used</h2>
         <p>
           Your data is used only to log you in, keep your account secure, and show your
-          ingredients and recipes. Coupe never gets your Google password and can't see anything
+          ingredients, recipes, ratings, and notes. Coupe never gets your Google password and can't see anything
           else in your Google account.
         </p>
 

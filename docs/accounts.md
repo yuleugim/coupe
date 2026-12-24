@@ -1,6 +1,6 @@
 # Accounts and saving
 
-Coupe works without an account. Signing in keeps a person's bar and their tried and favorite recipes in Supabase, so they are the same on every device.
+Coupe works without an account. Signing in keeps a person's bar and their tried and favorite recipes, ratings, and notes in Supabase, so they are the same on every device.
 
 ## Signing in
 
@@ -16,7 +16,7 @@ To set up Google for a Supabase project:
 
 Everyone who isn't signed in is a guest, and gets every page without passing the login page. For guests, the suggestions are the home page at `/`, with a short introduction and the ingredient picker on top. Signed-in people go from `/` to `/suggestions`. Connected agents need an account, so that page only asks guests to sign in.
 
-A guest's bar and marks stay in the browser's local storage, under the key `coupe-guest`, and never reach the save endpoint or the database.
+A guest's bar and marks, which include ratings and notes, stay in the browser's local storage, under the key `coupe-guest`, and never reach the save endpoint or the database.
 
 An account comes before data in the browser. When a guest signs in:
 
@@ -32,9 +32,11 @@ The app reads an account's data from Supabase directly, but saves through an end
 | `POST /api/bar-ingredients` with `{ "ingredient": "lime juice" }` | An ingredient, by its normalized name |
 | `DELETE /api/bar-ingredients/:id` | The removal of an ingredient |
 | `PUT /api/recipe-marks` with `{ "recipeId": "negroni", "mark": "tried", "value": true }` | A tried or favorite mark |
+| `PUT /api/recipe-marks` with `{ "recipeId": "negroni", "mark": "rating", "value": 4 }` | A rating from 1 to 5, or `null` to remove it |
+| `PUT /api/recipe-marks` with `{ "recipeId": "negroni", "mark": "note", "value": "Less syrup" }` | A note of up to 500 characters, or empty text to remove it |
 | `POST /api/agent-changes/:id/undo` | The undoing of a change by an AI agent |
 
-The endpoint accepts only ingredients and recipes in `src/data`. The build takes that list from the same files as the app, so there is nothing extra to update. It then forwards the change to Supabase with the person's own login and a **save key**. The database accepts a change only with both, and only to that person's rows. The save key alone gives no access to anyone's data, so the endpoint needs no service-role key.
+The endpoint accepts only ingredients and recipes in `src/data`. Notes are the only free text. The build takes that list from the same files as the app, so there is nothing extra to update. It then forwards the change to Supabase with the person's own login and a **save key**. The database accepts a change only with both, and only to that person's rows. The save key alone gives no access to anyone's data, so the endpoint needs no service-role key.
 
 AI agents can't use these addresses. They have their own tools; see [AI agents](agents.md).
 
@@ -57,4 +59,4 @@ Running a line again replaces the key with that name, and the old one stops work
 - **On the live site (2026-12-23):** Google login works. Row Level Security keeps accounts apart when reading: one account sees none of another account's ingredients or recipe marks.
 - **Locally (2026-12-23):** with the built Worker, Postgres 16, and PostgREST 14, saving works, unknown items are refused, one account can't remove another's ingredient, and changes sent straight to the database are refused.
 
-`npm test` checks the endpoint, but only checks the text of the database rules. After changing `supabase/schema.sql`, try it in a real database.
+`npm test` checks the endpoint and the text of the database rules. It also runs `supabase/schema.sql` in PGlite, a Postgres that needs no installation, to check who can read and change ratings and notes. Supabase's own parts are stand-ins there, so after changing the schema, also try it in a real project.

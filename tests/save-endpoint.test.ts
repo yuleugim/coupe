@@ -64,6 +64,20 @@ describe("save endpoint", () => {
     expect(sentToDatabase().body).toEqual({ recipe_id: "negroni", favorite: true });
   });
 
+  it.each([
+    ["a rating", "rating", 4],
+    ["the removal of a rating", "rating", null],
+    ["a note", "note", "Less syrup next time.\n“Très bon” 🍸"],
+    ["the removal of a note", "note", ""],
+    ["the longest note, in characters of several bytes", "note", "\n語".repeat(250)],
+  ])("saves %s without touching the marks", async (_name, mark, value) => {
+    const change = { recipeId: "negroni", mark, value };
+    expect((await send("PUT", "recipe-marks", change)).status).toBe(204);
+    const { url, body } = sentToDatabase();
+    expect(url).toContain("/recipe_marks?on_conflict=user_id,recipe_id");
+    expect(body).toEqual({ recipe_id: "negroni", [mark]: value });
+  });
+
   it("removes one ingredient by its id", async () => {
     const id = "00000000-0000-4000-8000-000000000001";
     expect((await send("DELETE", `bar-ingredients/${id}`)).status).toBe(204);
@@ -88,11 +102,18 @@ describe("save endpoint", () => {
     ["an unknown recipe", "PUT", "recipe-marks", { recipeId: "junk", mark: "tried", value: true }, 400],
     ["an unknown mark", "PUT", "recipe-marks", { recipeId: "negroni", mark: "user_id", value: true }, 400],
     ["a mark that is not true or false", "PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: "yes" }, 400],
+    ["a rating of no stars", "PUT", "recipe-marks", { recipeId: "negroni", mark: "rating", value: 0 }, 400],
+    ["a rating above five", "PUT", "recipe-marks", { recipeId: "negroni", mark: "rating", value: 6 }, 400],
+    ["half a star", "PUT", "recipe-marks", { recipeId: "negroni", mark: "rating", value: 2.5 }, 400],
+    ["a rating that is text", "PUT", "recipe-marks", { recipeId: "negroni", mark: "rating", value: "5" }, 400],
+    ["a note that is not text", "PUT", "recipe-marks", { recipeId: "negroni", mark: "note", value: null }, 400],
+    ["a note that is too long", "PUT", "recipe-marks", { recipeId: "negroni", mark: "note", value: "x".repeat(501) }, 400],
+    ["a note the database can't store", "PUT", "recipe-marks", { recipeId: "negroni", mark: "note", value: "a\0b" }, 400],
     ["an id that adds a filter", "DELETE", "bar-ingredients/1&or=(id.neq.1)", undefined, 400],
     ["a change id that is not one", "POST", "agent-changes/all/undo", undefined, 400],
     ["invalid JSON", "POST", "bar-ingredients", "{", 400],
     ["JSON that is not an object", "POST", "bar-ingredients", "null", 400],
-    ["a huge request", "POST", "bar-ingredients", { ingredient: "x".repeat(2_000) }, 413],
+    ["a huge request", "POST", "bar-ingredients", { ingredient: "x".repeat(5_000) }, 413],
     ["an unknown address", "POST", "users", {}, 404],
     ["removing every ingredient", "DELETE", "bar-ingredients", undefined, 404],
   ])("refuses %s", async (_name, method, path, body, status) => {
@@ -119,6 +140,7 @@ describe("save endpoint", () => {
     for (const [method, path, body] of [
       ["POST", "bar-ingredients", { ingredient: "gin" }],
       ["PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: true }],
+      ["PUT", "recipe-marks", { recipeId: "negroni", mark: "note", value: "Mine" }],
       ["POST", "agent-changes/00000000-0000-4000-8000-000000000001/undo", undefined],
     ] as const) {
       const response = await send(method, path, body, `Bearer header.${payload}.signature`);

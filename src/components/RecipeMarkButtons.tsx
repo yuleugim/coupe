@@ -1,9 +1,8 @@
 import { memo } from "react";
-import type { RecipeMark } from "../lib/recipeMarks";
-import type { ToggleRecipeMark } from "./useRecipeMarks";
+import type { SetRecipeMark } from "./useRecipeMarks";
 
 const buttons: {
-  mark: RecipeMark;
+  mark: "tried" | "favorite";
   label: string;
   // What a click does, shown as the tooltip when there is only an icon.
   add: string;
@@ -33,7 +32,7 @@ interface RecipeMarkButtonsProps {
   favorite: boolean;
   disabled: boolean;
   iconsOnly?: boolean;
-  onToggle: ToggleRecipeMark;
+  onToggle: SetRecipeMark;
 }
 
 export const RecipeMarkButtons = memo(function RecipeMarkButtons({

@@ -629,7 +629,8 @@ a:hover {
 }
 
 input,
-select {
+select,
+textarea {
   border-radius: var(--radius-control);
   width: 100%;
   min-height: 42px;
@@ -650,13 +651,15 @@ input[type="search"] {
   color-scheme: var(--control-scheme);
 }
 
-input::placeholder {
+input::placeholder,
+textarea::placeholder {
   color: var(--muted);
 }
 
 /* Inset, because clip-path would cut off an outline drawn outside the box */
 input:focus-visible,
 select:focus-visible,
+textarea:focus-visible,
 button:focus-visible,
 a:focus-visible {
   outline: 2px solid var(--accent);
@@ -1001,6 +1004,104 @@ button {
 .mark-button {
   position: relative;
   display: inline-flex;
+}
+
+.own-notes {
+  display: grid;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.rating {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.rating legend,
+.own-note label {
+  padding: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* The first star lines up with the text above it */
+.rating-stars {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-left: -8px;
+}
+
+.rating-stars label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-label);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.rating-stars label:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.rating-stars svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.rating-stars label[data-filled="true"] {
+  color: var(--accent);
+}
+
+.rating-stars label[data-filled="true"] svg {
+  fill: currentColor;
+}
+
+/* Touch screens would keep it lit after a tap */
+@media (hover: hover) {
+  .rating-stars label:hover {
+    color: var(--accent-bright);
+  }
+}
+
+.rating-stars .button {
+  margin-left: 10px;
+}
+
+.own-note {
+  display: grid;
+  gap: 6px;
+}
+
+/* Grows with the note where the browser can do that */
+.own-note textarea {
+  min-height: 70px;
+  max-height: 260px;
+  resize: vertical;
+  field-sizing: content;
+}
+
+.own-note-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 /* Icons alone: no box, and large enough to tap. The margin lines the icons up

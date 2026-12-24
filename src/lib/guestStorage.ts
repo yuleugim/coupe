@@ -1,5 +1,5 @@
 import type { BarIngredient } from "./bar";
-import { noMarks, type RecipeMark, type RecipeMarks } from "./recipeMarks";
+import type { RecipeMark, RecipeMarks } from "./recipeMarks";
 
 export interface GuestRecord {
   // Whether the next account to sign in may get this data. Off once an account
@@ -8,7 +8,8 @@ export interface GuestRecord {
   // The account this data is being copied to, kept so an interrupted copy can finish.
   copyingTo?: string;
   ingredients: BarIngredient[];
-  marks: Record<string, RecipeMarks>;
+  // Holds only what was set, so data saved before ratings and notes still fits.
+  marks: Record<string, Partial<RecipeMarks>>;
 }
 
 const storageKey = "coupe-guest";
@@ -73,13 +74,17 @@ export function removeGuestIngredient(id: string): void {
   }));
 }
 
-export function saveGuestMark(recipeId: string, mark: RecipeMark, value: boolean): void {
+export function saveGuestMark<Mark extends RecipeMark>(
+  recipeId: string,
+  mark: Mark,
+  value: RecipeMarks[Mark],
+): void {
   updateGuestRecord(({ marks }) => {
     const { [recipeId]: current, ...others } = marks;
-    const next = { ...(current ?? noMarks), [mark]: value };
+    const next = { ...current, [mark]: value };
     return {
       active: true,
-      marks: next.tried || next.favorite ? { ...others, [recipeId]: next } : others,
+      marks: Object.values(next).some(Boolean) ? { ...others, [recipeId]: next } : others,
     };
   });
 }

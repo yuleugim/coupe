@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { rankCocktails } from "../src/lib/matching";
+import { noMarks } from "../src/lib/recipeMarks";
 import { cocktailCatalog } from "../src/lib/recipes";
 import {
   filterMatches,
@@ -68,9 +69,9 @@ describe("suggestion search and sorting", () => {
 
   it("filters by favorite, by not tried, and by both together", () => {
     const marks = new Map([
-      ["negroni", { tried: true, favorite: true }],
-      ["margarita", { tried: false, favorite: true }],
-      ["americano", { tried: true, favorite: false }],
+      ["negroni", { ...noMarks, tried: true, favorite: true }],
+      ["margarita", { ...noMarks, favorite: true }],
+      ["americano", { ...noMarks, tried: true }],
     ]);
     const filter = (favoritesOnly: boolean, untriedOnly: boolean) =>
       filterMatches(matches, marks, { ...noFilters, favoritesOnly, untriedOnly }).map(({ recipe }) => recipe.id);

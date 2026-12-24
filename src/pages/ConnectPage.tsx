@@ -110,7 +110,7 @@ export function ConnectPage() {
             </ul>
             <h2>It won't be able to</h2>
             <ul>
-              <li>See or change your tried and favorite cocktails</li>
+              <li>See or change your tried and favorite cocktails, ratings, or notes</li>
               <li>Change your account</li>
             </ul>
             {error && <p className="message message-error" role="alert">{error}</p>}

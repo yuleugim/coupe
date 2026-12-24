@@ -6,6 +6,7 @@ import {
   saveGuestMark,
   updateGuestRecord,
 } from "./guestStorage";
+import { noMarks, type RecipeMark } from "./recipeMarks";
 import { SaveError } from "./saveApi";
 import type { SavedData } from "./savedData";
 
@@ -45,11 +46,12 @@ async function copyGuestData(account: SavedData): Promise<void> {
     removeGuestIngredient(id);
   });
   for (const [recipeId, values] of Object.entries(marks)) {
-    for (const mark of ["tried", "favorite"] as const) {
-      if (!values[mark]) continue;
+    for (const mark of Object.keys(noMarks) as RecipeMark[]) {
+      const value = values[mark];
+      if (!value) continue;
       saves.push(async () => {
-        await skipUnknown(account.saveMark(recipeId, mark, true));
-        saveGuestMark(recipeId, mark, false);
+        await skipUnknown(account.saveMark(recipeId, mark, value));
+        saveGuestMark(recipeId, mark, noMarks[mark]);
       });
     }
   }
