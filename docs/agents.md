@@ -16,8 +16,10 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 | --- | --- | --- |
 | `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use the most of the list | No |
 | `get_recipe` | Takes a recipe id and returns the full recipe with its credits | No |
+| `suggest_next_ingredients` | Takes a list of ingredients and returns those that would each make the most new cocktails ready | No |
 | `get_my_bar` | Lists the bar saved in the person's account | Yes |
 | `find_cocktails_for_my_bar` | Like `find_cocktails`, with the saved bar | Yes |
+| `suggest_next_ingredients_for_my_bar` | Like `suggest_next_ingredients`, with the saved bar | Yes |
 | `add_to_my_bar` | Adds up to 10 ingredients | Yes |
 | `remove_from_my_bar` | Removes up to 5 ingredients | Yes |
 
@@ -25,6 +27,8 @@ The tools without an account only read the public recipes. Every answer links to
 
 - **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. `find_cocktails` says how it read every ingredient. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
 - **Sugar and simple syrup:** sugar counts as simple syrup, but every affected drink says that the person has to make the syrup first, and how.
+- **What a cocktail uses:** a search lists under `uses` which of the person's ingredients go into each cocktail, in the person's own words or as they are named in their bar.
+- **What to get next:** the suggestions come from `src/lib/nextIngredients.ts`, which My bar also uses, so a saved bar gets the same numbers in both places. Because of that, sugar doesn't count as simple syrup here. When syrup is suggested to someone with sugar, the answer says how to make it. These are tools of their own, so searches don't spend time on them, and there are two because only one needs a login.
 - **Water and ice:** Coupe assumes everyone has them, so they are never missing. An agent that names them gets them back under `everyone_has`, and they aren't added to a bar.
 - **Recipe files:** the build writes each recipe to `dist/recipe-data/`, because reading the whole catalog would take longer than a request may on Cloudflare's free plan.
 - **Limits:** a search takes up to 100 ingredients and returns up to 25 cocktails, 10 unless the agent asks for more. It includes cocktails that are up to 3 ingredients short, 1 unless the agent asks for more.

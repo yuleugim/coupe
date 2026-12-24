@@ -96,7 +96,7 @@ export class SavedBar {
   }
 
   // Without the water or ice that some bars still hold, as on the site.
-  private get ingredients(): SavedIngredient[] {
+  get ingredients(): SavedIngredient[] {
     return this.saved.filter(({ normalized_name }) => !isAlwaysAvailable(normalized_name));
   }
 

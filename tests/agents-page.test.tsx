@@ -32,6 +32,7 @@ describe("page about AI agents", () => {
     await waitFor(() => expect(document.title).toBe(pages["/agents"].title));
     expect(agentAddress).toBe(`${siteAddress}/mcp`);
     expect(screen.getByText(agentAddress)).toBeInTheDocument();
+    expect(screen.getByText(/Which one ingredient should I get next/)).toBeInTheDocument();
   });
 
   it("copies the address and the Claude Code command", async () => {

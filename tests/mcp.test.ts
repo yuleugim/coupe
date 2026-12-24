@@ -42,14 +42,28 @@ async function callTool(name: string, args: object) {
 }
 
 describe("endpoint for AI agents", () => {
-  it("offers two tools that need no account and only read", async () => {
+  it("offers three tools that need no account and only read", async () => {
     const { result } = await request("tools/list");
     const isOpen = ({ _meta }: { _meta: { securitySchemes: { type: string }[] } }) =>
       _meta.securitySchemes.some(({ type }) => type === "noauth");
     expect(result.tools.filter(isOpen)).toMatchObject([
       { name: "find_cocktails", annotations: { readOnlyHint: true } },
       { name: "get_recipe", annotations: { readOnlyHint: true } },
+      { name: "suggest_next_ingredients", annotations: { readOnlyHint: true } },
     ]);
+  });
+
+  it("suggests what to get next without a login", async () => {
+    const { data } = await callTool("suggest_next_ingredients", { ingredients: ["gin", "campari"] });
+    expect(data.get_next).toHaveLength(3);
+    expect(data.get_next[0]).toMatchObject({
+      ingredient: expect.any(String),
+      unlocks: expect.any(Number),
+      such_as: expect.arrayContaining([{ id: expect.any(String), name: expect.any(String) }]),
+    });
+    for (const args of [{ ingredients: [] }, { ingredients: ["gin"], limit: 11 }]) {
+      expect((await callTool("suggest_next_ingredients", args)).isError).toBe(true);
+    }
   });
 
   it("finds cocktails without a login", async () => {

@@ -12,8 +12,8 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <h1>Use Coupe with your AI agent</h1>
       <p>
         Connect Claude, ChatGPT, or another AI agent to Coupe, then tell it what you have at home.
-        It can find the cocktails you can make, say what you're missing for others, and walk you
-        through a recipe. It's free, and you don't need a Coupe account. If you have one, Claude can
+        It can find the cocktails you can make, say what you're missing for others, suggest what to
+        get next, and walk you through a recipe. It's free, and you don't need a Coupe account. If you have one, Claude can
         also use the bar you saved.
       </p>
 
@@ -29,6 +29,7 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <blockquote>
         I have rum, limes, sugar, mint, and soda water. Use Coupe to find what I can make.
       </blockquote>
+      <blockquote>Which one ingredient should I get next to make more cocktails?</blockquote>
 
       <h2>Coupe's address for agents</h2>
       <p>Agents connect through MCP, a standard way to give them tools. This is the address:</p>

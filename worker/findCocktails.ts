@@ -11,6 +11,11 @@ export interface CocktailSearch {
   limit: number;
 }
 
+interface SavedName {
+  name: string;
+  normalized_name: string;
+}
+
 interface LooseMatch {
   name: string;
   owned: OwnedIngredient;
@@ -39,6 +44,17 @@ function findLooseMatches(
     if (matches.length === 0 || matches.some(({ owned }) => owned.exact)) return [];
     return [matches[0]];
   });
+}
+
+// What the drink uses of what the person has, optional ingredients included, in
+// the words they used for it.
+function getUses(recipe: IndexedRecipe, bar: ReadonlyMap<string, OwnedIngredient>): string[] {
+  const said = recipe.ingredients.flatMap((ingredient) => {
+    const matches = findOwned(ingredient, bar);
+    const match = matches.find(({ owned }) => owned.exact) ?? matches[0];
+    return match ? [match.owned.said] : [];
+  });
+  return [...new Set(said)];
 }
 
 const needsSyrup = ({ name }: LooseMatch) => name === "simple syrup";
@@ -77,6 +93,7 @@ function searchBar(bar: ReadonlyMap<string, OwnedIngredient>, maxMissing: number
         id: recipe.id,
         name: recipe.name,
         url: recipeUrl(recipe.id),
+        uses: getUses(recipe, bar),
         missing: missingRequired,
         make_first: getMakeFirst(looseMatches),
         notes: getNotes(looseMatches),
@@ -92,10 +109,16 @@ export function findCocktails({ ingredients, maxMissing, limit }: CocktailSearch
 
 // Saved ingredients are exact, so they match as they do on the site. The one
 // addition is that sugar can become simple syrup.
-export function findCocktailsForBar(names: string[], maxMissing: number, limit: number) {
-  const bar = new Map(names.map((name) => [name, { said: name, exact: true }]));
+export function findCocktailsForBar(saved: SavedName[], maxMissing: number, limit: number) {
+  const bar = new Map(
+    saved.map(({ name, normalized_name }) => [
+      // A bar can hold a brand that has since been merged.
+      toCanonicalName(normalized_name),
+      { said: name, exact: true },
+    ]),
+  );
   if (bar.has("sugar") && !bar.has("simple syrup")) {
-    bar.set("simple syrup", { said: "sugar", exact: false });
+    bar.set("simple syrup", { said: bar.get("sugar")!.said, exact: false });
   }
   return searchBar(bar, maxMissing, limit);
 }

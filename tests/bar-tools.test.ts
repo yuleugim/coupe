@@ -1,5 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { ingredientCatalog } from "../src/lib/ingredients";
+import { findNextIngredients } from "../src/lib/nextIngredients";
+import { cocktailCatalog } from "../src/lib/recipes";
 import { handleLoginMetadata, handleMcp } from "../worker/mcp";
 
 const config = {
@@ -14,6 +16,10 @@ interface Row {
   id: string;
   name: string;
   normalized_name: string;
+}
+interface Suggestion {
+  ingredient: string;
+  unlocks: number;
 }
 let bar: Row[];
 const database = vi.fn<typeof fetch>();
@@ -83,17 +89,20 @@ const saved = () => bar.map(({ normalized_name }) => normalized_name).sort();
 const writes = () => database.mock.calls.filter(([, init]) => init?.method !== "GET");
 
 describe("connecting an agent to a saved bar", () => {
-  it.each(["get_my_bar", "find_cocktails_for_my_bar", "add_to_my_bar", "remove_from_my_bar"])(
-    "%s asks for a login",
-    async (tool) => {
-      const response = await send(tool, { ingredients: ["gin"] }, null);
-      expect(response.status).toBe(401);
-      expect(response.headers.get("www-authenticate")).toBe(
-        'Bearer resource_metadata="https://coupe.example.test/.well-known/oauth-protected-resource/mcp", scope="email"',
-      );
-      expect(database).not.toHaveBeenCalled();
-    },
-  );
+  it.each([
+    "get_my_bar",
+    "find_cocktails_for_my_bar",
+    "suggest_next_ingredients_for_my_bar",
+    "add_to_my_bar",
+    "remove_from_my_bar",
+  ])("%s asks for a login", async (tool) => {
+    const response = await send(tool, { ingredients: ["gin"] }, null);
+    expect(response.status).toBe(401);
+    expect(response.headers.get("www-authenticate")).toBe(
+      'Bearer resource_metadata="https://coupe.example.test/.well-known/oauth-protected-resource/mcp", scope="email"',
+    );
+    expect(database).not.toHaveBeenCalled();
+  });
 
   it("only takes logins that were given to an agent", async () => {
     const response = await send("get_my_bar", {}, personToken);
@@ -165,6 +174,29 @@ describe("reading a saved bar", () => {
     fillBar("gin", "campari", "sweet vermouth");
     const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 0, limit: 25 });
     expect(cocktails).toContainEqual(expect.objectContaining({ id: "negroni", notes: [], make_first: [] }));
+  });
+
+  it("says what each cocktail uses under its saved name, even a brand that was merged", async () => {
+    fillBar("tequila blanco", "cointreau", "lime juice", "gin");
+    bar[1].name = "Cointreau";
+    const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 1, limit: 25 });
+    const margarita = cocktails.find(({ id }: { id: string }) => id === "margarita");
+    expect([...margarita.uses].sort()).toEqual(["Cointreau", "Lime juice", "Tequila Blanco"]);
+  });
+
+  it("suggests the same ingredients to get next as the site", async () => {
+    const names = ["gin", "campari", "sweet vermouth", "cointreau", "lemon juice", "sugar"];
+    fillBar(...names);
+    const { get_next } = await call("suggest_next_ingredients_for_my_bar", { limit: 10 });
+    expect(get_next.map(({ ingredient, unlocks }: Suggestion) => [ingredient, unlocks])).toEqual(
+      findNextIngredients(cocktailCatalog, names)
+        .slice(0, 10)
+        .map(({ label, recipeIds }) => [label, recipeIds.size]),
+    );
+  });
+
+  it("suggests nothing for an empty bar", async () => {
+    expect(await call("suggest_next_ingredients_for_my_bar")).toMatchObject({ get_next: [] });
   });
 
   it("counts saved sugar as syrup that has to be made first", async () => {

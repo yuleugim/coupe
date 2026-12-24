@@ -7,6 +7,7 @@ import { toCanonicalName } from "../src/lib/matching";
 import { cocktails, ingredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "../worker/agentRecipe";
 import { findCocktails } from "../worker/findCocktails";
+import { suggestNextIngredients } from "../worker/nextIngredients";
 import { broadWords, otherNames, toWord, unclearWords } from "../worker/ingredientWords";
 import { readIngredients } from "../worker/readIngredients";
 
@@ -107,6 +108,7 @@ describe("finding cocktails for agents", () => {
       id: "mojito",
       name: "Mojito",
       url: "https://coupe.migueluy.workers.dev/recipes/mojito",
+      uses: ["rum", "limes", "mint", "sugar", "soda water"],
       missing: [],
       make_first: [],
       notes: ["Calls for light rum; they said rum.", "Calls for lime juice; they said limes."],
@@ -126,6 +128,70 @@ describe("finding cocktails for agents", () => {
     expect(search(["gin", "campari"], 1).cocktails.find(({ id }) => id === "negroni")?.missing).toEqual([
       "sweet vermouth",
     ]);
+  });
+});
+
+describe("what a cocktail uses", () => {
+  it("lists each thing the person said once, and nothing that is missing", () => {
+    const found = search(["rum", "lime", "lemon", "sugar", "gin", "mint", "unicorn tears"], 3).cocktails;
+    for (const { id, uses, missing, make_first } of found) {
+      expect(new Set(uses).size).toBe(uses.length);
+      expect(uses).not.toContain("unicorn tears");
+      if (make_first.length > 0) expect(uses).toContain("sugar");
+      const { ingredients } = cocktails.find((recipe) => recipe.id === id)!;
+      const lime = ingredients.some(({ normalizedName }) => /^lime( juice)?$/.test(normalizedName));
+      if (lime) expect(uses).toContain("lime");
+      expect(missing.filter((name) => uses.includes(name))).toEqual([]);
+    }
+  });
+
+  it("includes optional ingredients and substitutes that the recipe allows", () => {
+    const optional = cocktails.flatMap((recipe) =>
+      recipe.ingredients
+        .filter((item) => item.optional && countedAs(item.normalizedName)?.join() === item.normalizedName)
+        .map((item) => ({ id: recipe.id, name: item.normalizedName })),
+    )[0];
+    expect(search([optional.name], 100).cocktails.find(({ id }) => id === optional.id)?.uses).toEqual([
+      optional.name,
+    ]);
+    expect(search(["aperol"], 100).cocktails.every(({ uses }) => uses.length <= 1)).toBe(true);
+    expect(search(["gin"], 100).cocktails.find(({ id }) => id === "old-salt")?.uses).toEqual(["gin"]);
+  });
+});
+
+describe("what to get next for agents", () => {
+  const suggest = (ingredients: string[], limit = 10) => suggestNextIngredients(ingredients, limit);
+
+  it("promises what a search finds after adding the ingredient", () => {
+    const has = ["gin", "campari", "sweet vermouth", "rum", "lime"];
+    const ready = search(has).can_make;
+    const { get_next } = suggest(has);
+    expect(get_next).toHaveLength(10);
+    for (const { ingredient, unlocks, such_as } of get_next) {
+      // A broad word such as "whiskey" would cover more than the one suggested.
+      if (countedAs(ingredient)?.length !== 1) continue;
+      const after = search([...has, ingredient]);
+      expect(after.can_make - ready).toBe(unlocks);
+      expect(after.cocktails.map(({ id }) => id)).toEqual(expect.arrayContaining(such_as.map(({ id }) => id)));
+    }
+  });
+
+  it("has people make syrup from sugar instead of buying it", () => {
+    const has = ["rum", "lime", "gin", "lemon"];
+    const syrup = (extra: string[]) =>
+      suggest([...has, ...extra]).get_next.find(({ ingredient }) => ingredient === "Simple Syrup");
+    expect(syrup(["sugar"])?.make_instead).toMatchObject({ item: "simple syrup", from: "sugar" });
+    expect(syrup([])).toMatchObject({ unlocks: expect.any(Number), make_instead: undefined });
+    expect(syrup(["sugar", "simple syrup"])).toBeUndefined();
+  });
+
+  it("says how it read the list, and suggests nothing from nothing", () => {
+    expect(suggest(["vermouth", "motor oil", "ice"])).toMatchObject({
+      unclear: [{ said: "vermouth" }],
+      not_recognized: ["motor oil"],
+      everyone_has: ["ice"],
+      get_next: [],
+    });
   });
 });
 
@@ -235,7 +301,7 @@ describe("recipe data for the Worker", () => {
   });
 
   it("keeps the full catalog out of the Worker", async () => {
-    const output = await buildFile("worker/findCocktails.ts", true);
+    const output = await buildFile("worker/mcp.ts", true);
     const code = output.map((file) => (file.type === "chunk" ? file.code : "")).join("");
     expect(code.length).toBeGreaterThan(100_000);
     expect(code.length).toBeLessThan(2_000_000);

@@ -103,7 +103,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `worker/index.ts` — sends each request to the right endpoint.
 - `worker/handleRequest.ts` — the save endpoint.
 - `worker/mcp.ts` — the endpoint for AI agents and its tools.
-- `worker/findCocktails.ts` — an agent's search. `readIngredients.ts` and `ingredientWords.ts` read loose wording, and `simpleSyrup.ts` explains how to make syrup.
+- `worker/findCocktails.ts` — an agent's search. `worker/nextIngredients.ts` suggests what to get next. `readIngredients.ts` and `ingredientWords.ts` read loose wording, and `simpleSyrup.ts` explains how to make syrup.
 - `worker/savedBar.ts` — reads and changes a saved bar for a connected agent.
 - `worker/database.ts` — sends the Worker's requests to Supabase.
 - `worker/agentRecipe.ts` and `recipeIndex.ts` — recipes in the form agents get, and the smaller list for searches.
