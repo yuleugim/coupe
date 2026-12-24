@@ -61,7 +61,7 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(card).not.toBeNull();
     expect(within(card as HTMLElement).getByText("Ready to make")).toBeInTheDocument();
     expect(within(card as HTMLElement).getByText(/agave syrup/)).toHaveTextContent(
-      /^Optional missing: agave syrup$/,
+      /^Optional: agave syrup$/,
     );
   });
 

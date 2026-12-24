@@ -88,14 +88,14 @@ describe("suggestion cards", () => {
 
     const heading = await screen.findByRole("heading", { name: "Negroni" });
     const card = within(heading.closest("article")!);
-    expect(card.getByText("1 missing required")).toBeInTheDocument();
+    expect(card.getByText("1 missing")).toBeInTheDocument();
     const details = within(card.getByRole("list", { name: "Preparation and glass" }));
     expect(details.getAllByRole("listitem").map((item) => item.textContent)).toEqual([
       "Build",
       "Lowball",
     ]);
     expect(card.getByText(/^sweet vermouth$/)).toHaveTextContent(
-      "Missing required: sweet vermouth",
+      "Missing: sweet vermouth",
     );
     expect(card.getByRole("link", { name: "Negroni" })).toHaveAttribute(
       "href",

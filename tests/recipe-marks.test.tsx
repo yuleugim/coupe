@@ -1,4 +1,4 @@
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
@@ -55,6 +55,26 @@ describe("tried and favorite recipes", () => {
     expect(mock.state.marks).toEqual([
       { user_id: mockUser.id, recipe_id: "margarita", tried: false, favorite: true },
     ]);
+  });
+
+  it("shows only icons on cards, with a tooltip saying what a click does", async () => {
+    const user = userEvent.setup();
+    setup("/suggestions?q=margarita&sort=name");
+
+    const tried = await findEnabledButton("Tried: Margarita");
+    const tooltip = tried.nextElementSibling!;
+    expect(tried).toHaveTextContent(/^$/);
+    expect(tooltip).toHaveTextContent("Mark as tried");
+    // Screen readers already hear the button's name and state.
+    expect(tooltip).toHaveAttribute("aria-hidden", "true");
+
+    await user.click(tried);
+    expect(tooltip).toHaveTextContent("Mark as not tried");
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+
+    await user.click(tried.closest("article")!.querySelector("a")!);
+    const panel = within(await screen.findByRole("dialog"));
+    expect(panel.getByRole("button", { name: "Tried: Margarita" })).toHaveTextContent(/^Tried$/);
   });
 
   it("changes one mark without touching the other", async () => {

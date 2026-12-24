@@ -918,12 +918,48 @@ button {
   overflow-wrap: anywhere;
 }
 
-/* Kept at the bottom, so the buttons line up across a row of cards */
+.suggestion-card h2 {
+  margin-bottom: 10px;
+}
+
+/* Kept at the bottom, so it lines up across a row of cards */
 .suggestion-footer {
-  display: grid;
-  gap: 12px;
-  margin-top: auto;
-  padding-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  align-self: stretch;
+  margin: auto 0 -10px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+
+/* Larger than the tasting notes and without their box, so the two don't look alike */
+.card-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+/* A ring when something is missing, and a full dot when ready */
+.card-status::before {
+  content: "";
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+
+.card-status-ready {
+  color: var(--highlight-strong);
+}
+
+.card-status-ready::before {
+  background: currentColor;
 }
 
 .mark-buttons {
@@ -939,6 +975,91 @@ button {
   align-items: center;
   gap: 8px 16px;
   margin: 14px 0 16px;
+}
+
+.mark-button {
+  position: relative;
+  display: inline-flex;
+}
+
+/* Icons alone: no box, and large enough to tap. The margin lines the icons up
+   with the card's text. */
+.mark-icons {
+  flex: none;
+  flex-wrap: nowrap;
+  gap: 0;
+  margin-right: -10px;
+}
+
+.mark-icons .toggle-button {
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-color: transparent;
+}
+
+.mark-icons .toggle-button svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mark-icons .toggle-button:hover:enabled {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.mark-icons .toggle-button[aria-pressed="true"] {
+  border-color: transparent;
+  background: transparent;
+}
+
+/* Keep their own color under the pointer */
+.mark-icons .mark-tried[aria-pressed="true"]:hover:enabled {
+  color: var(--success);
+}
+
+.mark-icons .mark-favorite[aria-pressed="true"]:hover:enabled {
+  color: var(--highlight-strong);
+}
+
+.mark-icons .mark-tried[aria-pressed="true"] circle {
+  fill: currentColor;
+}
+
+.mark-icons .mark-tried[aria-pressed="true"] path {
+  stroke: var(--surface-raised);
+  stroke-width: 2.4;
+}
+
+/* Stays inside the card, because themes cut the card's corners */
+.tooltip {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 2px);
+  z-index: 1;
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-label);
+  background: var(--surface-raised);
+  color: var(--text);
+  font-size: 13px;
+  white-space: nowrap;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.toggle-button:focus-visible + .tooltip {
+  visibility: visible;
+}
+
+/* Touch screens would leave it open after a tap */
+@media (hover: hover) {
+  .toggle-button:hover + .tooltip {
+    visibility: visible;
+  }
 }
 
 .filter-buttons {
@@ -1087,40 +1208,20 @@ button {
   stroke-linejoin: round;
 }
 
-.suggestion-heading {
-  display: grid;
-  justify-items: start;
-  gap: 10px;
-  margin-bottom: 10px;
-}
-
-.status,
 .badge {
   border-radius: var(--radius-label);
   display: inline-block;
   padding: 4px 10px;
   clip-path: var(--clip-sm);
-  border: 1px solid color-mix(in srgb, var(--warning) 40%, transparent);
-  background: color-mix(in srgb, var(--warning) 8%, transparent);
-  color: var(--warning);
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+  color: var(--accent-strong);
   font-family: var(--label);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
-}
-
-.status-ready {
-  border-color: var(--highlight);
-  background: color-mix(in srgb, var(--highlight) 10%, transparent);
-  color: var(--highlight-strong);
-}
-
-.badge {
-  border-color: var(--line);
-  background: color-mix(in srgb, var(--accent) 5%, transparent);
-  color: var(--accent-strong);
 }
 
 .ingredient-variant {

@@ -83,7 +83,7 @@ export function SuggestionsPage() {
     );
   }
 
-  function markButtons(recipe: Cocktail) {
+  function markButtons(recipe: Cocktail, iconsOnly = false) {
     return (
       <RecipeMarkButtons
         recipeId={recipe.id}
@@ -91,6 +91,7 @@ export function SuggestionsPage() {
         tried={marks.get(recipe.id)?.tried ?? false}
         favorite={marks.get(recipe.id)?.favorite ?? false}
         disabled={!marksReady}
+        iconsOnly={iconsOnly}
         onToggle={setMark}
       />
     );
@@ -230,31 +231,29 @@ export function SuggestionsPage() {
                 {visibleMatches.slice(0, shown).map((match) => (
                   <li key={match.recipe.id}>
                     <article className="card suggestion-card">
-                      <div className="suggestion-heading">
-                        <h2>
-                          <Link
-                            className="card-link"
-                            to={`/recipes/${match.recipe.id}`}
-                            aria-haspopup="dialog"
-                            onClick={(event) => openPanel(event, match.recipe.id)}
-                          >
-                            {match.recipe.name}
-                          </Link>
-                        </h2>
-                        <span className={match.ready ? "status status-ready" : "status"}>
-                          {match.ready ? "Ready to make" : `${match.missingRequired.length} missing required`}
-                        </span>
-                      </div>
+                      <h2>
+                        <Link
+                          className="card-link"
+                          to={`/recipes/${match.recipe.id}`}
+                          aria-haspopup="dialog"
+                          onClick={(event) => openPanel(event, match.recipe.id)}
+                        >
+                          {match.recipe.name}
+                        </Link>
+                      </h2>
                       <CardTastingNotes notes={match.recipe.tastingNotes} />
                       <CardDetails recipe={match.recipe} />
                       {match.missingRequired.length > 0 && (
-                        <p><strong>Missing required:</strong> {match.missingRequired.join(", ")}</p>
+                        <p><strong>Missing:</strong> {match.missingRequired.join(", ")}</p>
                       )}
                       {match.missingOptional.length > 0 && (
-                        <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
+                        <p className="optional-note"><strong>Optional:</strong> {match.missingOptional.join(", ")}</p>
                       )}
                       <div className="suggestion-footer">
-                        {markButtons(match.recipe)}
+                        <span className={match.ready ? "card-status card-status-ready" : "card-status"}>
+                          {match.ready ? "Ready to make" : `${match.missingRequired.length} missing`}
+                        </span>
+                        {markButtons(match.recipe, true)}
                       </div>
                     </article>
                   </li>
