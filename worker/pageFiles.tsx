@@ -5,6 +5,7 @@ import { PagePlaceholder } from "../src/components/HomeIntro";
 import { RecipeArticle } from "../src/components/RecipeArticle";
 import { notFoundPage, pages, recipePage, siteAddress, type PageInfo } from "../src/lib/pages";
 import { cocktails } from "../src/lib/recipes";
+import { AgentsPage } from "../src/pages/AgentsPage";
 import { NotFoundPage } from "../src/pages/NotFoundPage";
 import { PrivacyPage } from "../src/pages/PrivacyPage";
 
@@ -56,6 +57,7 @@ function withBody(html: string, content: ReactNode): string {
 
 // Pages whose text is worth reading without JavaScript.
 const bodies: Partial<Record<string, ReactNode>> = {
+  "/agents": <PagePlaceholder><AgentsPage /></PagePlaceholder>,
   "/privacy": <div className="page-placeholder"><PrivacyPage /></div>,
 };
 

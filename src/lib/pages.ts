@@ -2,6 +2,9 @@ import type { Cocktail } from "./recipes";
 
 export const siteAddress = "https://coupe.migueluy.workers.dev";
 
+// Where AI agents connect. The Worker answers it; see worker/mcp.ts.
+export const agentAddress = `${siteAddress}/mcp`;
+
 export interface PageInfo {
   title: string;
   description: string;
@@ -18,6 +21,12 @@ export const pages = {
   "/": {
     title: "Coupe: what cocktails can I make from my home bar?",
     description: homeDescription,
+    listed: true,
+  },
+  "/agents": {
+    title: "Use Coupe with Claude, ChatGPT, or another AI agent",
+    description:
+      "Connect your AI agent to Coupe over MCP and ask which cocktails you can make with what you have at home. Free, no account needed.",
     listed: true,
   },
   "/privacy": {

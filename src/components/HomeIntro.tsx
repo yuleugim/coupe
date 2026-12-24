@@ -9,6 +9,9 @@ export function HomeIntro() {
         Add the bottles and mixers you have at home. Coupe shows the cocktail recipes you can make
         right now, and what you're missing for the rest. It's free, and you don't need an account.
       </p>
+      <p className="home-agents">
+        You can also <a href="/agents">ask through your AI agent</a>, such as Claude or ChatGPT.
+      </p>
     </div>
   );
 }

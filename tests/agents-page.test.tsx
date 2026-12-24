@@ -1,0 +1,76 @@
+import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import App from "../src/App";
+import { agentAddress, pages, siteAddress } from "../src/lib/pages";
+import { createMockSupabase, mockSession, setMockClient } from "./helpers/mockSupabase";
+
+vi.mock("../src/lib/supabase", async () => {
+  const { mockSupabase } = await import("./helpers/mockSupabase");
+  return {
+    supabase: mockSupabase,
+    isSupabaseConfigured: true,
+    requireSupabase: () => mockSupabase,
+  };
+});
+
+afterEach(() => vi.restoreAllMocks());
+
+function renderAt(path: string, session: typeof mockSession | null = null) {
+  setMockClient(createMockSupabase({ session }).client);
+  window.history.replaceState({}, "", path);
+  return render(<App />);
+}
+
+const heading = { name: "Use Coupe with your AI agent", level: 1 };
+
+describe("page about AI agents", () => {
+  it("opens without an account and shows the address the Worker answers", async () => {
+    renderAt("/agents");
+
+    expect(await screen.findByRole("heading", heading)).toBeInTheDocument();
+    expect(document.title).toBe(pages["/agents"].title);
+    expect(agentAddress).toBe(`${siteAddress}/mcp`);
+    expect(screen.getByText(agentAddress)).toBeInTheDocument();
+  });
+
+  it("copies the address and the Claude Code command", async () => {
+    const user = userEvent.setup();
+    renderAt("/agents");
+
+    await user.click(await screen.findByRole("button", { name: "Copy the address" }));
+    expect(await navigator.clipboard.readText()).toBe(agentAddress);
+    expect(screen.getByText("Copied.")).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Copy the Claude Code command" }));
+    expect(await navigator.clipboard.readText()).toBe(
+      `claude mcp add --transport http coupe ${agentAddress}`,
+    );
+  });
+
+  it("says so when the browser doesn't allow copying", async () => {
+    const user = userEvent.setup();
+    renderAt("/agents");
+    const button = await screen.findByRole("button", { name: "Copy the address" });
+    vi.spyOn(navigator.clipboard, "writeText").mockRejectedValue(new Error("Not allowed"));
+
+    await user.click(button);
+    expect(await screen.findByText(/Couldn't copy/)).toBeInTheDocument();
+  });
+
+  it("is linked from the home page for guests", async () => {
+    renderAt("/");
+    expect(await screen.findByRole("link", { name: /AI agent/, hidden: false })).toHaveAttribute(
+      "href",
+      "/agents",
+    );
+  });
+
+  it("is linked from the footer for everyone", async () => {
+    const user = userEvent.setup();
+    renderAt("/bar", mockSession);
+
+    await user.click(await screen.findByRole("link", { name: "Use with AI" }));
+    expect(await screen.findByRole("heading", heading)).toBeInTheDocument();
+  });
+});

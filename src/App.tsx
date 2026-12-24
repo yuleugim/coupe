@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-route
 import { AuthProvider, useAuth } from "./components/AuthProvider";
 import { Layout } from "./components/Layout";
 import { SessionGate } from "./components/SessionGate";
+import { AgentsPage } from "./pages/AgentsPage";
 import { LoginPage } from "./pages/LoginPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { PrivacyPage } from "./pages/PrivacyPage";
@@ -39,6 +40,7 @@ export default function App() {
               <Route path="/" element={<Suggestions />} />
               <Route path="/suggestions" element={<Suggestions />} />
               <Route path="/recipes/:recipeId" element={<RecipeDetailPage />} />
+              <Route path="/agents" element={<AgentsPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Route>
           </Route>

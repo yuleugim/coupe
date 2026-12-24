@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the Worker with both endpoints into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-24: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 20 test files and 232 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-24: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 21 test files and 237 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -115,6 +115,8 @@ AI agents can ask Coupe what someone can make, over the [Model Context Protocol]
 | `find_cocktails` | Takes a list of ingredients and returns cocktails, those with the fewest missing ingredients first |
 | `get_recipe` | Takes a recipe id and returns the full recipe with its credits |
 
+The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so keep its steps for Claude and ChatGPT up to date. The home page and the footer link to it.
+
 Anyone can use it without an account. It only reads the public recipes and can't see anyone's bar or marks. Every answer links to `VITE_SOURCE_CODE_URL`.
 
 - **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. Each answer says how every ingredient was read. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
@@ -161,7 +163,7 @@ The build makes a file for every page, such as `dist/recipes/negroni.html`, with
 
 - `src/lib/pages.ts` holds the site's address and every page's title and description. Add new pages there, or they open as "not found". If the site moves, change `siteAddress`.
 - `worker/pageFiles.tsx` makes the files, plus `sitemap.xml`, `robots.txt`, and `404.html`.
-- Search engines are asked to list only the home page, the privacy policy, and recipes tagged **IBA Cocktail** or **Classic**. The other recipes work as usual but carry `noindex`, because thousands of republished recipes can count as spam. To change the choice, edit `listedTags`.
+- Search engines are asked to list only the home page, the page about AI agents, the privacy policy, and recipes tagged **IBA Cocktail** or **Classic**. The other recipes work as usual but carry `noindex`, because thousands of republished recipes can count as spam. To change the choice, edit `listedTags`.
 
 `npm run dev` doesn't make these files. To see them, run `npm run build` and `npx wrangler dev`.
 
@@ -169,7 +171,7 @@ The build makes a file for every page, such as `dist/recipes/negroni.html`, with
 
 `vite.config.ts` enables the React plugin and Vitest jsdom setup. It also gives the endpoint its list of ingredients and recipes, and runs the endpoint inside `npm run dev`. There are no custom production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
 
-The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each of them, and any other address gets `404.html` with a 404 status. A static host must serve `/bar` from `bar.html`, and so on. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
+The app uses `BrowserRouter` with `/`, `/login`, `/agents`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each of them, and any other address gets `404.html` with a 404 status. A static host must serve `/bar` from `bar.html`, and so on. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
 
 ## Hosting
 

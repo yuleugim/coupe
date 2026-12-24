@@ -84,7 +84,7 @@ VITE_SUPABASE_ANON_KEY=your-public-anon-key
 
 ## Vite output and SPA hosting
 
-The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each address, and a static host must serve `/bar` from `bar.html`, and so on.
+The app uses `BrowserRouter` with `/`, `/login`, `/agents`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each address, and a static host must serve `/bar` from `bar.html`, and so on.
 
 Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `404.html` with a 404 status for addresses that don't match a file. It runs the save endpoint only for `/api/` addresses. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
 
@@ -92,7 +92,7 @@ Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 20 test files and 232 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 21 test files and 237 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 - **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution

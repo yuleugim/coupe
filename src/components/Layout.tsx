@@ -64,7 +64,10 @@ export function Layout() {
       <footer className="app-footer">
         <p>Recipe data and attribution are provided by the sources linked on each recipe.</p>
         <LicenseNotice />
-        <p><Link to="/privacy">Privacy policy</Link></p>
+        <p className="footer-links">
+          <Link to="/agents">Use with AI</Link>
+          <Link to="/privacy">Privacy policy</Link>
+        </p>
       </footer>
     </div>
   );

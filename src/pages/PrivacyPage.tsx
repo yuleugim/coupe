@@ -7,7 +7,7 @@ export function PrivacyPage() {
 
   return (
     <main className="app-main">
-      <article className="card privacy-page">
+      <article className="card text-page">
         <p className="eyebrow">Coupe</p>
         <h1>Privacy policy</h1>
         <p>Last updated December 24, 2026</p>
