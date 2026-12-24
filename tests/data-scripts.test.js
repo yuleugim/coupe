@@ -5,6 +5,9 @@ import { afterEach, describe, expect, it } from "vitest";
 import { buildCatalogs, writeCatalogs } from "../scripts/build-cocktails.cjs";
 import { findGarnish } from "../scripts/indexotica-garnish.cjs";
 import { compareCatalogs, formatReport } from "../scripts/compare-catalogs.cjs";
+import { addFormerNames, mergeIngredients } from "../scripts/merge-ingredients.cjs";
+import mergeTable from "../scripts/ingredient-merges.json";
+import ingredientsFile from "../src/data/ingredients.json";
 
 const source = path.resolve("tests/fixtures/bar-assistant");
 const indexotica = path.resolve("tests/fixtures/indexotica");
@@ -84,6 +87,58 @@ describe("catalog generator", () => {
   });
 });
 
+describe("merging brands into the ingredient they are", () => {
+  const table = { "Triple Sec": ["Cointreau"], Pastis: ["Pernod"] };
+  const merge = (ingredient, using = table) =>
+    mergeIngredients([{ id: "drink", steps: ["Add the Cointreau."], ingredients: [ingredient] }], using)[0];
+  const cointreau = { name: "Cointreau", normalizedName: "cointreau", aliases: [], amount: 30, note: "chilled" };
+
+  it("keeps the brand as the version the recipe specifies, and the rest as it was", () => {
+    expect(merge(cointreau)).toEqual({
+      id: "drink",
+      steps: ["Add the Cointreau."],
+      ingredients: [
+        {
+          name: "Triple Sec",
+          normalizedName: "triple sec",
+          variant: "Cointreau",
+          aliases: ["cointreau"],
+          amount: 30,
+          note: "chilled",
+        },
+      ],
+    });
+  });
+
+  it("keeps a more exact version that the source named", () => {
+    const ricard = { name: "Pernod", normalizedName: "pernod", variant: "Ricard", aliases: ["ricard"] };
+    expect(merge(ricard).ingredients[0]).toMatchObject({ name: "Pastis", variant: "Ricard" });
+  });
+
+  it("names no version when the source only gave the generic name", () => {
+    const pastis = { name: "Pernod", normalizedName: "pernod", variant: "Pastis", aliases: ["pastis"] };
+    expect(merge(pastis).ingredients[0]).not.toHaveProperty("variant");
+  });
+
+  it("lists the former names, so saved bars keep working", () => {
+    const [tripleSec] = addFormerNames([{ normalizedName: "triple sec", aliases: ["curacao"] }], table);
+    expect(tripleSec).toMatchObject({ aliases: ["cointreau", "curacao"], formerNames: ["Cointreau"] });
+  });
+
+  it("refuses a table that merges a name twice or in a chain", () => {
+    expect(() => merge(cointreau, { A: ["Cointreau"], B: ["cointreau"] })).toThrow("merged twice");
+    expect(() => merge(cointreau, { A: ["Cointreau"], B: ["A"] })).toThrow("merged ingredient");
+  });
+
+  it("has every ingredient of the table in the catalog, without the merged names", () => {
+    const names = new Map(ingredientsFile.ingredients.map((item) => [item.name, item]));
+    for (const [target, formerNames] of Object.entries(mergeTable)) {
+      expect(names.get(target)?.formerNames).toEqual(formerNames);
+      expect(formerNames.filter((name) => names.has(name))).toEqual([]);
+    }
+  });
+});
+
 describe("Indexotica recipes", () => {
   const { cocktails, ingredients } = buildCatalogs(source, indexotica);
   const find = (id) => cocktails.recipes.find((recipe) => recipe.id === id);
@@ -107,7 +162,8 @@ describe("Indexotica recipes", () => {
       aliases: ["test bottle no. 5"],
       amount: 1.5,
       unit: "oz",
-      note: "Listed as Test Bottle No. 5",
+      variant: "Test Bottle No. 5",
+      note: null,
     });
     expect(melon.name).toBe("Melon liqueur");
     expect(seltzer).toMatchObject({ name: "Club soda", amount: null, unit: null });

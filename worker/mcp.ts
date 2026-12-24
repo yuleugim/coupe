@@ -41,6 +41,8 @@ In the answer:
 
 const recipeDescription = `Gets a full cocktail recipe by the id that find_cocktails returns: amounts, steps, glass, garnish, and credits.
 
+recipe_specifies is the version of an ingredient that the recipe asks for, such as Cointreau for triple sec. Always mention it. Another version works, but the drink may taste different.
+
 If the person has sugar but no simple syrup, and the recipe has if_they_only_have_sugar, tell them to make the syrup first, with those instructions.`;
 
 const barSearchDescription = `Finds cocktails that can be made from the bar the person saved in Coupe, those they can make now first, then those that use the most of it. Needs their Coupe account.

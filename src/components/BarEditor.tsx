@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from "react";
+import { toCanonicalName } from "../lib/matching";
 import type { IngredientOption } from "../lib/recipes";
 import { IngredientCombobox } from "./IngredientCombobox";
 import type { Bar } from "./useBar";
@@ -6,7 +7,7 @@ import type { Bar } from "./useBar";
 export function AddIngredientForm({ bar }: { bar: Bar }) {
   const [input, setInput] = useState("");
   const [selected, setSelected] = useState<IngredientOption | null>(null);
-  const savedNames = bar.ingredients.map((ingredient) => ingredient.normalized_name);
+  const savedNames = bar.ingredients.map(({ normalized_name }) => toCanonicalName(normalized_name));
   const isDuplicate = selected !== null && savedNames.includes(selected.value);
   const disabled = bar.loading || bar.saving;
 

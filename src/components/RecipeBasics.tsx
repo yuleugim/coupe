@@ -45,6 +45,11 @@ export function RecipeBasics({ recipe, heading: Heading }: RecipeBasicsProps) {
             <li key={`${ingredient.normalizedName}-${index}`}>
               <div>
                 <strong>{ingredient.name}</strong>
+                {ingredient.variant && (
+                  <p className="ingredient-variant">
+                    Recipe specifies <strong>{ingredient.variant}</strong>
+                  </p>
+                )}
                 <div className="badge-list">
                   {ingredientFlags(ingredient).map((flag) => (
                     <span className="badge" key={flag}>{flag}</span>

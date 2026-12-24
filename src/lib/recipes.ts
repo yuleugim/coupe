@@ -10,6 +10,8 @@ export const unspecified = "Not specified";
 export interface CocktailIngredient {
   name: string;
   normalizedName: string;
+  // The version this recipe specifies, such as Cointreau for triple sec.
+  variant?: string;
   aliases: string[];
   amount: number | null;
   unit: string | null;

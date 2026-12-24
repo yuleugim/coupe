@@ -53,6 +53,17 @@ describe("bar UI with mocked Supabase queries", () => {
     expect(items[1]).toHaveTextContent("Zest");
   });
 
+  it("treats a saved brand as the ingredient it was merged into", async () => {
+    const user = userEvent.setup();
+    setup({ rows: [makeBarRow({ name: "Cointreau", normalized_name: "cointreau" })] });
+    renderBar();
+
+    const list = await screen.findByRole("list", { name: "Your bar ingredients" });
+    expect(within(list).getByText("Cointreau")).toBeInTheDocument();
+    await user.type(screen.getByRole("combobox", { name: "Add an ingredient" }), "cointreau");
+    expect(screen.getByRole("option", { name: /^Triple Sec/ })).toHaveAttribute("aria-disabled", "true");
+  });
+
   it("filters aliases, adds a canonical ingredient, and clears the selection", async () => {
     const user = userEvent.setup();
     const mock = setup();

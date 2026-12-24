@@ -200,6 +200,15 @@ describe("adding to a saved bar", () => {
     expect(added).toHaveLength(ask_the_person[0].could_be.length);
   });
 
+  it("doesn't add an ingredient when the bar has a brand of it", async () => {
+    fillBar("cointreau");
+    expect(await call("add_to_my_bar", { ingredients: ["triple sec"] })).toMatchObject({
+      added: [],
+      already_in_bar: ["Triple Sec"],
+    });
+    expect(saved()).toEqual(["cointreau"]);
+  });
+
   it("saves sugar as sugar only", async () => {
     await call("add_to_my_bar", { ingredients: ["sugar"] });
     expect(saved()).toEqual(["sugar"]);
@@ -255,6 +264,17 @@ describe("removing from a saved bar", () => {
     fillBar("old syrup");
     await call("remove_from_my_bar", { ingredients: ["Old syrup"] });
     expect(saved()).toEqual([]);
+  });
+
+  it("finds a saved brand by its own name and by the ingredient it was merged into", async () => {
+    for (const said of ["Cointreau", "triple sec"]) {
+      fillBar("cointreau", "gin");
+      await call("remove_from_my_bar", { ingredients: [said] });
+      expect(saved()).toEqual(["gin"]);
+    }
+    fillBar("cointreau", "triple sec");
+    await call("remove_from_my_bar", { ingredients: ["Cointreau"] });
+    expect(saved()).toEqual(["triple sec"]);
   });
 
   it.each([["everything"], ["all"], ["*"], [""]])("removes nothing for %j", async (said) => {

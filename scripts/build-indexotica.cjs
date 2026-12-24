@@ -252,7 +252,6 @@ function buildIngredient(ingredient, resolveName) {
   const normalizedName = normalize(name);
   const originalName = normalize(ingredient.name);
   const { amount, unit, notes } = convertQuantity(ingredient);
-  if (fold(ingredient.name) !== fold(name)) notes.unshift(`Listed as ${ingredient.name}`);
   if (ingredient.brix) notes.push(`${ingredient.brix} brix`);
   notes.push(...asList(ingredient.technique).map(describeTechnique));
 
@@ -260,6 +259,8 @@ function buildIngredient(ingredient, resolveName) {
   return {
     name,
     normalizedName,
+    // What the recipe itself calls for, such as a bottle.
+    ...(fold(ingredient.name) !== fold(name) && { variant: ingredient.name }),
     aliases: originalName === normalizedName ? [] : [originalName],
     amount,
     unit,

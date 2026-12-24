@@ -1,6 +1,6 @@
 # Recipe data
 
-Coupe has 2,918 recipes and 770 ingredients: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,118 from [Indexotica](https://github.com/sboudrias/cocktails).
+Coupe has 2,918 recipes and 739 ingredients: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,118 from [Indexotica](https://github.com/sboudrias/cocktails).
 
 ## Files
 
@@ -33,13 +33,21 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 ## How the two sources are combined
 
 - Bar Assistant comes first. An Indexotica drink is left out when Coupe already has one with the same name. The comparison ignores capitals, accents, punctuation, text in parentheses, and the words "the", "cocktail", "classic", and "no". When Indexotica has several versions of a drink, one is kept.
-- Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle as a note, and searching for the bottle finds the ingredient.
+- Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle, as described under [Brands](#brands), and searching for the bottle finds the ingredient.
 - An ingredient that matches nothing in Coupe becomes a new ingredient.
 - Steps for Indexotica's book recipes, and for its recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied.
 - Indexotica has no garnish field. `scripts/indexotica-garnish.cjs` takes only the garnish from the written instructions. It is missing when a recipe has no instructions or they don't name one.
 - Both sources give attributions (who made a drink) and references (where it was published), which are stored apart. Only Bar Assistant has descriptions, and only Indexotica says how a drink is served and how many servings a recipe makes.
 
 To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
+
+## Brands
+
+A brand that is a version of a common ingredient is listed as that ingredient, so any version counts as having it. The brand stays on the recipe as the ingredient's `variant`, which the site shows as "Recipe specifies Cointreau" and agents get as `recipe_specifies`. Steps keep the source's wording.
+
+- `scripts/ingredient-merges.json` lists which names become which ingredient, for both sources. To merge or rename an ingredient, edit it and run `npm run build:data`.
+- Brands that are products of their own, such as Campari, Bénédictine, Chartreuse, and each amaro, stay ingredients. Merging them would suggest drinks that people can't really make. Alcohol-free versions never merge with the real spirit.
+- `ingredients.json` keeps the replaced names as `formerNames`. Bars saved with one keep showing it and it counts as the ingredient, so don't remove names from the list.
 
 ## Credits and licenses
 

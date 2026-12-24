@@ -42,6 +42,20 @@ describe("recipe panel", () => {
     expect(window.location.pathname).toBe("/recipes/amaro-daiquiri");
   });
 
+  it("shows the version a recipe specifies, in the panel and on the full page", async () => {
+    const { user } = setup("/suggestions?q=cosmopolitan");
+    await user.click(await findCard("Cosmopolitan"));
+    const panel = within(await screen.findByRole("dialog"));
+    const specified = (text: string) => (_: string, element: Element | null) =>
+      element?.tagName === "P" && element.textContent === text;
+    expect(panel.getByText("Triple Sec")).toBeInTheDocument();
+    expect(panel.getByText(specified("Recipe specifies Cointreau"))).toBeInTheDocument();
+
+    await user.click(panel.getByRole("link", { name: "Full recipe and credits" }));
+    await screen.findByRole("region", { name: "Recipe data" });
+    expect(screen.getByText(specified("Recipe specifies Cointreau"))).toBeInTheDocument();
+  });
+
   it("closes with its button, a click outside, and the browser's Back", async () => {
     const { user } = setup("/suggestions?q=negroni");
 

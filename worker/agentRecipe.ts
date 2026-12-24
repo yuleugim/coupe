@@ -12,9 +12,10 @@ const given = (value: string | undefined) =>
   value && value !== "Not specified" ? value : undefined;
 
 function toAgentIngredient(ingredient: CocktailIngredient) {
-  const { name, amount, unit, optional, garnish, note, substitutes } = ingredient;
+  const { name, variant, amount, unit, optional, garnish, note, substitutes } = ingredient;
   return {
     name,
+    recipe_specifies: variant,
     amount: amount ?? undefined,
     unit: unit ?? undefined,
     optional: optional || undefined,

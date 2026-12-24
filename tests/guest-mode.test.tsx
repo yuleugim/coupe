@@ -260,6 +260,17 @@ describe("signing in after using Coupe without an account", () => {
     expect(readGuestRecord().active).toBe(false);
   });
 
+  it("takes along a brand that has since been merged", async () => {
+    updateGuestRecord(() => ({
+      active: true,
+      ingredients: [{ id: "cointreau", name: "Cointreau", normalized_name: "cointreau" }],
+    }));
+    const mock = open("/bar", { session: mockSession });
+
+    expect(await findBarItems()).toEqual(["Cointreau"]);
+    await waitFor(() => expect(mock.state.rows).toHaveLength(1));
+  });
+
   it("skips an ingredient that is no longer in the catalog", async () => {
     updateGuestRecord(() => ({
       active: true,

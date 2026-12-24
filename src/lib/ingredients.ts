@@ -9,6 +9,8 @@ export interface CanonicalIngredient {
   // Substitutes merged from every recipe. For search only: whether one is
   // acceptable depends on the recipe, so matching must not use these.
   substituteSearchTerms: string[];
+  // Brands it replaced. Bars saved before that still hold them.
+  formerNames?: string[];
 }
 
 export interface IngredientCatalog {

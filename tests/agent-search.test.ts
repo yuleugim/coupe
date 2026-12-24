@@ -52,13 +52,20 @@ describe("reading loosely worded ingredients", () => {
     expect(countedAs("fresh lime juice")).toEqual(["lime juice"]);
     expect(countedAs("Kahlúa")).toEqual(["coffee liqueur"]);
     expect(countedAs("whisky")).toEqual(broadWords.whiskey);
-    expect(countedAs("St. Germain")).toEqual(["st-germain"]);
+    expect(countedAs("St. Germain")).toEqual(["elderflower liqueur"]);
   });
 
   it("keeps a specific word specific", () => {
     expect(countedAs("Jamaican rum")).toEqual(["jamaican rum"]);
     expect(countedAs("rum")).not.toContain("overproof rum");
     expect(countedAs("whiskey")).not.toContain("islay scotch whiskey");
+  });
+
+  it("reads a merged brand as the ingredient it is a version of", () => {
+    const misread = ingredientCatalog.ingredients.flatMap(({ normalizedName, formerNames = [] }) =>
+      formerNames.filter((name) => countedAs(name)?.join() !== normalizedName),
+    );
+    expect(misread).toEqual([]);
   });
 
   it("asks which vermouth instead of guessing", () => {
@@ -101,6 +108,15 @@ describe("finding cocktails for agents", () => {
     expect(search(["gin", "campari"], 1).cocktails.find(({ id }) => id === "negroni")?.missing).toEqual([
       "sweet vermouth",
     ]);
+  });
+});
+
+describe("the version a recipe specifies", () => {
+  it("is in the full recipe, next to the ingredient that counts for it", () => {
+    const cosmopolitan = toAgentRecipe(cocktails.find(({ id }) => id === "cosmopolitan")!);
+    expect(cosmopolitan.ingredients).toContainEqual(
+      expect.objectContaining({ name: "Triple Sec", recipe_specifies: "Cointreau" }),
+    );
   });
 });
 

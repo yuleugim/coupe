@@ -23,7 +23,11 @@ export function saveableItems(): Plugin {
       const { ingredients } = readData("ingredients.json") as IngredientCatalog;
       const { recipes } = readData("cocktails.json") as CocktailCatalog;
       const names = ingredients.map(({ normalizedName, name }) => [normalizedName, name]);
+      const formerNames = ingredients
+        .flatMap((ingredient) => ingredient.formerNames ?? [])
+        .map((name) => [name.toLowerCase(), name]);
       return [
+        `export const formerIngredients = ${JSON.stringify(formerNames)};`,
         `export const ingredients = ${JSON.stringify(names)};`,
         `export const recipeIds = ${JSON.stringify(recipes.map(({ id: recipeId }) => recipeId))};`,
       ].join("\n");

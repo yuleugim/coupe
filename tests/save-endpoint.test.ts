@@ -53,6 +53,11 @@ describe("save endpoint", () => {
     expect(headers.get("x-coupe-save-key")).toBe("save-key");
   });
 
+  it("still saves a brand that was merged, under the name the person knows", async () => {
+    expect((await send("POST", "bar-ingredients", { ingredient: "cointreau" })).status).toBe(204);
+    expect(sentToDatabase().body).toEqual({ name: "Cointreau", normalized_name: "cointreau" });
+  });
+
   it("sends only the mark that changed", async () => {
     const change = { recipeId: "negroni", mark: "favorite", value: true };
     expect((await send("PUT", "recipe-marks", change)).status).toBe(204);

@@ -1,4 +1,4 @@
-import { ingredients, recipeIds } from "virtual:saveable-items";
+import { formerIngredients, ingredients, recipeIds } from "virtual:saveable-items";
 import {
   isAgentToken,
   LoginError,
@@ -10,7 +10,9 @@ import {
 
 const maxBodyLength = 1_000;
 const uuidPattern = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
-const ingredientNames = new Map(ingredients);
+// Former names are still accepted, because a guest who saved one before it was
+// merged takes it along to their account.
+const ingredientNames = new Map([...formerIngredients, ...ingredients]);
 const knownRecipeIds = new Set(recipeIds);
 
 class RequestError extends Error {

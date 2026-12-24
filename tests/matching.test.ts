@@ -23,6 +23,17 @@ const catalog = catalogJson as CocktailCatalog;
 const fixtures = fixturesJson as { cases: FixtureCase[] };
 
 describe("deterministic cocktail matching", () => {
+  it("counts a brand saved before it was merged as the ingredient, and the other way around", () => {
+    const margarita = { ...catalog, recipes: catalog.recipes.filter(({ id }) => id === "margarita") };
+    const others = margarita.recipes[0].ingredients
+      .map(({ normalizedName }) => normalizedName)
+      .filter((name) => name !== "triple sec");
+    for (const orange of ["cointreau", "triple sec"]) {
+      expect(rankCocktails(margarita, [...others, orange])[0].ready).toBe(true);
+    }
+    expect(rankCocktails(margarita, others)[0].missingRequired).toEqual(["triple sec"]);
+  });
+
   for (const fixture of fixtures.cases) {
     it(fixture.id, () => {
       const rankingIds = fixture.rankingRecipes ?? fixture.checks.map((check) => check.recipe);

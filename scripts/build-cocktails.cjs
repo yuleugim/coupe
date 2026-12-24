@@ -266,9 +266,11 @@ function buildCatalogs(sourceDir, indexoticaDir = null) {
     recipes.push(...buildIndexoticaRecipes(indexoticaDir, recipes, ingredients));
     sources.push(indexoticaSource);
   }
+  const merged = mergeIngredients(recipes);
+  const catalog = buildIngredientCatalog(merged);
   return {
-    cocktails: { version: 1, recipes, sources },
-    ingredients: buildIngredientCatalog(recipes)
+    cocktails: { version: 1, recipes: merged, sources },
+    ingredients: { ...catalog, ingredients: addFormerNames(catalog.ingredients) }
   };
 }
 

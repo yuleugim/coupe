@@ -1,5 +1,6 @@
 import { ingredients } from "virtual:saveable-items";
 import { sendToDatabase, type SaveConfig } from "./database";
+import { toCanonicalName } from "../src/lib/matching";
 import { broadWords, toWord } from "./ingredientWords";
 import { findNames, findUnclear, singularForms } from "./readIngredients";
 
@@ -61,13 +62,17 @@ function readForRemoving(
     !exactNames &&
     (names.length > 1 || words.some((word) => Object.hasOwn(broadWords, word)));
 
-  return bar.filter(({ normalized_name }) => {
-    if (names.includes(normalized_name)) return true;
-    const savedWord = toWord(normalized_name);
-    // Finds saved ingredients that are no longer in the catalog.
-    if (words.includes(savedWord)) return true;
-    return isBroad && isKindOf(normalized_name, words);
-  });
+  // The name they said, even if it is a brand that has since been merged or an
+  // ingredient that is no longer in the catalog.
+  const asSaid = bar.filter(({ normalized_name }) => words.includes(toWord(normalized_name)));
+  if (asSaid.length > 0 && !isBroad) return asSaid;
+
+  return bar.filter(
+    ({ normalized_name }) =>
+      names.includes(toCanonicalName(normalized_name)) ||
+      words.includes(toWord(normalized_name)) ||
+      (isBroad && isKindOf(normalized_name, words)),
+  );
 }
 
 // One person's saved bar, as a connected agent may use it. Every change goes
@@ -98,7 +103,7 @@ export class SavedBar {
   }
 
   async add(items: string[], exactNames: boolean) {
-    const owned = new Set(this.normalizedNames);
+    const owned = new Set(this.normalizedNames.map(toCanonicalName));
     const toAdd = new Set<string>();
     const alreadySaved = new Set<string>();
     const ask: Question[] = [];
@@ -150,7 +155,7 @@ export class SavedBar {
   private askWhich(said: string, names: string[]): Question {
     const words = singularForms(toWord(said));
     const owned = this.normalizedNames.filter(
-      (name) => names.includes(name) || isKindOf(name, words),
+      (name) => names.includes(toCanonicalName(name)) || isKindOf(name, words),
     );
     return {
       said,
