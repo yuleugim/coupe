@@ -13,6 +13,7 @@ const readGenerated = (name) =>
 
 const catalog = readGenerated("cocktails.json");
 const ingredientCatalog = readGenerated("ingredients.json");
+const ingredientRecipes = readGenerated("ingredient-recipes.json").recipes;
 const fixtures = readJson("tests/cocktail-validation-fixtures.json");
 const audit = readJson("src/data/cocktail-source-audit.json");
 const errors = [];
@@ -154,6 +155,24 @@ for (const name of recipeIngredientNames) {
 }
 for (const name of canonicalNames) {
   check(recipeIngredientNames.has(name), `ingredients.json has an ingredient no recipe uses: ${name}`);
+}
+
+const homemade = new Set();
+for (const recipe of ingredientRecipes) {
+  const { ingredient, summary, parts, steps, notes, credit, video } = recipe;
+  const label = `ingredient recipe ${ingredient}`;
+  check(canonicalNames.has(ingredient), `${label}: unknown ingredient`);
+  check(!homemade.has(ingredient), `${label}: listed twice`);
+  homemade.add(ingredient);
+  check(typeof summary === "string" && summary.length > 0, `${label}: summary missing`);
+  check(summary.includes("{strength}") === Boolean(recipe.madeFrom), `${label}: madeFrom and {strength} go together`);
+  check([parts, steps, notes].every(isStringArray), `${label}: parts, steps, and notes must be strings`);
+  check((parts.length > 0) === (steps.length > 0), `${label}: parts and steps go together`);
+  // Coupe doesn't say how long anything keeps, and a source's steps might.
+  const text = [summary, ...steps, ...notes].join(" ");
+  check(!/\b(keeps|days|weeks?|months?|shelf life)\b/i.test(text), `${label}: gives a storage time`);
+  check(Boolean(credit?.name) && (credit.url === null || isUrl(credit.url)), `${label}: credit is invalid`);
+  check(video === undefined || isUrl(video), `${label}: video URL is invalid`);
 }
 
 function toCanonicalName(value) {

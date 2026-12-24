@@ -4,6 +4,7 @@ import {
   type Cocktail,
   type CocktailIngredient,
 } from "../lib/recipes";
+import { MakeYourOwn } from "./MakeYourOwn";
 import { glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
 
 function ingredientFlags(ingredient: CocktailIngredient): string[] {
@@ -56,6 +57,7 @@ export function RecipeBasics({ recipe, heading: Heading }: RecipeBasicsProps) {
                   ))}
                 </div>
                 {ingredient.note && <p className="ingredient-note">{ingredient.note}</p>}
+                <MakeYourOwn ingredient={ingredient} />
               </div>
               <span>{formatIngredientAmount(ingredient)}</span>
             </li>

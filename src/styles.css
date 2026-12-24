@@ -811,8 +811,9 @@ button {
   margin-top: 24px;
 }
 
+/* Only direct children, because an ingredient can hold its own recipe's lists. */
 .ingredient-list li,
-.recipe-ingredients li {
+.recipe-ingredients > li {
   border-radius: var(--radius-control);
   display: flex;
   align-items: center;
@@ -1099,9 +1100,40 @@ button {
 }
 
 .optional-note,
-.ingredient-note {
+.ingredient-note,
+.make-your-own {
   color: var(--muted);
   font-size: 14px;
+}
+
+/* Keeps the amount next to the name when the recipe is open. */
+.recipe-ingredients > li:has(.make-your-own) {
+  align-items: flex-start;
+}
+
+.make-your-own {
+  margin-top: 6px;
+}
+
+.make-your-own p {
+  margin: 0;
+}
+
+.make-your-own summary {
+  width: fit-content;
+  padding: 4px 0;
+  color: var(--accent-strong);
+  cursor: pointer;
+}
+
+.make-your-own ul,
+.make-your-own ol {
+  margin: 4px 0 8px;
+  padding-left: 22px;
+}
+
+.make-your-own details p + p {
+  margin-top: 6px;
 }
 
 .login-page {
@@ -1292,7 +1324,7 @@ button {
   color: var(--accent);
 }
 
-.recipe-ingredients li > span {
+.recipe-ingredients > li > span {
   color: var(--accent-strong);
   font-family: var(--label);
   white-space: nowrap;

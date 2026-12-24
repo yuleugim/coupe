@@ -25,6 +25,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Suggestion search, filters, and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, filters to favorites or recipes not tried yet, and sorts by best match or name. Every word must match. The page draws 60 cocktails at a time. It keeps its view in the URL as `q`, `sort`, `favorites`, `untried`, and `shown` (how many cocktails are drawn).
 - **Recipe panel:** Clicking a suggestion opens the recipe over the list, so people keep their place. The panel leaves out attributions, references, and recipe data, and links to the full page for them. Cards still link to the recipe pages, for search engines and for opening in a new tab. The open panel is a step in the browser's history, so Back closes it, and the address stays that of the list.
 - **Scroll position:** Pages open at their top, and going back or reloading returns to where the page was left. Coupe does this itself, because the browser scrolls before a page has loaded its content. Positions are kept in session storage, for one tab.
+- **Homemade ingredients:** Coupe suggests making 18 ingredients instead of buying them, as a subtitle under the ingredient. It doesn't affect matching, because few people make an ingredient for a single drink: once made, it goes in the bar like a bought one. See [Ingredients to make at home](recipe-data.md#ingredients-to-make-at-home).
 - **Recipe details:** Each page shows the description, preparation, glass, serving style, garnish, servings, measurements, and steps that the source provides. Attributions (who made the drink) and references (where it was published) are separate lists, followed by the data source with its link and reuse note.
 
 ## Where things are
@@ -38,6 +39,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `scripts/build-indexotica.cjs` — converts Indexotica's recipes, leaves out drinks Coupe has, and matches bottles to ingredients.
 - `scripts/indexotica-garnish.cjs` — finds the garnish in Indexotica's written instructions.
 - `scripts/indexotica-names.json` — names that Indexotica's categories alone don't match to Coupe's.
+- `scripts/build-ingredient-recipes.cjs` — generates the recipes for homemade ingredients from `scripts/homemade-ingredients.json` and both sources.
 - `scripts/update-sources.cjs` — moves to the newest commits (`npm run update:data`). `scripts/compare-catalogs.cjs` writes its report of what changed.
 - `scripts/validate-cocktails.cjs` — checks both catalogs. It repeats the matching rules in `src/lib/matching.ts`, so change them together.
 
@@ -53,6 +55,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `useBar.ts` and `BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
   - `RecipeArticle.tsx` — a recipe's text, used by the app and by the recipe pages' files.
   - `RecipePanel.tsx` — the panel that shows a recipe over the suggestions. `RecipeBasics.tsx` is the part it shares with the full page.
+  - `MakeYourOwn.tsx` — how to make an ingredient, shown under its name.
   - `ScrollPosition.tsx` — opens pages at their top and returns to where they were left.
   - `RecipeIcon.tsx` — an icon for each preparation and glass. A test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `src/styles.css` — all styles, with the themes at the top.
@@ -63,6 +66,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `recipes.ts` — recipe types, JSON loading, and ingredient search options.
 - `ingredients.ts` — ingredient catalog and name normalization, kept apart so the Worker can use them without the recipes.
 - `matching.ts` — ranking and missing-ingredient calculation, shared with the Worker.
+- `ingredientRecipes.ts` — how to make an ingredient at home. `syrupStrength.ts` reads the strength a drink asks for, also for the Worker.
 - `suggestions.ts` — search, filters, and sorting on the suggestions page.
 - `recipePanel.ts` — what the browser's history keeps about the open panel, and which clicks open it.
 - `scrollPositions.ts` — keeps scroll positions for the tab.

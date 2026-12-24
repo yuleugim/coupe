@@ -4,7 +4,7 @@ const { spawnSync } = require("node:child_process");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
-const { buildCatalogs, writeCatalogs } = require("./build-cocktails.cjs");
+const { buildAll, writeCatalogs } = require("./build-cocktails.cjs");
 const { compareCatalogs, formatReport } = require("./compare-catalogs.cjs");
 const { dataDir, root, sources } = require("./data-sources.cjs");
 const { fetchSource, git, latestCommit, readPin } = require("./fetch-sources.cjs");
@@ -57,7 +57,7 @@ function main() {
     }
   }
 
-  const catalogs = buildCatalogs(...folders);
+  const catalogs = buildAll(...folders);
   for (const { source, pin, newPin } of changed) {
     console.log(`${source.name} ${pin.commit.slice(0, 7)} -> ${newPin.commit.slice(0, 7)}`);
   }

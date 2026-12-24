@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "ingredient": "simple syrup",
+      "summary": "Stir {strength}, by weight, over low heat until the sugar dissolves. Let it cool.",
+      "madeFrom": "sugar",
+      "parts": [],
+      "steps": [],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "demerara syrup",
+      "summary": "Stir {strength}, by weight, over low heat until the sugar dissolves. Let it cool.",
+      "madeFrom": "demerara sugar",
+      "parts": [],
+      "steps": [],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "honey syrup",
+      "summary": "Stir {strength}, by weight, over low heat until smooth. Let it cool.",
+      "madeFrom": "honey",
+      "parts": [],
+      "steps": [],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "agave syrup",
+      "summary": "Stir equal parts agave nectar and warm water until smooth.",
+      "parts": [],
+      "steps": [],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "saline solution",
+      "summary": "Dissolve 1 part salt in 4 parts water, by weight.",
+      "parts": [],
+      "steps": [],
+      "notes": [],
+      "credit": {
+        "name": "Indexotica (AGPL-3.0)",
+        "url": "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/other/saline.json"
+      }
+    },
+    {
+      "ingredient": "cinnamon syrup",
+      "summary": "Simmer sugar and water with cinnamon sticks for 10 minutes, then strain.",
+      "richer": true,
+      "parts": [
+        "1 cup granulated sugar",
+        "1 cup water",
+        "4 cinnamon sticks, broken into large pieces"
+      ],
+      "steps": [
+        "Bring everything to a boil over medium heat, stirring until the sugar dissolves.",
+        "Turn the heat down and simmer for 8 to 10 minutes.",
+        "Let it cool, then strain it into a clean jar."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Bar Assistant (MIT)",
+        "url": "https://github.com/bar-assistant/data/blob/v5/data/ingredients/cinnamon-syrup/data.json"
+      }
+    },
+    {
+      "ingredient": "ginger syrup",
+      "summary": "Simmer sliced ginger in water for 15 minutes, strain, and stir in sugar.",
+      "parts": [
+        "115 g fresh ginger, washed and thinly sliced",
+        "240 ml water",
+        "200 g sugar"
+      ],
+      "steps": [
+        "Bring the ginger and water to a boil, then cover and simmer for 15 minutes.",
+        "Strain into a bowl, pressing the ginger to get all the liquid out.",
+        "Stir in the sugar while the liquid is hot, until it dissolves.",
+        "Let it cool, then pour it into a clean jar."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "vanilla syrup",
+      "summary": "Dissolve sugar in hot water, then steep a split vanilla bean in it until cool.",
+      "richer": true,
+      "parts": [
+        "200 g sugar",
+        "240 ml water",
+        "1 vanilla bean, split lengthwise"
+      ],
+      "steps": [
+        "Stir the sugar and water over medium heat until the sugar dissolves.",
+        "Take it off the heat. Scrape the seeds from the vanilla bean and add them with the pod.",
+        "Leave it until cool, at least 30 minutes, then strain it into a clean jar."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "grenadine syrup",
+      "summary": "Stir sugar and a little pomegranate molasses into pomegranate juice until dissolved.",
+      "parts": [
+        "240 ml pomegranate juice",
+        "227 g sugar",
+        "30 ml pomegranate molasses",
+        "7 ml orange flower water"
+      ],
+      "steps": [
+        "Combine the pomegranate juice, sugar and pomegranate molasses and stir until the sugar dissolves.",
+        "Stir in the orange flower water."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Indexotica (AGPL-3.0)",
+        "url": "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/syrup/ma-d-pomegranate-syrup.json"
+      },
+      "video": "https://www.youtube.com/watch?v=qJeJ4u69U8M"
+    },
+    {
+      "ingredient": "passionfruit syrup",
+      "summary": "Dissolve sugar in hot water, stir in passion fruit pulp, cool, and strain.",
+      "parts": [
+        "200 g sugar",
+        "120 ml water",
+        "240 ml passion fruit pulp, fresh or frozen without added sugar"
+      ],
+      "steps": [
+        "Stir the sugar and water over low heat until the sugar dissolves.",
+        "Take it off the heat and stir in the passion fruit pulp.",
+        "Let it cool, then strain it into a clean jar. Don't crush the seeds, which taste bitter."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "raspberry syrup",
+      "summary": "Dissolve sugar in hot water, mash in raspberries, cool, and strain.",
+      "parts": [
+        "200 g sugar",
+        "240 ml water",
+        "170 g raspberries, fresh or thawed"
+      ],
+      "steps": [
+        "Stir the sugar and water over medium heat until the sugar dissolves.",
+        "Take it off the heat, add the raspberries, and mash them.",
+        "Let it cool, then press it through a fine strainer into a clean jar."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "strawberry syrup",
+      "summary": "Mash strawberries with the same weight of sugar, leave for a day, and strain.",
+      "parts": [
+        "250 g strawberry",
+        "250 g superfine sugar"
+      ],
+      "steps": [
+        "Mash the strawberries and sugar together.",
+        "Cover and leave in the fridge for 24 hours.",
+        "Strain through a nut milk bag or fine cloth into a clean jar."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Indexotica (AGPL-3.0)",
+        "url": "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/syrup/strawberry-syrup.json"
+      },
+      "video": "https://www.youtube.com/watch?v=CMqfwy_EKgs"
+    },
+    {
+      "ingredient": "lime cordial",
+      "summary": "Simmer lime juice, lime peel, and sugar for 15 minutes, leave for 6 hours, and strain.",
+      "parts": [
+        "250 g clarified lime juice",
+        "250 g white sugar",
+        "12.5 g lime peel",
+        "5 g citric acid",
+        "2.5 g malic acid"
+      ],
+      "steps": [
+        "Bring the lime juice, sugar, and lime peel to a simmer, stirring now and then.",
+        "Cover, turn the heat to low, and simmer for 15 minutes.",
+        "Take it off the heat and leave it for 6 hours.",
+        "Strain it, stir in the citric and malic acids until they dissolve, then bottle and refrigerate it."
+      ],
+      "notes": [
+        "To clarify lime juice, let it drip through a coffee filter."
+      ],
+      "credit": {
+        "name": "Indexotica (AGPL-3.0)",
+        "url": "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/syrup/lime-cordial.json"
+      }
+    },
+    {
+      "ingredient": "pineapple gum syrup",
+      "summary": "Blend pineapple juice, sugar, and gum arabic, then warm gently for 2 hours.",
+      "parts": [
+        "10 oz pineapple juice",
+        "10 oz sugar",
+        "1/2 oz gum arabic powder",
+        "1/4 tsp citric acid"
+      ],
+      "steps": [
+        "Blend everything until smooth.",
+        "Pour it into a sealed bag and keep it in a 145°F (63°C) water bath for 2 hours.",
+        "Let it cool, then pour it into a clean jar."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Bar Assistant (MIT)",
+        "url": "https://github.com/bar-assistant/data/blob/v5/data/ingredients/pineapple-syrup/data.json"
+      }
+    },
+    {
+      "ingredient": "cream of coconut",
+      "summary": "Warm coconut cream with sugar and a little salt until the sugar dissolves.",
+      "parts": [
+        "425 g sugar",
+        "400 ml coconut cream",
+        "1/4 tsp salt"
+      ],
+      "steps": [
+        "Combine everything in a saucepan and warm gently (no boiling) until the sugar dissolves.",
+        "Store refrigerated."
+      ],
+      "notes": [],
+      "credit": {
+        "name": "Indexotica (AGPL-3.0)",
+        "url": "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/syrup/cream-of-coconut.json"
+      },
+      "video": "https://www.youtube.com/watch?v=vGBMrJgjZB4"
+    },
+    {
+      "ingredient": "orgeat syrup",
+      "summary": "Soak ground almonds in water, strain, and dissolve sugar in the almond milk.",
+      "parts": [
+        "200 g blanched almonds, unsalted",
+        "480 ml water",
+        "Sugar, the same weight as the strained almond milk",
+        "1/4 tsp orange flower water"
+      ],
+      "steps": [
+        "Blend the almonds and water until finely ground.",
+        "Cover and leave in the fridge for 4 hours.",
+        "Strain through a nut milk bag or fine cloth, squeezing out all the milk. Weigh the milk.",
+        "Stir in the same weight of sugar over low heat until it dissolves. Don't let it boil.",
+        "Let it cool, stir in the orange flower water, and pour it into a clean jar. Shake it before each use, because it separates."
+      ],
+      "notes": [
+        "If the drink names another nut, use that nut instead.",
+        "Use ordinary sweet almonds, never bitter almonds or apricot kernels, which can release cyanide."
+      ],
+      "allergens": "nuts",
+      "credit": {
+        "name": "Coupe",
+        "url": null
+      }
+    },
+    {
+      "ingredient": "fassionola",
+      "summary": "Blend fruit purées and yuzu juice with the same amount of sugar, then strain.",
+      "parts": [
+        "1 part pineapple purée",
+        "1 part mango purée",
+        "1 part banana purée",
+        "1 part yuzu juice",
+        "1 part passion fruit purée",
+        "5 parts white sugar"
+      ],
+      "steps": [
+        "Blend everything on high until smooth and all the sugar has dissolved.",
+        "Strain through a nut milk bag into a sanitized container."
+      ],
+      "notes": [
+        "This is a yellow version. Red and gold versions use other fruit."
+      ],
+      "credit": {
+        "name": "Indexotica (AGPL-3.0)",
+        "url": "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/syrup/yellow-fassionola.json"
+      },
+      "video": "https://www.youtube.com/watch?v=j8PWAMvIWyU"
+    },
+    {
+      "ingredient": "gardenia mix",
+      "summary": "Melt butter and honey with a little spiced syrup, and whisk until smooth.",
+      "parts": [
+        "1 cup unsalted butter, cubed",
+        "1 cup orange blossom honey",
+        "1 ounce cinnamon syrup",
+        "1/2 ounce allspice liqueur",
+        "1/2 ounce vanilla syrup"
+      ],
+      "steps": [
+        "Whisk everything in a saucepan over medium heat until melted and smooth."
+      ],
+      "notes": [
+        "Don't chill it before use, or it gets too sticky to blend."
+      ],
+      "allergens": "milk",
+      "credit": {
+        "name": "Bar Assistant (MIT)",
+        "url": "https://github.com/bar-assistant/data/blob/v5/data/ingredients/gardenia-mix/data.json"
+      }
+    }
+  ]
+}

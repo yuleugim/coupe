@@ -4,12 +4,13 @@ Coupe has 2,918 recipes and 739 ingredients: 800 recipes from [Bar Assistant](ht
 
 ## Files
 
-The app reads two generated files, `cocktails.json` and `ingredients.json`. Don't edit them by hand, because the next rebuild would overwrite the edits.
+The app reads three generated files, `cocktails.json`, `ingredients.json`, and `ingredient-recipes.json`. Don't edit them by hand, because the next rebuild would overwrite the edits.
 
 | File in `src/data` | Contents |
 | --- | --- |
 | `cocktails.json` | Every recipe, with its own amounts, flags, and substitutes |
 | `ingredients.json` | Each ingredient once, with its aliases and search terms |
+| `ingredient-recipes.json` | How to make 18 ingredients at home instead of buying them |
 | `bar-assistant-source.json`, `indexotica-source.json` | The repository, branch, and commit each source is built from |
 | `cocktail-source-audit.json` | Which recipe collections were reviewed, and whether their terms allow using them |
 | `bar-assistant-LICENSE.txt` | Bar Assistant's license, which has to stay with its recipes |
@@ -18,10 +19,10 @@ The app reads two generated files, `cocktails.json` and `ingredients.json`. Don'
 
 | Command | What it does |
 | --- | --- |
-| `npm run build:data` | Rebuilds both generated files from the pinned commits |
+| `npm run build:data` | Rebuilds the generated files from the pinned commits |
 | `npm run update:data` | Moves both sources to the newest commit on their branch, and rebuilds |
 | `npm run fetch:data` | Only downloads the sources |
-| `npm run validate:cocktails` | Checks both generated files |
+| `npm run validate:cocktails` | Checks the generated files |
 
 The first three need Git. `npm run build` never downloads or regenerates data.
 
@@ -48,6 +49,18 @@ A brand that is a version of a common ingredient is listed as that ingredient, s
 - `scripts/ingredient-merges.json` lists which names become which ingredient, for both sources. To merge or rename an ingredient, edit it and run `npm run build:data`.
 - Brands that are products of their own, such as Campari, Bénédictine, Chartreuse, and each amaro, stay ingredients. Merging them would suggest drinks that people can't really make. Alcohol-free versions never merge with the real spirit.
 - `ingredients.json` keeps the replaced names as `formerNames`. Bars saved with one keep showing it and it counts as the ingredient, so don't remove names from the list.
+
+## Ingredients to make at home
+
+A recipe shows how to make an ingredient under its name, for ingredients that are simple to make instead of buying. This doesn't change which cocktails count as ready to make.
+
+- **To add or change one:** edit `scripts/homemade-ingredients.json` and run `npm run build:data`. The key is the ingredient's normalized name. The build stops if Coupe has no such ingredient, so renaming one means renaming it here too.
+- **Where a recipe comes from:** `from` is `indexotica`, `bar-assistant`, or `coupe` for the ones written for Coupe. For the first two, `record` names the source's file, and amounts come from there unless the entry gives its own. Steps come from Indexotica unless the recipe is from a book or the entry gives its own. Bar Assistant's wording is never copied, because it doesn't say where it is from.
+- **No storage times:** Coupe doesn't say how long an ingredient keeps. `npm run validate:cocktails` rejects a recipe that does, so when a source's steps give a time, write the steps in the entry.
+- **Strength:** in a summary, `{strength}` becomes the proportions a drink asks for, such as "66 brix". `richer` does the same for syrups with a full recipe, by asking for twice the sugar.
+- **Left out on purpose:** anything that infuses alcohol, such as falernum and allspice dram.
+
+AI agents don't get these recipes. They only get instructions for simple syrup; see [AI agents](agents.md#tools).
 
 ## Credits and licenses
 

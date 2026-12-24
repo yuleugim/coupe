@@ -3,6 +3,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { buildIndexoticaRecipes, indexoticaSource } = require("./build-indexotica.cjs");
+const { buildIngredientRecipes } = require("./build-ingredient-recipes.cjs");
 const { barAssistant, indexotica } = require("./data-sources.cjs");
 const { fetchSource } = require("./fetch-sources.cjs");
 const { addFormerNames, mergeIngredients } = require("./merge-ingredients.cjs");
@@ -242,6 +243,16 @@ function buildIngredientCatalog(recipes) {
   return { version: 1, ingredients };
 }
 
+// Everything the app reads, from the folders of both sources.
+function buildAll(barAssistantDir, indexoticaDir) {
+  const catalogs = buildCatalogs(barAssistantDir, indexoticaDir);
+  const folders = { "bar-assistant": barAssistantDir, indexotica: indexoticaDir };
+  return {
+    ...catalogs,
+    ingredientRecipes: buildIngredientRecipes(folders, catalogs.ingredients)
+  };
+}
+
 // Without an Indexotica folder, the catalogs hold only the Bar Assistant recipes.
 function buildCatalogs(sourceDir, indexoticaDir = null) {
   const definitions = new Map(
@@ -274,12 +285,15 @@ function buildCatalogs(sourceDir, indexoticaDir = null) {
   };
 }
 
-// Both files are written in full before either replaces the current version.
+// All files are written in full before any replaces the current version.
 function writeCatalogs(catalogs, outputDir) {
   const files = [
     [path.join(outputDir, "cocktails.json"), catalogs.cocktails],
     [path.join(outputDir, "ingredients.json"), catalogs.ingredients]
   ];
+  if (catalogs.ingredientRecipes) {
+    files.push([path.join(outputDir, "ingredient-recipes.json"), catalogs.ingredientRecipes]);
+  }
   for (const [file, data] of files) {
     fs.writeFileSync(`${file}.tmp`, JSON.stringify(data, null, 2) + "\n");
   }
@@ -290,7 +304,7 @@ function main() {
   const findSource = (source) =>
     option(`--${source.id}`) || process.env[source.folderVariable] || fetchSource(source);
   const outputDir = option("--output-dir") || defaultOutputDir;
-  const catalogs = buildCatalogs(findSource(barAssistant), findSource(indexotica));
+  const catalogs = buildAll(findSource(barAssistant), findSource(indexotica));
   writeCatalogs(catalogs, outputDir);
 
   const { recipes } = catalogs.cocktails;
@@ -313,4 +327,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { buildCatalogs, writeCatalogs };
+module.exports = { buildAll, buildCatalogs, writeCatalogs };

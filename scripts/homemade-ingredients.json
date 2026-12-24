@@ -1,0 +1,167 @@
+{
+  "simple syrup": {
+    "summary": "Stir {strength}, by weight, over low heat until the sugar dissolves. Let it cool.",
+    "madeFrom": "sugar",
+    "from": "coupe"
+  },
+  "demerara syrup": {
+    "summary": "Stir {strength}, by weight, over low heat until the sugar dissolves. Let it cool.",
+    "madeFrom": "demerara sugar",
+    "from": "coupe"
+  },
+  "honey syrup": {
+    "summary": "Stir {strength}, by weight, over low heat until smooth. Let it cool.",
+    "madeFrom": "honey",
+    "from": "coupe"
+  },
+  "agave syrup": {
+    "summary": "Stir equal parts agave nectar and warm water until smooth.",
+    "from": "coupe"
+  },
+  "saline solution": {
+    "summary": "Dissolve 1 part salt in 4 parts water, by weight.",
+    "from": "indexotica",
+    "record": "other/saline"
+  },
+  "cinnamon syrup": {
+    "summary": "Simmer sugar and water with cinnamon sticks for 10 minutes, then strain.",
+    "richer": true,
+    "steps": [
+      "Bring everything to a boil over medium heat, stirring until the sugar dissolves.",
+      "Turn the heat down and simmer for 8 to 10 minutes.",
+      "Let it cool, then strain it into a clean jar."
+    ],
+    "from": "bar-assistant",
+    "record": "cinnamon-syrup"
+  },
+  "ginger syrup": {
+    "summary": "Simmer sliced ginger in water for 15 minutes, strain, and stir in sugar.",
+    "parts": ["115 g fresh ginger, washed and thinly sliced", "240 ml water", "200 g sugar"],
+    "steps": [
+      "Bring the ginger and water to a boil, then cover and simmer for 15 minutes.",
+      "Strain into a bowl, pressing the ginger to get all the liquid out.",
+      "Stir in the sugar while the liquid is hot, until it dissolves.",
+      "Let it cool, then pour it into a clean jar."
+    ],
+    "from": "coupe"
+  },
+  "vanilla syrup": {
+    "summary": "Dissolve sugar in hot water, then steep a split vanilla bean in it until cool.",
+    "richer": true,
+    "parts": ["200 g sugar", "240 ml water", "1 vanilla bean, split lengthwise"],
+    "steps": [
+      "Stir the sugar and water over medium heat until the sugar dissolves.",
+      "Take it off the heat. Scrape the seeds from the vanilla bean and add them with the pod.",
+      "Leave it until cool, at least 30 minutes, then strain it into a clean jar."
+    ],
+    "from": "coupe"
+  },
+  "grenadine syrup": {
+    "summary": "Stir sugar and a little pomegranate molasses into pomegranate juice until dissolved.",
+    "from": "indexotica",
+    "record": "syrup/ma-d-pomegranate-syrup"
+  },
+  "passionfruit syrup": {
+    "summary": "Dissolve sugar in hot water, stir in passion fruit pulp, cool, and strain.",
+    "parts": [
+      "200 g sugar",
+      "120 ml water",
+      "240 ml passion fruit pulp, fresh or frozen without added sugar"
+    ],
+    "steps": [
+      "Stir the sugar and water over low heat until the sugar dissolves.",
+      "Take it off the heat and stir in the passion fruit pulp.",
+      "Let it cool, then strain it into a clean jar. Don't crush the seeds, which taste bitter."
+    ],
+    "from": "coupe"
+  },
+  "raspberry syrup": {
+    "summary": "Dissolve sugar in hot water, mash in raspberries, cool, and strain.",
+    "parts": ["200 g sugar", "240 ml water", "170 g raspberries, fresh or thawed"],
+    "steps": [
+      "Stir the sugar and water over medium heat until the sugar dissolves.",
+      "Take it off the heat, add the raspberries, and mash them.",
+      "Let it cool, then press it through a fine strainer into a clean jar."
+    ],
+    "from": "coupe"
+  },
+  "strawberry syrup": {
+    "summary": "Mash strawberries with the same weight of sugar, leave for a day, and strain.",
+    "steps": [
+      "Mash the strawberries and sugar together.",
+      "Cover and leave in the fridge for 24 hours.",
+      "Strain through a nut milk bag or fine cloth into a clean jar."
+    ],
+    "from": "indexotica",
+    "record": "syrup/strawberry-syrup"
+  },
+  "lime cordial": {
+    "summary": "Simmer lime juice, lime peel, and sugar for 15 minutes, leave for 6 hours, and strain.",
+    "steps": [
+      "Bring the lime juice, sugar, and lime peel to a simmer, stirring now and then.",
+      "Cover, turn the heat to low, and simmer for 15 minutes.",
+      "Take it off the heat and leave it for 6 hours.",
+      "Strain it, stir in the citric and malic acids until they dissolve, then bottle and refrigerate it."
+    ],
+    "notes": ["To clarify lime juice, let it drip through a coffee filter."],
+    "from": "indexotica",
+    "record": "syrup/lime-cordial"
+  },
+  "pineapple gum syrup": {
+    "summary": "Blend pineapple juice, sugar, and gum arabic, then warm gently for 2 hours.",
+    "parts": [
+      "10 oz pineapple juice",
+      "10 oz sugar",
+      "1/2 oz gum arabic powder",
+      "1/4 tsp citric acid"
+    ],
+    "steps": [
+      "Blend everything until smooth.",
+      "Pour it into a sealed bag and keep it in a 145°F (63°C) water bath for 2 hours.",
+      "Let it cool, then pour it into a clean jar."
+    ],
+    "from": "bar-assistant",
+    "record": "pineapple-syrup"
+  },
+  "cream of coconut": {
+    "summary": "Warm coconut cream with sugar and a little salt until the sugar dissolves.",
+    "from": "indexotica",
+    "record": "syrup/cream-of-coconut"
+  },
+  "orgeat syrup": {
+    "summary": "Soak ground almonds in water, strain, and dissolve sugar in the almond milk.",
+    "parts": [
+      "200 g blanched almonds, unsalted",
+      "480 ml water",
+      "Sugar, the same weight as the strained almond milk",
+      "1/4 tsp orange flower water"
+    ],
+    "steps": [
+      "Blend the almonds and water until finely ground.",
+      "Cover and leave in the fridge for 4 hours.",
+      "Strain through a nut milk bag or fine cloth, squeezing out all the milk. Weigh the milk.",
+      "Stir in the same weight of sugar over low heat until it dissolves. Don't let it boil.",
+      "Let it cool, stir in the orange flower water, and pour it into a clean jar. Shake it before each use, because it separates."
+    ],
+    "notes": [
+      "If the drink names another nut, use that nut instead.",
+      "Use ordinary sweet almonds, never bitter almonds or apricot kernels, which can release cyanide."
+    ],
+    "allergens": "nuts",
+    "from": "coupe"
+  },
+  "fassionola": {
+    "summary": "Blend fruit purées and yuzu juice with the same amount of sugar, then strain.",
+    "notes": ["This is a yellow version. Red and gold versions use other fruit."],
+    "from": "indexotica",
+    "record": "syrup/yellow-fassionola"
+  },
+  "gardenia mix": {
+    "summary": "Melt butter and honey with a little spiced syrup, and whisk until smooth.",
+    "steps": ["Whisk everything in a saucepan over medium heat until melted and smooth."],
+    "notes": ["Don't chill it before use, or it gets too sticky to blend."],
+    "allergens": "milk",
+    "from": "bar-assistant",
+    "record": "gardenia-mix"
+  }
+}
