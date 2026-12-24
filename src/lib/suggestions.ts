@@ -22,8 +22,6 @@ export interface SuggestionView {
   sort: SuggestionSort;
   favoritesOnly: boolean;
   untriedOnly: boolean;
-  // Shows what this ingredient, which isn't in the bar, would make possible.
-  nextIngredient: string | null;
   // How many cocktails are drawn, so going back finds the same list.
   shown: number;
 }
@@ -36,7 +34,6 @@ export function parseView(search: string): SuggestionView {
     sort: parseSort(params.get("sort")),
     favoritesOnly: params.get("favorites") === "1",
     untriedOnly: params.get("untried") === "1",
-    nextIngredient: params.get("next") || null,
     shown: Number.isInteger(shown) && shown > pageSize ? shown : pageSize,
   };
 }
@@ -48,7 +45,6 @@ export function toSearchString(view: SuggestionView): string {
   if (view.sort !== "match") params.set("sort", view.sort);
   if (view.favoritesOnly) params.set("favorites", "1");
   if (view.untriedOnly) params.set("untried", "1");
-  if (view.nextIngredient) params.set("next", view.nextIngredient);
   if (view.shown > pageSize) params.set("shown", String(view.shown));
   const search = params.toString();
   return search ? `?${search}` : "";

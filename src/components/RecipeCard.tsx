@@ -1,0 +1,65 @@
+import type { MouseEvent, ReactNode } from "react";
+import { Link } from "react-router-dom";
+import type { RecipeMatch } from "../lib/matching";
+import { unspecified, type Cocktail } from "../lib/recipes";
+import { glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
+import { CardTastingNotes } from "./TastingNotes";
+
+function CardDetails({ recipe }: { recipe: Cocktail }) {
+  const details = [
+    { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method] },
+    { label: "Glass", value: recipe.glass, icon: glassIcons[recipe.glass] },
+  ].filter(({ value }) => value !== unspecified);
+  if (details.length === 0) return null;
+
+  return (
+    <ul className="card-details" aria-label="Preparation and glass">
+      {details.map(({ label, value, icon }) => (
+        <li key={label}><RecipeIcon path={icon} />{value}</li>
+      ))}
+    </ul>
+  );
+}
+
+interface RecipeCardProps {
+  match: RecipeMatch;
+  heading: "h2" | "h3";
+  // Replaces the status, in a list that explains what is missing itself.
+  status?: string;
+  markButtons: ReactNode;
+  onOpen: (event: MouseEvent, recipeId: string) => void;
+}
+
+export function RecipeCard({ match, heading: Heading, status, markButtons, onOpen }: RecipeCardProps) {
+  const { recipe, ready, missingRequired, missingOptional } = match;
+  const isReady = ready && status === undefined;
+
+  return (
+    <article className="card suggestion-card">
+      <Heading>
+        <Link
+          className="card-link"
+          to={`/recipes/${recipe.id}`}
+          aria-haspopup="dialog"
+          onClick={(event) => onOpen(event, recipe.id)}
+        >
+          {recipe.name}
+        </Link>
+      </Heading>
+      <CardTastingNotes notes={recipe.tastingNotes} />
+      <CardDetails recipe={recipe} />
+      {missingRequired.length > 0 && (
+        <p><strong>Missing:</strong> {missingRequired.join(", ")}</p>
+      )}
+      {missingOptional.length > 0 && (
+        <p className="optional-note"><strong>Optional:</strong> {missingOptional.join(", ")}</p>
+      )}
+      <div className="suggestion-footer">
+        <span className={isReady ? "card-status card-status-ready" : "card-status"}>
+          {status ?? (ready ? "Ready to make" : `${missingRequired.length} missing`)}
+        </span>
+        {markButtons}
+      </div>
+    </article>
+  );
+}

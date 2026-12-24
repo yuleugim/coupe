@@ -1,44 +1,159 @@
-import type { NextIngredient } from "../lib/nextIngredients";
+import { useEffect, useMemo, useRef, type MouseEvent } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
+import { rankCocktails } from "../lib/matching";
+import { findNextIngredients, type NextIngredient } from "../lib/nextIngredients";
+import {
+  getPanelIngredient,
+  getPanelRecipeId,
+  isPlainClick,
+  type PanelState,
+} from "../lib/recipePanel";
+import { cocktailCatalog, cocktails, getRecipeById, type Cocktail } from "../lib/recipes";
 import { MakeYourOwn } from "./MakeYourOwn";
+import { RecipeCard } from "./RecipeCard";
+import { RecipeMarkButtons } from "./RecipeMarkButtons";
+import { FullRecipeLink, PanelRecipe } from "./RecipePanel";
+import { SidePanel } from "./SidePanel";
+import type { Bar } from "./useBar";
+import { useRecipeMarks } from "./useRecipeMarks";
 
 const suggestedCount = 3;
 
-// The ingredients that would make the most new cocktails possible. Choosing one
-// shows those cocktails in the list; it doesn't add anything to the bar.
-export function NextIngredients({ ingredients, selected, onSelect }: {
-  ingredients: NextIngredient[];
-  selected: NextIngredient | undefined;
-  onSelect: (value: string | null) => void;
-}) {
+function countRecipes({ recipeIds }: NextIngredient): string {
+  return `${recipeIds.size} more ${recipeIds.size === 1 ? "recipe" : "recipes"}`;
+}
+
+// The ingredients that would make the most new cocktails possible. Each opens a
+// panel with those cocktails; none is added to the bar.
+export function NextIngredients({ bar }: { bar: Bar }) {
+  const { pathname, state } = useLocation();
+  const navigate = useNavigate();
+  const barNames = useMemo(() => bar.ingredients.map(({ name }) => name), [bar.ingredients]);
+  const ingredients = useMemo(() => findNextIngredients(cocktailCatalog, barNames), [barNames]);
+  const opened = ingredients.find(({ value }) => value === getPanelIngredient(state));
   if (ingredients.length === 0) return null;
-  const suggested = ingredients.slice(0, suggestedCount);
-  // Still shown when the bar changed and others now come first.
-  if (selected && !suggested.includes(selected)) suggested.push(selected);
 
   return (
-    <section className="next-ingredients" aria-labelledby="next-ingredients-title">
-      <h2 id="next-ingredients-title">What to get next</h2>
-      <div className="filter-buttons">
-        {suggested.map((ingredient) => (
-          <button
-            key={ingredient.value}
-            className="toggle-button"
-            type="button"
-            aria-pressed={ingredient === selected}
-            onClick={() => onSelect(ingredient === selected ? null : ingredient.value)}
-          >
-            {ingredient.label} <span>{ingredient.recipeIds.size} more</span>
-          </button>
-        ))}
+    <>
+      <section className="next-ingredients" aria-labelledby="next-ingredients-title">
+        <h2 id="next-ingredients-title">What to get next</h2>
+        <ul>
+          {ingredients.slice(0, suggestedCount).map((ingredient) => (
+            <li key={ingredient.value}>
+              <button
+                type="button"
+                aria-haspopup="dialog"
+                onClick={() =>
+                  navigate(pathname, {
+                    state: { panelIngredient: ingredient.value } satisfies PanelState,
+                  })
+                }
+              >
+                <strong>{ingredient.label}</strong> unlocks {countRecipes(ingredient)}
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+      {opened && <NextIngredientPanel ingredient={opened} barNames={barNames} />}
+    </>
+  );
+}
+
+// Lists what the ingredient unlocks, and shows a recipe from that list in its
+// place. Each is a step in the browser's history.
+function NextIngredientPanel({ ingredient, barNames }: {
+  ingredient: NextIngredient;
+  barNames: string[];
+}) {
+  const { pathname, state } = useLocation();
+  const navigate = useNavigate();
+  const { marks, ready, error, setMark } = useRecipeMarks();
+  const list = useRef<HTMLUListElement>(null);
+  const recipe = getRecipeById(getPanelRecipeId(state));
+
+  // As the cards will be with the ingredient, so they don't all say it is missing.
+  const matches = useMemo(
+    () =>
+      rankCocktails(
+        { recipes: cocktails.filter(({ id }) => ingredient.recipeIds.has(id)) },
+        [...barNames, ingredient.value],
+      ),
+    [ingredient, barNames],
+  );
+
+  // Back in the list, focus returns to the card that was open.
+  const lastRecipeId = useRef<string | undefined>(undefined);
+  useEffect(() => {
+    if (!recipe && lastRecipeId.current) {
+      list.current
+        ?.querySelector<HTMLElement>(`a[href="/recipes/${lastRecipeId.current}"]`)
+        ?.focus({ preventScroll: true });
+    }
+    lastRecipeId.current = recipe?.id;
+  }, [recipe]);
+
+  function openRecipe(event: MouseEvent, recipeId: string) {
+    if (!isPlainClick(event)) return;
+    event.preventDefault();
+    navigate(pathname, {
+      state: { panelIngredient: ingredient.value, panelRecipe: recipeId } satisfies PanelState,
+    });
+  }
+
+  function markButtons({ id, name }: Cocktail, iconsOnly = false) {
+    return (
+      <RecipeMarkButtons
+        recipeId={id}
+        recipeName={name}
+        tried={marks.get(id)?.tried ?? false}
+        favorite={marks.get(id)?.favorite ?? false}
+        disabled={!ready}
+        iconsOnly={iconsOnly}
+        onToggle={setMark}
+      />
+    );
+  }
+
+  if (recipe) {
+    return (
+      <SidePanel
+        title={recipe.name}
+        closeLabel="Close recipe"
+        steps={2}
+        back={{ label: `Back to what ${ingredient.label} unlocks` }}
+        footer={
+          <FullRecipeLink
+            recipe={recipe}
+            openedFrom={{ path: pathname, name: "my bar", steps: 3 }}
+          />
+        }
+      >
+        <PanelRecipe recipe={recipe} markButtons={markButtons(recipe)} error={error} />
+      </SidePanel>
+    );
+  }
+
+  return (
+    <SidePanel title={ingredient.label} closeLabel="Close">
+      <div className="next-ingredient-note">
+        <p>Unlocks {countRecipes(ingredient)}. It isn't in your bar yet.</p>
+        <MakeYourOwn ingredient={{ name: ingredient.label, normalizedName: ingredient.value }} />
       </div>
-      {selected && (
-        <div className="next-ingredients-note">
-          <p>
-            Showing what you could also make with {selected.label}. It isn't in your bar yet.
-          </p>
-          <MakeYourOwn ingredient={{ name: selected.label, normalizedName: selected.value }} />
-        </div>
-      )}
-    </section>
+      {error && <p className="message message-error" role="alert">{error}</p>}
+      <ul ref={list} className="suggestion-list" aria-label={`Unlocked by ${ingredient.label}`}>
+        {matches.map((match) => (
+          <li key={match.recipe.id}>
+            <RecipeCard
+              match={match}
+              heading="h3"
+              status={`Ready with ${ingredient.label}`}
+              markButtons={markButtons(match.recipe, true)}
+              onOpen={openRecipe}
+            />
+          </li>
+        ))}
+      </ul>
+    </SidePanel>
   );
 }

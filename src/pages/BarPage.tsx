@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
+import { NextIngredients } from "../components/NextIngredients";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { pages } from "../lib/pages";
@@ -40,7 +41,10 @@ export function BarPage() {
           <p>Add an ingredient above to start finding cocktails.</p>
         </div>
       ) : (
-        <BarIngredientList bar={bar} />
+        <>
+          <NextIngredients bar={bar} />
+          <BarIngredientList bar={bar} />
+        </>
       )}
       {!isGuest && (
         <p className="bar-agents-link">

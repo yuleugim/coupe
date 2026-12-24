@@ -4,7 +4,7 @@ import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { usePageTitle } from "../components/usePageTitle";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { notFoundPage, recipePage } from "../lib/pages";
-import { getSuggestionsSearch, isPlainClick } from "../lib/recipePanel";
+import { getOpenedFrom, isPlainClick } from "../lib/recipePanel";
 import { getRecipeById } from "../lib/recipes";
 
 export function RecipeDetailPage() {
@@ -12,8 +12,11 @@ export function RecipeDetailPage() {
   const location = useLocation();
   const navigate = useNavigate();
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
-  const suggestionsSearch = getSuggestionsSearch(location.state);
-  const suggestionsPath = `/suggestions${suggestionsSearch ?? ""}`;
+  const openedFrom = getOpenedFrom(location.state);
+  const { path: backPath, name: backName } = openedFrom ?? {
+    path: "/suggestions",
+    name: "suggestions",
+  };
   const recipe = getRecipeById(recipeId);
   usePageTitle((recipe ? recipePage(recipe) : notFoundPage).title);
 
@@ -22,7 +25,7 @@ export function RecipeDetailPage() {
       <section className="empty-state">
         <h1>Recipe not found</h1>
         <p>The requested cocktail is not in the Coupe catalog.</p>
-        <Link to={suggestionsPath}>Back to suggestions</Link>
+        <Link to={backPath}>Back to {backName}</Link>
       </section>
     );
   }
@@ -32,16 +35,16 @@ export function RecipeDetailPage() {
       recipe={recipe}
       backLink={
         <Link
-          to={suggestionsPath}
+          to={backPath}
           className="back-link"
           onClick={(event) => {
-            if (suggestionsSearch === undefined || !isPlainClick(event)) return;
-            // Past the panel that opened this page, to the list as it was left.
+            if (!openedFrom || !isPlainClick(event)) return;
+            // Past the panel that opened this page, to the page as it was left.
             event.preventDefault();
-            navigate(-2);
+            navigate(-openedFrom.steps);
           }}
         >
-          ← Back to suggestions
+          ← Back to {backName}
         </Link>
       }
       markButtons={

@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
 import { useLocation, useNavigationType } from "react-router-dom";
-import { getPanelRecipeId } from "../lib/recipePanel";
+import { hasPanel } from "../lib/recipePanel";
 import { pageWasReopened, readScrollPositions, saveScrollPositions } from "../lib/scrollPositions";
 
 // Opens each page at its top, and goes back to where a page was left. The browser
@@ -29,8 +29,8 @@ export function ScrollPosition() {
     let target: number | null = null;
     if (canRestore) {
       target = saved[key] ?? 0;
-    } else if (getPanelRecipeId(location.state)) {
-      // The recipe panel opens over the page, which stays where it is.
+    } else if (hasPanel(location.state)) {
+      // A panel opens over the page, which stays where it is.
       saved[key] = window.scrollY;
     } else {
       target = 0;

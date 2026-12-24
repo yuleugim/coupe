@@ -918,7 +918,8 @@ button {
   overflow-wrap: anywhere;
 }
 
-.suggestion-card h2 {
+.suggestion-card h2,
+.suggestion-card h3 {
   margin-bottom: 10px;
 }
 
@@ -1085,10 +1086,6 @@ button {
   gap: 8px;
 }
 
-.next-ingredients {
-  margin-bottom: 20px;
-}
-
 .next-ingredients h2 {
   margin-bottom: 8px;
   color: var(--muted);
@@ -1098,25 +1095,39 @@ button {
   text-transform: uppercase;
 }
 
-/* Ingredient names, so written as names and not in capitals like the filters */
-.next-ingredients .toggle-button {
-  color: var(--text);
-  font-family: var(--sans);
-  font-size: 14px;
-  font-weight: 650;
-  letter-spacing: 0;
-  text-align: left;
-  text-transform: none;
+.next-ingredients ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.next-ingredients .toggle-button span {
-  color: var(--accent);
-}
-
-.next-ingredients-note {
-  margin-top: 10px;
+/* Outlined and unfilled, so they don't look like what is in the bar */
+.next-ingredients button {
+  border-radius: var(--radius-control);
+  padding: 9px 14px;
+  background: transparent;
+  clip-path: var(--clip-sm);
+  border: 1px solid var(--line-strong);
   color: var(--muted);
   font-size: 14px;
+  text-align: left;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.next-ingredients button:hover {
+  border-color: var(--accent);
+  color: var(--accent-bright);
+}
+
+.next-ingredients button strong {
+  color: var(--accent-strong);
+}
+
+.next-ingredient-note {
+  color: var(--muted);
 }
 
 .recipe-header .mark-buttons {
@@ -1659,6 +1670,7 @@ html:has(.recipe-panel[open]) {
 }
 
 .recipe-panel-header h2 {
+  flex: 1;
   min-width: 0;
   font-size: 24px;
   overflow-wrap: anywhere;
@@ -1677,6 +1689,14 @@ html:has(.recipe-panel[open]) {
 .recipe-panel-body h3 {
   margin-bottom: 10px;
   font-size: 18px;
+}
+
+.recipe-panel .suggestion-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.recipe-panel .suggestion-card h3 {
+  font-size: 20px;
 }
 
 .recipe-panel-body .tag-list,

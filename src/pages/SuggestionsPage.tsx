@@ -3,19 +3,16 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
 import { HomeIntro } from "../components/HomeIntro";
-import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
-import { NextIngredients } from "../components/NextIngredients";
+import { RecipeCard } from "../components/RecipeCard";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
-import { CardTastingNotes } from "../components/TastingNotes";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { rankCocktails } from "../lib/matching";
-import { findNextIngredients } from "../lib/nextIngredients";
 import { pages } from "../lib/pages";
 import { getPanelRecipeId, isPlainClick, type PanelState } from "../lib/recipePanel";
-import { cocktailCatalog, getRecipeById, unspecified, type Cocktail } from "../lib/recipes";
+import { cocktailCatalog, getRecipeById, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
   pageSize,
@@ -27,22 +24,6 @@ import {
   toSearchString,
   type SuggestionView,
 } from "../lib/suggestions";
-
-function CardDetails({ recipe }: { recipe: Cocktail }) {
-  const details = [
-    { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method] },
-    { label: "Glass", value: recipe.glass, icon: glassIcons[recipe.glass] },
-  ].filter(({ value }) => value !== unspecified);
-  if (details.length === 0) return null;
-
-  return (
-    <ul className="card-details" aria-label="Preparation and glass">
-      {details.map(({ label, value, icon }) => (
-        <li key={label}><RecipeIcon path={icon} />{value}</li>
-      ))}
-    </ul>
-  );
-}
 
 export function SuggestionsPage() {
   const { isGuest } = useAuth();
@@ -103,26 +84,16 @@ export function SuggestionsPage() {
     () => rankCocktails(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
     [ingredients],
   );
-  const nextIngredients = useMemo(
-    () => findNextIngredients(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
-    [ingredients],
-  );
-  // Nothing once it is in the bar, so the whole list comes back.
-  const selectedNext = nextIngredients.find(({ value }) => value === view.nextIngredient);
-  const narrowed = filtering || selectedNext !== undefined;
   const visibleMatches = useMemo(
     () => {
-      const possible = selectedNext
-        ? matches.filter(({ recipe }) => selectedNext.recipeIds.has(recipe.id))
-        : matches;
-      const found = searchMatches(possible, deferredQuery);
+      const found = searchMatches(matches, deferredQuery);
       // If marks could not be loaded, show everything instead of an empty list.
       const filtered = marksReady
         ? filterMatches(found, marks, { favoritesOnly, untriedOnly })
         : found;
       return sortMatches(filtered, sort);
     },
-    [matches, selectedNext, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
+    [matches, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
   );
 
   const foundCount = visibleMatches.length;
@@ -165,11 +136,6 @@ export function SuggestionsPage() {
               Your bar is empty. Add what you have at home to see the cocktails you can make first, then those that use the most of your bar.
             </div>
           )}
-          <NextIngredients
-            ingredients={nextIngredients}
-            selected={selectedNext}
-            onSelect={(nextIngredient) => updateView({ nextIngredient })}
-          />
           <form className="suggestion-controls" role="search" onSubmit={(event) => event.preventDefault()}>
             <div className="field field-grow">
               <label htmlFor="suggestion-search">Search</label>
@@ -231,15 +197,15 @@ export function SuggestionsPage() {
               <h2>No cocktails found</h2>
               <p>
                 {deferredQuery.trim()
-                  ? `Nothing matches “${deferredQuery.trim()}”${narrowed ? " with these filters" : ""}.`
+                  ? `Nothing matches “${deferredQuery.trim()}”${filtering ? " with these filters" : ""}.`
                   : "Nothing matches these filters."}
               </p>
               <button
                 className="button button-secondary"
                 type="button"
-                onClick={() => updateView({ query: "", favoritesOnly: false, untriedOnly: false, nextIngredient: null })}
+                onClick={() => updateView({ query: "", favoritesOnly: false, untriedOnly: false })}
               >
-                {narrowed ? "Clear search and filters" : "Clear search"}
+                {filtering ? "Clear search and filters" : "Clear search"}
               </button>
             </div>
           ) : (
@@ -247,32 +213,12 @@ export function SuggestionsPage() {
               <ul className="suggestion-list" aria-label="Cocktail suggestions">
                 {visibleMatches.slice(0, shown).map((match) => (
                   <li key={match.recipe.id}>
-                    <article className="card suggestion-card">
-                      <h2>
-                        <Link
-                          className="card-link"
-                          to={`/recipes/${match.recipe.id}`}
-                          aria-haspopup="dialog"
-                          onClick={(event) => openPanel(event, match.recipe.id)}
-                        >
-                          {match.recipe.name}
-                        </Link>
-                      </h2>
-                      <CardTastingNotes notes={match.recipe.tastingNotes} />
-                      <CardDetails recipe={match.recipe} />
-                      {match.missingRequired.length > 0 && (
-                        <p><strong>Missing:</strong> {match.missingRequired.join(", ")}</p>
-                      )}
-                      {match.missingOptional.length > 0 && (
-                        <p className="optional-note"><strong>Optional:</strong> {match.missingOptional.join(", ")}</p>
-                      )}
-                      <div className="suggestion-footer">
-                        <span className={match.ready ? "card-status card-status-ready" : "card-status"}>
-                          {match.ready ? "Ready to make" : `${match.missingRequired.length} missing`}
-                        </span>
-                        {markButtons(match.recipe, true)}
-                      </div>
-                    </article>
+                    <RecipeCard
+                      match={match}
+                      heading="h2"
+                      markButtons={markButtons(match.recipe, true)}
+                      onOpen={openPanel}
+                    />
                   </li>
                 ))}
               </ul>
@@ -293,7 +239,11 @@ export function SuggestionsPage() {
         <RecipePanel
           key={panelRecipe.id}
           recipe={panelRecipe}
-          suggestionsSearch={toSearchString(view)}
+          openedFrom={{
+            path: `/suggestions${toSearchString(view)}`,
+            name: "suggestions",
+            steps: 2,
+          }}
           markButtons={markButtons(panelRecipe)}
           error={marksError}
         />

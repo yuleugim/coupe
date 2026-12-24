@@ -1,23 +1,32 @@
 import type { MouseEvent } from "react";
 
-// The recipe panel is a step in the browser's history, so Back closes it. The
-// address stays that of the list behind it.
+// What a panel shows is a step in the browser's history, so Back returns to what
+// was there before. The address stays that of the page behind it.
 export interface PanelState {
-  panelRecipe: string;
+  // On My bar: the ingredient whose cocktails are listed.
+  panelIngredient?: string;
+  // Takes the place of that list, if there is one.
+  panelRecipe?: string;
 }
 
-export function getPanelRecipeId(state: unknown): string | undefined {
-  return (state as Partial<PanelState> | null)?.panelRecipe;
-}
+const readState = (state: unknown) => state as Partial<PanelState & RecipePageState> | null;
 
-// What a recipe page knows about the list and panel it was opened from.
+export const getPanelRecipeId = (state: unknown) => readState(state)?.panelRecipe;
+export const getPanelIngredient = (state: unknown) => readState(state)?.panelIngredient;
+export const hasPanel = (state: unknown) =>
+  Boolean(getPanelRecipeId(state) ?? getPanelIngredient(state));
+
+// What a recipe page knows about the page and panel it was opened from.
 export interface RecipePageState {
-  suggestionsSearch: string;
+  openedFrom: {
+    path: string;
+    name: string;
+    // How far back that page is, past its panel.
+    steps: number;
+  };
 }
 
-export function getSuggestionsSearch(state: unknown): string | undefined {
-  return (state as Partial<RecipePageState> | null)?.suggestionsSearch;
-}
+export const getOpenedFrom = (state: unknown) => readState(state)?.openedFrom;
 
 // Other clicks on a link open a new tab or window, which is left to the browser.
 export function isPlainClick(event: MouseEvent): boolean {
