@@ -11,7 +11,7 @@ It is built with Vite, React, and TypeScript, has 2,918 recipes from two open co
 | [Recipe data](docs/recipe-data.md) | Where the recipes come from, how the two sources are combined, and how to rebuild or update them |
 | [Accounts and saving](docs/accounts.md) | Google sign-in, using Coupe without an account, and the endpoint and key that save changes |
 | [AI agents](docs/agents.md) | The MCP tools, how agents reach a saved bar, and how to set that up or switch it off |
-| [Website and hosting](docs/website.md) | Pages, search engines, themes, and Cloudflare |
+| [Website and hosting](docs/website.md) | Pages, search engines, themes, measurements, and Cloudflare |
 | [Architecture](docs/architecture.md) | Why Coupe is built this way, and what each file does |
 
 ## Local setup

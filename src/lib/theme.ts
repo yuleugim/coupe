@@ -1,3 +1,5 @@
+import { readSetting, saveSetting } from "./deviceSettings";
+
 // The look of the site. "system" follows the light or dark setting of the device.
 export const themeChoices = ["system", "light", "dark", "cyberpunk"] as const;
 
@@ -10,16 +12,6 @@ export const themeStorageKey = "coupe-theme";
 const deviceIsDark = "(prefers-color-scheme: dark)";
 
 let current: ThemeChoice = "system";
-
-function readThemeChoice(): ThemeChoice {
-  try {
-    const saved = localStorage.getItem(themeStorageKey);
-    return themeChoices.find((choice) => choice === saved) ?? "system";
-  } catch {
-    // Storage is blocked, so follow the device.
-    return "system";
-  }
-}
 
 function applyTheme(choice: ThemeChoice): void {
   current = choice;
@@ -41,16 +33,12 @@ export function currentThemeChoice(): ThemeChoice {
 // Shows the theme even when it can't be saved, so the choice works until the page closes.
 export function chooseTheme(choice: ThemeChoice): void {
   applyTheme(choice);
-  try {
-    localStorage.setItem(themeStorageKey, choice);
-  } catch {
-    throw new Error("Your browser did not allow Coupe to save this. It lasts until you close the page.");
-  }
+  saveSetting(themeStorageKey, choice);
 }
 
 // Applies the saved theme and keeps it up to date when the device's setting changes.
 export function startTheme(): () => void {
-  applyTheme(readThemeChoice());
+  applyTheme(readSetting(themeStorageKey, themeChoices, "system"));
   const device = window.matchMedia(deviceIsDark);
   const update = () => applyTheme(current);
   device.addEventListener("change", update);

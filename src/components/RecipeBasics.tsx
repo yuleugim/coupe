@@ -1,11 +1,8 @@
-import {
-  formatIngredientAmount,
-  unspecified,
-  type Cocktail,
-  type CocktailIngredient,
-} from "../lib/recipes";
+import { showMeasures, stepsUseOtherMeasures } from "../lib/measures";
+import { unspecified, type Cocktail, type CocktailIngredient } from "../lib/recipes";
 import { MakeYourOwn } from "./MakeYourOwn";
 import { glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
+import { useMeasures } from "./useMeasures";
 
 function ingredientFlags(ingredient: CocktailIngredient): string[] {
   const flags: string[] = [];
@@ -23,6 +20,11 @@ interface RecipeBasicsProps {
 
 // What you need to make the drink, shown on the recipe page and in the panel.
 export function RecipeBasics({ recipe, heading: Heading }: RecipeBasicsProps) {
+  const measures = useMeasures();
+  const ingredients = recipe.ingredients.map((ingredient) => ({
+    ingredient,
+    shown: showMeasures(ingredient, measures),
+  }));
   const details = [
     { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method] },
     { label: "Glass", value: recipe.glass, icon: glassIcons[recipe.glass] },
@@ -42,7 +44,7 @@ export function RecipeBasics({ recipe, heading: Heading }: RecipeBasicsProps) {
       <section aria-labelledby="ingredients-title">
         <Heading id="ingredients-title">Ingredients</Heading>
         <ul className="recipe-ingredients">
-          {recipe.ingredients.map((ingredient, index) => (
+          {ingredients.map(({ ingredient, shown }, index) => (
             <li key={`${ingredient.normalizedName}-${index}`}>
               <div>
                 <strong>{ingredient.name}</strong>
@@ -56,10 +58,10 @@ export function RecipeBasics({ recipe, heading: Heading }: RecipeBasicsProps) {
                     <span className="badge" key={flag}>{flag}</span>
                   ))}
                 </div>
-                {ingredient.note && <p className="ingredient-note">{ingredient.note}</p>}
+                {shown.note && <p className="ingredient-note">{shown.note}</p>}
                 <MakeYourOwn ingredient={ingredient} />
               </div>
-              <span>{formatIngredientAmount(ingredient)}</span>
+              <span>{shown.amount}</span>
             </li>
           ))}
         </ul>
@@ -70,6 +72,9 @@ export function RecipeBasics({ recipe, heading: Heading }: RecipeBasicsProps) {
         <ol className="recipe-steps">
           {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
         </ol>
+        {stepsUseOtherMeasures(recipe.steps, measures) && (
+          <p className="steps-note">Amounts in the steps are as the source wrote them.</p>
+        )}
       </section>
 
       {recipe.description && (

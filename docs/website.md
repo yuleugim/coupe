@@ -27,6 +27,18 @@ The choice is kept in the browser's local storage, under the key `coupe-theme`, 
 
 Each theme is a block of tokens at the top of `src/styles.css`; Light and Dark also share one. To add another, add a block there and its name in `src/lib/theme.ts`, `src/components/Settings.tsx`, and the script in `index.html`. `tests/theme.test.tsx` checks that the text in Light and Dark is readable. It doesn't check Cyberpunk, so add a new theme to that test. Tasting notes share one lightness per theme, `--note-lightness`, and `tests/build-tasting-notes.test.js` checks them in all three.
 
+## Measurements
+
+The same panel sets how recipes show their amounts: **As written** (the default), **Metric (ml)**, or **Imperial (oz)**. The choice is kept like the theme, under the key `coupe-measures`. `src/lib/measures.ts` holds the rules, and converts only when a recipe is drawn, so the recipe data, the pages' files, and what AI agents get stay as the source wrote them.
+
+- An ounce counts as 30 ml, as bartenders do, so 15, 30, 45, and 60 ml are exactly ½, 1, 1½, and 2 oz.
+- Other amounts become ones a jigger can measure, not exact decimals. Metric uses steps of 2.5 ml, or 5 ml from 100 ml up. Imperial uses quarters and thirds of an ounce, and teaspoons up to 5 ml. When a step is more than 5% off, whole millilitres or eighths of an ounce are used.
+- In metric, ounces of solids such as sugar become grams, and cups of liquid become 240 ml. A new recipe that measures another solid in ounces or cups needs its name in `solids`.
+- Spoons, dashes, parts, and counted items keep their unit, because bar spoons and dashes have no fixed size.
+- Text isn't converted, because it also mentions sizes of glasses and bottles. A line under the steps says so when they use the other system. Recipes for homemade ingredients also stay as written.
+
+`tests/measures.test.tsx` checks that converting keeps every recipe's proportions.
+
 ## Hosting
 
 Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` sets how addresses are answered:

@@ -140,8 +140,3 @@ export function getRecipeById(id: string | undefined): Cocktail | undefined {
   if (!id) return undefined;
   return cocktails.find((recipe) => recipe.id === id);
 }
-
-export function formatIngredientAmount(ingredient: CocktailIngredient): string {
-  if (ingredient.amount === null) return "Amount not specified";
-  return `${ingredient.amount} ${ingredient.unit ?? ""}`.trim();
-}

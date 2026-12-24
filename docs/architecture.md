@@ -18,6 +18,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Home page:** Guests' suggestions double as the home page, instead of a separate landing page, so new visitors can try the real app right away. Its introduction is repeated in `index.html` for search engines and AI tools that don't run JavaScript. See [Pages](website.md#pages).
 - **Page files:** The build writes each page's title, description, and text to its own file, because many AI crawlers and link previews don't run JavaScript. This was chosen over building pages in the Worker, because files are free to serve and don't use up the daily requests that saves need. Only well-known recipes may be listed by search engines. See [Pages](website.md#pages) and [Search engines](website.md#search-engines).
 - **Theme:** Kept in local storage for everyone, not in the account. It works for guests, can differ between devices, and is available before the page first draws; a database setting would arrive after the wrong theme had already shown. A small script in `index.html` sets it first, and `src/lib/theme.ts` takes over. See [Themes](website.md#themes).
+- **Measurements:** Amounts are converted when a recipe is drawn, not in the recipe data, so the source's amounts are kept and rounding never adds up. The choice is kept in local storage, like the theme. The default is each recipe's own amounts, so Coupe doesn't have to guess from a language or location. See [Measurements](website.md#measurements).
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails that use the most ingredients from the bar, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
@@ -82,6 +83,8 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `agentChanges.ts` — lists and undoes what agents changed.
 - `pages.ts` — the site's address, and each page's title, description, and whether search engines may list it.
 - `theme.ts` — saves and applies the theme, and follows the device's light or dark setting.
+- `measures.ts` — converts amounts to metric or imperial, and saves which one is chosen.
+- `deviceSettings.ts` — reads and saves settings that stay in this browser.
 - `sourceCode.ts` — the link to Coupe's source code.
 
 ### Worker and database
