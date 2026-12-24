@@ -1,13 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { isAlwaysAvailable } from "../src/lib/alwaysAvailable";
 import { cocktails, filterIngredientOptions, ingredientOptions } from "../src/lib/recipes";
 
 describe("ingredient search", () => {
-  it("offers each recipe ingredient once, in alphabetical order", () => {
+  it("offers each recipe ingredient except water and ice once, in alphabetical order", () => {
     const values = ingredientOptions.map((option) => option.value);
     const used = new Set(
       cocktails.flatMap((recipe) =>
         recipe.ingredients.map((ingredient) => ingredient.normalizedName),
-      ),
+      ).filter((name) => !isAlwaysAvailable(name)),
     );
 
     expect(new Set(values)).toEqual(used);

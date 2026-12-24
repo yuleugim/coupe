@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { isAlwaysAvailable } from "./alwaysAvailable";
 import { addBarIngredient, listBarIngredients, removeBarIngredient, type BarIngredient } from "./bar";
 import {
   addGuestIngredient,
@@ -23,9 +24,14 @@ export interface SavedData {
   saveMark(recipeId: string, mark: RecipeMark, value: boolean): Promise<void>;
 }
 
+// Water and ice could be saved before Coupe took them for granted. They stay
+// where they are, unseen, because they no longer make a difference.
+const withoutAlwaysAvailable = (ingredients: BarIngredient[]) =>
+  ingredients.filter(({ normalized_name }) => !isAlwaysAvailable(normalized_name));
+
 export function accountData(client: SupabaseClient): SavedData {
   return {
-    listIngredients: () => listBarIngredients(client),
+    listIngredients: async () => withoutAlwaysAvailable(await listBarIngredients(client)),
     addIngredient: (_name, normalizedName) => addBarIngredient(client, normalizedName),
     removeIngredient: (id) => removeBarIngredient(client, id),
     listMarks: () => listRecipeMarks(client),
@@ -35,7 +41,9 @@ export function accountData(client: SupabaseClient): SavedData {
 
 export const guestData: SavedData = {
   listIngredients: async () =>
-    readGuestRecord().ingredients.sort((a, b) => a.name.localeCompare(b.name)),
+    withoutAlwaysAvailable(readGuestRecord().ingredients).sort((a, b) =>
+      a.name.localeCompare(b.name),
+    ),
   addIngredient: async (name, normalizedName) => addGuestIngredient(name, normalizedName),
   removeIngredient: async (id) => removeGuestIngredient(id),
   listMarks: async () => new Map(Object.entries(readGuestRecord().marks)),

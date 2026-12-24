@@ -145,6 +145,22 @@ describe("reading a saved bar", () => {
     expect(await call("get_my_bar")).toMatchObject({ ingredients: ["Gin", "Campari"] });
   });
 
+  it("leaves out water that was saved before, and doesn't add it", async () => {
+    fillBar("bourbon whiskey", "honey syrup", "water");
+    expect(await call("get_my_bar")).toMatchObject({
+      ingredients: ["Bourbon Whiskey", "Honey Syrup"],
+    });
+    const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 0, limit: 25 });
+    expect(cocktails.map(({ id }: { id: string }) => id)).toContain("hot-toddy");
+
+    expect(await call("add_to_my_bar", { ingredients: ["ice", "water"] })).toMatchObject({
+      added: [],
+      not_recognized: [],
+      everyone_has: ["ice", "water"],
+    });
+    expect(writes()).toEqual([]);
+  });
+
   it("finds cocktails with exactly what is saved", async () => {
     fillBar("gin", "campari", "sweet vermouth");
     const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 0, limit: 25 });

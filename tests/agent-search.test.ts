@@ -2,6 +2,7 @@ import { resolve } from "node:path";
 import { build, type Rolldown } from "vite";
 import { describe, expect, it } from "vitest";
 import { recipes as indexedRecipes } from "virtual:recipe-index";
+import { isAlwaysAvailable } from "../src/lib/alwaysAvailable";
 import { cocktails, ingredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "../worker/agentRecipe";
 import { findCocktails } from "../worker/findCocktails";
@@ -42,9 +43,25 @@ describe("reading loosely worded ingredients", () => {
     const special = { ...broadWords, ...unclearWords };
     const misread = ingredientCatalog.ingredients
       .map(({ normalizedName }) => normalizedName)
-      .filter((name) => !Object.hasOwn(special, toWord(name)))
+      .filter((name) => !Object.hasOwn(special, toWord(name)) && !isAlwaysAvailable(name))
       .filter((name) => countedAs(name)?.join() !== name);
     expect(misread).toEqual([]);
+  });
+
+  it("takes water and ice for granted, but not other waters", () => {
+    const { everyone_has, understood, not_recognized, bar } = readIngredients([
+      "Hot water",
+      "ice cubes",
+      "ice",
+      "crushed ice",
+      "sparkling water",
+      "coconut water",
+    ]);
+    expect(everyone_has).toEqual(["Hot water", "ice cubes", "ice", "crushed ice"]);
+    expect(understood.flatMap(({ counted_as }) => counted_as)).toEqual(["club soda", "coconut water"]);
+    expect(not_recognized).toEqual([]);
+    expect([...bar.keys()]).toEqual(["club soda", "coconut water"]);
+    expect(findIn(["bourbon", "honey syrup"], "hot-toddy")?.missing).toEqual([]);
   });
 
   it("ignores case, accents, plurals, freshness, and the spelling of whiskey", () => {

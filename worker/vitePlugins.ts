@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import type { IncomingMessage } from "node:http";
 import { fileURLToPath } from "node:url";
 import { loadEnv, runnerImport, type Plugin } from "vite";
+import { isAlwaysAvailable } from "../src/lib/alwaysAvailable.ts";
 import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "./agentRecipe.ts";
 import { toIndexedRecipe } from "./recipeIndex.ts";
@@ -22,7 +23,9 @@ export function saveableItems(): Plugin {
       if (id !== `\0${moduleId}`) return;
       const { ingredients } = readData("ingredients.json") as IngredientCatalog;
       const { recipes } = readData("cocktails.json") as CocktailCatalog;
-      const names = ingredients.map(({ normalizedName, name }) => [normalizedName, name]);
+      const names = ingredients
+        .filter(({ normalizedName }) => !isAlwaysAvailable(normalizedName))
+        .map(({ normalizedName, name }) => [normalizedName, name]);
       const formerNames = ingredients
         .flatMap((ingredient) => ingredient.formerNames ?? [])
         .map((name) => [name.toLowerCase(), name]);

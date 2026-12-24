@@ -1,3 +1,4 @@
+import { isAlwaysAvailable } from "./alwaysAvailable";
 import { ingredientCatalog, normalizeIngredientName } from "./ingredients";
 import type { Cocktail, CocktailIngredient } from "./recipes";
 
@@ -31,8 +32,12 @@ export function toCanonicalName(value: string): string {
   return canonicalNameByAlias.get(name) ?? name;
 }
 
+// Leaves out water and ice, which some bars still hold from before Coupe took
+// them for granted.
 export function toBarNames(barIngredients: string[]): Set<string> {
-  return new Set(barIngredients.map(toCanonicalName).filter(Boolean));
+  return new Set(
+    barIngredients.map(toCanonicalName).filter((name) => name && !isAlwaysAvailable(name)),
+  );
 }
 
 // A substitute only applies to the recipe that lists it: gin can stand in for
@@ -54,6 +59,8 @@ function evaluateRecipe<Recipe extends MatchableRecipe>(
   const used = new Set<string>();
 
   for (const ingredient of recipe.ingredients) {
+    // Neither missing nor something from the bar, so it doesn't change the order.
+    if (isAlwaysAvailable(ingredient.normalizedName)) continue;
     const owned = findInBar(ingredient, bar);
     if (owned !== undefined) {
       used.add(owned);

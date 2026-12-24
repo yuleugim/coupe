@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { rankCocktails, type MatchableRecipe } from "../src/lib/matching";
-import { findNextIngredients, neverSuggested } from "../src/lib/nextIngredients";
-import { cocktailCatalog, cocktails, ingredientCatalog } from "../src/lib/recipes";
+import { findNextIngredients } from "../src/lib/nextIngredients";
+import { cocktailCatalog, cocktails, ingredientOptions } from "../src/lib/recipes";
 
 const mostUsed = (() => {
   const counts = new Map<string, number>();
@@ -50,8 +50,7 @@ describe("what to get next", () => {
     const bar = mostUsed.slice(0, 20);
     const before = readyIds(bar).length;
     const best = findNextIngredients(cocktailCatalog, bar)[0].recipeIds.size;
-    const others = mostUsed.slice(20, 100).filter((name) => !neverSuggested.has(name));
-    for (const name of others) {
+    for (const name of mostUsed.slice(20, 100)) {
       expect(readyIds([...bar, name]).length - before).toBeLessThanOrEqual(best);
     }
   });
@@ -84,12 +83,16 @@ describe("what to get next", () => {
     expect(find(recipes, ["gin"]).map(([value]) => value)).toEqual(["campari", "aperol"]);
   });
 
-  it("never suggests water or ice, and nothing for an empty bar or a complete one", () => {
-    const names = ingredientCatalog.ingredients.map(({ normalizedName }) => normalizedName);
-    // Fails when the data renames one, so the list can follow.
-    for (const name of neverSuggested) expect(names).toContain(name);
+  it("takes water and ice for granted instead of suggesting them", () => {
     expect(find([recipe("a", need("gin"), need("water"))], ["gin"])).toEqual([]);
+    expect(
+      find([recipe("b", need("gin"), need("campari"), need("crushed ice"))], ["gin", "water"]),
+    ).toEqual([["campari", ["b"]]]);
+    expect(findNextIngredients(cocktailCatalog, ["water"])).toEqual([]);
+  });
 
+  it("suggests nothing for an empty bar or a complete one", () => {
+    const names = ingredientOptions.map(({ value }) => value);
     expect(findNextIngredients(cocktailCatalog, [])).toEqual([]);
     expect(findNextIngredients(cocktailCatalog, names)).toEqual([]);
   });

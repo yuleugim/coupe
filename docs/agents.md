@@ -25,6 +25,7 @@ The tools without an account only read the public recipes. Every answer links to
 
 - **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. `find_cocktails` says how it read every ingredient. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
 - **Sugar and simple syrup:** sugar counts as simple syrup, but every affected drink says that the person has to make the syrup first, and how.
+- **Water and ice:** Coupe assumes everyone has them, so they are never missing. An agent that names them gets them back under `everyone_has`, and they aren't added to a bar.
 - **Recipe files:** the build writes each recipe to `dist/recipe-data/`, because reading the whole catalog would take longer than a request may on Cloudflare's free plan.
 - **Limits:** a search takes up to 100 ingredients and returns up to 25 cocktails, 10 unless the agent asks for more. It includes cocktails that are up to 3 ingredients short, 1 unless the agent asks for more.
 - **No rate limit:** a refused request would count toward the Worker's daily limit just the same. If agents use up that limit, saving to accounts stops until midnight UTC while the pages keep working.

@@ -1,5 +1,6 @@
 import { ingredients } from "virtual:saveable-items";
 import { sendToDatabase, type SaveConfig } from "./database";
+import { isAlwaysAvailable } from "../src/lib/alwaysAvailable";
 import { toCanonicalName } from "../src/lib/matching";
 import { broadWords, toWord } from "./ingredientWords";
 import { findNames, findUnclear, singularForms } from "./readIngredients";
@@ -94,12 +95,17 @@ export class SavedBar {
     return new SavedBar((await response.json()) as SavedIngredient[], token, config);
   }
 
+  // Without the water or ice that some bars still hold, as on the site.
+  private get ingredients(): SavedIngredient[] {
+    return this.saved.filter(({ normalized_name }) => !isAlwaysAvailable(normalized_name));
+  }
+
   get names(): string[] {
-    return this.saved.map(({ name }) => name);
+    return this.ingredients.map(({ name }) => name);
   }
 
   get normalizedNames(): string[] {
-    return this.saved.map(({ normalized_name }) => normalized_name);
+    return this.ingredients.map(({ normalized_name }) => normalized_name);
   }
 
   async add(items: string[], exactNames: boolean) {
@@ -108,8 +114,13 @@ export class SavedBar {
     const alreadySaved = new Set<string>();
     const ask: Question[] = [];
     const notRecognized: string[] = [];
+    const everyoneHas: string[] = [];
 
     for (const said of items) {
+      if (singularForms(toWord(said)).some(isAlwaysAvailable)) {
+        everyoneHas.push(said);
+        continue;
+      }
       const names = readForAdding(said, exactNames);
       if (names.length === 0) notRecognized.push(said);
       else if (names.length > 1) ask.push(this.askWhich(said, names));
@@ -128,6 +139,7 @@ export class SavedBar {
       already_in_bar: [...alreadySaved],
       ask_the_person: ask,
       not_recognized: notRecognized,
+      everyone_has: everyoneHas,
     };
   }
 

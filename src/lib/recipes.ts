@@ -1,4 +1,5 @@
 import catalogJson from "../data/cocktails.json";
+import { isAlwaysAvailable } from "./alwaysAvailable";
 import { ingredientCatalog, normalizeIngredientName } from "./ingredients";
 
 export { ingredientCatalog, normalizeIngredientName };
@@ -104,6 +105,7 @@ export const cocktailCatalog = catalogJson as CocktailCatalog;
 export const cocktails = cocktailCatalog.recipes;
 
 export const ingredientOptions: IngredientOption[] = ingredientCatalog.ingredients
+  .filter(({ normalizedName }) => !isAlwaysAvailable(normalizedName))
   .map(({ name, normalizedName, aliases, substituteSearchTerms }) => {
     const names = [normalizedName, ...aliases];
     return {

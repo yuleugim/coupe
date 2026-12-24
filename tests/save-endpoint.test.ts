@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { cocktails, ingredientCatalog } from "../src/lib/recipes";
+import { cocktails, ingredientOptions } from "../src/lib/recipes";
 import { handleRequest } from "../worker/handleRequest";
 
 const config = {
@@ -140,10 +140,17 @@ describe("save endpoint", () => {
     expect(await response.json()).toEqual({ error: "Could not save the change." });
   });
 
-  it("accepts every ingredient and recipe in the catalogs", async () => {
+  it("refuses water and ice, which everyone has", async () => {
+    for (const ingredient of ["water", "crushed ice"]) {
+      expect((await send("POST", "bar-ingredients", { ingredient })).status).toBe(400);
+    }
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("accepts every ingredient that people can pick and every recipe", async () => {
     const responses = await Promise.all([
-      ...ingredientCatalog.ingredients.map(({ normalizedName }) =>
-        send("POST", "bar-ingredients", { ingredient: normalizedName }),
+      ...ingredientOptions.map(({ value }) =>
+        send("POST", "bar-ingredients", { ingredient: value }),
       ),
       ...cocktails.map(({ id }) =>
         send("PUT", "recipe-marks", { recipeId: id, mark: "tried", value: true }),

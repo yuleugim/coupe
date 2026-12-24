@@ -1,3 +1,4 @@
+import { isAlwaysAvailable } from "../src/lib/alwaysAvailable";
 import { ingredientCatalog } from "../src/lib/ingredients";
 import { broadWords, otherNames, toWord, unclearWords } from "./ingredientWords";
 
@@ -11,6 +12,8 @@ export interface IngredientReading {
   understood: { said: string; counted_as: string[] }[];
   unclear: { said: string; could_be: string[] }[];
   not_recognized: string[];
+  // Water and ice, which every search takes for granted.
+  everyone_has: string[];
   // Normalized ingredient names, as the matching uses them.
   bar: Map<string, OwnedIngredient>;
 }
@@ -56,11 +59,17 @@ export function readIngredients(ingredients: string[]): IngredientReading {
     understood: [],
     unclear: [],
     not_recognized: [],
+    everyone_has: [],
     bar: new Map(),
   };
 
   for (const said of ingredients) {
     const words = singularForms(toWord(said));
+    if (words.some(isAlwaysAvailable)) {
+      reading.everyone_has.push(said);
+      continue;
+    }
+
     const options = findUnclear(words);
     if (options) {
       reading.unclear.push({ said, could_be: options });

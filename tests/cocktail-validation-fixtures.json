@@ -74,6 +74,29 @@
       ],
       "rankingRecipes": ["margarita", "negroni", "old-fashioned"],
       "ranking": ["margarita", "negroni", "old-fashioned"]
+    },
+    {
+      "id": "water-is-never-missing",
+      "bar": ["bourbon whiskey", "honey syrup"],
+      "checks": [{ "recipe": "hot-toddy", "ready": true, "missingRequired": [] }],
+      "ranking": ["hot-toddy"]
+    },
+    {
+      "id": "saved-water-does-not-change-the-order",
+      "bar": ["water"],
+      "checks": [
+        {
+          "recipe": "hot-toddy",
+          "ready": false,
+          "missingRequired": ["bourbon whiskey", "honey syrup"]
+        },
+        {
+          "recipe": "indexotica-campari-shakerato",
+          "ready": false,
+          "missingRequired": ["campari"]
+        }
+      ],
+      "ranking": ["indexotica-campari-shakerato", "hot-toddy"]
     }
   ]
 }

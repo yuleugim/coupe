@@ -1,3 +1,4 @@
+import { isAlwaysAvailable } from "./alwaysAvailable";
 import { ingredientCatalog } from "./ingredients";
 import { getAcceptedNames, toBarNames, type MatchableRecipe } from "./matching";
 
@@ -7,9 +8,6 @@ export interface NextIngredient {
   // The cocktails that would become ready to make.
   recipeIds: ReadonlySet<string>;
 }
-
-// Everyone has these, so nobody needs to be told to get them.
-export const neverSuggested: ReadonlySet<string> = new Set(["water", "crushed ice"]);
 
 // Every ingredient that would, on its own, make more cocktails ready, best
 // first. Uses the same names as matching, so the number is what someone gets
@@ -26,7 +24,7 @@ export function findNextIngredients(
 
   for (const recipe of catalog.recipes) {
     const missing = recipe.ingredients
-      .filter(({ optional }) => !optional)
+      .filter(({ normalizedName, optional }) => !optional && !isAlwaysAvailable(normalizedName))
       .map(getAcceptedNames)
       .filter((names) => !names.some((name) => bar.has(name)));
     if (missing.length === 0) continue;
@@ -43,7 +41,7 @@ export function findNextIngredients(
   return ingredientCatalog.ingredients
     .flatMap(({ name, normalizedName }) => {
       const recipeIds = recipeIdsByName.get(normalizedName);
-      if (!recipeIds || neverSuggested.has(normalizedName)) return [];
+      if (!recipeIds) return [];
       return [{ value: normalizedName, label: name, recipeIds }];
     })
     .sort(

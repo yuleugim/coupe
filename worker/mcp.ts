@@ -37,6 +37,7 @@ In the answer:
 - notes: where the recipe is more specific than what they said. Mention it, and offer to check which type they have.
 - unclear: ask the person which one they have, then search again.
 - not_recognized: these were ignored. Try a more common name.
+- everyone_has: water and ice. Coupe assumes that everyone has them, so they are never missing.
 - missing: what they would need to buy.`;
 
 const recipeDescription = `Gets a full cocktail recipe by the id that find_cocktails returns: amounts, steps, glass, garnish, and credits.
@@ -57,7 +58,7 @@ const addDescription = `Adds ingredients to the bar the person saved in Coupe. N
 
 In ask_the_person, already_in_bar says which of the choices they have. Tell them, because they may not need to add anything. could_be lists the common types; if they have another, pass the name they give.
 
-not_recognized lists what Coupe doesn't know; try a more common name. To undo, remove what is listed in added.`;
+not_recognized lists what Coupe doesn't know; try a more common name. everyone_has lists water and ice, which don't need adding because Coupe assumes everyone has them. To undo, remove what is listed in added.`;
 
 const removeDescription = `Removes ingredients from the bar the person saved in Coupe, such as what they ran out of. Needs their Coupe account. ${editRules}
 

@@ -18,6 +18,8 @@ const ingredientCatalog = readGenerated("ingredients.json");
 const ingredientRecipes = readGenerated("ingredient-recipes.json").recipes;
 const fixtures = readJson("tests/cocktail-validation-fixtures.json");
 const audit = readJson("src/data/cocktail-source-audit.json");
+// Water and ice, which never count as missing (see src/lib/alwaysAvailable.ts).
+const alwaysAvailable = new Set(readJson("src/lib/always-available.json"));
 const errors = [];
 
 function check(condition, message) {
@@ -187,7 +189,7 @@ function toCanonicalName(value) {
 }
 
 function makeBarSet(barIngredients) {
-  return new Set(barIngredients.map(toCanonicalName));
+  return new Set(barIngredients.map(toCanonicalName).filter((name) => !alwaysAvailable.has(name)));
 }
 
 // Substitutes apply only to the recipe that lists them (see src/lib/matching.ts).
@@ -201,6 +203,7 @@ function evaluate(recipe, bar) {
   const missingOptional = [];
   const used = new Set();
   for (const ingredient of recipe.ingredients) {
+    if (alwaysAvailable.has(ingredient.normalizedName)) continue;
     const owned = findInBar(ingredient, bar);
     if (owned !== undefined) {
       used.add(owned);
