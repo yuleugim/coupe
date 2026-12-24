@@ -74,6 +74,7 @@ describe("page files", () => {
       canonical: `${siteAddress}/`,
       robots: undefined,
     });
+    expect(files.get("index.html")).toContain('<meta name="google-site-verification" content="');
     // `npm run dev` shows index.html as it is.
     expect(read("index.html")).toContain(`<title>${pages["/"].title}</title>`);
     expect(read("index.html")).toContain(`content="${pages["/"].description}"`);
