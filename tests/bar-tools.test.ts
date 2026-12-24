@@ -181,6 +181,16 @@ describe("adding to a saved bar", () => {
     expect(writes()).toEqual([]);
   });
 
+  it("says which choices are in the bar already, including less common types", async () => {
+    fillBar("light rum", "overproof rum", "gin");
+    const { ask_the_person } = await call("add_to_my_bar", { ingredients: ["rum"] });
+    expect(ask_the_person[0].could_be).toEqual(
+      expect.arrayContaining(["Light Rum", "Dark Rum", "Overproof Rum"]),
+    );
+    expect(ask_the_person[0].already_in_bar).toEqual(["Light Rum", "Overproof Rum"]);
+    expect(writes()).toEqual([]);
+  });
+
   it("adds every name it suggests once the person has picked", async () => {
     const { ask_the_person } = await call("add_to_my_bar", { ingredients: ["rum"] });
     const { added } = await call("add_to_my_bar", {
@@ -229,6 +239,16 @@ describe("removing from a saved bar", () => {
 
     await call("remove_from_my_bar", { ingredients: [ask_the_person[0].could_be[1]], exact_names: true });
     expect(saved()).toEqual(["light rum"]);
+  });
+
+  it("doesn't take bitters aged in whiskey barrels for whiskey", async () => {
+    fillBar("whiskey barrel-aged bitters");
+    expect(await call("remove_from_my_bar", { ingredients: ["whiskey"] })).toMatchObject({
+      removed: [],
+      not_in_bar: ["whiskey"],
+    });
+    fillBar("islay scotch whiskey");
+    expect((await call("remove_from_my_bar", { ingredients: ["scotch"] })).removed).toHaveLength(1);
   });
 
   it("removes an ingredient that has left the catalog", async () => {

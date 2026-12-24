@@ -71,14 +71,22 @@ describe("page about AI agents", () => {
     renderAt("/bar", mockSession);
 
     await user.click(await screen.findByRole("link", { name: "Agents" }));
-    await user.click(await screen.findByRole("link", { name: "Connected agents" }));
+    const [button] = await screen.findAllByRole("link", { name: "Connected agents" });
+    await user.click(button);
     expect(await screen.findByRole("heading", { name: "Connected agents", level: 1 })).toBeInTheDocument();
   });
 
-  it("doesn't offer guests a list of connected agents", async () => {
+  it("explains saved bars and what to do when signing in fails", async () => {
+    renderAt("/agents");
+    expect(await screen.findByRole("heading", { name: "Use your saved bar" })).toBeInTheDocument();
+    expect(screen.getByText(/remove Coupe\s+under Connectors, add it again/)).toBeInTheDocument();
+    expect(screen.getByText("Saved bars haven't been tried with ChatGPT yet.")).toBeInTheDocument();
+  });
+
+  it("shows guests no button for connected agents, only the link in the explanation", async () => {
     renderAt("/agents");
     expect(await screen.findByRole("heading", heading)).toBeInTheDocument();
-    expect(screen.queryByRole("link", { name: /Connected agents/ })).not.toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: /Connected agents/ })).toHaveLength(1);
   });
 
   it("is linked from the footer for everyone", async () => {

@@ -53,6 +53,8 @@ In the answer, ask_the_person lists words that could mean several ingredients. N
 
 const addDescription = `Adds ingredients to the bar the person saved in Coupe. Needs their Coupe account. ${editRules}
 
+In ask_the_person, already_in_bar says which of the choices they have. Tell them, because they may not need to add anything. could_be lists the common types; if they have another, pass the name they give.
+
 not_recognized lists what Coupe doesn't know; try a more common name. To undo, remove what is listed in added.`;
 
 const removeDescription = `Removes ingredients from the bar the person saved in Coupe, such as what they ran out of. Needs their Coupe account. ${editRules}

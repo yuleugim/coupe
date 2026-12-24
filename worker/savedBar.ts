@@ -12,6 +12,8 @@ interface SavedIngredient {
 interface Question {
   said: string;
   could_be: string[];
+  // Which of those they already have. Only for adding.
+  already_in_bar?: string[];
 }
 
 const labels = new Map(ingredients);
@@ -37,6 +39,13 @@ function readForAdding(said: string, exactNames: boolean): string[] {
   return findUnclear(words) ?? findNames(words) ?? [];
 }
 
+// Whether a word names the kind of thing it is: "rum" for spiced rum, but not
+// "whiskey" for whiskey barrel-aged bitters.
+function isKindOf(normalizedName: string, words: string[]): boolean {
+  const name = ` ${toWord(normalizedName)}`.replace(/( scotch) whiskey$/, "$1");
+  return words.some((word) => name.endsWith(` ${word}`));
+}
+
 // What someone may mean when they remove something. "Rum" also covers a spiced
 // rum in their bar, although searches don't count that as a common rum.
 function readForRemoving(
@@ -57,7 +66,7 @@ function readForRemoving(
     const savedWord = toWord(normalized_name);
     // Finds saved ingredients that are no longer in the catalog.
     if (words.includes(savedWord)) return true;
-    return isBroad && words.some((word) => ` ${savedWord} `.includes(` ${word} `));
+    return isBroad && isKindOf(normalized_name, words);
   });
 }
 
@@ -98,7 +107,7 @@ export class SavedBar {
     for (const said of items) {
       const names = readForAdding(said, exactNames);
       if (names.length === 0) notRecognized.push(said);
-      else if (names.length > 1) ask.push({ said, could_be: names.map(label) });
+      else if (names.length > 1) ask.push(this.askWhich(said, names));
       else if (owned.has(names[0])) alreadySaved.add(label(names[0]));
       else toAdd.add(names[0]);
     }
@@ -135,6 +144,19 @@ export class SavedBar {
       prefer: "return=representation",
     });
     return { removed, ask_the_person: ask, not_in_bar: notInBar };
+  }
+
+  // The common types, plus less common ones that they have.
+  private askWhich(said: string, names: string[]): Question {
+    const words = singularForms(toWord(said));
+    const owned = this.normalizedNames.filter(
+      (name) => names.includes(name) || isKindOf(name, words),
+    );
+    return {
+      said,
+      could_be: [...new Set([...names, ...owned])].map(label),
+      already_in_bar: owned.map(label),
+    };
   }
 
   // Returns the names that the database says it changed.

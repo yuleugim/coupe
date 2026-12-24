@@ -13,7 +13,8 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <p>
         Connect Claude, ChatGPT, or another AI agent to Coupe, then tell it what you have at home.
         It can find the cocktails you can make, say what you're missing for others, and walk you
-        through a recipe. It's free, and you don't need a Coupe account.
+        through a recipe. It's free, and you don't need a Coupe account. If you have one, Claude can
+        also use the bar you saved.
       </p>
 
       {signedIn && (
@@ -43,7 +44,10 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
           in Claude.
         </li>
         <li>Select <strong>Add</strong>, then <strong>Add custom connector</strong>.</li>
-        <li>Paste the address, and choose <strong>No sign-in</strong> if Claude asks.</li>
+        <li>
+          Paste the address. If Claude asks about sign-in, choose to sign in when it's needed. With{" "}
+          <strong>No sign-in</strong>, it can find cocktails but can't use your saved bar.
+        </li>
         <li>Select <strong>Add</strong>, then ask your question in a new chat.</li>
       </ol>
       <p>
@@ -55,6 +59,45 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
         text={`claude mcp add --transport http coupe ${agentAddress}`}
         label="Copy the Claude Code command"
       />
+
+      <h2>Use your saved bar</h2>
+      <p>
+        With a Coupe account, you don't have to tell Claude what you have. It can also add what you
+        bought and remove what ran out.
+      </p>
+      <blockquote>
+        What can I make from my Coupe bar? And add Campari, I just bought some.
+      </blockquote>
+      <ol>
+        <li>
+          Ask Claude about your Coupe bar, then select <strong>Connect</strong> when it offers that.
+          In Claude Code, run <code>/mcp</code> and sign in to Coupe there.
+        </li>
+        <li>Sign in to Coupe, check what Claude will be able to do, and select <strong>Allow</strong>.</li>
+        <li>Go back to Claude and ask again.</li>
+      </ol>
+      <p>
+        <Link to="/connected-agents">Connected agents</Link> shows what Claude changed in your bar in
+        the last 30 days. You can undo each change there, or disconnect Claude.
+      </p>
+      <p>Saved bars haven't been tried with ChatGPT yet.</p>
+
+      <h2>If signing in doesn't work</h2>
+      <ul>
+        <li>
+          <strong>Claude says you need to sign in again, but shows no button:</strong> remove Coupe
+          under Connectors, add it again, and ask in a new chat. Your bar stays as it is.
+        </li>
+        <li>
+          <strong>Coupe says the request has expired:</strong> go back to Claude and connect again.
+          Each request works only for a short time.
+        </li>
+        <li>
+          <strong>Claude shows a different bar than you expect:</strong> check that you signed in with
+          the same account. A bar you made without an account stays in your browser, so Claude
+          can't see it.
+        </li>
+      </ul>
 
       <h2>Connect ChatGPT</h2>
       <ol>
@@ -77,15 +120,15 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <h2>Good to know</h2>
       <ul>
         <li>
-          Your agent can see the bar you saved in Coupe only if you connect it to your account.
-          Otherwise, tell it what you have.
+          Your agent sees the bar you saved in Coupe only if you allow it. Otherwise, tell it what
+          you have.
         </li>
         <li>
           Everyday words are fine: "rum" covers the common types. Your agent can tell you when a
           recipe calls for a specific one.
         </li>
         <li>
-          Coupe doesn't store the ingredients your agent sends. See the{" "}
+          Coupe doesn't store the ingredients your agent searches with. See the{" "}
           <Link to="/privacy">privacy policy</Link>.
         </li>
       </ul>

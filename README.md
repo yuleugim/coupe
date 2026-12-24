@@ -109,7 +109,7 @@ Add it to the Worker as a secret named `COUPE_SAVE_KEY`; see **Hosting**. For lo
 
 ## AI agents
 
-AI agents can ask Coupe what someone can make, over the [Model Context Protocol](https://modelcontextprotocol.io) (MCP). The address is `https://coupe.migueluy.workers.dev/mcp`. In Claude, add it as a custom connector without sign-in; in Claude Code, run `claude mcp add --transport http coupe https://coupe.migueluy.workers.dev/mcp`.
+AI agents can ask Coupe what someone can make, over the [Model Context Protocol](https://modelcontextprotocol.io) (MCP). The address is `https://coupe.migueluy.workers.dev/mcp`. In Claude, add it as a custom connector that signs in when needed; in Claude Code, run `claude mcp add --transport http coupe https://coupe.migueluy.workers.dev/mcp`.
 
 | Tool | What it does |
 | --- | --- |
@@ -135,7 +135,7 @@ A person can let an agent see and change the bar in their account. When an agent
 
 - **Which agents:** `src/lib/agents.ts` lists the addresses that may receive a login: Claude, ChatGPT, and apps on the person's own computer, such as Claude Code. Coupe goes by the address, because an app can register under any name.
 - **What they can reach:** Supabase gives a connected agent the person's own access, so the database rules limit it. An agent can use `bar_ingredients` only through this endpoint and only while it is connected, and can't use other tables. A new table with personal data needs such a rule too; a test fails without one.
-- **Changes:** only ingredients in the catalog can be added, and there is no tool to clear a bar. When a word such as "rum" could mean several ingredients, nothing changes and the agent is told to ask.
+- **Changes:** only ingredients in the catalog can be added, and there is no tool to clear a bar. When a word such as "rum" could mean several ingredients, nothing changes and the agent is told to ask. It gets the common types and any others in the bar, and which of them the person has.
 - **Undo:** a database trigger notes each change by an agent in `agent_changes`. A nightly `pg_cron` job deletes notes after 30 days.
 
 To set this up in Supabase, run `supabase/schema.sql` first. Then, under Authentication → OAuth Server, switch it on, set the authorization path to `/connect`, and allow dynamic client registration. The project needs an asymmetric JWT signing key. Switching the OAuth server off stops agents from using saved bars, and leaves the open tools working.
