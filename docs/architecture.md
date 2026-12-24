@@ -94,6 +94,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `pages.ts` — the site's address, and each page's title, description, and whether search engines may list it.
 - `theme.ts` — saves and applies the theme, and follows the device's light or dark setting.
 - `measures.ts` — converts amounts to metric or imperial, and saves which one is chosen.
+- `servings.ts` — scales amounts to a number of servings.
 - `deviceSettings.ts` — reads and saves settings that stay in this browser.
 - `sourceCode.ts` — the link to Coupe's source code.
 

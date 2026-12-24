@@ -1708,6 +1708,98 @@ button {
   color: var(--accent);
 }
 
+.ingredients-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 12px;
+}
+
+/* In the middle of the stepper beside it, with or without the reset below */
+.ingredients-heading > :first-child {
+  align-self: flex-start;
+  margin: 0;
+  line-height: 44px;
+}
+
+.servings {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 0 10px;
+  margin-left: auto;
+}
+
+.servings-reset {
+  grid-column: 1 / -1;
+  justify-self: end;
+}
+
+.servings label {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.servings-stepper {
+  display: flex;
+  overflow: hidden;
+  clip-path: var(--clip-sm);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface-input);
+}
+
+.servings-stepper button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  min-height: 42px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+}
+
+.servings-stepper button:hover {
+  color: var(--accent-bright);
+}
+
+.servings-stepper button[aria-disabled="true"] {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.servings-stepper svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+.servings-stepper input {
+  width: 36px;
+  padding: 0;
+  clip-path: none;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-family: var(--label);
+  font-weight: 700;
+  text-align: center;
+  appearance: textfield;
+}
+
+.servings-stepper input::-webkit-inner-spin-button,
+.servings-stepper input::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
 .recipe-ingredients > li > span {
   color: var(--accent-strong);
   font-family: var(--label);

@@ -39,6 +39,19 @@ The same panel sets how recipes show their amounts: **As written** (the default)
 
 `tests/measures.test.tsx` checks that converting keeps every recipe's proportions.
 
+## Servings
+
+The control next to a recipe's ingredients changes how many servings the amounts are for, from 1 to 99. It starts at the recipe's own number, where every amount stays exactly as it was. `src/lib/servings.ts` holds the rules. It scales the source's amount and rounds once, in whichever measurements are chosen.
+
+- Poured amounts use the same jigger sizes as above. Small ones become teaspoons, and many teaspoons become tablespoons, then cups, or millilitres in metric.
+- Dashes are rounded to halves below 3. Drops, pinches, leaves, eggs, and other pieces stay whole. When a whole number would be far off, both neighbors are shown, such as "1 to 2".
+- What is too little to measure shows as "less than" the smallest measure, and half an egg as "about half".
+- Top-ups, rinses, sprays, and floats are for one glass, so they stay the same and say "each". Missing amounts stay missing.
+- Ranges in notes scale too. Other amounts in notes, and numbered garnishes of a punch, say how many servings they are for. Steps don't change, and a line under them says so when they give amounts.
+- Bar Assistant doesn't say how many servings its recipes make. A recipe that pours more than 600 ml without saying so counts **batches** instead, because "1 serving" would be wrong.
+
+The number is not saved. It lasts from the recipe panel to the full page, and starts over once another recipe opens. The recipes' files have no control, so they say what the recipe makes instead.
+
 ## Hosting
 
 Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` sets how addresses are answered:

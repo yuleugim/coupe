@@ -116,7 +116,7 @@ describe("suggestions and recipe details with mocked data", () => {
     renderAt("/recipes/indexotica-billingsley-punch");
 
     await screen.findByRole("heading", { name: "Billingsley Punch" });
-    expect(screen.getByText("Makes:").parentElement).toHaveTextContent("Makes: 6 servings");
+    expect(screen.getByRole("spinbutton", { name: "Servings" })).toHaveValue(6);
   });
 
   it("leaves out sections a recipe has no data for", async () => {

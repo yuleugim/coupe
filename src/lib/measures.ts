@@ -34,26 +34,32 @@ export function startMeasures(): void {
 }
 
 // Bartenders count an ounce as 30 ml, not 29.57, so the measures stay round.
-const mlPerOunce = 30;
-const mlPerCup = 240;
-const mlPerTeaspoon = 5;
+export const mlPerOunce = 30;
+export const mlPerCup = 240;
+export const mlPerTeaspoon = 5;
 
 // Not poured, so ounces of these are a weight, and cups of them stay cups.
 const solids = new Set(["banana", "cranberries", "ice cream", "pear granita", "pineapple", "raisins", "strawberry", "sugar"]);
 const crushedIce = "crushed ice";
 
-const nearest = (value: number, step: number) => Math.max(1, Math.round(value / step)) * step;
+export const isSolid = (name: string) => solids.has(name);
+export const isPouredCup = (name: string) => !isSolid(name) && name !== crushedIce;
+
+// A range such as "4 to 5" is in the note, in the same unit as the amount.
+export const rangeInNote = /(^|; )(\d+(?:\.\d+)?) to (\d+(?:\.\d+)?)(?=;|$)/;
+
+export const nearest = (value: number, step: number) => Math.max(1, Math.round(value / step)) * step;
 const isClose = (rounded: number, exact: number) => Math.abs(rounded / exact - 1) <= 0.05;
 
 // To what a jigger can measure: 2.5 ml steps, or whole ml when those are too far off.
-function roundMl(ml: number): number {
+export function roundMl(ml: number): number {
   if (ml >= 100) return nearest(ml, 5);
   const rounded = nearest(ml, 2.5);
   return isClose(rounded, ml) ? rounded : Math.round(ml);
 }
 
 // To quarters or thirds of an ounce, or eighths when those are too far off.
-function roundOunces(ounces: number): number {
+export function roundOunces(ounces: number): number {
   const quarter = nearest(ounces, 1 / 4);
   const third = nearest(ounces, 1 / 3);
   const rounded = Math.abs(quarter - ounces) <= Math.abs(third - ounces) ? quarter : third;
@@ -71,11 +77,11 @@ function conversionFor(ingredient: CocktailIngredient, measures: Measures): Conv
   if (amount === null) return undefined;
 
   if (measures === "metric") {
-    const solid = solids.has(normalizedName);
+    const solid = isSolid(normalizedName);
     if (unit === "oz") {
       return { unit: solid ? "g" : "ml", convert: (ounces) => roundMl(ounces * mlPerOunce) };
     }
-    if (unit === "cup" && !solid && normalizedName !== crushedIce) {
+    if (unit === "cup" && isPouredCup(normalizedName)) {
       return { unit: "ml", convert: (cups) => roundMl(cups * mlPerCup) };
     }
   }
@@ -95,7 +101,7 @@ const fractions: [number, string][] = [
 ];
 
 // 1.75 becomes 1¾. Sources round thirds to 0.33 or 0.66, so close is enough.
-function withFraction(amount: number): string {
+export function withFraction(amount: number): string {
   const whole = Math.floor(amount);
   const fraction = fractions.find(([value]) => Math.abs(amount - whole - value) < 0.008);
   return fraction ? `${whole || ""}${fraction[1]}` : String(amount);
@@ -113,9 +119,8 @@ export function showMeasures(
   const conversion = conversionFor(ingredient, measures);
   if (!conversion) return { amount: `${write(amount)} ${unit ?? ""}`.trim(), note };
 
-  // A range such as "4 to 5" is in the note, in the same unit as the amount.
   const convertedNote = note?.replace(
-    /(^|; )(\d+(?:\.\d+)?) to (\d+(?:\.\d+)?)(?=;|$)/,
+    rangeInNote,
     (range, before: string, from: string, to: string) =>
       Number(from) === amount
         ? `${before}${write(conversion.convert(Number(from)))} to ${write(conversion.convert(Number(to)))}`
