@@ -72,6 +72,8 @@ for (const recipe of catalog.recipes) {
     check(typeof ingredient.name === "string" && ingredient.name.length > 0, `${label}: name missing`);
     check(typeof ingredient.normalizedName === "string" && ingredient.normalizedName.length > 0, `${label}: normalizedName missing`);
     check(ingredient.variant === undefined || (typeof ingredient.variant === "string" && ingredient.variant.length > 0), `${label}: variant must be text`);
+    check(ingredient.sourceName === undefined || (typeof ingredient.sourceName === "string" && ingredient.sourceName.length > 0), `${label}: sourceName must be text`);
+    check(!(ingredient.variant && ingredient.sourceName), `${label}: variant and sourceName cannot both be set`);
     check(Array.isArray(ingredient.aliases) && ingredient.aliases.every((alias) => typeof alias === "string"), `${label}: aliases must be strings`);
     for (const flag of ["required", "optional", "garnish"]) {
       check(typeof ingredient[flag] === "boolean", `${label}: ${flag} must be explicit`);

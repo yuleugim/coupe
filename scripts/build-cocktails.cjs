@@ -7,7 +7,7 @@ const { buildIngredientRecipes } = require("./build-ingredient-recipes.cjs");
 const { barAssistant, indexotica } = require("./data-sources.cjs");
 const { fetchSource } = require("./fetch-sources.cjs");
 const { addTastingNotes } = require("./tasting-notes.cjs");
-const { addFormerNames, mergeIngredients } = require("./merge-ingredients.cjs");
+const { addFormerNames, mergeIngredients, setAsideOtherNames } = require("./merge-ingredients.cjs");
 
 const defaultOutputDir = path.resolve(__dirname, "../src/data");
 const unspecified = "Not specified";
@@ -278,7 +278,7 @@ function buildCatalogs(sourceDir, indexoticaDir = null) {
     recipes.push(...buildIndexoticaRecipes(indexoticaDir, recipes, ingredients));
     sources.push(indexoticaSource);
   }
-  const merged = mergeIngredients(recipes).map(addTastingNotes);
+  const merged = setAsideOtherNames(mergeIngredients(recipes)).map(addTastingNotes);
   const catalog = buildIngredientCatalog(merged);
   return {
     cocktails: { version: 1, recipes: merged, sources },

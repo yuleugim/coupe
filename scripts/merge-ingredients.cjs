@@ -1,4 +1,5 @@
 const mergeTable = require("./ingredient-merges.json");
+const otherNames = require("./ingredient-other-names.json");
 
 function normalize(value) {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
@@ -61,4 +62,40 @@ function addFormerNames(ingredients, table = mergeTable) {
   });
 }
 
-module.exports = { addFormerNames, mergeIngredients };
+// The words of a name without accents, punctuation, or plurals.
+function plainWords(name) {
+  return name
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f'’]/g, "")
+    .toLowerCase()
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean)
+    .map((word) => word.replace(/^whiskey$/, "whisky").replace(/ies$/, "y").replace(/([^s])s$/, "$1"));
+}
+
+// Whether two names differ only in how they are written: "Passion fruit syrup"
+// and "Passionfruit syrup", or "Whiskey (rye)" and "Rye whiskey".
+function isSameSpelling(a, b) {
+  const [wordsA, wordsB] = [plainWords(a), plainWords(b)];
+  return (
+    wordsA.join("") === wordsB.join("") || wordsA.sort().join(" ") === wordsB.sort().join(" ")
+  );
+}
+
+// A variant is only worth showing when it is a different version. Another name
+// for the same product is kept as the source's name, which nothing shows.
+function setAsideOtherNames(recipes, table = otherNames) {
+  const isOtherName = (name, variant) =>
+    isSameSpelling(name, variant) ||
+    (table[name] ?? []).some((other) => normalize(other) === normalize(variant).normalize("NFC"));
+  return recipes.map((recipe) => ({
+    ...recipe,
+    ingredients: recipe.ingredients.map((ingredient) => {
+      const { variant, ...rest } = ingredient;
+      if (!variant || !isOtherName(ingredient.name, variant)) return ingredient;
+      return { ...rest, sourceName: variant };
+    })
+  }));
+}
+
+module.exports = { addFormerNames, mergeIngredients, setAsideOtherNames };

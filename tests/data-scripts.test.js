@@ -5,8 +5,10 @@ import { afterEach, describe, expect, it } from "vitest";
 import { buildCatalogs, writeCatalogs } from "../scripts/build-cocktails.cjs";
 import { findGarnish } from "../scripts/indexotica-garnish.cjs";
 import { compareCatalogs, formatReport } from "../scripts/compare-catalogs.cjs";
-import { addFormerNames, mergeIngredients } from "../scripts/merge-ingredients.cjs";
+import { addFormerNames, mergeIngredients, setAsideOtherNames } from "../scripts/merge-ingredients.cjs";
 import mergeTable from "../scripts/ingredient-merges.json";
+import otherNames from "../scripts/ingredient-other-names.json";
+import cocktailsFile from "../src/data/cocktails.json";
 import ingredientsFile from "../src/data/ingredients.json";
 
 const source = path.resolve("tests/fixtures/bar-assistant");
@@ -136,6 +138,55 @@ describe("merging brands into the ingredient they are", () => {
       expect(names.get(target)?.formerNames).toEqual(formerNames);
       expect(formerNames.filter((name) => names.has(name))).toEqual([]);
     }
+  });
+});
+
+describe("other names for the same product", () => {
+  const setAside = (name, variant) =>
+    setAsideOtherNames([{ id: "drink", ingredients: [{ name, variant }] }])[0].ingredients[0];
+
+  it.each([
+    ["Passionfruit syrup", "Passion fruit syrup"],
+    ["Raspberry", "raspberries"],
+    ["Rye whiskey", "Whiskey (rye)"],
+    ["Blended Scotch Whisky", "Whisky (blended Scotch)"],
+    ["Amaro Ramazzotti", "Ramazzotti Amaro"],
+    ["Angostura aromatic bitters", "Angostura bitters"],
+    ["Orgeat Syrup", "Orgeat"],
+  ])("lists %s without %s as a version, and keeps the source's name", (name, sourceName) => {
+    expect(setAside(name, sourceName)).toEqual({ name, sourceName });
+  });
+
+  it.each([
+    ["Overproof Rum", "Planteray OFTD"],
+    ["Passionfruit syrup", "Small Hand Foods Passion Fruit syrup"],
+    ["Angostura aromatic bitters", "Aromatic bitters"],
+    ["Orgeat Syrup", "Macadamia nut orgeat"],
+    ["Cream", "Heavy whipping cream"],
+    ["Crème de Cacao (Dark)", "Crème de Cacao"],
+  ])("still shows that a recipe with %s specifies %s", (name, variant) => {
+    expect(setAside(name, variant)).toEqual({ name, variant });
+  });
+
+  it("writes every accented letter as one character, so typing the name finds it", () => {
+    const names = ingredientsFile.ingredients.flatMap(({ name, normalizedName }) => [name, normalizedName]);
+    expect(names.filter((name) => name !== name.normalize("NFC"))).toEqual([]);
+  });
+
+  it("leaves an ingredient without a version as it was", () => {
+    expect(setAside("Gin", undefined)).toEqual({ name: "Gin" });
+  });
+
+  it("uses every name in the list, so none is misspelled or out of date", () => {
+    const used = new Set(
+      cocktailsFile.recipes.flatMap(({ ingredients }) =>
+        ingredients.filter(({ sourceName }) => sourceName).map((item) => `${item.name}: ${item.sourceName}`),
+      ),
+    );
+    const listed = Object.entries(otherNames).flatMap(([name, others]) =>
+      others.map((other) => `${name}: ${other}`),
+    );
+    expect(listed.filter((pair) => !used.has(pair))).toEqual([]);
   });
 });
 

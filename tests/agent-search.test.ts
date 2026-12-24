@@ -3,6 +3,7 @@ import { build, type Rolldown } from "vite";
 import { describe, expect, it } from "vitest";
 import { recipes as indexedRecipes } from "virtual:recipe-index";
 import { isAlwaysAvailable } from "../src/lib/alwaysAvailable";
+import { toCanonicalName } from "../src/lib/matching";
 import { cocktails, ingredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "../worker/agentRecipe";
 import { findCocktails } from "../worker/findCocktails";
@@ -134,6 +135,22 @@ describe("the version a recipe specifies", () => {
     expect(cosmopolitan.ingredients).toContainEqual(
       expect.objectContaining({ name: "Triple Sec", recipe_specifies: "Cointreau" }),
     );
+  });
+});
+
+describe("another name for the same ingredient", () => {
+  it("is not given as a version", () => {
+    const grog = toAgentRecipe(cocktails.find(({ id }) => id === "indexotica-trader-vics-grog")!);
+    const versions = grog.ingredients.filter((item) => item.recipe_specifies);
+    expect(versions.map((item) => item.recipe_specifies)).toEqual(["Planteray OFTD"]);
+    expect(JSON.stringify(grog)).not.toContain("sourceName");
+  });
+
+  it("still counts in a bar that was saved with it", () => {
+    expect(toCanonicalName("Rosemary Sprig")).toBe("rosemary");
+    expect(toCanonicalName("Manguo liqueur")).toBe("mango liqueur");
+    // One source writes the ö as an o and a separate accent, which looks the same.
+    expect(toCanonicalName("Malo\u0308rt")).toBe("mal\u00f6rt");
   });
 });
 

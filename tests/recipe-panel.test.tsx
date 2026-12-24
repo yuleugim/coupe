@@ -56,6 +56,15 @@ describe("recipe panel", () => {
     expect(screen.getByText(specified("Recipe specifies Cointreau"))).toBeInTheDocument();
   });
 
+  it("shows only real versions, not other names for the same ingredient", async () => {
+    setup("/recipes/indexotica-trader-vics-grog");
+    await screen.findByRole("region", { name: "Recipe data" });
+    expect(screen.getByText("Angostura aromatic bitters")).toBeInTheDocument();
+    expect(screen.getByText("Passionfruit syrup")).toBeInTheDocument();
+    const versions = [...document.querySelectorAll(".ingredient-variant")].map((line) => line.textContent);
+    expect(versions).toEqual(["Recipe specifies Planteray OFTD"]);
+  });
+
   it("closes with its button, a click outside, and the browser's Back", async () => {
     const { user } = setup("/suggestions?q=negroni");
 

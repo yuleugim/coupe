@@ -1,6 +1,6 @@
 # Recipe data
 
-Coupe has 2,918 recipes and 739 ingredients: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,118 from [Indexotica](https://github.com/sboudrias/cocktails).
+Coupe has 2,918 recipes and 738 ingredients: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,118 from [Indexotica](https://github.com/sboudrias/cocktails).
 
 ## Files
 
@@ -47,6 +47,7 @@ To change how a name is matched, edit `scripts/indexotica-names.json` and run `n
 A brand that is a version of a common ingredient is listed as that ingredient, so any version counts as having it. The brand stays on the recipe as the ingredient's `variant`, which the site shows as "Recipe specifies Cointreau" and agents get as `recipe_specifies`. Steps keep the source's wording.
 
 - `scripts/ingredient-merges.json` lists which names become which ingredient, for both sources. To merge or rename an ingredient, edit it and run `npm run build:data`.
+- A name that is only another way to write the same product, such as "Passion fruit syrup" for Passionfruit syrup, is not a version. The recipe keeps it as `sourceName`, which neither the site nor agents show. The build recognizes differences in spelling, plurals, and word order by itself. Other names for one product, such as "Angostura bitters", are listed in `scripts/ingredient-other-names.json`.
 - Brands that are products of their own, such as Campari, Bénédictine, Chartreuse, and each amaro, stay ingredients. Merging them would suggest drinks that people can't really make. Alcohol-free versions never merge with the real spirit.
 - `ingredients.json` keeps the replaced names as `formerNames`. Bars saved with one keep showing it and it counts as the ingredient, so don't remove names from the list.
 

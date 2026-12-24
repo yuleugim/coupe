@@ -3589,13 +3589,17 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Malört",
-      "normalizedName": "malört",
+      "name": "Malört",
+      "normalizedName": "malört",
       "aliases": [
         "jeppson's malört",
-        "malort"
+        "malort",
+        "malört"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Malört"
+      ]
     },
     {
       "name": "Mandarin orange juice",
@@ -3637,6 +3641,18 @@
       "substituteSearchTerms": []
     },
     {
+      "name": "Mango liqueur",
+      "normalizedName": "mango liqueur",
+      "aliases": [
+        "chinola manguo liqueur",
+        "manguo liqueur"
+      ],
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Manguo liqueur"
+      ]
+    },
+    {
       "name": "Mango puree",
       "normalizedName": "mango puree",
       "aliases": [
@@ -3657,14 +3673,6 @@
       "name": "Mango Syrup",
       "normalizedName": "mango syrup",
       "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Manguo liqueur",
-      "normalizedName": "manguo liqueur",
-      "aliases": [
-        "chinola manguo liqueur"
-      ],
       "substituteSearchTerms": []
     },
     {
@@ -4992,18 +5000,17 @@
     {
       "name": "Rosemary",
       "normalizedName": "rosemary",
-      "aliases": [],
-      "substituteSearchTerms": []
+      "aliases": [
+        "rosemary sprig"
+      ],
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Rosemary Sprig"
+      ]
     },
     {
       "name": "Rosemary honey syrup",
       "normalizedName": "rosemary honey syrup",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Rosemary Sprig",
-      "normalizedName": "rosemary sprig",
       "aliases": [],
       "substituteSearchTerms": []
     },

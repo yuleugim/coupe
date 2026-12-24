@@ -44,7 +44,7 @@ const flavors = [
   [/\b(triple sec|curacao|grand marnier|orange syrup|bergamot|marmalade)/, { Citrusy: 4 }],
   [/\b(orange|lemon|grapefruit|yuzu) bitters|orange cream citrate/, { Citrusy: 15 }],
 
-  [/\b(pineapple|passion ?fruit|passionola|coconut|mango|manguo|guava|papaya|banan\w*|soursop|lychee|fassionola|dragon fruit|starfruit|tamarind|gardenia|tropical|pog|lilikoi|jasper's|tiki|tepache)\b/, { Tropical: 8 }],
+  [/\b(pineapple|passion ?fruit|passionola|coconut|mango|guava|papaya|banan\w*|soursop|lychee|fassionola|dragon fruit|starfruit|tamarind|gardenia|tropical|pog|lilikoi|jasper's|tiki|tepache)\b/, { Tropical: 8 }],
   [/\b(apples?|pears?|peach|peche|apricot|cherry|cherries|kirsch|\w*berry|\w*berries|cassis|mure|melon|\w*melon|cantaloupe|honeydew|grenadine|pomegranate|plum|umeshu|sloe|fig|grapes?|raisins|kiwi|cider|maraschino|groseille|rhubarb|nectarine|pimm's|pacharan|scarlet glow|li hing mui)\b/, { Fruity: 7 }],
   [/\b(red wine|port|sparkling rose|rose wine|lambrusco|gamay|pinot noir|pineau|lillet rose)\b/, { Fruity: 4 }],
   [/\b(champagne|prosecco|sparkling wine|white wine|riesling|sauternes|sake)\b/, { Fruity: 1.5 }],

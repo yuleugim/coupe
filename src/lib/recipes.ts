@@ -13,6 +13,9 @@ export interface CocktailIngredient {
   normalizedName: string;
   // The version this recipe specifies, such as Cointreau for triple sec.
   variant?: string;
+  // What the source calls it, when that is only another name for the same
+  // product. Kept for reference, and not shown.
+  sourceName?: string;
   aliases: string[];
   amount: number | null;
   unit: string | null;
