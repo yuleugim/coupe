@@ -1,9 +1,9 @@
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
-import { devEndpoint, saveableItems } from "./worker/vitePlugins.ts";
+import { devEndpoint, pageFiles, saveableItems } from "./worker/vitePlugins.ts";
 
 export default defineConfig({
-  plugins: [react(), saveableItems(), devEndpoint()],
+  plugins: [react(), saveableItems(), devEndpoint(), pageFiles()],
   test: {
     environment: "jsdom",
     setupFiles: ["./tests/setup.ts"],

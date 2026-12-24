@@ -6,10 +6,10 @@ const text = readFileSync(resolve(process.cwd(), "wrangler.jsonc"), "utf8");
 const config = JSON.parse(text.replace(/^\s*\/\/.*$/gm, ""));
 
 describe("Cloudflare config", () => {
-  it("serves the built site and opens client-side routes directly", () => {
+  it("serves the built site and answers unknown addresses with the not found page", () => {
     expect(config.assets).toEqual({
       directory: "./dist",
-      not_found_handling: "single-page-application",
+      not_found_handling: "404-page",
       run_worker_first: ["/api/*"],
     });
   });

@@ -12,6 +12,7 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - **Saving:** The browser reads its own rows from Supabase but can't write to it. Changes go to an endpoint in the Cloudflare Worker (`worker/`), which accepts only ingredients and recipes in the catalogs. It forwards them with the person's own login and a save key, and the database policies require both. This was chosen over a service-role key, because a bug or leak in the endpoint can't expose or change other people's data, and over copying the lists into the database, because the copy would need updating with every recipe change. See **Saving changes** in the README.
 - **Without an account:** Guests' bars and marks are kept in local storage. IndexedDB would add complexity without a benefit for a short list. Pages use the `SavedData` interface, so they don't need to know which place is in use. An account with saved data always wins over the browser's; only an empty account gets a copy. This avoids merging two bars. See **Using Coupe without an account** in the README.
 - **Home page:** Guests' suggestions double as the home page, instead of a separate landing page, so new visitors can try the real app right away. Its introduction is repeated in `index.html` for search engines and AI tools that don't run JavaScript. See **Using Coupe without an account** in the README.
+- **Page files:** The build writes each page's title, description, and text to its own file, because many AI crawlers and link previews don't run JavaScript. This was chosen over building pages in the Worker, because files are free to serve and don't use up the daily requests that saves need. Only well-known recipes may be listed by search engines. See **Titles, search engines, and link previews** in the README.
 - **Theme:** Kept in local storage for everyone, not in the account. It works for guests, can differ between devices, and is available before the page first draws; a database setting would arrive after the wrong theme had already shown. A small script in `index.html` sets it first, and `src/lib/theme.ts` takes over. See **Themes** in the README.
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
@@ -42,6 +43,9 @@ Coupe is a small MVP for saving a personal ingredient bar and finding cocktails 
 - `src/lib/guestStorage.ts` — reads and changes a guest's data in local storage.
 - `src/lib/guestTransfer.ts` — decides what happens to a guest's data at sign-in.
 - `src/components/SessionGate.tsx` — waits for the session, and sends a failed sign-in to the login page.
+- `src/lib/pages.ts` — the site's address, and each page's title, description, and whether search engines may list it.
+- `worker/pageFiles.tsx` — makes a file for every page, the sitemap, `robots.txt`, and `404.html` during the build.
+- `src/components/RecipeArticle.tsx` — a recipe's text, used by the app and by the recipe files.
 - `src/components/HomeIntro.tsx` — the home page's introduction, repeated in `index.html`.
 - `src/components/useBar.ts` and `src/components/BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
 - `src/lib/theme.ts` — saves and applies the theme, and follows the device's light or dark setting.
@@ -78,15 +82,15 @@ VITE_SUPABASE_ANON_KEY=your-public-anon-key
 
 ## Vite output and SPA hosting
 
-The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. A static host must serve `index.html` for client-side routes instead of returning a 404.
+The app uses `BrowserRouter` with `/`, `/login`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each address, and a static host must serve `/bar` from `bar.html`, and so on.
 
-Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `index.html` for addresses that don't match a file. It runs the save endpoint only for `/api/` addresses. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
+Coupe is hosted on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` serves `dist` and returns `404.html` with a 404 status for addresses that don't match a file. It runs the save endpoint only for `/api/` addresses. The public settings are build variables in Cloudflare and are not committed. See **Hosting** in the README for the build settings.
 
 ## Current status and blockers
 
 Checked on 2026-12-23:
 
-- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 17 test files and 158 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
+- **Local checks:** catalog validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 18 test files and 169 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 - **Live site and database:** Google login works, and one account can't read another account's rows. Changing another account's rows was refused in a local copy of the database.
 
 ## Content constraints and attribution

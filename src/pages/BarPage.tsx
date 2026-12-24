@@ -2,11 +2,14 @@ import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
 import { useBar } from "../components/useBar";
+import { usePageTitle } from "../components/usePageTitle";
+import { pages } from "../lib/pages";
 
 export function BarPage() {
   const { isGuest } = useAuth();
   const location = useLocation();
   const bar = useBar();
+  usePageTitle(pages["/bar"].title);
 
   return (
     <section aria-labelledby="bar-title">

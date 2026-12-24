@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import type { IncomingMessage } from "node:http";
-import { loadEnv, type Plugin } from "vite";
+import { fileURLToPath } from "node:url";
+import { loadEnv, runnerImport, type Plugin } from "vite";
 import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
 
 const moduleId = "virtual:saveable-items";
@@ -23,6 +24,29 @@ export function saveableItems(): Plugin {
         `export const ingredients = ${JSON.stringify(names)};`,
         `export const recipeIds = ${JSON.stringify(recipes.map(({ id: recipeId }) => recipeId))};`,
       ].join("\n");
+    },
+  };
+}
+
+// Adds a file for every page, the sitemap, and robots.txt to the built site.
+export function pageFiles(): Plugin {
+  return {
+    name: "coupe-page-files",
+    apply: "build",
+    generateBundle: {
+      order: "post",
+      async handler(_options, bundle) {
+        const index = bundle["index.html"];
+        // The build of the endpoint has no pages.
+        if (index?.type !== "asset") return;
+        const { module } = await runnerImport<typeof import("./pageFiles")>(
+          fileURLToPath(new URL("./pageFiles.tsx", import.meta.url)),
+        );
+        for (const { fileName, source } of module.createPageFiles(String(index.source))) {
+          if (fileName === "index.html") index.source = source;
+          else this.emitFile({ type: "asset", fileName, source });
+        }
+      },
     },
   };
 }

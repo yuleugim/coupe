@@ -21,15 +21,15 @@
           theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         }
         document.documentElement.dataset.theme = theme;
-        // Every address gets this file, but the introduction below is for the home page.
+        // Other pages hide their text below, so it doesn't flash before Coupe draws the page.
         if (location.pathname !== "/") document.documentElement.dataset.innerPage = "";
       })();
     </script>
   </head>
   <body>
-    <!-- The same markup as HomePlaceholder in src/components/HomeIntro.tsx, which replaces it. -->
+    <!-- Shown until Coupe has loaded. Keep it the same as HomePlaceholder in src/components/HomeIntro.tsx. The build puts other text here for other pages. -->
     <div id="root">
-      <div class="app-shell home-placeholder">
+      <div class="app-shell page-placeholder">
         <header class="app-header"><a class="brand" href="/">Coupe</a></header>
         <main class="app-main">
           <div class="home-intro">

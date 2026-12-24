@@ -2,7 +2,9 @@ import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { LicenseNotice } from "../components/LicenseNotice";
+import { usePageTitle } from "../components/usePageTitle";
 import { hasGuestData } from "../lib/guestStorage";
+import { pages } from "../lib/pages";
 
 interface LoginLocationState {
   from?: { pathname?: string };
@@ -28,6 +30,7 @@ export function LoginPage() {
     signInWithGoogle,
     continueAsGuest,
   } = useAuth();
+  usePageTitle(pages["/login"].title);
   const navigate = useNavigate();
   const location = useLocation();
   const [submitting, setSubmitting] = useState(false);

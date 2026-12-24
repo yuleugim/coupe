@@ -4,6 +4,7 @@ import { AuthProvider, useAuth } from "./components/AuthProvider";
 import { Layout } from "./components/Layout";
 import { SessionGate } from "./components/SessionGate";
 import { LoginPage } from "./pages/LoginPage";
+import { NotFoundPage } from "./pages/NotFoundPage";
 import { PrivacyPage } from "./pages/PrivacyPage";
 
 // These pages need the recipe catalog, which is large, so it loads separately
@@ -38,9 +39,9 @@ export default function App() {
               <Route path="/" element={<Suggestions />} />
               <Route path="/suggestions" element={<Suggestions />} />
               <Route path="/recipes/:recipeId" element={<RecipeDetailPage />} />
+              <Route path="*" element={<NotFoundPage />} />
             </Route>
           </Route>
-          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>

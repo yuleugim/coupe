@@ -510,11 +510,11 @@ a:hover {
 }
 
 /* As tall as the header with its buttons, so the page doesn't move once they show */
-.home-placeholder .app-header {
+.page-placeholder .app-header {
   min-height: 71px;
 }
 
-[data-inner-page] .home-placeholder {
+[data-inner-page] .page-placeholder {
   display: none;
 }
 
@@ -1241,7 +1241,7 @@ button {
     padding: 14px 16px;
   }
 
-  .home-placeholder .app-header {
+  .page-placeholder .app-header {
     min-height: 121px;
     align-content: flex-start;
   }

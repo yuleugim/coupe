@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 export function HomeIntro() {
   return (
     <div className="home-intro">
@@ -14,10 +16,14 @@ export function HomeIntro() {
 // What a visitor sees until Coupe is ready. index.html contains the same markup,
 // so it shows before any JavaScript runs, also to search engines and AI tools.
 export function HomePlaceholder() {
+  return <PagePlaceholder><HomeIntro /></PagePlaceholder>;
+}
+
+export function PagePlaceholder({ children }: { children: ReactNode }) {
   return (
-    <div className="app-shell home-placeholder">
+    <div className="app-shell page-placeholder">
       <header className="app-header"><a className="brand" href="/">Coupe</a></header>
-      <main className="app-main"><HomeIntro /></main>
+      <main className="app-main">{children}</main>
     </div>
   );
 }

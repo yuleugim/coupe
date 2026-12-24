@@ -1,6 +1,10 @@
 import { Link } from "react-router-dom";
+import { usePageTitle } from "../components/usePageTitle";
+import { pages } from "../lib/pages";
 
 export function PrivacyPage() {
+  usePageTitle(pages["/privacy"].title);
+
   return (
     <main className="app-main">
       <article className="card privacy-page">

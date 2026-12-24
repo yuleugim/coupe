@@ -7,7 +7,9 @@ import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIc
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
+import { usePageTitle } from "../components/usePageTitle";
 import { rankCocktails } from "../lib/matching";
+import { pages } from "../lib/pages";
 import { cocktailCatalog, unspecified, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
@@ -41,6 +43,7 @@ function CardDetails({ recipe }: { recipe: Cocktail }) {
 
 export function SuggestionsPage() {
   const { isGuest } = useAuth();
+  usePageTitle(pages[isGuest ? "/" : "/suggestions"].title);
   const bar = useBar();
   const { ingredients, loading, error } = bar;
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
