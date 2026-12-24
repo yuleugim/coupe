@@ -1,4 +1,4 @@
-import { render, screen, waitFor, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
@@ -47,10 +47,13 @@ async function findCardNames() {
     .map((heading) => heading.textContent);
 }
 
+// The checkbox in the filter menu, which this opens.
 async function findFilter(name: string) {
-  const button = await screen.findByRole("button", { name });
-  await waitFor(() => expect(button).toBeEnabled());
-  return button;
+  const menu = await screen.findByRole("button", { name: /^Filters/ });
+  if (menu.getAttribute("aria-expanded") === "false") fireEvent.click(menu);
+  const checkbox = await screen.findByRole("checkbox", { name });
+  await waitFor(() => expect(checkbox).toBeEnabled());
+  return checkbox;
 }
 
 describe("long lists", () => {
@@ -138,7 +141,7 @@ describe("suggestion filters", () => {
     await user.click(await screen.findByRole("link", { name: "Full recipe and credits" }));
     await user.click(await screen.findByRole("link", { name: "← Back to suggestions" }));
     expect(await findCardNames()).toEqual(["Margarita"]);
-    expect(await findFilter("Favorites")).toHaveAttribute("aria-pressed", "true");
+    expect(await findFilter("Favorites")).toBeChecked();
 
     await user.click(await findFilter("Favorites"));
     expect(screen.getByText(`${cocktails.length - 1} cocktails`)).toBeInTheDocument();
@@ -148,14 +151,16 @@ describe("suggestion filters", () => {
     setup("/suggestions?q=gin&favorites=1", { marks });
 
     expect(await findCardNames()).toEqual(["Negroni"]);
-    expect(await findFilter("Favorites")).toHaveAttribute("aria-pressed", "true");
+    expect(await findFilter("Favorites")).toBeChecked();
   });
 
   it("removes a card from Not tried once it is marked as tried", async () => {
     const user = userEvent.setup();
     setup("/suggestions?favorites=1&untried=1", { marks });
 
-    await user.click(await findFilter("Tried: Margarita"));
+    const tried = await screen.findByRole("button", { name: "Tried: Margarita" });
+    await waitFor(() => expect(tried).toBeEnabled());
+    await user.click(tried);
 
     expect(screen.getByRole("heading", { name: "No cocktails found" })).toBeInTheDocument();
     expect(screen.getByText("Nothing matches these filters.")).toBeInTheDocument();
@@ -168,7 +173,133 @@ describe("suggestion filters", () => {
     setup("/suggestions?favorites=1", { marksListError: "Mock failure" });
 
     expect(await screen.findByText("Showing all cocktails")).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Favorites" })).toBeDisabled();
+    fireEvent.click(screen.getByRole("button", { name: /^Filters/ }));
+    expect(screen.getByRole("checkbox", { name: "Favorites" })).toBeDisabled();
+    expect(screen.getByRole("checkbox", { name: "Ready to make" })).toBeEnabled();
+  });
+});
+
+const negroniBar = ["Gin", "Campari", "Sweet Vermouth"].map((name, index) =>
+  makeBarRow({ id: `row-${index}`, name, normalized_name: name.toLowerCase() }),
+);
+
+describe("the Ready to make filter", () => {
+  it("shows only cocktails that miss nothing, and can be cleared", async () => {
+    const user = userEvent.setup();
+    setup("/suggestions", { rows: negroniBar });
+
+    await user.click(await findFilter("Ready to make"));
+    expect(window.location.search).toBe("?ready=1");
+    expect(await findCardNames()).toContain("Negroni");
+    const list = screen.getByRole("list", { name: "Cocktail suggestions" });
+    expect(within(list).getAllByText("Ready to make")).toHaveLength(
+      within(list).getAllByRole("article").length,
+    );
+
+    await user.click(screen.getByRole("button", { name: "Clear filters" }));
+    expect(window.location.search).toBe("");
+    expect(screen.queryByRole("button", { name: "Clear filters" })).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Filters None" })).toHaveFocus();
+    expect(await findFilter("Ready to make")).not.toBeChecked();
+  });
+
+  it.each<[string, string, MockSupabaseOptions, boolean]>([
+    ["someone signed in", "/suggestions?ready=1", {}, true],
+    ["a guest", "/?ready=1", { session: null }, false],
+  ])("asks for ingredients when the bar is empty, for %s", async (_who, path, options, hasLink) => {
+    const user = userEvent.setup();
+    setup(path, options);
+
+    expect(await screen.findByRole("heading", { name: "Your bar is empty" })).toBeInTheDocument();
+    expect(screen.queryAllByRole("link", { name: "Add ingredients" })).toHaveLength(hasLink ? 1 : 0);
+    await user.click(screen.getByRole("button", { name: "Clear search and filters" }));
+    expect(await findCardNames()).toHaveLength(60);
+  });
+
+  it("works when marks cannot be loaded", async () => {
+    setup("/suggestions?ready=1&favorites=1", { rows: negroniBar, marksListError: "Mock failure" });
+
+    expect(await findCardNames()).toContain("Negroni");
+    expect(screen.queryByText("Showing all cocktails")).not.toBeInTheDocument();
+  });
+});
+
+describe("the tasting note filter", () => {
+  const cardNotes = () =>
+    within(screen.getByRole("list", { name: "Cocktail suggestions" }))
+      .getAllByRole("list", { name: "Tasting notes" })
+      .map((list) => within(list).getAllByRole("listitem").map((item) => item.textContent));
+
+  it.each<[string, string, MockSupabaseOptions]>([
+    ["someone signed in", "/suggestions", {}],
+    ["a guest", "/", { session: null }],
+  ])("narrows the list with every note picked, by keyboard, for %s", async (_who, path, options) => {
+    const user = userEvent.setup();
+    setup(path, options);
+    const count = () => Number.parseInt(document.querySelector(".result-count")!.textContent!);
+
+    const button = await screen.findByRole("button", { name: "Filters None" });
+    expect(button).toHaveAttribute("aria-expanded", "false");
+    button.focus();
+    await user.keyboard("{Enter}");
+    expect(button).toHaveAttribute("aria-expanded", "true");
+    const notes = screen.getByRole("group", { name: "Tasting notes" });
+    expect(notes).toHaveAccessibleDescription("Shows cocktails that have every note you pick.");
+    expect(within(notes).getAllByRole("checkbox")).toHaveLength(14);
+    await user.tab();
+    expect(screen.getByRole("checkbox", { name: "Ready to make" })).toHaveFocus();
+
+    within(notes).getByRole("checkbox", { name: "Smoky" }).focus();
+    await user.keyboard(" ");
+    const smoky = count();
+    within(notes).getByRole("checkbox", { name: "Fruity" }).focus();
+    await user.keyboard(" ");
+    // Still open, to pick more.
+    expect(within(notes).getByRole("checkbox", { name: "Fruity" })).toBeChecked();
+    expect(count()).toBeLessThan(smoky);
+    expect(window.location.search).toBe("?note=fruity&note=smoky");
+    // Also for a cocktail with more notes than its card shows.
+    for (const names of cardNotes()) expect(names).toEqual(expect.arrayContaining(["Fruity", "Smoky"]));
+
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("group", { name: "Tasting notes" })).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Filters 2 picked" })).toHaveFocus();
+  });
+
+  it("closes with its button or a click outside", async () => {
+    const user = userEvent.setup();
+    setup("/suggestions?note=smoky");
+    const button = await screen.findByRole("button", { name: "Filters 1 picked" });
+
+    await user.click(button);
+    await user.click(screen.getByRole("button", { name: /^Show \d+ cocktails$/ }));
+    expect(button).toHaveAttribute("aria-expanded", "false");
+    expect(button).toHaveFocus();
+
+    await user.click(button);
+    await user.click(screen.getByRole("searchbox", { name: "Search" }));
+    expect(button).toHaveAttribute("aria-expanded", "false");
+  });
+
+  it("shows which filters are on while closed, and removes them one by one", async () => {
+    const user = userEvent.setup();
+    setup("/suggestions?note=smoky&note=fruity");
+
+    const picked = within(await screen.findByRole("group", { name: "Filters that are on" }));
+    await user.click(picked.getByRole("button", { name: "Remove filter: Fruity" }));
+    expect(window.location.search).toBe("?note=smoky");
+    expect(screen.getByRole("button", { name: "Filters 1 picked" })).toHaveFocus();
+    expect(picked.queryByRole("button", { name: "Remove filter: Fruity" })).not.toBeInTheDocument();
+    await user.click(picked.getByRole("button", { name: "Remove filter: Smoky" }));
+    expect(await findCardNames()).toHaveLength(60);
+    expect(screen.queryByRole("group", { name: "Filters that are on" })).not.toBeInTheDocument();
+  });
+
+  it("suggests fewer notes when no cocktail has them all", async () => {
+    setup("/suggestions?note=floral&note=coffee&note=smoky");
+
+    expect(await screen.findByText(/Try picking fewer tasting notes/)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Filters 3 picked" })).toBeInTheDocument();
   });
 });
 

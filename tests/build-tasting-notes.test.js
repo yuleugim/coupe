@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { cocktails } from "../src/lib/recipes";
+import { cocktails, tastingNoteNames } from "../src/lib/recipes";
 import { buildCatalogs } from "../scripts/build-cocktails.cjs";
 import { addTastingNotes, estimateNotes, noteNames } from "../scripts/tasting-notes.cjs";
 
@@ -76,6 +76,7 @@ describe("the catalog's tasting notes", () => {
     expect(cocktails.filter(({ tastingNotes }) => tastingNotes.length === 0).map(({ name }) => name)).toEqual([]);
     const used = new Set(cocktails.flatMap(({ tastingNotes }) => tastingNotes.map(({ name }) => name)));
     expect([...used].sort()).toEqual([...noteNames].sort());
+    expect(tastingNoteNames).toEqual(noteNames);
   });
 
   // Measured when the rule was written: 74%. A change that lowers it is worth a look.

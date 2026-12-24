@@ -11,8 +11,18 @@ function NoteList({ notes }: { notes: TastingNote[] }) {
   );
 }
 
-export function CardTastingNotes({ notes }: { notes: TastingNote[] }) {
-  return notes.length > 0 ? <NoteList notes={notes.slice(0, maxOnCard)} /> : null;
+interface CardTastingNotesProps {
+  notes: TastingNote[];
+  // Notes that must show, because the list is filtered by them.
+  picked?: string[];
+}
+
+export function CardTastingNotes({ notes, picked = [] }: CardTastingNotesProps) {
+  if (notes.length === 0) return null;
+  const isPicked = ({ name }: TastingNote) => picked.includes(name);
+  const pickedFirst = [...notes.filter(isPicked), ...notes.filter((note) => !isPicked(note))];
+  const shown = new Set(pickedFirst.slice(0, Math.max(maxOnCard, picked.length)));
+  return <NoteList notes={notes.filter((note) => shown.has(note))} />;
 }
 
 function describeEstimates(notes: TastingNote[]): string | null {

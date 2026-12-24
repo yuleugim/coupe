@@ -1,6 +1,6 @@
 import type { RecipeMatch } from "./matching";
 import { noMarks, type RecipeMarksById } from "./recipeMarks";
-import type { Cocktail } from "./recipes";
+import { tastingNoteNames, type Cocktail } from "./recipes";
 
 export const sortOptions = [
   { value: "match", label: "Best match" },
@@ -17,11 +17,24 @@ export function parseSort(value: string | null): SuggestionSort {
 // Drawing thousands of cards at once makes the page slow, so show some at a time.
 export const pageSize = 60;
 
-export interface SuggestionView {
-  query: string;
-  sort: SuggestionSort;
+export interface SuggestionFilters {
+  readyOnly: boolean;
   favoritesOnly: boolean;
   untriedOnly: boolean;
+  // Names from tastingNoteNames, in that order.
+  notes: string[];
+}
+
+export const noFilters: SuggestionFilters = {
+  readyOnly: false,
+  favoritesOnly: false,
+  untriedOnly: false,
+  notes: [],
+};
+
+export interface SuggestionView extends SuggestionFilters {
+  query: string;
+  sort: SuggestionSort;
   // How many cocktails are drawn, so going back finds the same list.
   shown: number;
 }
@@ -29,11 +42,14 @@ export interface SuggestionView {
 export function parseView(search: string): SuggestionView {
   const params = new URLSearchParams(search);
   const shown = Number(params.get("shown"));
+  const notes = params.getAll("note").map((note) => note.toLowerCase());
   return {
     query: params.get("q") ?? "",
     sort: parseSort(params.get("sort")),
+    readyOnly: params.get("ready") === "1",
     favoritesOnly: params.get("favorites") === "1",
     untriedOnly: params.get("untried") === "1",
+    notes: tastingNoteNames.filter((name) => notes.includes(name.toLowerCase())),
     shown: Number.isInteger(shown) && shown > pageSize ? shown : pageSize,
   };
 }
@@ -43,8 +59,10 @@ export function toSearchString(view: SuggestionView): string {
   const query = view.query.trim();
   if (query) params.set("q", query);
   if (view.sort !== "match") params.set("sort", view.sort);
+  if (view.readyOnly) params.set("ready", "1");
   if (view.favoritesOnly) params.set("favorites", "1");
   if (view.untriedOnly) params.set("untried", "1");
+  for (const note of view.notes) params.append("note", note.toLowerCase());
   if (view.shown > pageSize) params.set("shown", String(view.shown));
   const search = params.toString();
   return search ? `?${search}` : "";
@@ -108,16 +126,21 @@ export function searchMatches(matches: RecipeMatch[], query: string): RecipeMatc
     .map(({ match }) => match);
 }
 
-// With both filters on, a recipe has to pass both.
+// A recipe has to pass every filter that is on, and have every note that is
+// picked, estimated or not.
 export function filterMatches(
   matches: RecipeMatch[],
   marks: RecipeMarksById,
-  { favoritesOnly, untriedOnly }: Pick<SuggestionView, "favoritesOnly" | "untriedOnly">,
+  { readyOnly, favoritesOnly, untriedOnly, notes }: SuggestionFilters,
 ): RecipeMatch[] {
-  if (!favoritesOnly && !untriedOnly) return matches;
-  return matches.filter(({ recipe }) => {
+  return matches.filter(({ recipe, ready }) => {
     const { tried, favorite } = marks.get(recipe.id) ?? noMarks;
-    return (!favoritesOnly || favorite) && (!untriedOnly || !tried);
+    return (
+      (!readyOnly || ready) &&
+      (!favoritesOnly || favorite) &&
+      (!untriedOnly || !tried) &&
+      notes.every((note) => recipe.tastingNotes.some(({ name }) => name === note))
+    );
   });
 }
 

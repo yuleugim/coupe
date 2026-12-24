@@ -26,11 +26,20 @@ interface RecipeCardProps {
   heading: "h2" | "h3";
   // Replaces the status, in a list that explains what is missing itself.
   status?: string;
+  // The tasting notes the list is filtered by.
+  pickedNotes?: string[];
   markButtons: ReactNode;
   onOpen: (event: MouseEvent, recipeId: string) => void;
 }
 
-export function RecipeCard({ match, heading: Heading, status, markButtons, onOpen }: RecipeCardProps) {
+export function RecipeCard({
+  match,
+  heading: Heading,
+  status,
+  pickedNotes,
+  markButtons,
+  onOpen,
+}: RecipeCardProps) {
   const { recipe, ready, missingRequired, missingOptional } = match;
   const isReady = ready && status === undefined;
 
@@ -46,7 +55,7 @@ export function RecipeCard({ match, heading: Heading, status, markButtons, onOpe
           {recipe.name}
         </Link>
       </Heading>
-      <CardTastingNotes notes={recipe.tastingNotes} />
+      <CardTastingNotes notes={recipe.tastingNotes} picked={pickedNotes} />
       <CardDetails recipe={recipe} />
       {missingRequired.length > 0 && (
         <p><strong>Missing:</strong> {missingRequired.join(", ")}</p>

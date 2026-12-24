@@ -1,7 +1,7 @@
 import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
-import { TastingNotes } from "../src/components/TastingNotes";
+import { CardTastingNotes, TastingNotes } from "../src/components/TastingNotes";
 import { cocktails, type TastingNote } from "../src/lib/recipes";
 import { createMockSupabase, mockSession, setMockClient } from "./helpers/mockSupabase";
 
@@ -50,6 +50,19 @@ describe("showing tasting notes", () => {
     const card = (await screen.findByRole("link", { name: recipe.name })).closest("article")!;
     expect(notesIn(card)).toEqual(recipe.tastingNotes.slice(0, 3).map(({ name }) => name));
     expect(within(card).queryByText(/estimated/i)).not.toBeInTheDocument();
+  });
+
+  it("keeps a note the list is filtered by among the three on a card", () => {
+    const notes = ["Sweet", "Bitter", "Spicy", "Floral"].map((name) => note(name, false));
+    const shown = (picked: string[]) => {
+      const { container, unmount } = render(<CardTastingNotes notes={notes} picked={picked} />);
+      const names = notesIn(container);
+      unmount();
+      return names;
+    };
+    expect(shown(["Bitter"])).toEqual(["Sweet", "Bitter", "Spicy"]);
+    expect(shown(["Floral"])).toEqual(["Sweet", "Bitter", "Floral"]);
+    expect(shown(["Sweet", "Bitter", "Spicy", "Floral"])).toHaveLength(4);
   });
 
   it("lists them on the recipe page", async () => {

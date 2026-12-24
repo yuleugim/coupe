@@ -58,7 +58,7 @@ Every recipe has up to three tasting notes, or more when its source gives more. 
 - **Estimated:** the rest come from what is in the drink and how much of it, and have `estimated` set to `true`. The source's notes always stay and come first. The recipe page and panel say which notes are estimated; cards don't.
 - **Sweet** depends on how much of the drink is sugar, less what its citrus and bitter ingredients balance, so a normal sour isn't Sweet. **Boozy** means nearly all spirits, with next to nothing to lengthen them.
 - **How good they are:** where the source gives at least two notes, about three in four estimated notes are among them. The source is uneven, so this is a rough guide. Boozy can't be checked this way.
-- **To change them:** edit the lists of ingredients or the thresholds in the script and run `npm run build:data`. A new ingredient gets its notes from the words in its name; if those mislead, add it to `exceptions`. A new note also needs a color in `src/styles.css`, which a test checks.
+- **To change them:** edit the lists of ingredients or the thresholds in the script and run `npm run build:data`. A new ingredient gets its notes from the words in its name; if those mislead, add it to `exceptions`. A new note also needs a color in `src/styles.css` and its name in `tastingNoteNames` in `src/lib/recipes.ts`, which tests check.
 
 ## Ingredients to make at home
 

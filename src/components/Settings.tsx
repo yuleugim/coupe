@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { chooseMeasures, type Measures } from "../lib/measures";
 import { chooseTheme, currentThemeChoice, type Theme, type ThemeChoice } from "../lib/theme";
+import { useDropdown } from "./useDropdown";
 import { useMeasures } from "./useMeasures";
 
 const themes: { value: ThemeChoice; name: string; swatches: Theme[] }[] = [
@@ -18,34 +19,10 @@ const measureOptions: { value: Measures; name: string }[] = [
 ];
 
 export function Settings({ signedIn = false }: { signedIn?: boolean }) {
-  const [open, setOpen] = useState(false);
+  const { open, setOpen, container, button } = useDropdown();
   const [theme, setTheme] = useState(currentThemeChoice);
   const measures = useMeasures();
   const [error, setError] = useState<string | null>(null);
-  const container = useRef<HTMLDivElement>(null);
-  const button = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    if (!open) return;
-
-    function closeFromOutside(event: Event) {
-      if (!container.current?.contains(event.target as Node)) setOpen(false);
-    }
-    function closeWithEscape(event: KeyboardEvent) {
-      if (event.key !== "Escape") return;
-      setOpen(false);
-      button.current?.focus();
-    }
-
-    document.addEventListener("pointerdown", closeFromOutside);
-    document.addEventListener("focusin", closeFromOutside);
-    document.addEventListener("keydown", closeWithEscape);
-    return () => {
-      document.removeEventListener("pointerdown", closeFromOutside);
-      document.removeEventListener("focusin", closeFromOutside);
-      document.removeEventListener("keydown", closeWithEscape);
-    };
-  }, [open]);
 
   function save(choose: () => void) {
     setError(null);

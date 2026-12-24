@@ -6,6 +6,8 @@ import { HomeIntro } from "../components/HomeIntro";
 import { RecipeCard } from "../components/RecipeCard";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
+import { FilterMenu, PickedFilters } from "../components/SuggestionFilters";
+import { useDropdown } from "../components/useDropdown";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
@@ -15,6 +17,7 @@ import { getPanelRecipeId, isPlainClick, type PanelState } from "../lib/recipePa
 import { cocktailCatalog, getRecipeById, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
+  noFilters,
   pageSize,
   parseSort,
   parseView,
@@ -34,9 +37,11 @@ export function SuggestionsPage() {
   const location = useLocation();
   const navigate = useNavigate();
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
-  const { query, sort, favoritesOnly, untriedOnly, shown } = view;
+  const { query, sort, readyOnly, favoritesOnly, untriedOnly, notes, shown } = view;
   const deferredQuery = useDeferredValue(query);
-  const filtering = favoritesOnly || untriedOnly;
+  const filteringByMarks = favoritesOnly || untriedOnly;
+  const filtering = readyOnly || filteringByMarks || notes.length > 0;
+  const filterMenu = useDropdown();
 
   const panelRecipe = getRecipeById(getPanelRecipeId(location.state));
 
@@ -55,6 +60,12 @@ export function SuggestionsPage() {
       "",
       `${location.pathname}${toSearchString(nextView)}`,
     );
+  }
+
+  function clearAll() {
+    updateView({ ...noFilters, query: "" });
+    // The button that was clicked goes away, which would lose the keyboard's place.
+    filterMenu.button.current?.focus();
   }
 
   function openPanel(event: MouseEvent, recipeId: string) {
@@ -87,17 +98,21 @@ export function SuggestionsPage() {
   const visibleMatches = useMemo(
     () => {
       const found = searchMatches(matches, deferredQuery);
-      // If marks could not be loaded, show everything instead of an empty list.
-      const filtered = marksReady
-        ? filterMatches(found, marks, { favoritesOnly, untriedOnly })
-        : found;
+      // If marks could not be loaded, ignore their filters instead of showing an empty list.
+      const filtered = filterMatches(found, marks, {
+        readyOnly,
+        favoritesOnly: favoritesOnly && marksReady,
+        untriedOnly: untriedOnly && marksReady,
+        notes,
+      });
       return sortMatches(filtered, sort);
     },
-    [matches, deferredQuery, sort, marks, marksReady, favoritesOnly, untriedOnly],
+    [matches, deferredQuery, sort, marks, marksReady, readyOnly, favoritesOnly, untriedOnly, notes],
   );
 
   const foundCount = visibleMatches.length;
   const showsAll = foundCount === matches.length;
+  const needsBar = readyOnly && ingredients.length === 0 && !error;
 
   return (
     <section aria-labelledby="suggestions-title">
@@ -127,11 +142,11 @@ export function SuggestionsPage() {
 
       {error && <p className="message message-error" role="alert">{error}</p>}
       {marksError && <p className="message message-error" role="alert">{marksError}</p>}
-      {loading || (filtering && !marksReady && !marksError) ? (
+      {loading || (filteringByMarks && !marksReady && !marksError) ? (
         <p>Loading your suggestions…</p>
       ) : (
         <>
-          {!isGuest && ingredients.length === 0 && (
+          {!isGuest && ingredients.length === 0 && !needsBar && (
             <div className="message message-warning" role="status">
               Your bar is empty. Add what you have at home to see the cocktails you can make first, then those that use the most of your bar.
             </div>
@@ -160,28 +175,21 @@ export function SuggestionsPage() {
                 ))}
               </select>
             </div>
+            <FilterMenu
+              filters={view}
+              marksReady={marksReady}
+              foundCount={foundCount}
+              dropdown={filterMenu}
+              onChange={updateView}
+            />
           </form>
           <div className="filter-row">
-            <div className="filter-buttons" role="group" aria-label="Show only">
-              <button
-                className="toggle-button"
-                type="button"
-                aria-pressed={favoritesOnly}
-                disabled={!marksReady}
-                onClick={() => updateView({ favoritesOnly: !favoritesOnly })}
-              >
-                Favorites
-              </button>
-              <button
-                className="toggle-button"
-                type="button"
-                aria-pressed={untriedOnly}
-                disabled={!marksReady}
-                onClick={() => updateView({ untriedOnly: !untriedOnly })}
-              >
-                Not tried
-              </button>
-            </div>
+            <PickedFilters
+              filters={view}
+              menuButton={filterMenu.button}
+              canClear={foundCount > 0}
+              onChange={updateView}
+            />
             {/* Always here, so screen readers announce every change to the list. */}
             <p
               className={showsAll || foundCount === 0 ? "visually-hidden" : "result-count"}
@@ -194,19 +202,26 @@ export function SuggestionsPage() {
           </div>
           {foundCount === 0 ? (
             <div className="empty-state">
-              <h2>No cocktails found</h2>
+              <h2>{needsBar ? "Your bar is empty" : "No cocktails found"}</h2>
               <p>
-                {deferredQuery.trim()
-                  ? `Nothing matches “${deferredQuery.trim()}”${filtering ? " with these filters" : ""}.`
-                  : "Nothing matches these filters."}
+                {needsBar
+                  ? "Add what you have at home to see the cocktails that are ready to make."
+                  : deferredQuery.trim()
+                    ? `Nothing matches “${deferredQuery.trim()}”${filtering ? " with these filters" : ""}.`
+                    : notes.length > 1
+                      ? "Nothing matches these filters. Try picking fewer tasting notes."
+                      : "Nothing matches these filters."}
               </p>
-              <button
-                className="button button-secondary"
-                type="button"
-                onClick={() => updateView({ query: "", favoritesOnly: false, untriedOnly: false })}
-              >
-                {filtering ? "Clear search and filters" : "Clear search"}
-              </button>
+              <div className="empty-state-buttons">
+                {needsBar && !isGuest && <Link className="button" to="/bar">Add ingredients</Link>}
+                <button
+                  className="button button-secondary"
+                  type="button"
+                  onClick={clearAll}
+                >
+                  {filtering ? "Clear search and filters" : "Clear search"}
+                </button>
+              </div>
             </div>
           ) : (
             <>
@@ -216,6 +231,7 @@ export function SuggestionsPage() {
                     <RecipeCard
                       match={match}
                       heading="h2"
+                      pickedNotes={notes}
                       markButtons={markButtons(match.recipe, true)}
                       onOpen={openPanel}
                     />

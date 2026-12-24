@@ -52,6 +52,24 @@ export interface RecipeReference {
   url: string | null;
 }
 
+// Every note a recipe can have, in the order people pick from.
+export const tastingNoteNames = [
+  "Citrusy",
+  "Fruity",
+  "Tropical",
+  "Sweet",
+  "Bitter",
+  "Herbal",
+  "Spicy",
+  "Smoky",
+  "Floral",
+  "Nutty",
+  "Creamy",
+  "Coffee",
+  "Savory",
+  "Boozy",
+];
+
 export interface TastingNote {
   name: string;
   // Worked out from the ingredients, because the source doesn't give it.
