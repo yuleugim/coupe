@@ -1,8 +1,8 @@
 import { recipes } from "virtual:recipe-index";
-import { rankCocktails, toCanonicalName } from "../src/lib/matching";
+import { rankCocktails, toCanonicalName, type MatchableIngredient } from "../src/lib/matching";
 import { recipeUrl } from "./agentRecipe";
 import { readIngredients, type OwnedIngredient } from "./readIngredients";
-import type { IndexedIngredient, IndexedRecipe } from "./recipeIndex";
+import type { IndexedRecipe } from "./recipeIndex";
 import { makeSimpleSyrup, type MakeFirst } from "./simpleSyrup";
 
 export interface CocktailSearch {
@@ -12,18 +12,17 @@ export interface CocktailSearch {
 }
 
 interface LooseMatch {
-  ingredient: IndexedIngredient;
   name: string;
   owned: OwnedIngredient;
 }
 
 // Everything in the bar that can fill an ingredient's place in this recipe.
-function findOwned(ingredient: IndexedIngredient, bar: ReadonlyMap<string, OwnedIngredient>) {
+function findOwned(ingredient: MatchableIngredient, bar: ReadonlyMap<string, OwnedIngredient>) {
   return [ingredient.normalizedName, ...(ingredient.substitutes ?? []).map(toCanonicalName)]
     .filter((name) => ingredient.normalizedName !== "simple syrup" || name !== "sugar")
     .flatMap((name) => {
       const owned = bar.get(name);
-      return owned ? [{ ingredient, name, owned }] : [];
+      return owned ? [{ name, owned }] : [];
     });
 }
 
@@ -45,8 +44,7 @@ function findLooseMatches(
 const needsSyrup = ({ name }: LooseMatch) => name === "simple syrup";
 
 function getMakeFirst(matches: LooseMatch[]): MakeFirst[] {
-  const syrup = matches.find(needsSyrup);
-  return syrup ? [makeSimpleSyrup({ note: syrup.ingredient.note ?? null })] : [];
+  return matches.some(needsSyrup) ? [makeSimpleSyrup] : [];
 }
 
 // One note for each thing the person said, such as "Calls for light rum and

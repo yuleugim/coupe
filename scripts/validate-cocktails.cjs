@@ -165,7 +165,6 @@ for (const recipe of ingredientRecipes) {
   check(!homemade.has(ingredient), `${label}: listed twice`);
   homemade.add(ingredient);
   check(typeof summary === "string" && summary.length > 0, `${label}: summary missing`);
-  check(summary.includes("{strength}") === Boolean(recipe.madeFrom), `${label}: madeFrom and {strength} go together`);
   check([parts, steps, notes].every(isStringArray), `${label}: parts, steps, and notes must be strings`);
   check((parts.length > 0) === (steps.length > 0), `${label}: parts and steps go together`);
   // Coupe doesn't say how long anything keeps, and a source's steps might.

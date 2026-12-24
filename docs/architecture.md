@@ -66,7 +66,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `recipes.ts` — recipe types, JSON loading, and ingredient search options.
 - `ingredients.ts` — ingredient catalog and name normalization, kept apart so the Worker can use them without the recipes.
 - `matching.ts` — ranking and missing-ingredient calculation, shared with the Worker.
-- `ingredientRecipes.ts` — how to make an ingredient at home. `syrupStrength.ts` reads the strength a drink asks for, also for the Worker.
+- `ingredientRecipes.ts` — how to make an ingredient at home.
 - `suggestions.ts` — search, filters, and sorting on the suggestions page.
 - `recipePanel.ts` — what the browser's history keeps about the open panel, and which clicks open it.
 - `scrollPositions.ts` — keeps scroll positions for the tab.

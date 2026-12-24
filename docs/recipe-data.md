@@ -57,7 +57,7 @@ A recipe shows how to make an ingredient under its name, for ingredients that ar
 - **To add or change one:** edit `scripts/homemade-ingredients.json` and run `npm run build:data`. The key is the ingredient's normalized name. The build stops if Coupe has no such ingredient, so renaming one means renaming it here too.
 - **Where a recipe comes from:** `from` is `indexotica`, `bar-assistant`, or `coupe` for the ones written for Coupe. For the first two, `record` names the source's file, and amounts come from there unless the entry gives its own. Steps come from Indexotica unless the recipe is from a book or the entry gives its own. Bar Assistant's wording is never copied, because it doesn't say where it is from.
 - **No storage times:** Coupe doesn't say how long an ingredient keeps. `npm run validate:cocktails` rejects a recipe that does, so when a source's steps give a time, write the steps in the entry.
-- **Strength:** in a summary, `{strength}` becomes the proportions a drink asks for, such as "66 brix". `richer` does the same for syrups with a full recipe, by asking for twice the sugar.
+- **Ratios:** plain syrups leave the ratio to the person, with 1:1 and 2:1 as examples. Agents get the same for simple syrup, from `worker/simpleSyrup.ts`.
 - **Left out on purpose:** anything that infuses alcohol, such as falernum and allspice dram.
 
 AI agents don't get these recipes. They only get instructions for simple syrup; see [AI agents](agents.md#tools).

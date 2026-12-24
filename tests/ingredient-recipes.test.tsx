@@ -7,12 +7,9 @@ import { getIngredientRecipe } from "../src/lib/ingredientRecipes";
 import { cocktails, ingredientCatalog, type Cocktail } from "../src/lib/recipes";
 import { toAgentRecipe } from "../worker/agentRecipe";
 
-const summaryOf = (normalizedName: string, note: string | null = null) =>
-  getIngredientRecipe({ normalizedName, note })?.summary;
-
-function drinkWith(name: string, note: string | null = null): Cocktail {
+function drinkWith(name: string): Cocktail {
   const [first] = cocktails;
-  const ingredient = { ...first.ingredients[0], name, normalizedName: name.toLowerCase(), note };
+  const ingredient = { ...first.ingredients[0], name, normalizedName: name.toLowerCase(), note: null };
   return { ...first, ingredients: [ingredient] };
 }
 
@@ -30,34 +27,19 @@ describe("ingredient recipes", () => {
     expect(JSON.stringify(data)).not.toMatch(/\b(keeps|days|weeks?|months?|shelf life)\b/i);
   });
 
-  it.each([
-    ["simple syrup", null, "equal parts sugar and water"],
-    ["simple syrup", "66 brix", "2 parts sugar to 1 part water"],
-    ["simple syrup", "60 brix", "3 parts sugar to 2 parts water"],
-    ["demerara syrup", "2:1, sugar to water", "2 parts demerara sugar to 1 part water"],
-    ["honey syrup", null, "equal parts honey and water"],
-    ["honey syrup", "50 brix", "3 parts honey to 2 parts water"],
-    ["honey syrup", "2 1/2:1 honey to water", "5 parts honey to 2 parts water"],
-    ["honey syrup", "2:1, honey:water", "2 parts honey to 1 part water"],
-    ["honey syrup", "3:1, honey to water", "3 parts honey to 1 part water"],
-    ["honey syrup", "66 brix", "4 parts honey to 1 part water"],
-  ])("gives the strength a drink asks for: %s, %s", (name, note, strength) => {
-    expect(summaryOf(name, note)).toContain(`Stir ${strength}, by weight`);
-  });
-
-  it("asks for more sugar when a drink uses a rich cinnamon syrup", () => {
-    const notes = (note: string | null) =>
-      getIngredientRecipe({ normalizedName: "cinnamon syrup", note })?.notes;
-    expect(notes(null)).toEqual([]);
-    expect(notes("66 brix")).toEqual([expect.stringContaining("twice the sugar")]);
-  });
+  it.each(["simple syrup", "demerara syrup", "honey syrup", "agave syrup"])(
+    "leaves the ratio of %s to the person",
+    (normalizedName) => {
+      expect(getIngredientRecipe({ normalizedName })?.summary).toContain("at your desired ratio, such as 1:1 or 2:1");
+    },
+  );
 });
 
 describe("make your own, under an ingredient", () => {
   it("fits a short recipe in the subtitle", () => {
     render(<RecipeBasics recipe={drinkWith("Honey syrup")} heading="h2" />);
     expect(screen.getByText("Make your own:").parentElement).toHaveTextContent(
-      "Make your own: Stir equal parts honey and water, by weight, over low heat until smooth. Let it cool.",
+      "Make your own: Stir honey and water at your desired ratio, such as 1:1 or 2:1, over low heat until smooth. Let it cool.",
     );
     expect(screen.queryByText("Full instructions")).not.toBeInTheDocument();
   });
@@ -87,11 +69,11 @@ describe("make your own, under an ingredient", () => {
     expect(screen.queryByText("Make your own:")).not.toBeInTheDocument();
   });
 
-  it("leaves the answers for agents as they were", () => {
+  it("gives agents only the simple syrup", () => {
     const recipe = cocktails.find(({ id }) => id === "daiquiri")!;
     expect(JSON.stringify(toAgentRecipe(recipe))).not.toContain("Make your own");
     expect(toAgentRecipe(recipe).if_they_only_have_sugar?.make_first.how).toBe(
-      "Stir equal parts sugar and water, by weight, over low heat until the sugar dissolves. Let it cool before using it. Measure the syrup, not dry sugar, for the recipe's amount.",
+      "Stir sugar and water at your desired ratio, such as 1:1 or 2:1, over low heat until the sugar dissolves. Let it cool before using it. Measure the syrup, not dry sugar, for the recipe's amount.",
     );
   });
 });

@@ -81,8 +81,6 @@ function buildIngredientRecipes(folders, catalog, entries = homemade) {
     return {
       ingredient,
       summary: entry.summary,
-      ...(entry.madeFrom && { madeFrom: entry.madeFrom }),
-      ...(entry.richer && { richer: true }),
       // Without steps, the summary is the whole recipe.
       parts: steps.length > 0 ? parts : [],
       steps,

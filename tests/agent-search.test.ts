@@ -140,7 +140,7 @@ describe("sugar as simple syrup", () => {
     expect(findIn(bar(["sugar"]), "daiquiri")?.make_first[0]).toMatchObject({
       item: "simple syrup",
       from: "sugar",
-      how: expect.stringContaining("Stir equal parts sugar and water"),
+      how: expect.stringContaining("Stir sugar and water at your desired ratio"),
     });
   });
 
@@ -148,19 +148,6 @@ describe("sugar as simple syrup", () => {
     for (const sweetener of [["simple syrup"], ["sugar", "simple syrup"], ["simple syrup", "sugar"]]) {
       expect(search(bar(sweetener)).can_make_after_making_syrup).toBe(0);
     }
-  });
-
-  it("uses the strength that the recipe gives", () => {
-    const howFor = (note: string) =>
-      cocktails
-        .filter(({ ingredients }) =>
-          ingredients.some((item) => item.normalizedName === "simple syrup" && item.note === note),
-        )
-        .map((recipe) => toAgentRecipe(recipe).if_they_only_have_sugar?.make_first.how);
-
-    expect(howFor("66 brix").length).toBeGreaterThan(0);
-    expect(howFor("66 brix").every((how) => how?.includes("2 parts sugar to 1 part water"))).toBe(true);
-    expect(howFor("60 brix").every((how) => how?.includes("3 parts sugar to 2 parts water"))).toBe(true);
   });
 
   it("includes the instructions in every full recipe that uses simple syrup", () => {

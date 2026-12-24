@@ -27,14 +27,14 @@ function toAgentIngredient(ingredient: CocktailIngredient) {
 
 // The full recipe as agents receive it. JSON leaves out undefined values.
 export function toAgentRecipe(recipe: Cocktail) {
-  const syrup = recipe.ingredients.find(({ normalizedName }) => normalizedName === "simple syrup");
+  const usesSyrup = recipe.ingredients.some(({ normalizedName }) => normalizedName === "simple syrup");
   return {
     id: recipe.id,
     name: recipe.name,
     url: recipeUrl(recipe.id),
     description: recipe.description,
     // The tool doesn't know what the person has, so this is a condition.
-    if_they_only_have_sugar: syrup && { make_first: makeSimpleSyrup(syrup) },
+    if_they_only_have_sugar: usesSyrup ? { make_first: makeSimpleSyrup } : undefined,
     ingredients: recipe.ingredients.map(toAgentIngredient),
     method: given(recipe.method),
     steps: recipe.steps,

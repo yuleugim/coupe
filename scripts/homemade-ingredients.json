@@ -1,21 +1,18 @@
 {
   "simple syrup": {
-    "summary": "Stir {strength}, by weight, over low heat until the sugar dissolves. Let it cool.",
-    "madeFrom": "sugar",
+    "summary": "Stir sugar and water at your desired ratio, such as 1:1 or 2:1, over low heat until the sugar dissolves. Let it cool.",
     "from": "coupe"
   },
   "demerara syrup": {
-    "summary": "Stir {strength}, by weight, over low heat until the sugar dissolves. Let it cool.",
-    "madeFrom": "demerara sugar",
+    "summary": "Stir demerara sugar and water at your desired ratio, such as 1:1 or 2:1, over low heat until the sugar dissolves. Let it cool.",
     "from": "coupe"
   },
   "honey syrup": {
-    "summary": "Stir {strength}, by weight, over low heat until smooth. Let it cool.",
-    "madeFrom": "honey",
+    "summary": "Stir honey and water at your desired ratio, such as 1:1 or 2:1, over low heat until smooth. Let it cool.",
     "from": "coupe"
   },
   "agave syrup": {
-    "summary": "Stir equal parts agave nectar and warm water until smooth.",
+    "summary": "Stir agave nectar and warm water at your desired ratio, such as 1:1 or 2:1, until smooth.",
     "from": "coupe"
   },
   "saline solution": {
@@ -25,7 +22,6 @@
   },
   "cinnamon syrup": {
     "summary": "Simmer sugar and water with cinnamon sticks for 10 minutes, then strain.",
-    "richer": true,
     "steps": [
       "Bring everything to a boil over medium heat, stirring until the sugar dissolves.",
       "Turn the heat down and simmer for 8 to 10 minutes.",
@@ -47,7 +43,6 @@
   },
   "vanilla syrup": {
     "summary": "Dissolve sugar in hot water, then steep a split vanilla bean in it until cool.",
-    "richer": true,
     "parts": ["200 g sugar", "240 ml water", "1 vanilla bean, split lengthwise"],
     "steps": [
       "Stir the sugar and water over medium heat until the sugar dissolves.",
