@@ -2941,9 +2941,10 @@
           "note": null
         },
         {
-          "name": "Cask-Proof Whiskey",
-          "normalizedName": "cask-proof whiskey",
+          "name": "Bourbon Whiskey",
+          "normalizedName": "bourbon whiskey",
           "aliases": [
+            "cask-proof whiskey",
             "cask-proof-whiskey"
           ],
           "amount": 22.5,
@@ -2952,9 +2953,7 @@
           "optional": false,
           "garnish": false,
           "note": null,
-          "substitutes": [
-            "bourbon whiskey"
-          ]
+          "variant": "Cask-Proof Whiskey"
         },
         {
           "name": "Lemon juice",
@@ -18245,10 +18244,10 @@
           "optional": false,
           "garnish": false,
           "note": null,
+          "variant": "Chambord",
           "substitutes": [
             "grenadine syrup"
-          ],
-          "variant": "Chambord"
+          ]
         },
         {
           "name": "Lemon juice",
@@ -31826,9 +31825,10 @@
       "description": "For this take on the Brown Derby, bartender James Sauer of Louisville's North of Bourbon leans into its grapefruit flavor with Malört. High-proof whiskey and rich demerara syrup help balance the strong, bitter notes, while creating a bourbon cocktail with depth.",
       "ingredients": [
         {
-          "name": "Cask-Proof Whiskey",
-          "normalizedName": "cask-proof whiskey",
+          "name": "Bourbon Whiskey",
+          "normalizedName": "bourbon whiskey",
           "aliases": [
+            "cask-proof whiskey",
             "cask-proof-whiskey"
           ],
           "amount": 1.5,
@@ -31836,7 +31836,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Cask-Proof Whiskey"
         },
         {
           "name": "Grapefruit juice",
@@ -35437,15 +35438,18 @@
           "note": null
         },
         {
-          "name": "Pasubio",
-          "normalizedName": "pasubio",
-          "aliases": [],
+          "name": "Amaro",
+          "normalizedName": "amaro",
+          "aliases": [
+            "pasubio"
+          ],
           "amount": 1,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pasubio"
         },
         {
           "name": "Aperitivo Cappelletti",
@@ -41171,15 +41175,18 @@
           "note": null
         },
         {
-          "name": "Amargo-Vallet",
-          "normalizedName": "amargo-vallet",
-          "aliases": [],
+          "name": "Amaro",
+          "normalizedName": "amaro",
+          "aliases": [
+            "amargo-vallet"
+          ],
           "amount": 0.75,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Amargo-Vallet"
         }
       ],
       "method": "Shake",
@@ -41836,10 +41843,10 @@
           "optional": false,
           "garnish": false,
           "note": null,
+          "variant": "Ancho Reyes",
           "substitutes": [
             "tabasco"
-          ],
-          "variant": "Ancho Reyes"
+          ]
         }
       ],
       "method": "Shake",
@@ -57127,9 +57134,10 @@
           "note": null
         },
         {
-          "name": "Crème de Pêche",
-          "normalizedName": "crème de pêche",
+          "name": "Peach liqueur",
+          "normalizedName": "peach liqueur",
           "aliases": [
+            "crème de pêche",
             "creme-de-peche"
           ],
           "amount": 1,
@@ -57137,7 +57145,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Mathilde"
+          "note": "Mathilde",
+          "sourceName": "Crème de Pêche"
         },
         {
           "name": "Elixir Végétal de la Grande-Chartreuse",
@@ -65426,10 +65435,10 @@
           "optional": false,
           "garnish": false,
           "note": null,
+          "variant": "Chinola (Passionfruit)",
           "substitutes": [
             "passoã"
-          ],
-          "variant": "Chinola (Passionfruit)"
+          ]
         },
         {
           "name": "Licor 43",
@@ -72730,10 +72739,10 @@
           "optional": false,
           "garnish": false,
           "note": null,
+          "variant": "Dry Curaçao",
           "substitutes": [
             "grand marnier"
-          ],
-          "variant": "Dry Curaçao"
+          ]
         }
       ],
       "method": "Build",
@@ -81933,10 +81942,10 @@
           "optional": false,
           "garnish": false,
           "note": null,
+          "variant": "Domaine La Bohème Gentiane Extra Bitter Aperitif",
           "substitutes": [
             "suze"
-          ],
-          "variant": "Domaine La Bohème Gentiane Extra Bitter Aperitif"
+          ]
         }
       ],
       "method": "Stir",
@@ -101556,10 +101565,10 @@
           "note": null
         },
         {
-          "name": "Barley shochu",
-          "normalizedName": "barley shochu",
-          "variant": "Iichiko Mugi Shochu",
+          "name": "Shochu",
+          "normalizedName": "shochu",
           "aliases": [
+            "barley shochu",
             "iichiko mugi shochu"
           ],
           "amount": 2,
@@ -101567,7 +101576,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Iichiko Mugi Shochu"
         }
       ],
       "method": "Flash blend",
@@ -104378,15 +104388,18 @@
           "note": "Acid-adjusted"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 2.25,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Water",
@@ -120354,15 +120367,18 @@
           "sourceName": "Orgeat"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Irish whiskey",
@@ -122612,15 +122628,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -125107,15 +125126,18 @@
           "note": null
         },
         {
-          "name": "Tart cherry juice",
-          "normalizedName": "tart cherry juice",
-          "aliases": [],
+          "name": "Cherry juice",
+          "normalizedName": "cherry juice",
+          "aliases": [
+            "tart cherry juice"
+          ],
           "amount": 1,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Tart cherry juice"
         },
         {
           "name": "Orgeat Syrup",
@@ -132630,15 +132652,18 @@
           "sourceName": "Mint leaves"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -138011,15 +138036,18 @@
           "sourceName": "Angostura bitters"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Pineapple Rum",
@@ -139162,15 +139190,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.75,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Apricot Brandy",
@@ -143702,15 +143733,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -144505,15 +144539,18 @@
           "variant": "Bitter Truth Peach Bitters"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Maraschino",
@@ -145468,15 +145505,18 @@
       "name": "Dixieland Julep",
       "ingredients": [
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.25,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Coffee liqueur",
@@ -148390,15 +148430,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Cinnamon syrup",
@@ -153137,15 +153180,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -154041,15 +154087,18 @@
           "note": null
         },
         {
-          "name": "Tabasco Chipotle Sauce",
-          "normalizedName": "tabasco chipotle sauce",
-          "aliases": [],
+          "name": "Hot sauce",
+          "normalizedName": "hot sauce",
+          "aliases": [
+            "tabasco chipotle sauce"
+          ],
           "amount": 1,
           "unit": "dash",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Tabasco Chipotle Sauce"
         },
         {
           "name": "Agave Syrup",
@@ -160067,15 +160116,18 @@
           "note": null
         },
         {
-          "name": "Gamay",
-          "normalizedName": "gamay",
-          "aliases": [],
+          "name": "Red wine",
+          "normalizedName": "red wine",
+          "aliases": [
+            "gamay"
+          ],
           "amount": 8,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Gamay"
         },
         {
           "name": "Club soda",
@@ -162253,15 +162305,18 @@
           "sourceName": "Saline"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.25,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Ginger syrup",
@@ -163960,6 +164015,7 @@
         {
           "name": "Marmalade",
           "normalizedName": "marmalade",
+          "variant": "Orange marmalade",
           "aliases": [
             "orange marmalade"
           ],
@@ -163968,8 +164024,7 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null,
-          "sourceName": "Orange marmalade"
+          "note": null
         },
         {
           "name": "Agave Syrup",
@@ -164888,7 +164943,7 @@
           "optional": false,
           "garnish": false,
           "note": null,
-          "sourceName": "Jeppson's Malört"
+          "variant": "Jeppson's Malört"
         },
         {
           "name": "Gin",
@@ -169660,15 +169715,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -172880,7 +172938,7 @@
           "optional": false,
           "garnish": false,
           "note": null,
-          "sourceName": "Jeppson's Malört"
+          "variant": "Jeppson's Malört"
         },
         {
           "name": "Tequila Reposado",
@@ -174863,15 +174921,18 @@
           "variant": "Leopold Bros. New York Sour Apple"
         },
         {
-          "name": "Dry Riesling",
-          "normalizedName": "dry riesling",
-          "aliases": [],
+          "name": "White wine",
+          "normalizedName": "white wine",
+          "aliases": [
+            "dry riesling"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Dry Riesling"
         },
         {
           "name": "Vodka",
@@ -182223,15 +182284,18 @@
       "name": "Hibiscus Chili Punch",
       "ingredients": [
         {
-          "name": "Serrano pepper",
-          "normalizedName": "serrano pepper",
-          "aliases": [],
+          "name": "Chilli Pepper",
+          "normalizedName": "chilli pepper",
+          "aliases": [
+            "serrano pepper"
+          ],
           "amount": 0.5,
           "unit": "whole",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Muddled"
+          "note": "Muddled",
+          "variant": "Serrano pepper"
         },
         {
           "name": "Simple Syrup",
@@ -187591,15 +187655,18 @@
       "name": "Hula Hula Hideout",
       "ingredients": [
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -190332,15 +190399,18 @@
           "sourceName": "Grenadine"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Orange juice",
@@ -192235,15 +192305,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Light Rum",
@@ -194206,10 +194279,10 @@
           "note": null
         },
         {
-          "name": "Barley shochu",
-          "normalizedName": "barley shochu",
-          "variant": "Iichiko Mugi Shochu",
+          "name": "Shochu",
+          "normalizedName": "shochu",
           "aliases": [
+            "barley shochu",
             "iichiko mugi shochu"
           ],
           "amount": 3,
@@ -194217,7 +194290,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Fat-washed with avocado oil"
+          "note": "Fat-washed with avocado oil",
+          "variant": "Iichiko Mugi Shochu"
         }
       ],
       "method": "Shake",
@@ -197027,15 +197101,18 @@
       "name": "Jewel of the Sea",
       "ingredients": [
         {
-          "name": "Mandarin orange juice",
-          "normalizedName": "mandarin orange juice",
-          "aliases": [],
+          "name": "Tangerine juice",
+          "normalizedName": "tangerine juice",
+          "aliases": [
+            "mandarin orange juice"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Mandarin orange juice"
         },
         {
           "name": "Gardenia Mix",
@@ -199352,15 +199429,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Pineapple juice",
@@ -202870,15 +202950,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Coconut water",
@@ -212042,10 +212125,10 @@
           "variant": "Batavia Arrack van Oosten"
         },
         {
-          "name": "Barley shochu",
-          "normalizedName": "barley shochu",
-          "variant": "Iichiko Mugi Shochu",
+          "name": "Shochu",
+          "normalizedName": "shochu",
           "aliases": [
+            "barley shochu",
             "iichiko mugi shochu"
           ],
           "amount": 1.5,
@@ -212053,7 +212136,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Iichiko Mugi Shochu"
         }
       ],
       "method": "Shake",
@@ -215288,7 +215372,7 @@
           "optional": false,
           "garnish": false,
           "note": "To rinse the glass",
-          "sourceName": "Jeppson's Malört"
+          "variant": "Jeppson's Malört"
         },
         {
           "name": "Angostura aromatic bitters",
@@ -215521,15 +215605,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -215662,15 +215749,18 @@
           "note": "60 brix"
         },
         {
-          "name": "Tart cherry juice",
-          "normalizedName": "tart cherry juice",
-          "aliases": [],
+          "name": "Cherry juice",
+          "normalizedName": "cherry juice",
+          "aliases": [
+            "tart cherry juice"
+          ],
           "amount": 2,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Tart cherry juice"
         },
         {
           "name": "Allspice dram",
@@ -233740,10 +233830,10 @@
           "note": null
         },
         {
-          "name": "Barley shochu",
-          "normalizedName": "barley shochu",
-          "variant": "Kintaro Baisen Mugi Shochu",
+          "name": "Shochu",
+          "normalizedName": "shochu",
           "aliases": [
+            "barley shochu",
             "kintaro baisen mugi shochu"
           ],
           "amount": 1.5,
@@ -233751,7 +233841,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Kintaro Baisen Mugi Shochu"
         }
       ],
       "method": "Shake",
@@ -243456,6 +243547,7 @@
         {
           "name": "Marmalade",
           "normalizedName": "marmalade",
+          "variant": "Orange marmalade",
           "aliases": [
             "orange marmalade"
           ],
@@ -243464,8 +243556,7 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null,
-          "sourceName": "Orange marmalade"
+          "note": null
         },
         {
           "name": "Grapefruit juice",
@@ -251904,15 +251995,18 @@
           "sourceName": "Angostura bitters"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.25,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Ginger oleosaccharum",
@@ -253029,15 +253123,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",
@@ -253584,15 +253681,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Jamaican Rum",
@@ -260698,15 +260798,18 @@
           "note": "Wheeled; Muddled"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Brown Rum",
@@ -265271,15 +265374,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.75,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Gin",
@@ -266048,15 +266154,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.25,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Green Chartreuse",
@@ -267734,15 +267843,18 @@
           "note": null
         },
         {
-          "name": "Turbinado syrup",
-          "normalizedName": "turbinado syrup",
-          "aliases": [],
+          "name": "Demerara Syrup",
+          "normalizedName": "demerara syrup",
+          "aliases": [
+            "turbinado syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Turbinado syrup"
         },
         {
           "name": "Key lime cordial",
@@ -268143,15 +268255,18 @@
           "note": "Boiling"
         },
         {
-          "name": "Sencha tea",
-          "normalizedName": "sencha tea",
-          "aliases": [],
+          "name": "Green tea",
+          "normalizedName": "green tea",
+          "aliases": [
+            "sencha tea"
+          ],
           "amount": 8.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Hot"
+          "note": "Hot",
+          "variant": "Sencha tea"
         },
         {
           "name": "Sugar",
@@ -271050,15 +271165,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 8.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Dark Rum",
@@ -275289,10 +275407,10 @@
           "note": null
         },
         {
-          "name": "Barley shochu",
-          "normalizedName": "barley shochu",
-          "variant": "Mizu Saga Barley shochu",
+          "name": "Shochu",
+          "normalizedName": "shochu",
           "aliases": [
+            "barley shochu",
             "mizu saga barley shochu"
           ],
           "amount": 1.5,
@@ -275300,7 +275418,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Mizu Saga Barley shochu"
         }
       ],
       "method": "Blend",
@@ -281400,10 +281519,10 @@
           "note": null
         },
         {
-          "name": "Barley shochu",
-          "normalizedName": "barley shochu",
-          "variant": "Iichiko Mugi Shochu",
+          "name": "Shochu",
+          "normalizedName": "shochu",
           "aliases": [
+            "barley shochu",
             "iichiko mugi shochu"
           ],
           "amount": 2,
@@ -281411,7 +281530,8 @@
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Fat-washed with coconut oil"
+          "note": "Fat-washed with coconut oil",
+          "variant": "Iichiko Mugi Shochu"
         }
       ],
       "method": "Blend",
@@ -288460,15 +288580,18 @@
       "name": "Smoky Spicy Margarita",
       "ingredients": [
         {
-          "name": "Jalapeño",
-          "normalizedName": "jalapeño",
-          "aliases": [],
+          "name": "Chilli Pepper",
+          "normalizedName": "chilli pepper",
+          "aliases": [
+            "jalapeño"
+          ],
           "amount": 3,
           "unit": "slice",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Sliced"
+          "note": "Sliced",
+          "variant": "Jalapeño"
         },
         {
           "name": "Agave Syrup",
@@ -291599,15 +291722,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Fassionola",
@@ -300346,15 +300472,18 @@
           "note": null
         },
         {
-          "name": "Pinot Noir",
-          "normalizedName": "pinot noir",
-          "aliases": [],
+          "name": "Red wine",
+          "normalizedName": "red wine",
+          "aliases": [
+            "pinot noir"
+          ],
           "amount": 0.375,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pinot Noir"
         },
         {
           "name": "Brown Rum",
@@ -302815,15 +302944,18 @@
       "name": "Tandem Jump",
       "ingredients": [
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Cold brew coffee",
@@ -307428,15 +307560,18 @@
           "note": null
         },
         {
-          "name": "Orange blossom water",
-          "normalizedName": "orange blossom water",
-          "aliases": [],
+          "name": "Orange Flower Water",
+          "normalizedName": "orange flower water",
+          "aliases": [
+            "orange blossom water"
+          ],
           "amount": 3,
           "unit": "drop",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "sourceName": "Orange blossom water"
         },
         {
           "name": "Cinnamon syrup",
@@ -308609,15 +308744,18 @@
       "name": "The Gem",
       "ingredients": [
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Sugar",
@@ -313773,15 +313911,18 @@
       "name": "The Sagehen",
       "ingredients": [
         {
-          "name": "Red Delicious apple",
-          "normalizedName": "red delicious apple",
-          "aliases": [],
+          "name": "Apple",
+          "normalizedName": "apple",
+          "aliases": [
+            "red delicious apple"
+          ],
           "amount": 0.25,
           "unit": "whole",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": "Diced; Muddled"
+          "note": "Diced; Muddled",
+          "variant": "Red Delicious apple"
         },
         {
           "name": "Honey Syrup",
@@ -322374,15 +322515,18 @@
           "note": null
         },
         {
-          "name": "Trader Vic's Navy Grog and Punch Rum",
-          "normalizedName": "trader vic's navy grog and punch rum",
-          "aliases": [],
+          "name": "Rum",
+          "normalizedName": "rum",
+          "aliases": [
+            "trader vic's navy grog and punch rum"
+          ],
           "amount": 1.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Trader Vic's Navy Grog and Punch Rum"
         }
       ],
       "method": "Shake",
@@ -324160,15 +324304,18 @@
           "note": null
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 1,
           "unit": "tsp",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Crème de Cacao (Dark)",
@@ -325278,15 +325425,18 @@
           "sourceName": "Angostura bitters"
         },
         {
-          "name": "Pineapple Gum Syrup",
-          "normalizedName": "pineapple gum syrup",
-          "aliases": [],
+          "name": "Pineapple Syrup",
+          "normalizedName": "pineapple syrup",
+          "aliases": [
+            "pineapple gum syrup"
+          ],
           "amount": 0.5,
           "unit": "oz",
           "required": true,
           "optional": false,
           "garnish": false,
-          "note": null
+          "note": null,
+          "variant": "Pineapple Gum Syrup"
         },
         {
           "name": "Lime juice",

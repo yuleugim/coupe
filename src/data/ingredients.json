@@ -121,16 +121,11 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Amargo-Vallet",
-      "normalizedName": "amargo-vallet",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Amaro",
       "normalizedName": "amaro",
       "aliases": [
         "amante 1530",
+        "amargo-vallet",
         "amargo-vallet angostura",
         "amaro angelino",
         "amaro pasubio",
@@ -149,9 +144,14 @@
         "lo-fi gentian amaro",
         "luxardo amaro abano",
         "luxardo fernet amaro",
-        "nardini amaro"
+        "nardini amaro",
+        "pasubio"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Amargo-Vallet",
+        "Pasubio"
+      ]
     },
     {
       "name": "Amaro Averna",
@@ -306,9 +306,13 @@
       "aliases": [
         "fuji apple",
         "granny smith apple",
-        "green apple"
+        "green apple",
+        "red delicious apple"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Red Delicious apple"
+      ]
     },
     {
       "name": "Apple bitters",
@@ -547,16 +551,6 @@
         "r.l. seale 10 year rum",
         "the real mccoy 3 year",
         "the real mccoy 5 year"
-      ],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Barley shochu",
-      "normalizedName": "barley shochu",
-      "aliases": [
-        "iichiko mugi shochu",
-        "kintaro baisen mugi shochu",
-        "mizu saga barley shochu"
       ],
       "substituteSearchTerms": []
     },
@@ -944,6 +938,8 @@
         "bourbon-whiskey",
         "buffalo trace bourbon",
         "bulleit bourbon",
+        "cask-proof whiskey",
+        "cask-proof-whiskey",
         "eagle rare bourbon",
         "elijah craig bourbon",
         "evan williams 1783 small batch bourbon",
@@ -973,6 +969,9 @@
       ],
       "substituteSearchTerms": [
         "rye whiskey"
+      ],
+      "formerNames": [
+        "Cask-Proof Whiskey"
       ]
     },
     {
@@ -1217,16 +1216,6 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Cask-Proof Whiskey",
-      "normalizedName": "cask-proof whiskey",
-      "aliases": [
-        "cask-proof-whiskey"
-      ],
-      "substituteSearchTerms": [
-        "bourbon whiskey"
-      ]
-    },
-    {
       "name": "CBD oil",
       "normalizedName": "cbd oil",
       "aliases": [],
@@ -1325,9 +1314,13 @@
       "name": "Cherry juice",
       "normalizedName": "cherry juice",
       "aliases": [
-        "cherry-juice"
+        "cherry-juice",
+        "tart cherry juice"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Tart cherry juice"
+      ]
     },
     {
       "name": "Cherry liqueur",
@@ -1385,9 +1378,15 @@
       "name": "Chilli Pepper",
       "normalizedName": "chilli pepper",
       "aliases": [
-        "chilli-pepper"
+        "chilli-pepper",
+        "jalapeño",
+        "serrano pepper"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Jalapeño",
+        "Serrano pepper"
+      ]
     },
     {
       "name": "Chocolate ice cream",
@@ -1893,14 +1892,6 @@
       ]
     },
     {
-      "name": "Crème de Pêche",
-      "normalizedName": "crème de pêche",
-      "aliases": [
-        "creme-de-peche"
-      ],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Crème de Rose",
       "normalizedName": "crème de rose",
       "aliases": [],
@@ -2044,9 +2035,13 @@
       "name": "Demerara Syrup",
       "normalizedName": "demerara syrup",
       "aliases": [
-        "demerara-syrup"
+        "demerara-syrup",
+        "turbinado syrup"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Turbinado syrup"
+      ]
     },
     {
       "name": "Don's Remix",
@@ -2101,12 +2096,6 @@
         "etienne dupont cidre",
         "isastegi spanish cider"
       ],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Dry Riesling",
-      "normalizedName": "dry riesling",
-      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -2363,12 +2352,6 @@
       "substituteSearchTerms": [
         "drambuie"
       ]
-    },
-    {
-      "name": "Gamay",
-      "normalizedName": "gamay",
-      "aliases": [],
-      "substituteSearchTerms": []
     },
     {
       "name": "Gardenia Mix",
@@ -2718,8 +2701,13 @@
     {
       "name": "Green tea",
       "normalizedName": "green tea",
-      "aliases": [],
-      "substituteSearchTerms": []
+      "aliases": [
+        "sencha tea"
+      ],
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Sencha tea"
+      ]
     },
     {
       "name": "Green Tea Syrup",
@@ -2983,12 +2971,14 @@
         "cholula hot sauce",
         "louisiana hot sauce",
         "tabasco",
+        "tabasco chipotle sauce",
         "tabasco sauce"
       ],
       "substituteSearchTerms": [],
       "formerNames": [
         "Louisiana hot sauce",
-        "Tabasco"
+        "Tabasco",
+        "Tabasco Chipotle Sauce"
       ]
     },
     {
@@ -3067,12 +3057,6 @@
     {
       "name": "Jack Daniel's Tennessee Honey",
       "normalizedName": "jack daniel's tennessee honey",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Jalapeño",
-      "normalizedName": "jalapeño",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -3602,12 +3586,6 @@
       ]
     },
     {
-      "name": "Mandarin orange juice",
-      "normalizedName": "mandarin orange juice",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Mango Boba",
       "normalizedName": "mango boba",
       "aliases": [],
@@ -4099,12 +4077,6 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Orange blossom water",
-      "normalizedName": "orange blossom water",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Orange Curaçao",
       "normalizedName": "orange curaçao",
       "aliases": [
@@ -4128,9 +4100,13 @@
       "name": "Orange Flower Water",
       "normalizedName": "orange flower water",
       "aliases": [
+        "orange blossom water",
         "orange-flower-water"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Orange blossom water"
+      ]
     },
     {
       "name": "Orange juice",
@@ -4351,12 +4327,6 @@
       ]
     },
     {
-      "name": "Pasubio",
-      "normalizedName": "pasubio",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Pathfinder Hemp & Root",
       "normalizedName": "pathfinder hemp & root",
       "aliases": [],
@@ -4397,6 +4367,8 @@
       "name": "Peach liqueur",
       "normalizedName": "peach liqueur",
       "aliases": [
+        "creme-de-peche",
+        "crème de pêche",
         "g.e. massenez crème de pêche",
         "giffard crème de pêche de vigne",
         "mathilde pêche",
@@ -4406,6 +4378,9 @@
       ],
       "substituteSearchTerms": [
         "peach syrup"
+      ],
+      "formerNames": [
+        "Crème de Pêche"
       ]
     },
     {
@@ -4573,12 +4548,6 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Pineapple Gum Syrup",
-      "normalizedName": "pineapple gum syrup",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Pineapple juice",
       "normalizedName": "pineapple juice",
       "aliases": [
@@ -4621,9 +4590,13 @@
       "name": "Pineapple Syrup",
       "normalizedName": "pineapple syrup",
       "aliases": [
+        "pineapple gum syrup",
         "pineapple-syrup"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Pineapple Gum Syrup"
+      ]
     },
     {
       "name": "Pineau des Charentes",
@@ -4634,12 +4607,6 @@
         "jean-luc pasquet pineau des charentes",
         "park pineau des charentes"
       ],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Pinot Noir",
-      "normalizedName": "pinot noir",
-      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -4862,12 +4829,6 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Red Delicious apple",
-      "normalizedName": "red delicious apple",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Red verjus syrup",
       "normalizedName": "red verjus syrup",
       "aliases": [],
@@ -4880,14 +4841,18 @@
         "chianti",
         "dry red wine",
         "faussé piste garde manger syrah",
+        "gamay",
         "manos negras malbec",
+        "pinot noir",
         "red rioja wine",
         "red-wine",
         "saint cosme crozes-hermitage"
       ],
       "substituteSearchTerms": [],
       "formerNames": [
-        "Manos Negras Malbec"
+        "Gamay",
+        "Manos Negras Malbec",
+        "Pinot Noir"
       ]
     },
     {
@@ -5045,10 +5010,14 @@
         "kuleana huihui rum",
         "kuleana nanea rum",
         "paranubes oaxaca aguardiente de caña",
+        "trader vic's navy grog and punch rum",
         "ultimate mai tai rum blend",
         "uruapan charanda blanco rum"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Trader Vic's Navy Grog and Punch Rum"
+      ]
     },
     {
       "name": "Rye whiskey",
@@ -5231,20 +5200,8 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Sencha tea",
-      "normalizedName": "sencha tea",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Sergio's hot honey syrup",
       "normalizedName": "sergio's hot honey syrup",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Serrano pepper",
-      "normalizedName": "serrano pepper",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -5283,11 +5240,18 @@
       "name": "Shochu",
       "normalizedName": "shochu",
       "aliases": [
+        "barley shochu",
         "beniotome shochu",
+        "iichiko mugi shochu",
+        "kintaro baisen mugi shochu",
         "mizu lemongrass shochu",
+        "mizu saga barley shochu",
         "st. george california rice shochu"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Barley shochu"
+      ]
     },
     {
       "name": "Simple Syrup",
@@ -5653,12 +5617,6 @@
       "substituteSearchTerms": []
     },
     {
-      "name": "Tabasco Chipotle Sauce",
-      "normalizedName": "tabasco chipotle sauce",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Tamarind Demerara Syrup",
       "normalizedName": "tamarind demerara syrup",
       "aliases": [],
@@ -5700,19 +5658,17 @@
       "name": "Tangerine juice",
       "normalizedName": "tangerine juice",
       "aliases": [
+        "mandarin orange juice",
         "tangerine-juice"
       ],
-      "substituteSearchTerms": []
+      "substituteSearchTerms": [],
+      "formerNames": [
+        "Mandarin orange juice"
+      ]
     },
     {
       "name": "Tarragon and agave nectar gastrique",
       "normalizedName": "tarragon and agave nectar gastrique",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Tart cherry juice",
-      "normalizedName": "tart cherry juice",
       "aliases": [],
       "substituteSearchTerms": []
     },
@@ -5930,12 +5886,6 @@
       ]
     },
     {
-      "name": "Trader Vic's Navy Grog and Punch Rum",
-      "normalizedName": "trader vic's navy grog and punch rum",
-      "aliases": [],
-      "substituteSearchTerms": []
-    },
-    {
       "name": "Tresmontaine Tabacal Rancio Sec",
       "normalizedName": "tresmontaine tabacal rancio sec",
       "aliases": [],
@@ -6010,12 +5960,6 @@
       "aliases": [
         "tucupi-infused-gin"
       ],
-      "substituteSearchTerms": []
-    },
-    {
-      "name": "Turbinado syrup",
-      "normalizedName": "turbinado syrup",
-      "aliases": [],
       "substituteSearchTerms": []
     },
     {
@@ -6206,11 +6150,15 @@
       "normalizedName": "white wine",
       "aliases": [
         "charles fournier riesling",
+        "dry riesling",
         "dry white wine",
         "white-wine"
       ],
       "substituteSearchTerms": [
         "red wine"
+      ],
+      "formerNames": [
+        "Dry Riesling"
       ]
     },
     {

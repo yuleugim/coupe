@@ -43,7 +43,6 @@ describe("water and ice", () => {
     expect(names.filter(isAlwaysAvailable)).toEqual(["crushed ice", "water"]);
     expect(names.filter((name) => !isAlwaysAvailable(name))).toEqual([
       "coconut water",
-      "orange blossom water",
       "orange flower water",
       "rose water",
       "tomato water",

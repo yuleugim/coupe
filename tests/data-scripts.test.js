@@ -122,6 +122,12 @@ describe("merging brands into the ingredient they are", () => {
     expect(merge(pastis).ingredients[0]).not.toHaveProperty("variant");
   });
 
+  it("drops a substitute that is now the ingredient itself, but keeps other brands", () => {
+    const substitutes = ["triple sec", "cointreau", "grand marnier"];
+    expect(merge({ ...cointreau, substitutes }).ingredients[0].substitutes).toEqual(["cointreau", "grand marnier"]);
+    expect(merge({ ...cointreau, substitutes: ["triple sec"] }).ingredients[0]).not.toHaveProperty("substitutes");
+  });
+
   it("lists the former names, so saved bars keep working", () => {
     const [tripleSec] = addFormerNames([{ normalizedName: "triple sec", aliases: ["curacao"] }], table);
     expect(tripleSec).toMatchObject({ aliases: ["cointreau", "curacao"], formerNames: ["Cointreau"] });
@@ -153,6 +159,7 @@ describe("other names for the same product", () => {
     ["Amaro Ramazzotti", "Ramazzotti Amaro"],
     ["Angostura aromatic bitters", "Angostura bitters"],
     ["Orgeat Syrup", "Orgeat"],
+    ["Orange Flower Water", "Orange blossom water"],
   ])("lists %s without %s as a version, and keeps the source's name", (name, sourceName) => {
     expect(setAside(name, sourceName)).toEqual({ name, sourceName });
   });
@@ -163,6 +170,10 @@ describe("other names for the same product", () => {
     ["Angostura aromatic bitters", "Aromatic bitters"],
     ["Orgeat Syrup", "Macadamia nut orgeat"],
     ["Cream", "Heavy whipping cream"],
+    ["Red wine", "Pinot Noir"],
+    ["Pineapple Syrup", "Pineapple Gum Syrup"],
+    ["Marmalade", "Orange marmalade"],
+    ["Malört", "Jeppson's Malört"],
     ["Crème de Cacao (Dark)", "Crème de Cacao"],
   ])("still shows that a recipe with %s specifies %s", (name, variant) => {
     expect(setAside(name, variant)).toEqual({ name, variant });

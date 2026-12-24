@@ -30,13 +30,18 @@ function mergeIngredients(recipes, table = mergeTable) {
       const target = targets.get(ingredient.normalizedName);
       if (!target) return ingredient;
 
-      const { variant = ingredient.name, ...rest } = ingredient;
+      const { variant = ingredient.name, substitutes, ...rest } = ingredient;
       const normalizedName = normalize(target);
+      // Such as bourbon for a cask-proof whiskey that is now listed as bourbon.
+      const otherSubstitutes = substitutes?.filter(
+        (name) => normalize(name) !== normalizedName
+      );
       return {
         ...rest,
         name: target,
         normalizedName,
         ...(normalize(variant) !== normalizedName && { variant }),
+        ...(otherSubstitutes?.length > 0 && { substitutes: otherSubstitutes }),
         aliases: [...new Set([ingredient.normalizedName, ...ingredient.aliases])].filter(
           (alias) => alias !== normalizedName
         )
@@ -82,8 +87,9 @@ function isSameSpelling(a, b) {
   );
 }
 
-// A variant is only worth showing when it is a different version. Another name
-// for the same product is kept as the source's name, which nothing shows.
+// A variant is shown when it is a type or brand of the ingredient, such as Pinot
+// Noir for red wine. Another name for the very same thing is kept as the source's
+// name, which nothing shows.
 function setAsideOtherNames(recipes, table = otherNames) {
   const isOtherName = (name, variant) =>
     isSameSpelling(name, variant) ||

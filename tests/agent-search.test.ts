@@ -146,9 +146,18 @@ describe("another name for the same ingredient", () => {
     expect(JSON.stringify(grog)).not.toContain("sourceName");
   });
 
+  it("gives a type of the ingredient as the version", () => {
+    const suite = toAgentRecipe(cocktails.find(({ id }) => id === "indexotica-sunset-suite")!);
+    expect(suite.ingredients).toContainEqual(
+      expect.objectContaining({ name: "Red wine", recipe_specifies: "Pinot Noir" }),
+    );
+  });
+
   it("still counts in a bar that was saved with it", () => {
     expect(toCanonicalName("Rosemary Sprig")).toBe("rosemary");
     expect(toCanonicalName("Manguo liqueur")).toBe("mango liqueur");
+    expect(toCanonicalName("Orange blossom water")).toBe("orange flower water");
+    expect(toCanonicalName("Pineapple Gum Syrup")).toBe("pineapple syrup");
     // One source writes the ö as an o and a separate accent, which looks the same.
     expect(toCanonicalName("Malo\u0308rt")).toBe("mal\u00f6rt");
   });
