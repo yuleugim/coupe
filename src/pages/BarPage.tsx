@@ -42,6 +42,11 @@ export function BarPage() {
       ) : (
         <BarIngredientList bar={bar} />
       )}
+      {!isGuest && (
+        <p className="bar-agents-link">
+          <Link to="/connected-agents">Connected agents and their recent changes</Link>
+        </p>
+      )}
     </section>
   );
 }

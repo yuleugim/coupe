@@ -32,15 +32,24 @@ end;
 $$;
 revoke all on function private.new_save_key(text) from public, anon, authenticated;
 
+-- Whether the request carries a valid save key, so it comes from Coupe's Worker.
+create or replace function private.has_save_key()
+returns boolean language sql stable security definer set search_path = '' as $$
+  select exists (
+    select 1 from private.save_keys
+    where key_hash = sha256(convert_to(
+      nullif(current_setting('request.headers', true), '')::json ->> 'x-coupe-save-key', 'UTF8'
+    ))
+  );
+$$;
+revoke all on function private.has_save_key() from public, anon;
+grant execute on function private.has_save_key() to authenticated;
+
 -- Stops a change with an error unless the request carries a valid save key.
 create or replace function private.require_save_key()
 returns boolean language plpgsql stable security definer set search_path = '' as $$
-declare
-  sent_key text := nullif(current_setting('request.headers', true), '')::json ->> 'x-coupe-save-key';
 begin
-  if exists (
-    select 1 from private.save_keys where key_hash = sha256(convert_to(sent_key, 'UTF8'))
-  ) then
+  if private.has_save_key() then
     return true;
   end if;
   raise insufficient_privilege using message = 'Changes must be saved through Coupe.';
@@ -48,6 +57,43 @@ end;
 $$;
 revoke all on function private.require_save_key() from public, anon;
 grant execute on function private.require_save_key() to authenticated;
+
+-- AI agents that a person connects sign in through Supabase's OAuth server.
+-- Only their logins carry a client id. Supabase gives them the same access as
+-- the person, so every table with personal data needs a restrictive policy that
+-- uses one of the two functions below.
+create or replace function private.is_agent()
+returns boolean language sql stable set search_path = '' as $$
+  select (auth.jwt() ->> 'client_id') is not null;
+$$;
+revoke all on function private.is_agent() from public, anon;
+grant execute on function private.is_agent() to authenticated;
+
+-- Lets people through, and agents only when they use Coupe's own tools and are
+-- still connected. PT401 makes the API answer 401, so the agent asks the person
+-- to connect again.
+create or replace function private.allow_connected_agent()
+returns boolean language plpgsql stable security definer set search_path = '' as $$
+begin
+  if not private.is_agent() then
+    return true;
+  end if;
+  if not private.has_save_key() then
+    raise insufficient_privilege using message = 'Agents must use Coupe''s own tools.';
+  end if;
+  if not exists (
+    select 1 from auth.sessions
+    where id = (auth.jwt() ->> 'session_id')::uuid
+      and user_id = auth.uid()
+      and oauth_client_id = (auth.jwt() ->> 'client_id')::uuid
+  ) then
+    raise sqlstate 'PT401' using message = 'This agent is no longer connected.';
+  end if;
+  return true;
+end;
+$$;
+revoke all on function private.allow_connected_agent() from public, anon;
+grant execute on function private.allow_connected_agent() to authenticated;
 
 create table if not exists public.bar_ingredients (
   id uuid primary key default gen_random_uuid(),
@@ -84,6 +130,12 @@ create policy "Users can delete their own bar ingredients"
   on public.bar_ingredients for delete to authenticated
   using (auth.uid() = user_id and (select private.require_save_key()));
 
+drop policy if exists "Agents need Coupe's tools and a connection" on public.bar_ingredients;
+create policy "Agents need Coupe's tools and a connection"
+  on public.bar_ingredients as restrictive for all to authenticated
+  using ((select private.allow_connected_agent()))
+  with check ((select private.allow_connected_agent()));
+
 -- Which recipes each person has tried or marked as a favorite.
 create table if not exists public.recipe_marks (
   user_id uuid not null references auth.users(id) on delete cascade default auth.uid(),
@@ -118,3 +170,112 @@ drop policy if exists "Users can delete their own recipe marks" on public.recipe
 create policy "Users can delete their own recipe marks"
   on public.recipe_marks for delete to authenticated
   using (auth.uid() = user_id and (select private.require_save_key()));
+
+drop policy if exists "Agents can't use recipe marks" on public.recipe_marks;
+create policy "Agents can't use recipe marks"
+  on public.recipe_marks as restrictive for all to authenticated
+  using (not (select private.is_agent()))
+  with check (not (select private.is_agent()));
+
+-- What agents changed in each bar, so people can check it and undo it.
+create table if not exists public.agent_changes (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  client_name text not null,
+  action text not null check (action in ('added', 'removed')),
+  name text not null,
+  normalized_name text not null,
+  created_at timestamptz not null default now(),
+  undone_at timestamptz
+);
+
+create index if not exists agent_changes_user_id_idx
+  on public.agent_changes (user_id, created_at desc);
+create index if not exists agent_changes_created_at_idx
+  on public.agent_changes (created_at);
+
+alter table public.agent_changes enable row level security;
+
+-- Rows are only written by the trigger below.
+revoke all on public.agent_changes from public, anon, authenticated;
+grant select, update (undone_at) on public.agent_changes to authenticated;
+
+drop policy if exists "Users can view their own agent changes" on public.agent_changes;
+create policy "Users can view their own agent changes"
+  on public.agent_changes for select to authenticated
+  using (auth.uid() = user_id and created_at > now() - interval '30 days');
+
+drop policy if exists "Users can undo their own agent changes" on public.agent_changes;
+create policy "Users can undo their own agent changes"
+  on public.agent_changes for update to authenticated
+  using (auth.uid() = user_id and (select private.require_save_key()))
+  with check (auth.uid() = user_id and (select private.require_save_key()));
+
+drop policy if exists "Agents can't use agent changes" on public.agent_changes;
+create policy "Agents can't use agent changes"
+  on public.agent_changes as restrictive for all to authenticated
+  using (not (select private.is_agent()))
+  with check (not (select private.is_agent()));
+
+-- Notes every change that comes from an agent, in the same transaction, so none
+-- can be saved without a note.
+create or replace function private.note_agent_change()
+returns trigger language plpgsql security definer set search_path = '' as $$
+declare
+  changed public.bar_ingredients := case when tg_op = 'DELETE' then old else new end;
+begin
+  if private.is_agent() then
+    insert into public.agent_changes (user_id, client_name, action, name, normalized_name)
+    values (
+      changed.user_id,
+      coalesce(
+        (select left(client_name, 100) from auth.oauth_clients
+         where id = (auth.jwt() ->> 'client_id')::uuid),
+        'An agent'
+      ),
+      case when tg_op = 'DELETE' then 'removed' else 'added' end,
+      changed.name,
+      changed.normalized_name
+    );
+  end if;
+  return null;
+end;
+$$;
+revoke all on function private.note_agent_change() from public, anon, authenticated;
+
+drop trigger if exists note_agent_change on public.bar_ingredients;
+create trigger note_agent_change
+  after insert or delete on public.bar_ingredients
+  for each row execute function private.note_agent_change();
+
+-- Puts one ingredient back the way it was before an agent changed it. It runs
+-- with the person's own access, so the policies above apply.
+create or replace function public.undo_agent_change(change_id uuid)
+returns void language plpgsql set search_path = '' as $$
+declare
+  change public.agent_changes;
+begin
+  update public.agent_changes set undone_at = now()
+  where id = change_id and undone_at is null
+  returning * into change;
+
+  if change.action = 'added' then
+    delete from public.bar_ingredients
+    where user_id = auth.uid() and normalized_name = change.normalized_name;
+  elsif change.action = 'removed' then
+    insert into public.bar_ingredients (name, normalized_name)
+    values (change.name, change.normalized_name)
+    on conflict (user_id, normalized_name) do nothing;
+  end if;
+end;
+$$;
+revoke all on function public.undo_agent_change(uuid) from public, anon;
+grant execute on function public.undo_agent_change(uuid) to authenticated;
+
+-- Deletes the notes after 30 days, every night.
+create extension if not exists pg_cron;
+select cron.schedule(
+  'delete-old-agent-changes',
+  '15 4 * * *',
+  $$delete from public.agent_changes where created_at < now() - interval '30 days'$$
+);

@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import App from "../src/App";
@@ -29,7 +29,7 @@ describe("page about AI agents", () => {
     renderAt("/agents");
 
     expect(await screen.findByRole("heading", heading)).toBeInTheDocument();
-    expect(document.title).toBe(pages["/agents"].title);
+    await waitFor(() => expect(document.title).toBe(pages["/agents"].title));
     expect(agentAddress).toBe(`${siteAddress}/mcp`);
     expect(screen.getByText(agentAddress)).toBeInTheDocument();
   });
@@ -64,6 +64,21 @@ describe("page about AI agents", () => {
       "href",
       "/agents",
     );
+  });
+
+  it("is linked from the header, and leads signed-in people to their connected agents", async () => {
+    const user = userEvent.setup();
+    renderAt("/bar", mockSession);
+
+    await user.click(await screen.findByRole("link", { name: "Agents" }));
+    await user.click(await screen.findByRole("link", { name: "Connected agents" }));
+    expect(await screen.findByRole("heading", { name: "Connected agents", level: 1 })).toBeInTheDocument();
+  });
+
+  it("doesn't offer guests a list of connected agents", async () => {
+    renderAt("/agents");
+    expect(await screen.findByRole("heading", heading)).toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /Connected agents/ })).not.toBeInTheDocument();
   });
 
   it("is linked from the footer for everyone", async () => {

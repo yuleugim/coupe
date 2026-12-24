@@ -3,7 +3,7 @@ import { CopyText } from "../components/CopyText";
 import { usePageTitle } from "../components/usePageTitle";
 import { agentAddress, pages } from "../lib/pages";
 
-export function AgentsPage() {
+export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
   usePageTitle(pages["/agents"].title);
 
   return (
@@ -15,6 +15,14 @@ export function AgentsPage() {
         It can find the cocktails you can make, say what you're missing for others, and walk you
         through a recipe. It's free, and you don't need a Coupe account.
       </p>
+
+      {signedIn && (
+        <p>
+          <Link className="button button-secondary" to="/connected-agents">
+            Connected agents
+          </Link>
+        </p>
+      )}
 
       <h2>Something to ask</h2>
       <blockquote>
@@ -69,7 +77,8 @@ export function AgentsPage() {
       <h2>Good to know</h2>
       <ul>
         <li>
-          Your agent can't see the bar you saved in Coupe, so tell it what you have.
+          Your agent can see the bar you saved in Coupe only if you connect it to your account.
+          Otherwise, tell it what you have.
         </li>
         <li>
           Everyday words are fine: "rum" covers the common types. Your agent can tell you when a

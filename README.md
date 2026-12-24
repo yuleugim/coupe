@@ -11,7 +11,7 @@ Coupe is a local-first MVP for finding cocktails from a personal ingredient bar.
    ```
 
 2. Create a Supabase project and set up **Google** login; see **Signing in** below.
-3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), their Row Level Security policies, and the save keys described in **Saving changes**. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
+3. For a new Supabase project, run `supabase/schema.sql` in the SQL editor. It creates `public.bar_ingredients`, `public.recipe_marks` (tried and favorite recipes), `public.agent_changes` (what AI agents changed), their Row Level Security policies, and the save keys described in **Saving changes**. It is safe to run again on an existing project. The current remote table is readable; see **Current status** below.
 4. Copy `.env.example` to `.env.local`. On Windows PowerShell:
 
    ```powershell
@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the Worker with both endpoints into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-24: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 21 test files and 237 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-24: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 23 test files and 315 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the home page's introduction. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -94,6 +94,7 @@ The app reads from Supabase directly, but saves through an endpoint in the same 
 | --- | --- |
 | `POST /api/bar-ingredients` with `{ "ingredient": "lime juice" }` | An ingredient, by its normalized name |
 | `DELETE /api/bar-ingredients/:id` | The removal of an ingredient |
+| `POST /api/agent-changes/:id/undo` | The undoing of a change by an AI agent |
 | `PUT /api/recipe-marks` with `{ "recipeId": "negroni", "mark": "tried", "value": true }` | A tried or favorite mark |
 
 The endpoint accepts only ingredients and recipes in `src/data`. The build takes that list from the same files as the app, so there is nothing extra to update. It then forwards the change to Supabase with the person's own login and a **save key**. The database accepts a change only with both, and only to that person's rows. The save key alone gives no access to anyone's data, so the endpoint needs no service-role key.
@@ -114,15 +115,30 @@ AI agents can ask Coupe what someone can make, over the [Model Context Protocol]
 | --- | --- |
 | `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use the most of the list |
 | `get_recipe` | Takes a recipe id and returns the full recipe with its credits |
+| `get_my_bar` | Lists the bar saved in the person's account |
+| `find_cocktails_for_my_bar` | Like `find_cocktails`, with the saved bar |
+| `add_to_my_bar` | Adds up to 10 ingredients |
+| `remove_from_my_bar` | Removes up to 5 ingredients |
 
 The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so keep its steps for Claude and ChatGPT up to date. The home page and the footer link to it.
 
-Anyone can use it without an account. It only reads the public recipes and can't see anyone's bar or marks. Every answer links to `VITE_SOURCE_CODE_URL`.
+The first two need no account and only read the public recipes. The others need a connected account; see **Agents and saved bars**. Every answer links to `VITE_SOURCE_CODE_URL`.
 
 - **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. Each answer says how every ingredient was read. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
 - **Sugar and simple syrup:** sugar counts as simple syrup, but every affected drink says that the person has to make the syrup first, and how.
 - **Recipe files:** the build writes each recipe to `dist/recipe-data/`, because reading the whole catalog would take longer than a request may on Cloudflare's free plan.
 - **Limits:** 100 ingredients and 25 cocktails per request. There is no rate limit: a refused request would count toward the Worker's daily limit just the same. If agents use up that limit, saving stops until midnight UTC while the pages keep working. To switch agents off, remove `/mcp` from `run_worker_first` in `wrangler.jsonc` and push.
+
+### Agents and saved bars
+
+A person can let an agent see and change the bar in their account. When an agent first uses one of those tools, the endpoint answers 401 and points to Supabase's OAuth server, which sends the person to `/connect` (`src/pages/ConnectPage.tsx`) to allow or refuse it. **Connected agents** in settings lists who has access and what they changed, with buttons to disconnect and undo.
+
+- **Which agents:** `src/lib/agents.ts` lists the addresses that may receive a login: Claude, ChatGPT, and apps on the person's own computer, such as Claude Code. Coupe goes by the address, because an app can register under any name.
+- **What they can reach:** Supabase gives a connected agent the person's own access, so the database rules limit it. An agent can use `bar_ingredients` only through this endpoint and only while it is connected, and can't use other tables. A new table with personal data needs such a rule too; a test fails without one.
+- **Changes:** only ingredients in the catalog can be added, and there is no tool to clear a bar. When a word such as "rum" could mean several ingredients, nothing changes and the agent is told to ask.
+- **Undo:** a database trigger notes each change by an agent in `agent_changes`. A nightly `pg_cron` job deletes notes after 30 days.
+
+To set this up in Supabase, run `supabase/schema.sql` first. Then, under Authentication → OAuth Server, switch it on, set the authorization path to `/connect`, and allow dynamic client registration. The project needs an asymmetric JWT signing key. Switching the OAuth server off stops agents from using saved bars, and leaves the open tools working.
 
 `npm run dev` doesn't run this endpoint. To try it, run `npm run build` and `npx wrangler dev`, then connect to `http://localhost:8787/mcp`.
 
@@ -171,11 +187,11 @@ The build makes a file for every page, such as `dist/recipes/negroni.html`, with
 
 `vite.config.ts` enables the React plugin and Vitest jsdom setup. It also gives the endpoint its list of ingredients and recipes, and runs the endpoint inside `npm run dev`. There are no custom production chunk-size settings. The production command is `npm run build`, and its output directory is `dist`.
 
-The app uses `BrowserRouter` with `/`, `/login`, `/agents`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each of them, and any other address gets `404.html` with a 404 status. A static host must serve `/bar` from `bar.html`, and so on. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
+The app uses `BrowserRouter` with `/`, `/login`, `/agents`, `/connect`, `/connected-agents`, `/privacy`, `/bar`, `/suggestions`, and `/recipes/:recipeId`. The build makes a file for each of them, and any other address gets `404.html` with a 404 status. A static host must serve `/bar` from `bar.html`, and so on. Cloudflare does this through `wrangler.jsonc`; see **Hosting** below.
 
 ## Hosting
 
-Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker serves the files in `dist` and runs the save endpoint for addresses under `/api/` and the one for AI agents at `/mcp`. `wrangler.jsonc` sets all of this. Pages are plain files, so opening them doesn't count toward the Worker's daily request limit; only saves and AI agents do.
+Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. The Worker serves the files in `dist` and runs the save endpoint for addresses under `/api/` and the one for AI agents at `/mcp`. `wrangler.jsonc` sets all of this. `public/_headers` keeps other sites from showing Coupe inside their pages. Pages are plain files, so opening them doesn't count toward the Worker's daily request limit; only saves and AI agents do.
 
 Cloudflare's build settings for the `coupe` Worker:
 
@@ -194,6 +210,7 @@ Checked on 2026-12-23:
 
 - **Verified:** Google login works on the live site. Row Level Security keeps accounts apart when reading: in the live database, one account sees none of another account's ingredients or recipe marks.
 - **Verified locally:** with the built Worker, Postgres 16, and PostgREST 14, saving works, unknown items are refused, one account can't remove another's ingredient, and changes sent straight to the database are refused. `npm test` checks the endpoint, but only checks the text of the database rules.
+- **Verified locally for agents (2026-12-24):** with the built Worker, Postgres 16, PostgREST 14, and Supabase's own login server, an MCP client connected through `/connect`, read and changed a bar, and lost access as soon as it was disconnected. It could not reach the database directly, recipe marks, another account's bar, or the account itself. The nightly deletion was not run locally.
 
 ## License
 

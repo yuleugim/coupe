@@ -61,15 +61,13 @@ function getNotes(matches: LooseMatch[]): string[] {
   );
 }
 
-export function findCocktails({ ingredients, maxMissing, limit }: CocktailSearch) {
-  const { bar, ...reading } = readIngredients(ingredients);
+function searchBar(bar: ReadonlyMap<string, OwnedIngredient>, maxMissing: number, limit: number) {
   const matches = rankCocktails({ recipes }, [...bar.keys()]).filter(
     ({ missingRequired }) => missingRequired.length <= maxMissing,
   );
   const ready = matches.filter((match) => match.ready);
 
   return {
-    ...reading,
     can_make: ready.length,
     can_make_after_making_syrup: ready.filter(({ recipe }) =>
       findLooseMatches(recipe, bar).some(needsSyrup),
@@ -87,4 +85,19 @@ export function findCocktails({ ingredients, maxMissing, limit }: CocktailSearch
       };
     }),
   };
+}
+
+export function findCocktails({ ingredients, maxMissing, limit }: CocktailSearch) {
+  const { bar, ...reading } = readIngredients(ingredients);
+  return { ...reading, ...searchBar(bar, maxMissing, limit) };
+}
+
+// Saved ingredients are exact, so they match as they do on the site. The one
+// addition is that sugar can become simple syrup.
+export function findCocktailsForBar(names: string[], maxMissing: number, limit: number) {
+  const bar = new Map(names.map((name) => [name, { said: name, exact: true }]));
+  if (bar.has("sugar") && !bar.has("simple syrup")) {
+    bar.set("simple syrup", { said: "sugar", exact: false });
+  }
+  return searchBar(bar, maxMissing, limit);
 }

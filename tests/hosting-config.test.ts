@@ -11,7 +11,7 @@ describe("Cloudflare config", () => {
       directory: "./dist",
       binding: "ASSETS",
       not_found_handling: "404-page",
-      run_worker_first: ["/api/*", "/mcp"],
+      run_worker_first: ["/api/*", "/mcp", "/.well-known/oauth-protected-resource*"],
     });
   });
 
@@ -19,6 +19,11 @@ describe("Cloudflare config", () => {
     const { scripts } = JSON.parse(readFileSync(resolve(process.cwd(), "package.json"), "utf8"));
     expect(config.main).toBe("./dist-worker/index.js");
     expect(scripts.build).toContain("--ssr worker/index.ts --outDir dist-worker");
+  });
+
+  it("keeps other sites from showing Coupe inside their pages", () => {
+    const headers = readFileSync(resolve(process.cwd(), "public/_headers"), "utf8");
+    expect(headers).toMatch(/^\/\*\r?\n {2}Content-Security-Policy: frame-ancestors 'none'\r?$/m);
   });
 
   it("does not contain the site's settings", () => {

@@ -84,6 +84,7 @@ describe("save endpoint", () => {
     ["an unknown mark", "PUT", "recipe-marks", { recipeId: "negroni", mark: "user_id", value: true }, 400],
     ["a mark that is not true or false", "PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: "yes" }, 400],
     ["an id that adds a filter", "DELETE", "bar-ingredients/1&or=(id.neq.1)", undefined, 400],
+    ["a change id that is not one", "POST", "agent-changes/all/undo", undefined, 400],
     ["invalid JSON", "POST", "bar-ingredients", "{", 400],
     ["JSON that is not an object", "POST", "bar-ingredients", "null", 400],
     ["a huge request", "POST", "bar-ingredients", { ingredient: "x".repeat(2_000) }, 413],
@@ -97,6 +98,27 @@ describe("save endpoint", () => {
   it("refuses a request without a login", async () => {
     const response = await send("POST", "bar-ingredients", { ingredient: "gin" }, "");
     expect(response.status).toBe(401);
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("undoes one agent change by its id", async () => {
+    const id = "00000000-0000-4000-8000-000000000001";
+    expect((await send("POST", `agent-changes/${id}/undo`)).status).toBe(204);
+    const { url, body } = sentToDatabase();
+    expect(url).toBe("https://supabase.example.test/rest/v1/rpc/undo_agent_change");
+    expect(body).toEqual({ change_id: id });
+  });
+
+  it("refuses the login of a connected agent", async () => {
+    const payload = btoa(JSON.stringify({ sub: "someone", client_id: "agent" }));
+    for (const [method, path, body] of [
+      ["POST", "bar-ingredients", { ingredient: "gin" }],
+      ["PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: true }],
+      ["POST", "agent-changes/00000000-0000-4000-8000-000000000001/undo", undefined],
+    ] as const) {
+      const response = await send(method, path, body, `Bearer header.${payload}.signature`);
+      expect(response.status).toBe(403);
+    }
     expect(database).not.toHaveBeenCalled();
   });
 

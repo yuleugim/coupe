@@ -12,6 +12,6 @@
     // The build makes a file for every page, so any other address is not found.
     "not_found_handling": "404-page",
     // Everything else is served without running the Worker.
-    "run_worker_first": ["/api/*", "/mcp"]
+    "run_worker_first": ["/api/*", "/mcp", "/.well-known/oauth-protected-resource*"]
   }
 }

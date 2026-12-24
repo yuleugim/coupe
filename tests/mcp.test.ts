@@ -42,9 +42,11 @@ async function callTool(name: string, args: object) {
 }
 
 describe("endpoint for AI agents", () => {
-  it("offers two tools that only read", async () => {
+  it("offers two tools that need no account and only read", async () => {
     const { result } = await request("tools/list");
-    expect(result.tools).toMatchObject([
+    const isOpen = ({ _meta }: { _meta: { securitySchemes: { type: string }[] } }) =>
+      _meta.securitySchemes.some(({ type }) => type === "noauth");
+    expect(result.tools.filter(isOpen)).toMatchObject([
       { name: "find_cocktails", annotations: { readOnlyHint: true } },
       { name: "get_recipe", annotations: { readOnlyHint: true } },
     ]);

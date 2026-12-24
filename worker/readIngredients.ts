@@ -31,11 +31,11 @@ function lookUp<T>(entries: Record<string, T>, word: string): T | undefined {
   return Object.hasOwn(entries, word) ? entries[word] : undefined;
 }
 
-function singularForms(word: string): string[] {
+export function singularForms(word: string): string[] {
   return [word, word.replace(/ies$/, "y"), word.replace(/s$/, ""), word.replace(/es$/, "")];
 }
 
-function findNames(words: string[]): string[] | undefined {
+export function findNames(words: string[]): string[] | undefined {
   for (const word of words) {
     const broad = lookUp(broadWords, word);
     if (broad) return broad;
@@ -43,6 +43,10 @@ function findNames(words: string[]): string[] | undefined {
     if (name) return [name];
   }
   return undefined;
+}
+
+export function findUnclear(words: string[]): string[] | undefined {
+  return words.map((word) => lookUp(unclearWords, word)).find(Boolean);
 }
 
 // Says how every ingredient was read, so an agent can correct a misreading or
@@ -57,7 +61,7 @@ export function readIngredients(ingredients: string[]): IngredientReading {
 
   for (const said of ingredients) {
     const words = singularForms(toWord(said));
-    const options = words.map((word) => lookUp(unclearWords, word)).find(Boolean);
+    const options = findUnclear(words);
     if (options) {
       reading.unclear.push({ said, could_be: options });
       continue;

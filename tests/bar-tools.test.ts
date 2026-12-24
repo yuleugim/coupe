@@ -1,0 +1,251 @@
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { ingredientCatalog } from "../src/lib/ingredients";
+import { handleLoginMetadata, handleMcp } from "../worker/mcp";
+
+const config = {
+  supabaseUrl: "https://supabase.example.test",
+  supabaseAnonKey: "anon-key",
+  saveKey: "save-key",
+};
+const agentToken = `header.${btoa(JSON.stringify({ sub: "someone", client_id: "agent" }))}.signature`;
+const personToken = `header.${btoa(JSON.stringify({ sub: "someone" }))}.signature`;
+
+interface Row {
+  id: string;
+  name: string;
+  normalized_name: string;
+}
+let bar: Row[];
+const database = vi.fn<typeof fetch>();
+
+function fillBar(...names: string[]) {
+  bar = names.map((normalized_name, index) => ({
+    id: `id-${index}`,
+    normalized_name,
+    name:
+      ingredientCatalog.ingredients.find((item) => item.normalizedName === normalized_name)?.name ??
+      normalized_name,
+  }));
+}
+
+beforeEach(() => {
+  fillBar();
+  database.mockReset().mockImplementation(async (input, init) => {
+    const url = new URL(String(input));
+    if (init?.method === "POST") {
+      const rows = (JSON.parse(String(init.body)) as Omit<Row, "id">[])
+        .filter((row) => !bar.some(({ normalized_name }) => normalized_name === row.normalized_name))
+        .map((row) => ({ ...row, id: crypto.randomUUID() }));
+      bar.push(...rows);
+      return Response.json(rows, { status: 201 });
+    }
+    if (init?.method === "DELETE") {
+      const ids = /^in\.\((.+)\)$/.exec(url.searchParams.get("id")!)![1].split(",");
+      const removed = bar.filter(({ id }) => ids.includes(id));
+      bar = bar.filter(({ id }) => !ids.includes(id));
+      return Response.json(removed);
+    }
+    return Response.json(bar);
+  });
+  vi.stubGlobal("fetch", database);
+  return () => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  };
+});
+
+function send(name: string, args: object = {}, token: string | null = agentToken) {
+  return handleMcp(
+    new Request("https://coupe.example.test/mcp", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        accept: "application/json, text/event-stream",
+        "mcp-protocol-version": "2025-11-25",
+        ...(token && { authorization: `Bearer ${token}` }),
+      },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name, arguments: args } }),
+    }),
+    async () => new Response(null, { status: 404 }),
+    config,
+  );
+}
+
+async function call(name: string, args: object = {}) {
+  const response = await send(name, args);
+  expect(response.status).toBe(200);
+  const text = await response.text();
+  const { result } = JSON.parse(/^data: (.+)$/m.exec(text)?.[1] ?? text);
+  return result.isError ? { isError: true } : JSON.parse(result.content[0].text);
+}
+
+const saved = () => bar.map(({ normalized_name }) => normalized_name).sort();
+const writes = () => database.mock.calls.filter(([, init]) => init?.method !== "GET");
+
+describe("connecting an agent to a saved bar", () => {
+  it.each(["get_my_bar", "find_cocktails_for_my_bar", "add_to_my_bar", "remove_from_my_bar"])(
+    "%s asks for a login",
+    async (tool) => {
+      const response = await send(tool, { ingredients: ["gin"] }, null);
+      expect(response.status).toBe(401);
+      expect(response.headers.get("www-authenticate")).toBe(
+        'Bearer resource_metadata="https://coupe.example.test/.well-known/oauth-protected-resource/mcp", scope="email"',
+      );
+      expect(database).not.toHaveBeenCalled();
+    },
+  );
+
+  it("only takes logins that were given to an agent", async () => {
+    const response = await send("get_my_bar", {}, personToken);
+    expect(response.status).toBe(401);
+    expect(response.headers.get("www-authenticate")).toContain('error="invalid_token"');
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("asks for a new login when the agent was disconnected", async () => {
+    database.mockImplementation(async () => new Response(null, { status: 401 }));
+    const response = await send("get_my_bar");
+    expect(response.status).toBe(401);
+    expect(response.headers.get("www-authenticate")).toContain('error="invalid_token"');
+  });
+
+  it("says where to log in", async () => {
+    const response = handleLoginMetadata(
+      new Request("https://coupe.example.test/.well-known/oauth-protected-resource/mcp"),
+      config,
+    );
+    expect(await response.json()).toMatchObject({
+      resource: "https://coupe.example.test/mcp",
+      authorization_servers: ["https://supabase.example.test/auth/v1"],
+    });
+  });
+
+  it("sends the agent's login and the save key to the database", async () => {
+    await call("get_my_bar");
+    const headers = new Headers(database.mock.calls[0][1]?.headers);
+    expect(headers.get("authorization")).toBe(`Bearer ${agentToken}`);
+    expect(headers.get("x-coupe-save-key")).toBe("save-key");
+  });
+
+  it("never uses the login for the tools that are open to everyone", async () => {
+    await call("find_cocktails", { ingredients: ["gin"] });
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("reports a database problem without details", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    database.mockImplementation(async () => new Response("secret detail", { status: 500 }));
+    expect(await call("get_my_bar")).toEqual({ isError: true });
+  });
+});
+
+describe("reading a saved bar", () => {
+  it("lists it", async () => {
+    fillBar("gin", "campari");
+    expect(await call("get_my_bar")).toMatchObject({ ingredients: ["Gin", "Campari"] });
+  });
+
+  it("finds cocktails with exactly what is saved", async () => {
+    fillBar("gin", "campari", "sweet vermouth");
+    const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 0, limit: 25 });
+    expect(cocktails).toContainEqual(expect.objectContaining({ id: "negroni", notes: [], make_first: [] }));
+  });
+
+  it("counts saved sugar as syrup that has to be made first", async () => {
+    fillBar("light rum", "lime juice", "sugar");
+    const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 0, limit: 25 });
+    const daiquiri = cocktails.find(({ id }: { id: string }) => id === "daiquiri");
+    expect(daiquiri.make_first).toMatchObject([{ item: "simple syrup", from: "sugar" }]);
+  });
+});
+
+describe("adding to a saved bar", () => {
+  it("adds what is clear and says what it added", async () => {
+    fillBar("gin");
+    expect(
+      await call("add_to_my_bar", { ingredients: ["campari", "bourbon", "Gin", "unicorn tears"] }),
+    ).toMatchObject({
+      added: ["Bourbon Whiskey", "Campari"],
+      already_in_bar: ["Gin"],
+      ask_the_person: [],
+      not_recognized: ["unicorn tears"],
+    });
+    expect(saved()).toEqual(["bourbon whiskey", "campari", "gin"]);
+  });
+
+  it.each(["rum", "limes", "vermouth", "whiskey"])("asks which %s instead of guessing", async (said) => {
+    const { added, ask_the_person } = await call("add_to_my_bar", { ingredients: [said] });
+    expect(added).toEqual([]);
+    expect(ask_the_person[0].said).toBe(said);
+    expect(ask_the_person[0].could_be.length).toBeGreaterThan(1);
+    expect(writes()).toEqual([]);
+  });
+
+  it("adds every name it suggests once the person has picked", async () => {
+    const { ask_the_person } = await call("add_to_my_bar", { ingredients: ["rum"] });
+    const { added } = await call("add_to_my_bar", {
+      ingredients: ask_the_person[0].could_be,
+      exact_names: true,
+    });
+    expect(added).toHaveLength(ask_the_person[0].could_be.length);
+  });
+
+  it("saves sugar as sugar only", async () => {
+    await call("add_to_my_bar", { ingredients: ["sugar"] });
+    expect(saved()).toEqual(["sugar"]);
+  });
+
+  it("refuses more than 10 at a time", async () => {
+    expect(await call("add_to_my_bar", { ingredients: Array(11).fill("gin") })).toEqual({ isError: true });
+    expect(writes()).toEqual([]);
+  });
+});
+
+describe("removing from a saved bar", () => {
+  it("removes what is clear and says what it removed", async () => {
+    fillBar("gin", "sloe gin", "campari");
+    expect(await call("remove_from_my_bar", { ingredients: ["gin", "vodka"] })).toMatchObject({
+      removed: ["Gin"],
+      ask_the_person: [],
+      not_in_bar: ["vodka"],
+    });
+    expect(saved()).toEqual(["campari", "sloe gin"]);
+  });
+
+  it("takes a loose word when only one saved ingredient fits", async () => {
+    fillBar("gin", "dark rum");
+    expect(await call("remove_from_my_bar", { ingredients: ["rum"] })).toMatchObject({
+      removed: [expect.stringMatching(/dark rum/i)],
+    });
+    expect(saved()).toEqual(["gin"]);
+  });
+
+  it("asks when several fit, including less common types", async () => {
+    fillBar("light rum", "spiced rum");
+    const { removed, ask_the_person } = await call("remove_from_my_bar", { ingredients: ["rum"] });
+    expect(removed).toEqual([]);
+    expect(ask_the_person[0].could_be).toHaveLength(2);
+    expect(writes()).toEqual([]);
+
+    await call("remove_from_my_bar", { ingredients: [ask_the_person[0].could_be[1]], exact_names: true });
+    expect(saved()).toEqual(["light rum"]);
+  });
+
+  it("removes an ingredient that has left the catalog", async () => {
+    fillBar("old syrup");
+    await call("remove_from_my_bar", { ingredients: ["Old syrup"] });
+    expect(saved()).toEqual([]);
+  });
+
+  it.each([["everything"], ["all"], ["*"], [""]])("removes nothing for %j", async (said) => {
+    fillBar("gin", "campari");
+    await call("remove_from_my_bar", { ingredients: [said] });
+    expect(saved()).toEqual(["campari", "gin"]);
+  });
+
+  it("refuses more than 5 at a time", async () => {
+    fillBar("gin");
+    expect(await call("remove_from_my_bar", { ingredients: Array(6).fill("gin") })).toEqual({ isError: true });
+    expect(saved()).toEqual(["gin"]);
+  });
+});

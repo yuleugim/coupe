@@ -7,7 +7,7 @@ import { hasGuestData } from "../lib/guestStorage";
 import { pages } from "../lib/pages";
 
 interface LoginLocationState {
-  from?: { pathname?: string };
+  from?: { pathname?: string; search?: string };
 }
 
 function GoogleLogo() {
@@ -36,7 +36,9 @@ export function LoginPage() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const from = (location.state as LoginLocationState | null)?.from?.pathname ?? "/";
+  // The search part matters for /connect, which has the agent's request in it.
+  const origin = (location.state as LoginLocationState | null)?.from;
+  const from = `${origin?.pathname ?? "/"}${origin?.search ?? ""}`;
 
   if (loading) {
     return <main className="app-main"><p>Loading your session…</p></main>;

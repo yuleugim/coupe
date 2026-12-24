@@ -44,8 +44,14 @@ export function PrivacyPage() {
           </li>
           <li>
             <strong>Through an AI agent.</strong> When an AI agent asks Coupe for cocktails, the
-            ingredients it sends are used only to answer. Coupe doesn't store them, and agents
-            can't see your saved bar or your account.
+            ingredients it sends are used only to answer, and Coupe doesn't store them. It can't see
+            your saved bar or your account unless you connect it.
+          </li>
+          <li>
+            <strong>Agents you connect.</strong> If you allow an AI agent to use your account, it
+            can see your bar, add and remove ingredients, and see your name, email address, and
+            profile picture. Coupe stores which agents you connected, and notes what they change in
+            your bar so you can undo it. Those notes are deleted after 30 days.
           </li>
         </ul>
 
@@ -60,7 +66,17 @@ export function PrivacyPage() {
         <p>
           Supabase runs the login service and database, in the United States. Cloudflare delivers
           the site, and Google handles Google sign-in. They process data to provide those
-          services, under their own privacy policies. Your data is not shared with anyone else.
+          services, under their own privacy policies. Your data is not shared with anyone else, except
+          with AI agents that you connect yourself.
+        </p>
+
+        <h2>Connected agents</h2>
+        <p>
+          An agent gets access only after you approve it. What it sees goes to the company that runs
+          it, such as Anthropic for Claude or OpenAI for ChatGPT, under that company's own privacy
+          policy. You can disconnect an agent under{" "}
+          <Link to="/connected-agents">Connected agents</Link> in Coupe's settings. It then loses
+          access to your bar right away, but the company may keep what the agent already saw.
         </p>
 
         <h2>Google access</h2>

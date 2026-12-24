@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { chooseTheme, currentThemeChoice, type Theme, type ThemeChoice } from "../lib/theme";
 
 const choices: { value: ThemeChoice; name: string; swatches: Theme[] }[] = [
@@ -8,7 +9,7 @@ const choices: { value: ThemeChoice; name: string; swatches: Theme[] }[] = [
   { value: "cyberpunk", name: "Cyberpunk", swatches: ["cyberpunk"] },
 ];
 
-export function Settings() {
+export function Settings({ signedIn = false }: { signedIn?: boolean }) {
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState(currentThemeChoice);
   const [error, setError] = useState<string | null>(null);
@@ -92,6 +93,11 @@ export function Settings() {
             <p className="message message-error" role="alert">{error}</p>
           ) : (
             <p className="settings-note">Saved in this browser only.</p>
+          )}
+          {signedIn && (
+            <p className="settings-link">
+              <Link to="/connected-agents" onClick={() => setOpen(false)}>Connected agents</Link>
+            </p>
           )}
         </section>
       )}

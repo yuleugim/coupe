@@ -31,9 +31,10 @@ export function Layout() {
         <nav className="main-nav" aria-label="Main navigation">
           <NavLink to={suggestionsPath}>Suggestions</NavLink>
           <NavLink to="/bar">My bar</NavLink>
+          <NavLink to="/agents">Agents</NavLink>
         </nav>
         <div className="header-actions">
-          <Settings />
+          <Settings signedIn={Boolean(user)} />
           {user && (
             <button className="button button-secondary" type="button" onClick={handleSignOut}>
               Log out

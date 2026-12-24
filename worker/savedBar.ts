@@ -1,0 +1,145 @@
+import { ingredients } from "virtual:saveable-items";
+import { sendToDatabase, type SaveConfig } from "./database";
+import { broadWords, toWord } from "./ingredientWords";
+import { findNames, findUnclear, singularForms } from "./readIngredients";
+
+interface SavedIngredient {
+  id: string;
+  name: string;
+  normalized_name: string;
+}
+
+interface Question {
+  said: string;
+  could_be: string[];
+}
+
+const labels = new Map(ingredients);
+const label = (normalizedName: string) => labels.get(normalizedName) ?? normalizedName;
+const columns = "id,name,normalized_name";
+
+// "Sugar" is saved as sugar. Searches already offer to make syrup from it.
+const savedAsSaid = new Set(["sugar"]);
+
+function readExactName(said: string): string[] {
+  const word = toWord(said);
+  const name = [...labels.keys()].find((option) => toWord(option) === word);
+  return name ? [name] : [];
+}
+
+// What someone may mean when they add something. More than one name means that
+// the agent has to ask.
+function readForAdding(said: string, exactNames: boolean): string[] {
+  if (exactNames) return readExactName(said);
+  const words = singularForms(toWord(said));
+  const asSaid = words.find((word) => savedAsSaid.has(word));
+  if (asSaid) return [asSaid];
+  return findUnclear(words) ?? findNames(words) ?? [];
+}
+
+// What someone may mean when they remove something. "Rum" also covers a spiced
+// rum in their bar, although searches don't count that as a common rum.
+function readForRemoving(
+  said: string,
+  exactNames: boolean,
+  bar: SavedIngredient[],
+): SavedIngredient[] {
+  const words = singularForms(toWord(said));
+  const names = exactNames
+    ? readExactName(said)
+    : (findUnclear(words) ?? findNames(words) ?? []);
+  const isBroad =
+    !exactNames &&
+    (names.length > 1 || words.some((word) => Object.hasOwn(broadWords, word)));
+
+  return bar.filter(({ normalized_name }) => {
+    if (names.includes(normalized_name)) return true;
+    const savedWord = toWord(normalized_name);
+    // Finds saved ingredients that are no longer in the catalog.
+    if (words.includes(savedWord)) return true;
+    return isBroad && words.some((word) => ` ${savedWord} `.includes(` ${word} `));
+  });
+}
+
+// One person's saved bar, as a connected agent may use it. Every change goes
+// through the same catalog as changes made on the site.
+export class SavedBar {
+  private constructor(
+    private readonly saved: SavedIngredient[],
+    private readonly token: string,
+    private readonly config: SaveConfig,
+  ) {}
+
+  // Throws a LoginError when the agent is not, or no longer, connected.
+  static async load(token: string, config: SaveConfig): Promise<SavedBar> {
+    const response = await sendToDatabase(
+      { method: "GET", path: `bar_ingredients?select=${columns}&order=name` },
+      token,
+      config,
+    );
+    return new SavedBar((await response.json()) as SavedIngredient[], token, config);
+  }
+
+  get names(): string[] {
+    return this.saved.map(({ name }) => name);
+  }
+
+  get normalizedNames(): string[] {
+    return this.saved.map(({ normalized_name }) => normalized_name);
+  }
+
+  async add(items: string[], exactNames: boolean) {
+    const owned = new Set(this.normalizedNames);
+    const toAdd = new Set<string>();
+    const alreadySaved = new Set<string>();
+    const ask: Question[] = [];
+    const notRecognized: string[] = [];
+
+    for (const said of items) {
+      const names = readForAdding(said, exactNames);
+      if (names.length === 0) notRecognized.push(said);
+      else if (names.length > 1) ask.push({ said, could_be: names.map(label) });
+      else if (owned.has(names[0])) alreadySaved.add(label(names[0]));
+      else toAdd.add(names[0]);
+    }
+
+    const added = toAdd.size === 0 ? [] : await this.change({
+      method: "POST",
+      path: `bar_ingredients?on_conflict=user_id,normalized_name&select=${columns}`,
+      prefer: "resolution=ignore-duplicates,return=representation",
+      body: [...toAdd].map((name) => ({ name: label(name), normalized_name: name })),
+    });
+    return {
+      added,
+      already_in_bar: [...alreadySaved],
+      ask_the_person: ask,
+      not_recognized: notRecognized,
+    };
+  }
+
+  async remove(items: string[], exactNames: boolean) {
+    const toRemove = new Set<string>();
+    const ask: Question[] = [];
+    const notInBar: string[] = [];
+
+    for (const said of items) {
+      const matches = readForRemoving(said, exactNames, this.saved);
+      if (matches.length === 0) notInBar.push(said);
+      else if (matches.length > 1) ask.push({ said, could_be: matches.map(({ name }) => name) });
+      else toRemove.add(matches[0].id);
+    }
+
+    const removed = toRemove.size === 0 ? [] : await this.change({
+      method: "DELETE",
+      path: `bar_ingredients?id=in.(${[...toRemove].join(",")})&select=${columns}`,
+      prefer: "return=representation",
+    });
+    return { removed, ask_the_person: ask, not_in_bar: notInBar };
+  }
+
+  // Returns the names that the database says it changed.
+  private async change(request: Parameters<typeof sendToDatabase>[0]): Promise<string[]> {
+    const response = await sendToDatabase(request, this.token, this.config);
+    return ((await response.json()) as SavedIngredient[]).map(({ name }) => name).sort();
+  }
+}

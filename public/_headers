@@ -1,0 +1,5 @@
+# Cloudflare adds these. Other sites can't show Coupe inside their own pages,
+# where a hidden button could trick someone into approving an agent.
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Frame-Options: DENY

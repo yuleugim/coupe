@@ -26,6 +26,23 @@ export interface MarkRow {
   favorite: boolean;
 }
 
+export interface ChangeRow {
+  id: string;
+  user_id: string;
+  client_name: string;
+  action: "added" | "removed";
+  name: string;
+  normalized_name: string;
+  created_at: string;
+  undone_at: string | null;
+}
+
+export interface MockGrant {
+  client: { id: string; name: string; uri: string; logo_uri: string };
+  scopes: string[];
+  granted_at: string;
+}
+
 export interface MockSupabaseOptions {
   session?: typeof mockSession | null;
   rows?: BarRow[];
@@ -35,12 +52,19 @@ export interface MockSupabaseOptions {
   marks?: MarkRow[];
   marksListError?: string;
   marksSaveError?: string;
+  changes?: ChangeRow[];
+  undoError?: string;
+  grants?: MockGrant[];
+  // What Supabase says about an agent's request, or null when it has expired.
+  authorization?: object | null;
 }
 
 interface MockState {
   session: typeof mockSession | null;
   rows: BarRow[];
   marks: MarkRow[];
+  changes: ChangeRow[];
+  grants: MockGrant[];
   listeners: Set<(event: string, session: typeof mockSession | null) => void>;
 }
 
@@ -83,6 +107,22 @@ function fakeMarksTable(state: MockState, options: MockSupabaseOptions) {
   };
 }
 
+function fakeChangesTable(state: MockState) {
+  return {
+    select: (_columns: string) => ({
+      order: (_column: string, _options?: { ascending?: boolean }) => ({
+        limit: async (count: number) => ({
+          data: state.changes
+            .filter((row) => row.user_id === state.session?.user.id)
+            .sort((a, b) => b.created_at.localeCompare(a.created_at))
+            .slice(0, count),
+          error: null,
+        }),
+      }),
+    }),
+  };
+}
+
 const databaseUrl = "https://supabase.example.test";
 
 // Runs the app's changes through the real endpoint code, which then writes to
@@ -121,6 +161,7 @@ function writeToDatabase(
     "POST bar_ingredients": options.insertError,
     "DELETE bar_ingredients": options.deleteError,
     "POST recipe_marks": options.marksSaveError,
+    "POST rpc/undo_agent_change": options.undoError,
   }[operation];
   if (failure) return new Response(failure, { status: 500 });
 
@@ -131,6 +172,20 @@ function writeToDatabase(
   }
 
   const payload = JSON.parse(String(init?.body));
+  if (operation === "POST rpc/undo_agent_change") {
+    const change = state.changes.find(
+      (row) => row.id === payload.change_id && row.user_id === userId && !row.undone_at,
+    );
+    if (change) {
+      const { name, normalized_name } = change;
+      change.undone_at = "2026-01-02T00:00:00.000Z";
+      state.rows = state.rows.filter((row) => row.normalized_name !== normalized_name);
+      if (change.action === "removed") {
+        state.rows.push(makeBarRow({ id: crypto.randomUUID(), name, normalized_name }));
+      }
+    }
+    return new Response(null, { status: 204 });
+  }
   if (operation === "POST bar_ingredients") {
     state.rows.push(
       makeBarRow({ id: crypto.randomUUID(), ...payload, user_id: userId }),
@@ -151,6 +206,8 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
     session: options.session === undefined ? mockSession : options.session,
     rows: [...(options.rows ?? [])],
     marks: [...(options.marks ?? [])],
+    changes: [...(options.changes ?? [])],
+    grants: [...(options.grants ?? [])],
     listeners: new Set(),
   };
 
@@ -179,6 +236,26 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
           error: null as Error | null,
         }),
       ),
+      oauth: {
+        getAuthorizationDetails: vi.fn(async (_id: string) =>
+          options.authorization
+            ? { data: options.authorization, error: null }
+            : { data: null, error: new Error("not found") },
+        ),
+        approveAuthorization: vi.fn(async (_id: string, _options?: object) => ({
+          data: { redirect_url: "https://claude.ai/api/mcp/auth_callback?code=mock-code" },
+          error: null as Error | null,
+        })),
+        denyAuthorization: vi.fn(async (_id: string, _options?: object) => ({
+          data: { redirect_url: "https://claude.ai/api/mcp/auth_callback?error=access_denied" },
+          error: null as Error | null,
+        })),
+        listGrants: vi.fn(async () => ({ data: [...state.grants], error: null })),
+        revokeGrant: vi.fn(async ({ clientId }: { clientId: string }) => {
+          state.grants = state.grants.filter(({ client }) => client.id !== clientId);
+          return { data: {}, error: null as Error | null };
+        }),
+      },
       signOut: vi.fn(async () => {
         state.session = null;
         emit("SIGNED_OUT", null);
@@ -187,6 +264,7 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
     },
     from: vi.fn((table: string) => {
       if (table === "recipe_marks") return fakeMarksTable(state, options);
+      if (table === "agent_changes") return fakeChangesTable(state);
       if (table !== "bar_ingredients") throw new Error(`Unexpected table: ${table}`);
       return fakeBarTable(state, options);
     }),

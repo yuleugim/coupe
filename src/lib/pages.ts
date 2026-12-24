@@ -44,6 +44,16 @@ export const pages = {
     description: "The ingredients in your home bar.",
     listed: false,
   },
+  "/connected-agents": {
+    title: "Connected agents | Coupe",
+    description: "The AI agents that can use your bar, and what they changed.",
+    listed: false,
+  },
+  "/connect": {
+    title: "Connect your agent | Coupe",
+    description: "Choose whether an AI agent may use your bar.",
+    listed: false,
+  },
   "/login": {
     title: "Sign in | Coupe",
     description: "Sign in to use your bar on all your devices.",
