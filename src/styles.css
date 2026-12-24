@@ -1,29 +1,159 @@
-:root {
-  /* Cyberpunk theme tokens */
+/*
+ * Themes. src/lib/theme.ts puts the chosen one on <html> as data-theme. The
+ * rules below this section use only these tokens, so a theme is one block here.
+ * Any element with data-theme shows that theme, which the settings swatches use.
+ */
+:root,
+[data-theme="cyberpunk"] {
+  --scheme: normal;
+  --control-scheme: dark;
   --bg: #05080f;
-  --bg-deep: #030509;
   --surface: rgba(13, 20, 33, 0.92);
   --surface-raised: #101a2b;
   --surface-input: #0b1322;
+  --header-bg: rgba(5, 9, 16, 0.85);
+  --footer-bg: rgba(5, 9, 16, 0.75);
+  --bar-line: var(--line);
   --text: #e9f3ff;
   --muted: #93a6c1;
+  --line-faint: rgba(122, 224, 255, 0.08);
   --line: rgba(122, 224, 255, 0.16);
   --line-strong: rgba(122, 224, 255, 0.45);
-  --cyan: #5ee3ff;
-  --cyan-strong: #aef4ff;
-  --cyan-bright: #d9f9ff;
-  --magenta: #ff4fd8;
-  --magenta-strong: #ff8ae7;
-  --amber: #ffc46b;
-  --icon: var(--cyan);
+  --accent: #5ee3ff;
+  --accent-strong: #aef4ff;
+  --accent-bright: #d9f9ff;
+  --highlight: #ff4fd8;
+  --highlight-strong: #ff8ae7;
+  --warning: #ffc46b;
   --danger: #ff6b81;
   --success: #6cf2c0;
-  --glow-cyan: 0 0 18px rgba(94, 227, 255, 0.18);
-  --glow-magenta: 0 0 18px rgba(255, 79, 216, 0.18);
+  --icon: var(--accent);
+  --button-bg: linear-gradient(120deg, var(--accent), #35c2ea);
+  --button-bg-hover: linear-gradient(120deg, var(--accent-strong), var(--accent));
+  --on-accent: #04121d;
+  --page-image:
+    linear-gradient(rgba(94, 227, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(94, 227, 255, 0.05) 1px, transparent 1px),
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(94, 227, 255, 0.09), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 90% 110%, rgba(255, 79, 216, 0.07), transparent 60%);
+  --page-image-size: 44px 44px, 44px 44px, auto, auto;
+  --page-texture: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.02) 0 1px,
+    transparent 1px 4px
+  );
+  --panel-border: linear-gradient(
+    160deg,
+    rgba(94, 227, 255, 0.5),
+    rgba(94, 227, 255, 0.14) 40%,
+    rgba(255, 79, 216, 0.3)
+  );
+  --panel-border-hover: linear-gradient(160deg, rgba(94, 227, 255, 0.8), rgba(255, 79, 216, 0.4));
+  --panel-shadow: none;
+  --radius: 0;
+  --radius-control: 0;
+  --radius-label: 0;
+  --message-base: transparent;
+  --recipe-header-bg: linear-gradient(90deg, rgba(94, 227, 255, 0.07), transparent 70%);
+  --popup-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), 0 0 18px rgba(94, 227, 255, 0.18);
+  --heading-glow: 0 0 14px rgba(94, 227, 255, 0.22);
+  --brand-glow: 0 0 14px rgba(94, 227, 255, 0.35);
+  --eyebrow-glow: 0 0 10px rgba(255, 79, 216, 0.35);
   --clip: polygon(0 14px, 14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
   --clip-sm: polygon(0 8px, 8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
-  --mono: "JetBrains Mono", "Cascadia Mono", "IBM Plex Mono", ui-monospace, Consolas, "Courier New", monospace;
+  --label: "JetBrains Mono", "Cascadia Mono", "IBM Plex Mono", ui-monospace, Consolas, "Courier New", monospace;
+  --display: var(--label);
   --sans: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* What the two speakeasy themes share: a base of warm grays that darkens down
+   the page, and rounded panels with a soft shadow. Color is kept for meaning:
+   red is primary, brown is secondary, and tan or amber is the accent. */
+[data-theme="light"],
+[data-theme="dark"] {
+  --control-scheme: var(--scheme);
+  --bar-line: var(--line);
+  --page-image: linear-gradient(180deg, var(--bg), var(--bg-deep));
+  --page-image-size: auto;
+  --page-texture: none;
+  --panel-border: var(--line-strong);
+  --panel-border-hover: var(--accent);
+  --radius: 12px;
+  --radius-control: 8px;
+  --radius-label: 6px;
+  --message-base: var(--surface);
+  --recipe-header-bg: linear-gradient(90deg, var(--surface), transparent 85%);
+  --heading-glow: none;
+  --brand-glow: none;
+  --eyebrow-glow: none;
+  --clip: none;
+  --clip-sm: none;
+  --label: var(--sans);
+  --display: "Bodoni 72", "Bodoni MT", Didot, Georgia, "Times New Roman", serif;
+}
+
+[data-theme="light"] {
+  --scheme: light;
+  --bg: #f4f2f0;
+  --bg-deep: #e0dcd8;
+  --surface: #fbfaf9;
+  --surface-raised: #ffffff;
+  --surface-input: #fefdfd;
+  --header-bg: #fcfbfa;
+  --footer-bg: #cfcac5;
+  --text: #1f1c1a;
+  --muted: #554e49;
+  --line-faint: rgba(45, 36, 30, 0.1);
+  --line: rgba(45, 36, 30, 0.18);
+  --line-strong: #776f68;
+  --accent: #74401f;
+  --accent-strong: #663619;
+  --accent-bright: #4a2410;
+  --highlight: #8f1d2e;
+  --highlight-strong: #7a1524;
+  --warning: #704407;
+  --danger: #a3141c;
+  --success: #5e4526;
+  --icon: #7d4a25;
+  --button-bg: #8a1c2d;
+  --button-bg-hover: #6d1221;
+  --on-accent: #fff6f2;
+  --panel-shadow: 0 1px 2px rgba(31, 26, 22, 0.1), 0 6px 16px rgba(31, 26, 22, 0.12);
+  --popup-shadow: 0 12px 28px rgba(31, 26, 22, 0.2);
+}
+
+[data-theme="dark"] {
+  --scheme: dark;
+  --bg: #1e1b1a;
+  --bg-deep: #0e0c0c;
+  --surface: #252220;
+  --surface-raised: #2e2a28;
+  --surface-input: #151312;
+  --header-bg: #191716;
+  --footer-bg: #0b0a0a;
+  --text: #f2efec;
+  --muted: #b0a8a1;
+  --line-faint: rgba(255, 244, 235, 0.07);
+  --line: rgba(255, 244, 235, 0.14);
+  --line-strong: #837a73;
+  --accent: #cf9d74;
+  --accent-strong: #dfb793;
+  --accent-bright: #f2d6ba;
+  --highlight: #e4716d;
+  --highlight-strong: #f09b94;
+  --warning: #dca661;
+  --danger: #ff9184;
+  --success: #d3b48f;
+  --icon: #c18d63;
+  --button-bg: #9c2738;
+  --button-bg-hover: #b23346;
+  --on-accent: #fff4ef;
+  --panel-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 20px rgba(0, 0, 0, 0.45);
+  --popup-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+}
+
+:root {
+  color-scheme: var(--scheme);
 }
 
 * {
@@ -38,39 +168,31 @@ body {
   font-size: 16px;
   line-height: 1.55;
   background-color: var(--bg);
-  background-image:
-    linear-gradient(rgba(94, 227, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(94, 227, 255, 0.05) 1px, transparent 1px),
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(94, 227, 255, 0.09), transparent 60%),
-    radial-gradient(ellipse 60% 45% at 90% 110%, rgba(255, 79, 216, 0.07), transparent 60%);
-  background-size: 44px 44px, 44px 44px, auto, auto;
+  background-image: var(--page-image);
+  background-size: var(--page-image-size);
   background-attachment: fixed;
 }
 
-/* Faint scanline texture, purely decorative */
+/* Faint texture over the page, purely decorative */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background: repeating-linear-gradient(
-    0deg,
-    rgba(255, 255, 255, 0.02) 0 1px,
-    transparent 1px 4px
-  );
+  background: var(--page-texture);
 }
 
 h1,
 h2,
 h3 {
   margin: 0;
-  font-family: var(--mono);
+  font-family: var(--display);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: 0.04em;
   text-wrap: balance;
-  text-shadow: 0 0 14px rgba(94, 227, 255, 0.22);
+  text-shadow: var(--heading-glow);
 }
 
 h1 {
@@ -89,13 +211,13 @@ p {
 }
 
 a {
-  color: var(--cyan);
+  color: var(--accent);
   font-weight: 650;
   text-decoration: none;
 }
 
 a:hover {
-  color: var(--cyan-bright);
+  color: var(--accent-bright);
   text-decoration: underline;
 }
 
@@ -115,40 +237,181 @@ a:hover {
   grid-row: 4;
 }
 
+/* Above the page, so the settings panel covers it */
 .app-header {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: center;
   gap: 24px;
   padding: 14px 24px;
-  border-bottom: 1px solid var(--line);
-  background: rgba(5, 9, 16, 0.85);
+  border-bottom: 1px solid var(--bar-line);
+  background: var(--header-bg);
   backdrop-filter: blur(10px);
 }
 
 .brand {
   color: var(--text);
-  font-family: var(--mono);
+  font-family: var(--display);
   font-size: 22px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  text-shadow: 0 0 14px rgba(94, 227, 255, 0.35);
+  text-shadow: var(--brand-glow);
+}
+
+/* The settings panel is placed against this, so it stays on screen on phones */
+.header-actions {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.button.icon-button {
+  width: 42px;
+  padding: 0;
+}
+
+.icon-button svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.settings-panel {
+  border-radius: var(--radius);
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(320px, calc(100vw - 32px));
+  padding: 18px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-raised);
+  box-shadow: var(--popup-shadow);
+}
+
+.settings-panel h2 {
+  margin-bottom: 14px;
+}
+
+.theme-choices {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.theme-choices legend {
+  margin-bottom: 8px;
+  padding: 0;
+  color: var(--muted);
+  font-family: var(--label);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.theme-choice {
+  border-radius: var(--radius-control);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.theme-choice:hover {
+  border-color: var(--line-strong);
+}
+
+.theme-choice:has(input:checked) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.theme-choice:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.theme-choice input {
+  flex: none;
+  width: 16px;
+  min-height: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  clip-path: none;
+  accent-color: var(--accent);
+  color-scheme: var(--control-scheme);
+}
+
+.theme-choice input:focus-visible {
+  outline: none;
+}
+
+.theme-choice-name {
+  flex: 1;
+}
+
+.theme-swatches {
+  display: flex;
+}
+
+/* Has its own data-theme, so it shows that theme's colors */
+.theme-swatch {
+  border-radius: var(--radius-label);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 7px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+}
+
+.theme-swatch::before,
+.theme-swatch::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.theme-swatch::after {
+  background: var(--highlight);
+}
+
+.settings-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .brand:hover {
-  color: var(--cyan-bright);
+  color: var(--accent-bright);
   text-decoration: none;
 }
 
 .eyebrow {
   margin: 0 0 4px;
-  color: var(--magenta);
-  font-family: var(--mono);
+  color: var(--highlight);
+  font-family: var(--label);
   font-size: 11px;
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  text-shadow: 0 0 10px rgba(255, 79, 216, 0.35);
+  text-shadow: var(--eyebrow-glow);
 }
 
 .main-nav {
@@ -159,11 +422,12 @@ a:hover {
 }
 
 .main-nav a {
+  border-radius: var(--radius-control);
   padding: 8px 14px;
   clip-path: var(--clip-sm);
   border: 1px solid var(--line);
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: var(--label);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -172,15 +436,15 @@ a:hover {
 }
 
 .main-nav a:hover {
-  color: var(--cyan-bright);
+  color: var(--accent-bright);
   border-color: var(--line-strong);
   text-decoration: none;
 }
 
 .main-nav a[aria-current="page"] {
-  background: rgba(94, 227, 255, 0.1);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
   border-color: var(--line-strong);
-  color: var(--cyan-bright);
+  color: var(--accent-bright);
 }
 
 .app-main {
@@ -193,10 +457,10 @@ a:hover {
 
 .app-footer {
   padding: 18px 24px 28px;
-  border-top: 1px solid var(--line);
-  background: rgba(5, 9, 16, 0.75);
+  border-top: 1px solid var(--bar-line);
+  background: var(--footer-bg);
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: var(--label);
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -230,10 +494,11 @@ a:hover {
   margin-bottom: 24px;
 }
 
-/* Angular neon panel: gradient border ring via mask, clipped corners */
+/* Panel: gradient border ring via mask, with corners cut by the theme */
 .card,
 .source-panel,
 .message {
+  border-radius: var(--radius);
   position: relative;
   clip-path: var(--clip);
   background: var(--surface);
@@ -242,17 +507,13 @@ a:hover {
 .card::before,
 .source-panel::before,
 .message::before {
+  border-radius: inherit;
   content: "";
   position: absolute;
   inset: 0;
   clip-path: inherit;
   padding: 1px;
-  background: linear-gradient(
-    160deg,
-    rgba(94, 227, 255, 0.5),
-    rgba(94, 227, 255, 0.14) 40%,
-    rgba(255, 79, 216, 0.3)
-  );
+  background: var(--panel-border);
   -webkit-mask:
     linear-gradient(#000 0 0) content-box,
     linear-gradient(#000 0 0);
@@ -268,6 +529,11 @@ a:hover {
   padding: 16px;
 }
 
+.card,
+.source-panel {
+  box-shadow: var(--panel-shadow);
+}
+
 .message {
   margin: 14px 0;
   padding: 12px 14px;
@@ -276,18 +542,18 @@ a:hover {
 }
 
 .message-error {
-  background: rgba(255, 107, 129, 0.12);
+  background: color-mix(in srgb, var(--danger) 12%, var(--message-base));
   color: var(--danger);
 }
 
 .message-success {
-  background: rgba(108, 242, 192, 0.1);
+  background: color-mix(in srgb, var(--success) 10%, var(--message-base));
   color: var(--success);
 }
 
 .message-warning {
-  background: rgba(255, 196, 107, 0.1);
-  color: var(--amber);
+  background: color-mix(in srgb, var(--warning) 10%, var(--message-base));
+  color: var(--warning);
 }
 
 .form-stack {
@@ -299,7 +565,7 @@ a:hover {
 .form-stack label,
 .field label {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: var(--label);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -313,6 +579,7 @@ a:hover {
 
 input,
 select {
+  border-radius: var(--radius-control);
   width: 100%;
   min-height: 42px;
   padding: 10px 12px;
@@ -324,12 +591,12 @@ select {
 }
 
 select {
-  color-scheme: dark;
+  color-scheme: var(--control-scheme);
   cursor: pointer;
 }
 
 input[type="search"] {
-  color-scheme: dark;
+  color-scheme: var(--control-scheme);
 }
 
 input::placeholder {
@@ -341,7 +608,7 @@ input:focus-visible,
 select:focus-visible,
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid var(--cyan);
+  outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
 
@@ -351,6 +618,7 @@ button {
 }
 
 .button {
+  border-radius: var(--radius-control);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -358,9 +626,9 @@ button {
   padding: 9px 16px;
   clip-path: var(--clip-sm);
   border: 1px solid transparent;
-  background: linear-gradient(120deg, var(--cyan), #35c2ea);
-  color: #04121d;
-  font-family: var(--mono);
+  background: var(--button-bg);
+  color: var(--on-accent);
+  font-family: var(--label);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -371,8 +639,8 @@ button {
 }
 
 .button:hover {
-  background: linear-gradient(120deg, var(--cyan-strong), var(--cyan));
-  color: #04121d;
+  background: var(--button-bg-hover);
+  color: var(--on-accent);
   text-decoration: none;
 }
 
@@ -394,12 +662,12 @@ button {
 .button-secondary:hover {
   border-color: var(--line-strong);
   background: var(--surface-raised);
-  color: var(--cyan-strong);
+  color: var(--accent-strong);
 }
 
 .button-secondary:hover {
-  border-color: var(--cyan);
-  color: var(--cyan-bright);
+  border-color: var(--accent);
+  color: var(--accent-bright);
 }
 
 .button-link,
@@ -409,7 +677,7 @@ button {
   clip-path: none;
   border: 0;
   background: none;
-  color: var(--cyan);
+  color: var(--accent);
   letter-spacing: 0;
   text-decoration: underline;
   text-transform: none;
@@ -417,12 +685,12 @@ button {
 }
 
 .button-link:hover {
-  color: var(--cyan-bright);
+  color: var(--accent-bright);
 }
 
 .button-secondary:focus-visible,
 .button-link:focus-visible {
-  outline-color: var(--cyan);
+  outline-color: var(--accent);
   outline-offset: -2px;
 }
 
@@ -439,6 +707,8 @@ button {
 }
 
 .ingredient-combobox-popup {
+  border-radius: var(--radius-control);
+  overflow: hidden;
   position: absolute;
   z-index: 10;
   top: 100%;
@@ -446,7 +716,7 @@ button {
   right: 0;
   border: 1px solid var(--line-strong);
   background: var(--surface-input);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), var(--glow-cyan);
+  box-shadow: var(--popup-shadow);
   animation: combobox-open 160ms ease-out;
 }
 
@@ -460,19 +730,19 @@ button {
 
 .ingredient-combobox-option {
   padding: 10px 12px;
-  border-bottom: 1px solid rgba(122, 224, 255, 0.08);
+  border-bottom: 1px solid var(--line-faint);
   font-size: 15px;
   cursor: pointer;
 }
 
 .ingredient-combobox-option:hover,
 .ingredient-combobox-option.is-active {
-  background: rgba(94, 227, 255, 0.12);
-  color: var(--cyan-bright);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent-bright);
 }
 
 .ingredient-combobox-option[aria-selected="true"] {
-  color: var(--cyan);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -508,6 +778,7 @@ button {
 
 .ingredient-list li,
 .recipe-ingredients li {
+  border-radius: var(--radius-control);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -518,6 +789,7 @@ button {
 }
 
 .empty-state {
+  border-radius: var(--radius);
   padding: 32px 16px;
   border: 1px dashed var(--line-strong);
   color: var(--muted);
@@ -598,6 +870,7 @@ button {
 }
 
 .toggle-button {
+  border-radius: var(--radius-control);
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -607,7 +880,7 @@ button {
   border: 1px solid var(--line-strong);
   background: transparent;
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: var(--label);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -624,8 +897,8 @@ button {
 }
 
 .toggle-button:hover:enabled {
-  border-color: var(--cyan);
-  color: var(--cyan-bright);
+  border-color: var(--accent);
+  color: var(--accent-bright);
 }
 
 .toggle-button:disabled {
@@ -634,14 +907,14 @@ button {
 }
 
 .toggle-button[aria-pressed="true"] {
-  border-color: var(--cyan);
-  background: rgba(94, 227, 255, 0.14);
-  color: var(--cyan-bright);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--accent-bright);
 }
 
 .mark-tried[aria-pressed="true"] {
   border-color: var(--success);
-  background: rgba(108, 242, 192, 0.12);
+  background: color-mix(in srgb, var(--success) 12%, transparent);
   color: var(--success);
 }
 
@@ -650,9 +923,9 @@ button {
 }
 
 .mark-favorite[aria-pressed="true"] {
-  border-color: var(--magenta);
-  background: rgba(255, 79, 216, 0.14);
-  color: var(--magenta-strong);
+  border-color: var(--highlight);
+  background: color-mix(in srgb, var(--highlight) 14%, transparent);
+  color: var(--highlight-strong);
 }
 
 .mark-favorite[aria-pressed="true"] svg {
@@ -660,11 +933,12 @@ button {
 }
 
 .suggestion-card:hover::before {
-  background: linear-gradient(160deg, rgba(94, 227, 255, 0.8), rgba(255, 79, 216, 0.4));
+  background: var(--panel-border-hover);
 }
 
 /* Stretches over the whole card, so a click anywhere opens the recipe */
 .card-link::after {
+  border-radius: var(--radius);
   content: "";
   position: absolute;
   inset: 0;
@@ -678,7 +952,7 @@ button {
 }
 
 .suggestion-card:hover .card-link {
-  color: var(--cyan-bright);
+  color: var(--accent-bright);
 }
 
 .card-link:focus-visible {
@@ -686,7 +960,7 @@ button {
 }
 
 .card-link:focus-visible::after {
-  outline: 2px solid var(--cyan);
+  outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
 
@@ -740,13 +1014,14 @@ button {
 
 .status,
 .badge {
+  border-radius: var(--radius-label);
   display: inline-block;
   padding: 4px 10px;
   clip-path: var(--clip-sm);
-  border: 1px solid rgba(255, 196, 107, 0.4);
-  background: rgba(255, 196, 107, 0.08);
-  color: var(--amber);
-  font-family: var(--mono);
+  border: 1px solid color-mix(in srgb, var(--warning) 40%, transparent);
+  background: color-mix(in srgb, var(--warning) 8%, transparent);
+  color: var(--warning);
+  font-family: var(--label);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -755,15 +1030,15 @@ button {
 }
 
 .status-ready {
-  border-color: var(--magenta);
-  background: rgba(255, 79, 216, 0.1);
-  color: var(--magenta-strong);
+  border-color: var(--highlight);
+  background: color-mix(in srgb, var(--highlight) 10%, transparent);
+  color: var(--highlight-strong);
 }
 
 .badge {
   border-color: var(--line);
-  background: rgba(94, 227, 255, 0.05);
-  color: var(--cyan-strong);
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+  color: var(--accent-strong);
 }
 
 .optional-note,
@@ -830,9 +1105,10 @@ button {
 }
 
 .recipe-header {
+  border-radius: 0 var(--radius) var(--radius) 0;
   padding: 12px 0 12px 18px;
-  border-left: 2px solid var(--cyan);
-  background: linear-gradient(90deg, rgba(94, 227, 255, 0.07), transparent 70%);
+  border-left: 2px solid var(--accent);
+  background: var(--recipe-header-bg);
 }
 
 .tag-list {
@@ -844,7 +1120,7 @@ button {
   max-width: 70ch;
   margin: 0;
   padding: 4px 0 4px 18px;
-  border-left: 2px solid var(--magenta);
+  border-left: 2px solid var(--highlight);
   color: var(--muted);
   font-style: italic;
   white-space: pre-line;
@@ -862,12 +1138,12 @@ button {
 }
 
 .recipe-meta strong {
-  color: var(--cyan);
+  color: var(--accent);
 }
 
 .recipe-ingredients li > span {
-  color: var(--cyan-strong);
-  font-family: var(--mono);
+  color: var(--accent-strong);
+  font-family: var(--label);
   white-space: nowrap;
 }
 

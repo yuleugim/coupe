@@ -6,6 +6,20 @@
     <meta name="description" content="Coupe — find cocktails from your personal ingredient bar." />
     <meta name="theme-color" content="#05080f" />
     <title>Coupe</title>
+    <script>
+      // Sets the theme before the page first draws, so another one doesn't flash.
+      // src/lib/theme.ts takes over from here; keep the key and names the same.
+      (function () {
+        var theme = null;
+        try {
+          theme = localStorage.getItem("coupe-theme");
+        } catch (error) {}
+        if (theme !== "light" && theme !== "dark" && theme !== "cyberpunk") {
+          theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

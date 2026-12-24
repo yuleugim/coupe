@@ -50,7 +50,7 @@ npm run preview
 - `build` runs `tsc --noEmit`, then builds the site into `dist` and the save endpoint into `dist-worker`.
 - `preview` runs `vite preview` against `dist`; it is not a hosted deployment and can't save changes. To run the built site with its endpoint, use `npx wrangler dev`, with `COUPE_SAVE_KEY` in a gitignored `.dev.vars` file.
 
-Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 15 test files and 137 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the login page. The code for the login page is about 141 kB gzip.
+Checked on 2026-12-23: validation passed for 2,918 recipes, 770 ingredients, 2 sources, and 3 fixture cases; all 16 test files and 149 tests passed; the build passed. Vite warns about the recipe catalog chunk, which is about 5.0 MB (645 kB gzip) and loads after the login page. The code for the login page is about 141 kB gzip.
 
 ## Recipe data
 
@@ -124,6 +124,14 @@ An account comes before data in the browser. When a guest signs in:
 
 - If the account has a bar or marks, Coupe uses those. The guest's data stays in the browser, unused, until someone continues without an account there again.
 - If the account is empty, Coupe copies the guest's data into it through the save endpoint and then removes it from the browser. If the copy is interrupted, it continues on the next visit.
+
+## Themes
+
+The settings button in the header opens a panel with four themes: **Match my device** (the default), **Light**, **Dark**, and **Cyberpunk**. Matching the device shows Light or Dark, and changes along with the device.
+
+The choice is kept in the browser's local storage, under the key `coupe-theme`, for guests and accounts alike. Each device can therefore have its own, and it applies before the page first draws. It never reaches the database.
+
+Each theme is one block of tokens at the top of `src/styles.css`. To add another, add a block there and its name in `src/lib/theme.ts`, `src/components/Settings.tsx`, and the script in `index.html`. `tests/theme.test.tsx` checks that the text in each theme is readable.
 
 ## Vite and client-side routes
 

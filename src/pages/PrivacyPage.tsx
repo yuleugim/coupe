@@ -29,7 +29,8 @@ export function PrivacyPage() {
           </li>
           <li>
             <strong>In your browser.</strong> Coupe keeps your login in your browser's storage so
-            you stay logged in. Logging out removes it.
+            you stay logged in. Logging out removes it. The theme you pick in settings is also kept
+            there, and stays until you clear your browser data.
           </li>
           <li>
             <strong>Without an account.</strong> Your bar and the recipes you mark are kept only in

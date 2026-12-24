@@ -2,6 +2,7 @@ import { Suspense, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthProvider";
 import { LicenseNotice } from "./LicenseNotice";
+import { Settings } from "./Settings";
 
 export function Layout() {
   const { user, isGuest, transferError, signOut } = useAuth();
@@ -29,16 +30,19 @@ export function Layout() {
           <NavLink to="/suggestions">Suggestions</NavLink>
           <NavLink to="/bar">My bar</NavLink>
         </nav>
-        {user && (
-          <button className="button button-secondary" type="button" onClick={handleSignOut}>
-            Log out
-          </button>
-        )}
-        {isGuest && (
-          <Link className="button button-secondary" to="/login" state={{ from: location }}>
-            Sign in
-          </Link>
-        )}
+        <div className="header-actions">
+          <Settings />
+          {user && (
+            <button className="button button-secondary" type="button" onClick={handleSignOut}>
+              Log out
+            </button>
+          )}
+          {isGuest && (
+            <Link className="button button-secondary" to="/login" state={{ from: location }}>
+              Sign in
+            </Link>
+          )}
+        </div>
       </header>
       {(error || transferError) && (
         <p className="message message-error" role="alert">{error ?? transferError}</p>
