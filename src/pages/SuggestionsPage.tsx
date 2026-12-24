@@ -1,18 +1,21 @@
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { useDeferredValue, useEffect, useMemo, useState, type MouseEvent } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
 import { HomeIntro } from "../components/HomeIntro";
 import { glassIcons, preparationIcons, RecipeIcon } from "../components/RecipeIcon";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
+import { RecipePanel } from "../components/RecipePanel";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { rankCocktails } from "../lib/matching";
 import { pages } from "../lib/pages";
-import { cocktailCatalog, unspecified, type Cocktail } from "../lib/recipes";
+import { getPanelRecipeId, isPlainClick, type PanelState } from "../lib/recipePanel";
+import { cocktailCatalog, getRecipeById, unspecified, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
+  pageSize,
   parseSort,
   parseView,
   searchMatches,
@@ -21,9 +24,6 @@ import {
   toSearchString,
   type SuggestionView,
 } from "../lib/suggestions";
-
-// Drawing thousands of cards at once makes the page slow, so show some at a time.
-const pageSize = 60;
 
 function CardDetails({ recipe }: { recipe: Cocktail }) {
   const details = [
@@ -48,28 +48,50 @@ export function SuggestionsPage() {
   const { ingredients, loading, error } = bar;
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
   const location = useLocation();
+  const navigate = useNavigate();
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
-  const { query, sort, favoritesOnly, untriedOnly } = view;
+  const { query, sort, favoritesOnly, untriedOnly, shown } = view;
   const deferredQuery = useDeferredValue(query);
-  const [shownCount, setShownCount] = useState(pageSize);
   const filtering = favoritesOnly || untriedOnly;
+
+  const panelRecipe = getRecipeById(getPanelRecipeId(location.state));
 
   // Clicking the page's link again starts over from what the URL says.
   useEffect(() => {
     setView(parseView(location.search));
-    setShownCount(pageSize);
   }, [location.key, location.search]);
 
   function updateView(changes: Partial<SuggestionView>) {
-    const nextView = { ...view, ...changes };
+    const nextView = { ...view, shown: pageSize, ...changes };
     setView(nextView);
-    setShownCount(pageSize);
     // Written directly because a router navigation on each keystroke would make
     // typing lag. Going back to this page still restores the search.
     window.history.replaceState(
       window.history.state,
       "",
       `${location.pathname}${toSearchString(nextView)}`,
+    );
+  }
+
+  function openPanel(event: MouseEvent, recipeId: string) {
+    if (!isPlainClick(event)) return;
+    event.preventDefault();
+    navigate(
+      { pathname: location.pathname, search: toSearchString(view) },
+      { state: { panelRecipe: recipeId } satisfies PanelState },
+    );
+  }
+
+  function markButtons(recipe: Cocktail) {
+    return (
+      <RecipeMarkButtons
+        recipeId={recipe.id}
+        recipeName={recipe.name}
+        tried={marks.get(recipe.id)?.tried ?? false}
+        favorite={marks.get(recipe.id)?.favorite ?? false}
+        disabled={!marksReady}
+        onToggle={setMark}
+      />
     );
   }
 
@@ -200,7 +222,7 @@ export function SuggestionsPage() {
           ) : (
             <>
               <ul className="suggestion-list" aria-label="Cocktail suggestions">
-                {visibleMatches.slice(0, shownCount).map((match) => (
+                {visibleMatches.slice(0, shown).map((match) => (
                   <li key={match.recipe.id}>
                     <article className="card suggestion-card">
                       <div className="suggestion-heading">
@@ -208,7 +230,8 @@ export function SuggestionsPage() {
                           <Link
                             className="card-link"
                             to={`/recipes/${match.recipe.id}`}
-                            state={{ suggestionsSearch: toSearchString(view) }}
+                            aria-haspopup="dialog"
+                            onClick={(event) => openPanel(event, match.recipe.id)}
                           >
                             {match.recipe.name}
                           </Link>
@@ -225,24 +248,17 @@ export function SuggestionsPage() {
                         <p className="optional-note"><strong>Optional missing:</strong> {match.missingOptional.join(", ")}</p>
                       )}
                       <div className="suggestion-footer">
-                        <RecipeMarkButtons
-                          recipeId={match.recipe.id}
-                          recipeName={match.recipe.name}
-                          tried={marks.get(match.recipe.id)?.tried ?? false}
-                          favorite={marks.get(match.recipe.id)?.favorite ?? false}
-                          disabled={!marksReady}
-                          onToggle={setMark}
-                        />
+                        {markButtons(match.recipe)}
                       </div>
                     </article>
                   </li>
                 ))}
               </ul>
-              {visibleMatches.length > shownCount && (
+              {visibleMatches.length > shown && (
                 <button
                   className="button button-secondary show-more"
                   type="button"
-                  onClick={() => setShownCount(shownCount + pageSize)}
+                  onClick={() => updateView({ shown: shown + pageSize })}
                 >
                   Show more cocktails
                 </button>
@@ -250,6 +266,15 @@ export function SuggestionsPage() {
             </>
           )}
         </>
+      )}
+      {panelRecipe && (
+        <RecipePanel
+          key={panelRecipe.id}
+          recipe={panelRecipe}
+          suggestionsSearch={toSearchString(view)}
+          markButtons={markButtons(panelRecipe)}
+          error={marksError}
+        />
       )}
     </section>
   );

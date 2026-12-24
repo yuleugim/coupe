@@ -22,7 +22,9 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Tried and favorite recipes:** A user-specific `recipe_marks` table in Supabase, protected by Row Level Security, with one row per user and recipe. Each change saves only the mark that was clicked. The page shows the change right away and undoes it if saving fails.
 - **Matching:** A deterministic TypeScript module ranks ready-to-make cocktails first, then cocktails that use the most ingredients from the bar, then cocktails with the fewest missing required ingredients. Optional ingredients and garnishes are reported separately and do not block a match. Cocktail name and ID provide stable tie-breakers. Aliases come from `ingredients.json` and apply everywhere. Substitutes come from the recipe being checked and apply only to that recipe.
 - **Ingredient search:** Options come from `ingredients.json`. Exact matches are listed first, and matches that come only from a substitute are listed last.
-- **Suggestion search, filters, and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, filters to favorites or recipes not tried yet, and sorts by best match or name. Every word must match. The page draws 60 cocktails at a time. It keeps its view in the URL as `q`, `sort`, `favorites`, and `untried`.
+- **Suggestion search, filters, and sorting:** `src/lib/suggestions.ts` searches cocktail names and ingredients, filters to favorites or recipes not tried yet, and sorts by best match or name. Every word must match. The page draws 60 cocktails at a time. It keeps its view in the URL as `q`, `sort`, `favorites`, `untried`, and `shown` (how many cocktails are drawn).
+- **Recipe panel:** Clicking a suggestion opens the recipe over the list, so people keep their place. The panel leaves out attributions, references, and recipe data, and links to the full page for them. Cards still link to the recipe pages, for search engines and for opening in a new tab. The open panel is a step in the browser's history, so Back closes it, and the address stays that of the list.
+- **Scroll position:** Pages open at their top, and going back or reloading returns to where the page was left. Coupe does this itself, because the browser scrolls before a page has loaded its content. Positions are kept in session storage, for one tab.
 - **Recipe details:** Each page shows the description, preparation, glass, serving style, garnish, servings, measurements, and steps that the source provides. Attributions (who made the drink) and references (where it was published) are separate lists, followed by the data source with its link and reuse note.
 
 ## Where things are
@@ -50,6 +52,8 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `HomeIntro.tsx` — the home page's introduction, repeated in `index.html`.
   - `useBar.ts` and `BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
   - `RecipeArticle.tsx` — a recipe's text, used by the app and by the recipe pages' files.
+  - `RecipePanel.tsx` — the panel that shows a recipe over the suggestions. `RecipeBasics.tsx` is the part it shares with the full page.
+  - `ScrollPosition.tsx` — opens pages at their top and returns to where they were left.
   - `RecipeIcon.tsx` — an icon for each preparation and glass. A test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `src/styles.css` — all styles, with the themes at the top.
 - `public/` — `_headers`, which Cloudflare adds to every page, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
@@ -60,6 +64,8 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `ingredients.ts` — ingredient catalog and name normalization, kept apart so the Worker can use them without the recipes.
 - `matching.ts` — ranking and missing-ingredient calculation, shared with the Worker.
 - `suggestions.ts` — search, filters, and sorting on the suggestions page.
+- `recipePanel.ts` — what the browser's history keeps about the open panel, and which clicks open it.
+- `scrollPositions.ts` — keeps scroll positions for the tab.
 - `savedData.ts` — one interface for a bar and marks, kept in an account or in the browser.
 - `bar.ts` and `recipeMarks.ts` — an account's ingredients, and its tried and favorite marks.
 - `guestStorage.ts` and `guestTransfer.ts` — a guest's data in local storage, and what happens to it at sign-in.

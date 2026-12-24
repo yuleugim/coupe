@@ -135,6 +135,7 @@ describe("suggestion filters", () => {
     expect(await findCardNames()).toEqual(["Margarita"]);
 
     await user.click(screen.getByRole("link", { name: "Margarita" }));
+    await user.click(await screen.findByRole("link", { name: "Full recipe and credits" }));
     await user.click(await screen.findByRole("link", { name: "← Back to suggestions" }));
     expect(await findCardNames()).toEqual(["Margarita"]);
     expect(await findFilter("Favorites")).toHaveAttribute("aria-pressed", "true");

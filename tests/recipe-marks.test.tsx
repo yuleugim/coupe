@@ -49,6 +49,8 @@ describe("tried and favorite recipes", () => {
 
     const card = favorite.closest("article")!;
     await user.click(card.querySelector("a")!);
+    await user.click(await screen.findByRole("link", { name: "Full recipe and credits" }));
+    await screen.findByRole("region", { name: "Recipe data" });
     expect(await findEnabledButton("Favorite: Margarita")).toHaveAttribute("aria-pressed", "true");
     expect(mock.state.marks).toEqual([
       { user_id: mockUser.id, recipe_id: "margarita", tried: false, favorite: true },

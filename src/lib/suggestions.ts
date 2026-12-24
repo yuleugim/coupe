@@ -14,20 +14,27 @@ export function parseSort(value: string | null): SuggestionSort {
   return sortOptions.find((option) => option.value === value)?.value ?? "match";
 }
 
+// Drawing thousands of cards at once makes the page slow, so show some at a time.
+export const pageSize = 60;
+
 export interface SuggestionView {
   query: string;
   sort: SuggestionSort;
   favoritesOnly: boolean;
   untriedOnly: boolean;
+  // How many cocktails are drawn, so going back finds the same list.
+  shown: number;
 }
 
 export function parseView(search: string): SuggestionView {
   const params = new URLSearchParams(search);
+  const shown = Number(params.get("shown"));
   return {
     query: params.get("q") ?? "",
     sort: parseSort(params.get("sort")),
     favoritesOnly: params.get("favorites") === "1",
     untriedOnly: params.get("untried") === "1",
+    shown: Number.isInteger(shown) && shown > pageSize ? shown : pageSize,
   };
 }
 
@@ -38,6 +45,7 @@ export function toSearchString(view: SuggestionView): string {
   if (view.sort !== "match") params.set("sort", view.sort);
   if (view.favoritesOnly) params.set("favorites", "1");
   if (view.untriedOnly) params.set("untried", "1");
+  if (view.shown > pageSize) params.set("shown", String(view.shown));
   const search = params.toString();
   return search ? `?${search}` : "";
 }

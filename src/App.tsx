@@ -2,6 +2,7 @@ import { lazy } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AuthProvider, useAuth } from "./components/AuthProvider";
 import { Layout } from "./components/Layout";
+import { ScrollPosition } from "./components/ScrollPosition";
 import { SessionGate } from "./components/SessionGate";
 import { AgentsPage } from "./pages/AgentsPage";
 import { ConnectedAgentsPage } from "./pages/ConnectedAgentsPage";
@@ -38,6 +39,7 @@ export default function App() {
   return (
     <AuthProvider>
       <BrowserRouter>
+        <ScrollPosition />
         <Routes>
           <Route path="/login" element={<LoginPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />

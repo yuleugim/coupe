@@ -1,21 +1,19 @@
-import { Link, useLocation, useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { RecipeArticle } from "../components/RecipeArticle";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { usePageTitle } from "../components/usePageTitle";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { notFoundPage, recipePage } from "../lib/pages";
+import { getSuggestionsSearch, isPlainClick } from "../lib/recipePanel";
 import { getRecipeById } from "../lib/recipes";
-
-interface RecipeLocationState {
-  suggestionsSearch?: string;
-}
 
 export function RecipeDetailPage() {
   const { recipeId } = useParams();
   const location = useLocation();
+  const navigate = useNavigate();
   const { marks, ready: marksReady, error: marksError, setMark } = useRecipeMarks();
-  const search = (location.state as RecipeLocationState | null)?.suggestionsSearch ?? "";
-  const suggestionsPath = `/suggestions${search}`;
+  const suggestionsSearch = getSuggestionsSearch(location.state);
+  const suggestionsPath = `/suggestions${suggestionsSearch ?? ""}`;
   const recipe = getRecipeById(recipeId);
   usePageTitle((recipe ? recipePage(recipe) : notFoundPage).title);
 
@@ -32,7 +30,20 @@ export function RecipeDetailPage() {
   return (
     <RecipeArticle
       recipe={recipe}
-      backLink={<Link to={suggestionsPath} className="back-link">← Back to suggestions</Link>}
+      backLink={
+        <Link
+          to={suggestionsPath}
+          className="back-link"
+          onClick={(event) => {
+            if (suggestionsSearch === undefined || !isPlainClick(event)) return;
+            // Past the panel that opened this page, to the list as it was left.
+            event.preventDefault();
+            navigate(-2);
+          }}
+        >
+          ← Back to suggestions
+        </Link>
+      }
       markButtons={
         <RecipeMarkButtons
           recipeId={recipe.id}

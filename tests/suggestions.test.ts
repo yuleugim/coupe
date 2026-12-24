@@ -3,6 +3,7 @@ import { rankCocktails } from "../src/lib/matching";
 import { cocktailCatalog } from "../src/lib/recipes";
 import {
   filterMatches,
+  pageSize,
   parseSort,
   parseView,
   searchMatches,
@@ -87,9 +88,11 @@ describe("suggestion search and sorting", () => {
       sort: "name-desc",
       favoritesOnly: true,
       untriedOnly: true,
+      shown: 120,
     } as const;
 
     expect(parseView(toSearchString(view))).toEqual(view);
     expect(toSearchString(parseView(""))).toBe("");
+    expect(parseView("?shown=-5").shown).toBe(pageSize);
   });
 });

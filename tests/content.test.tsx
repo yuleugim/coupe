@@ -157,6 +157,7 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(sorted).toEqual([...sorted].sort((a, b) => b!.localeCompare(a!)));
 
     await user.click(screen.getByRole("link", { name: sorted[0]! }));
+    await user.click(await screen.findByRole("link", { name: "Full recipe and credits" }));
     await user.click(await screen.findByRole("link", { name: "← Back to suggestions" }));
     expect(await screen.findByRole("searchbox", { name: "Search" })).toHaveValue("negroni campari");
     expect(cardNames()).toEqual(sorted);

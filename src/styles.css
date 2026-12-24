@@ -1332,6 +1332,97 @@ button {
   color: var(--muted);
 }
 
+/* Over the page behind it, which stays in place. The dialog itself scrolls. */
+html:has(.recipe-panel[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.recipe-panel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(560px, 100%);
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-left: 1px solid var(--line-strong);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--popup-shadow);
+  animation: panel-from-side 200ms ease-out;
+}
+
+.recipe-panel::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  animation: fade-in 200ms ease-out;
+}
+
+/* Covers the whole dialog, so a click on the dialog itself is one outside it */
+.recipe-panel-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.recipe-panel-header,
+.recipe-panel-footer {
+  position: sticky;
+  z-index: 1;
+  padding: 14px 20px;
+  background: var(--surface-raised);
+}
+
+.recipe-panel-header {
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.recipe-panel-header h2 {
+  min-width: 0;
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+
+.recipe-panel-header .button {
+  flex: none;
+}
+
+.recipe-panel-body {
+  display: grid;
+  gap: 20px;
+  padding: 18px 20px 24px;
+}
+
+.recipe-panel-body h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.recipe-panel-body .tag-list,
+.recipe-panel-body .message {
+  margin: 0;
+}
+
+.recipe-panel-footer {
+  bottom: 0;
+  margin-top: auto;
+  padding-bottom: max(14px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+
+.recipe-panel-footer .button {
+  width: 100%;
+}
+
 @media (max-width: 960px) {
   .suggestion-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1374,6 +1465,17 @@ button {
 }
 
 @media (max-width: 600px) {
+  /* Up from the bottom, with the page still showing above to tap */
+  .recipe-panel {
+    inset: auto 0 0;
+    width: 100%;
+    height: calc(100dvh - 56px);
+    border-top: 1px solid var(--line-strong);
+    border-left: 0;
+    border-radius: var(--radius) var(--radius) 0 0;
+    animation-name: panel-from-bottom;
+  }
+
   .suggestion-list {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1399,6 +1501,26 @@ button {
   to {
     opacity: 1;
     transform: none;
+  }
+}
+
+@keyframes panel-from-side {
+  from {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+}
+
+@keyframes panel-from-bottom {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
   }
 }
 
