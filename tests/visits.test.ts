@@ -14,7 +14,10 @@ describe("counting visits", () => {
     countVisits(null, at("/"));
     expect(scripts()).toEqual([]);
     countVisits(token, at("/recipes/negroni"));
-    expect(scripts()).toEqual([`https://static.cloudflareinsights.com/beacon.min.js?token=${token}`]);
+    expect(scripts()).toEqual(["https://static.cloudflareinsights.com/beacon.min.js"]);
+    const script = document.body.querySelector("script")!;
+    expect(script.type).toBe("module");
+    expect(JSON.parse(script.getAttribute("data-cf-beacon")!)).toEqual({ token });
   });
 
   it("stays off pages that were opened with login details", () => {

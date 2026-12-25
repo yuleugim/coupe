@@ -14,6 +14,8 @@ export function countVisits(token = visitsToken, location = window.location): vo
   if (!token || !mayCount(location)) return;
   const script = document.createElement("script");
   script.type = "module";
-  script.src = `https://static.cloudflareinsights.com/beacon.min.js?token=${token}`;
+  // The same as the script that Cloudflare's dashboard gives.
+  script.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  script.dataset.cfBeacon = JSON.stringify({ token });
   document.body.append(script);
 }
