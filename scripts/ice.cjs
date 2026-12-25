@@ -1,0 +1,88 @@
+// The ice in the finished drink, for the drawing of its glass. Ice that is only for
+// shaking or stirring doesn't count, and a recipe that doesn't say clearly gets none:
+// a glass drawn without ice is better than one with the wrong ice.
+const kinds = ["cubes", "large", "crushed", "blended"];
+
+// Indexotica says how a drink is served (see build-indexotica.cjs).
+const served = {
+  "Up, without ice": null,
+  "Over ice cubes": "cubes",
+  "Over one large ice cube": "large",
+  "Over crushed ice": "crushed",
+  "Blended with ice": "blended"
+};
+
+const someIce = /\b(ice|rocks(?! glass)|large rock|cubes?|cubed)\b/;
+const mixer = /shaker|mixing (glass|tin|vessel)|\btins?\b|blender|pitcher/;
+const blending = /blender|flash[- ]blend|\bblend (all|with|until|at|for)\b|blitz/;
+const vessel = /glass|coupe|flute|goblet|snifter|\bmug|highball|collins|tumbler|\bcup\b|coconut/;
+const pour = /^(?:(?:double|fine|dirty)[- ])*(?:strain|dump)|^pour.*\b(?:into|over|through)\b|^(?:to )?serve/;
+const mix = /^(?:(?:double|fine|dirty|dry|hard)[- ])*(?:shake|stir|swizzle)/;
+const takenOut = /discard|remov/;
+// Ice that isn't what the drink is served over.
+const otherIce = /out of the shaker|back into|ice chips|ice cone|or .?on the rocks/;
+const verbs =
+  "strain|dump|pour|serve|to serve|top|fill|place|garnish|combine|add|shake|stir|build|muddle";
+
+function iceKind(text) {
+  if (/\b(crushed|pebbled?|shaved|cracked)\b[^.]*\bice\b/.test(text)) return "crushed";
+  const large =
+    /\b(large|big|single|one)\b[^.,]*\b(cube|rock|sphere|block|piece)\b(?!s)|large[- ]format|ice (sphere|spear|column)|block ice|\blarge ice\b(?! cubes)|large cubes?\b/;
+  return large.test(text) ? "large" : "cubes";
+}
+
+// One part for each thing to do, so "shake with ice, strain into a coupe" is two.
+function splitSteps(steps) {
+  const start = new RegExp(
+    `(?:,? and |,? then |;|,)?\\s*\\b((?:(?:double|fine|dirty)[- ])*(?:${verbs})\\b)`,
+    "g"
+  );
+  return steps
+    .join(" . ")
+    .toLowerCase()
+    // Some recipes end with how to make an ingredient.
+    .split("## editor")[0]
+    .replace(/\([^)]*without ice[^)]*\)|without( any)? ice|with no ice|no ice/g, " ")
+    .replace(/(sugar|demerara) cubes?|ice cream/g, " ")
+    .replace(start, " | $1")
+    .split(/[|.]/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+function findIce({ steps, method }) {
+  const text = steps.join(" . ").toLowerCase();
+  if (/(serve|glass)[^.]{0,20}(without|no) ice|serve up\b/.test(text)) return null;
+
+  const parts = splitSteps(steps);
+  const usesMixer = parts.some((part) => mixer.test(part) || /strain|shake/.test(part));
+  let inGlass = !usesMixer && parts.some((part) => vessel.test(part));
+  let ice = null;
+  for (const part of parts) {
+    const poured = pour.test(part) && !(mixer.test(part) && !part.includes("strain"));
+    if (poured) inGlass = true;
+    else if (mixer.test(part) || blending.test(part)) inGlass = false;
+    // What was in the glass only measured the ice for the blender.
+    if (blending.test(part)) ice = null;
+    if (!someIce.test(part) || otherIce.test(part)) continue;
+    if (takenOut.test(part)) {
+      ice = null;
+      continue;
+    }
+    const namesGlass = vessel.test(part.replace(/mixing glass(es)?/g, ""));
+    if (poured || (!mixer.test(part) && !blending.test(part) && (inGlass || (namesGlass && !mix.test(part))))) {
+      ice = iceKind(part);
+      inGlass = true;
+    }
+  }
+  if (ice) return ice;
+  return method === "Blend" && /blend|blitz/.test(text) && /\bice\b(?! cream)/.test(text) ? "blended" : null;
+}
+
+function addIce(recipe) {
+  const ice = recipe.servedOn ? served[recipe.servedOn] : findIce(recipe);
+  if (ice === undefined) throw new Error(`Unknown serving style: ${recipe.servedOn}`);
+  return ice ? { ...recipe, ice } : recipe;
+}
+
+module.exports = { addIce, findIce, iceKinds: kinds };

@@ -6,6 +6,7 @@ const { buildIndexoticaRecipes, indexoticaSource } = require("./build-indexotica
 const { buildIngredientRecipes } = require("./build-ingredient-recipes.cjs");
 const { barAssistant, indexotica } = require("./data-sources.cjs");
 const { fetchSource } = require("./fetch-sources.cjs");
+const { addIce } = require("./ice.cjs");
 const { addTastingNotes } = require("./tasting-notes.cjs");
 const { movedPages, removedPages } = require("./iba-pages.json");
 const { addFormerNames, mergeIngredients, setAsideOtherNames } = require("./merge-ingredients.cjs");
@@ -280,7 +281,7 @@ function buildCatalogs(sourceDir, indexoticaDir = null) {
     recipes.push(...buildIndexoticaRecipes(indexoticaDir, recipes, ingredients));
     sources.push(indexoticaSource);
   }
-  const merged = setAsideOtherNames(mergeIngredients(recipes)).map(addTastingNotes);
+  const merged = setAsideOtherNames(mergeIngredients(recipes)).map(addIce).map(addTastingNotes);
   const catalog = buildIngredientCatalog(merged);
   return {
     cocktails: { version: 1, recipes: merged, sources },

@@ -1,6 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
+const { iceKinds } = require("./ice.cjs");
 const { noteNames } = require("./tasting-notes.cjs");
 
 const root = path.resolve(__dirname, "..");
@@ -99,6 +100,7 @@ for (const recipe of catalog.recipes) {
     check(typeof recipe.servedOn === "string" && recipe.servedOn.length > 0, `servedOn missing: ${recipe.id}`);
     check(recipe.references?.length > 0, `references missing: ${recipe.id}`);
   }
+  check(recipe.ice === undefined || iceKinds.includes(recipe.ice), `unknown ice: ${recipe.id}`);
   check(recipe.servings === undefined || (Number.isInteger(recipe.servings) && recipe.servings > 1), `servings must be a whole number above 1: ${recipe.id}`);
   for (const { role, name, url } of recipe.attributions ?? []) {
     check(Boolean(role && name), `attribution needs a role and name: ${recipe.id}`);

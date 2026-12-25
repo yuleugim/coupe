@@ -1,3 +1,6 @@
+import type { Ice } from "../lib/recipes";
+import { GlassIce, slushOver } from "./GlassIce";
+
 // Line drawings on a 24 by 24 grid, named after the values in cocktails.json.
 export const preparationIcons: Record<string, string> = {
   Shake:
@@ -32,7 +35,7 @@ export const glassIcons: Record<string, string> = {
     "M8 3h8c0 3-2 4-2 6s2.5 3 2.5 5.5-2 3.5-4.5 3.5-4.5-1-4.5-3.5S10 11 10 9 8 6 8 3ZM12 18v2.5M8.5 20.5h7",
   Julep:
     "M6.5 9h11l-1.8 12H8.3ZM7 12h10M12 9c0-3.5 1.5-5.5 4.5-6.5C16.7 5.5 15 8 12 9ZM12 9C11 6.5 9.5 5 7 5c.5 2.5 2.5 4 5 4Z",
-  Lowball: "M4.5 7h15l-1.2 13H5.7ZM5 11h14M9.5 13.5h4v4h-4Z",
+  Lowball: "M4.5 7h15l-1.2 13H5.7ZM5 11h14",
   Margarita:
     "M3.5 4h17c0 3.5-3 5-5.5 5.5 0 3-1 4.5-3 4.5s-3-1.5-3-4.5C6.5 9 3.5 7.5 3.5 4ZM12 14v6.5M8 20.5h8",
   "Nick and Nora": "M7 3.5h10c.4 6-1.6 9.5-5 9.5s-5.4-3.5-5-9.5ZM12 13v7.5M8.5 20.5h7",
@@ -68,7 +71,7 @@ export const angularGlasses: Record<string, string> = {
     "M8 3H16L15 6.5L14 9L15.25 11.5L16.5 14.5L15.25 17.25L12 18L8.75 17.25L7.5 14.5L8.75 11.5L10 9L9 6.5L8 3ZM12 18V20.5M8.5 20.5H15.5",
   Julep:
     "M6.5 9H17.5L15.7 21H8.3ZM7 12H17M12 9L13.25 4.75L16.5 2.5L15.5 6.5L12 9ZM12 9L10 6L7 5L8.75 8L12 9Z",
-  Lowball: "M4.5 7H19.5L18.3 20H5.7ZM5 11H19M9.5 13.5H13.5V17.5H9.5Z",
+  Lowball: "M4.5 7H19.5L18.3 20H5.7ZM5 11H19",
   Margarita:
     "M3.5 4H20.5L18.75 8L15 9.5L14.25 13L12 14L9.75 13L9 9.5L5.25 8L3.5 4ZM12 14V20.5M8 20.5H16",
   "Nick and Nora": "M7 3.5H17L16 10.5L12 13L8 10.5L7 3.5ZM12 13V20.5M8.5 20.5H15.5",
@@ -104,26 +107,40 @@ const solidBases: Record<string, number> = { Shot: 17 };
 // Every drawing starts with the outline of what holds the drink.
 const bowlOf = (path: string) => path.slice(0, path.search(/z/i) + 1);
 
+// You can't see into these, so only the ice above the rim shows.
+const opaque = new Set(["Coconut shell", "Copper mug", "Julep", "Tiki"]);
+
+// Crushed ice and a blended drink reach the rim, so the glass has no line for the drink.
+const withoutDrinkLine = (path: string, line: number) =>
+  path
+    .split(/(?=M)/)
+    .filter((part) => !new RegExp(`^M[\\d.]+ ${line}[hH][\\d.]+$`).test(part))
+    .join("");
+
 // The bowl again, filled. The inner svg cuts it off above the drink.
-function Drink({ glass, path }: { glass: string; path: string }) {
+function Drink({ glass, path, top, ice }: { glass: string; path: string; top: number; ice?: Ice }) {
   const bowl = drawnArea(bowlOf(angularGlasses[glass]));
-  const top = drinkLines[glass] ?? bowl.y + bowl.height * 0.24;
   const height = (solidBases[glass] ?? bowl.y + bowl.height) - top;
   return (
     <g className="drink">
       <svg x="0" y={top} width="24" height={height} viewBox={`0 ${top} 24 ${height}`}>
         <path d={bowlOf(path)} />
       </svg>
+      {ice === "blended" && <path d={slushOver(bowlOf(angularGlasses[glass]))} />}
     </g>
   );
 }
 
 // The glass of a card, standing on the card's lower edge. The light on the shelf is its
 // drink, so it has the shape of the glass and needs no size or position in styles.css.
-export function CardGlass({ glass }: { glass: string }) {
+export function CardGlass({ glass, ice }: { glass: string; ice?: Ice }) {
   const path = glassIcons[glass];
   if (!path) return null;
   const { x, y, width, height } = drawnArea(angularGlasses[glass]);
+  const bowl = drawnArea(bowlOf(angularGlasses[glass]));
+  const line = drinkLines[glass];
+  const full = (ice === "crushed" || ice === "blended") && !opaque.has(glass);
+  const surface = full ? bowl.y : (line ?? bowl.y + bowl.height * 0.24);
   return (
     <svg
       className="card-glass"
@@ -137,8 +154,18 @@ export function CardGlass({ glass }: { glass: string }) {
         { look: "cyberpunk-only", drawing: angularGlasses[glass] },
       ].map(({ look, drawing }) => (
         <g key={look} className={look}>
-          <Drink glass={glass} path={drawing} />
-          <path d={drawing} />
+          <Drink glass={glass} path={drawing} top={surface} ice={ice} />
+          {ice && (
+            <GlassIce
+              ice={ice}
+              bowl={bowlOf(drawing)}
+              // The same bowl without curves, which can be measured
+              shape={bowlOf(angularGlasses[glass])}
+              surface={surface}
+              opaque={opaque.has(glass)}
+            />
+          )}
+          <path d={full && line ? withoutDrinkLine(drawing, line) : drawing} />
         </g>
       ))}
     </svg>

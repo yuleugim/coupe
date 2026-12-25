@@ -54,6 +54,7 @@
   --success: #6cf2c0;
   --icon: var(--accent);
   --drink: #a8339a;
+  --ice: color-mix(in srgb, #dffaff 70%, var(--drink));
   --ready: var(--highlight-strong);
   --ready-dot: var(--highlight-strong);
   --quote-line: var(--highlight);
@@ -184,6 +185,7 @@
   --disabled-text: #655e58;
   --shelf: #5b3420;
   --drink: #f6b95a;
+  --ice: #fffaf0;
   --panel-shadow: 0 1px 2px rgba(50, 28, 16, 0.16), 0 10px 22px rgba(50, 28, 16, 0.2);
   --popup-shadow: 0 12px 28px rgba(50, 28, 16, 0.3);
 }
@@ -226,6 +228,7 @@
   --disabled-text: #a39b94;
   --shelf: #a8783c;
   --drink: #b5732b;
+  --ice: color-mix(in srgb, #fff 72%, var(--drink));
   --panel-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 26px rgba(0, 0, 0, 0.6);
   --popup-shadow: 0 14px 30px rgba(0, 0, 0, 0.65);
 }
@@ -2756,6 +2759,46 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   fill: var(--drink);
   stroke: none;
   filter: drop-shadow(0 0 1.6px var(--drink));
+}
+
+/* The ice in it, without outlines (src/components/GlassIce.tsx) */
+.card-glass .ice {
+  fill: var(--ice);
+  stroke: none;
+}
+
+.ice-cube {
+  rx: 0.6px;
+  fill-opacity: 0.82;
+}
+
+[data-theme="cyberpunk"] .ice-cube {
+  rx: 0;
+}
+
+.card-glass .ice-back {
+  fill: var(--drink);
+}
+
+.shard-1 {
+  fill-opacity: 0.3;
+}
+
+.shard-2 {
+  fill-opacity: 0.42;
+}
+
+.shard-3 {
+  fill-opacity: 0.55;
+}
+
+/* Darker on the pale cards of Light, where it would hardly show */
+.slush {
+  fill-opacity: 0.6;
+}
+
+[data-theme="light"] .slush {
+  fill-opacity: 0.28;
 }
 
 @container (max-width: 356px) {

@@ -1,0 +1,62 @@
+import { render } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
+import { CardGlass, glassIcons } from "../src/components/RecipeIcon";
+import { cocktails, type Ice } from "../src/lib/recipes";
+
+const kinds: Ice[] = ["cubes", "large", "crushed", "blended"];
+
+describe("the ice in a card's glass", () => {
+  const draw = (glass: string, ice?: Ice) => render(<CardGlass glass={glass} ice={ice} />).container;
+
+  it("draws none unless the recipe has some", () => {
+    expect(draw("Lowball").querySelector(".ice")).toBeNull();
+    // It used to have a cube whatever the recipe said.
+    expect(glassIcons.Lowball).toBe("M4.5 7h15l-1.2 13H5.7ZM5 11h14");
+  });
+
+  it("draws every kind in every glass, in both looks", () => {
+    for (const glass of Object.keys(glassIcons)) {
+      for (const ice of kinds) {
+        const { container, unmount } = render(<CardGlass glass={glass} ice={ice} />);
+        const groups = container.querySelectorAll(".ice");
+        expect(groups, `${ice} in ${glass}`).toHaveLength(2);
+        for (const group of groups) {
+          expect(group.querySelector("rect, path.slush, path.shard"), `${ice} in ${glass}`).not.toBeNull();
+          expect(group.innerHTML, `${ice} in ${glass}`).not.toMatch(/NaN|Infinity/);
+        }
+        unmount();
+      }
+    }
+  });
+
+  it("draws one large cube, or at least two small ones", () => {
+    for (const glass of Object.keys(glassIcons)) {
+      const count = (ice: Ice) => draw(glass, ice).querySelectorAll(".back-bar-only .ice-cube").length;
+      expect(count("large"), glass).toBe(1);
+      expect(count("cubes"), glass).toBeGreaterThan(1);
+    }
+  });
+
+  it("cuts crushed ice off at the glass, each with its own shape", () => {
+    const { container } = render(
+      <>
+        <CardGlass glass="Lowball" ice="crushed" />
+        <CardGlass glass="Coupe" ice="crushed" />
+      </>,
+    );
+    const ids = [...container.querySelectorAll("clipPath")].map(({ id }) => id);
+    expect(new Set(ids).size).toBe(4);
+    for (const id of ids) expect(container.querySelector(`[clip-path="url(#${id})"]`)).not.toBeNull();
+    expect(container.querySelector("clipPath path")).toHaveAttribute("d", "M4.5 7h15l-1.2 13H5.7Z");
+  });
+
+  it("fills the glass to the rim with crushed ice, and shows no line for the drink", () => {
+    const outline = (ice?: Ice) => draw("Highball", ice).querySelector(".back-bar-only > path")!.getAttribute("d");
+    expect(outline("cubes")).toBe(glassIcons.Highball);
+    expect(outline("crushed")).toBe("M7 3h10l-.7 18H7.7Z");
+  });
+
+  it("only knows kinds of ice that can be drawn", () => {
+    for (const { id, ice } of cocktails) if (ice) expect(kinds, id).toContain(ice);
+  });
+});

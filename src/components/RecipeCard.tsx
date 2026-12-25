@@ -69,7 +69,7 @@ export function RecipeCard({
           {status ?? (ready ? "Ready to make" : `${missingRequired.length} missing`)}
         </span>
         {markButtons}
-        <CardGlass glass={recipe.glass} />
+        <CardGlass glass={recipe.glass} ice={recipe.ice} />
       </div>
     </article>
   );

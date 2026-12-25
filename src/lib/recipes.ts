@@ -62,6 +62,9 @@ export interface TastingNote {
   estimated: boolean;
 }
 
+// Ice in the finished drink.
+export type Ice = "cubes" | "large" | "crushed" | "blended";
+
 export interface Cocktail {
   id: string;
   name: string;
@@ -73,6 +76,8 @@ export interface Cocktail {
   glass: string;
   // Ice and serving style. Only Indexotica recipes have it.
   servedOn?: string;
+  // For the drawing. Missing when there is none, and when the recipe doesn't say.
+  ice?: Ice;
   // How many drinks the amounts make, when it is more than one.
   servings?: number;
   garnish: string;

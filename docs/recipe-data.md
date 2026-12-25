@@ -37,6 +37,7 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 - Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle, as described under [Brands](#brands), and searching for the bottle finds the ingredient.
 - An ingredient that matches nothing in Coupe becomes a new ingredient.
 - Steps for Indexotica's book recipes, and for its recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied.
+- `scripts/ice.cjs` adds the ice in the finished drink, for the drawing of its glass. Indexotica has a serving style for every recipe. For Bar Assistant it reads the steps, and leaves out ice that is only for shaking or stirring. A recipe that doesn't say clearly gets no ice, because a glass drawn without ice is better than one with the wrong ice.
 - Indexotica has no garnish field. `scripts/indexotica-garnish.cjs` takes only the garnish from the written instructions. It is missing when a recipe has no instructions or they don't name one.
 - Both sources give attributions (who made a drink) and references (where it was published), which are stored apart. Only Bar Assistant has descriptions, and only Indexotica says how a drink is served and how many servings a recipe makes.
 
