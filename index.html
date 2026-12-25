@@ -24,6 +24,8 @@
           theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         }
         document.documentElement.dataset.theme = theme;
+        // The theme's --bg, in case something shows before the styles arrive. They take over from it.
+        document.documentElement.style.backgroundColor = { light: "#e3dad1", dark: "#1a120d", cyberpunk: "#05080f" }[theme];
         // Phones leave out the introduction for people who have a bar, as the page will.
         try {
           if (JSON.parse(localStorage.getItem("coupe-guest")).ingredients.length > 0) {
@@ -34,12 +36,14 @@
         if (location.pathname !== "/") document.documentElement.dataset.innerPage = "";
       })();
     </script>
+    <!-- Linked here, not imported in main.tsx, so the page waits for its styles in development too. -->
+    <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
     <!-- Shown until Coupe has loaded. Keep it the same as HomePlaceholder in src/components/HomeIntro.tsx. The build puts other text here for other pages. -->
     <div id="root">
       <div class="app-shell page-placeholder">
-        <header class="app-header"><a class="brand" href="/"><svg class="brand-icon back-bar-only" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17c0 4.5-4 7-8.5 7s-8.5-2.5-8.5-7ZM12 12v8.5M8 20.5h8"></path></svg>Coupe</a></header>
+        <header class="app-header"><a class="brand" href="/"><svg class="brand-icon back-bar-only" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17c0 4.5-4 7-8.5 7s-8.5-2.5-8.5-7ZM12 12v8.5M8 20.5h8"></path></svg>Coupe</a></header>
         <main class="app-main">
           <div class="home-intro">
             <p class="eyebrow">Your home bar</p>

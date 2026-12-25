@@ -132,6 +132,14 @@ describe("script that sets the theme before the page draws", () => {
 describe("theme colors", () => {
   const css = readFileSync(resolve(process.cwd(), "src/styles.css"), "utf8");
 
+  it.each(["light", "dark", "cyberpunk"])("starts %s in its own background color", (theme) => {
+    const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
+    expect(html).toContain(`${theme}: "${tokens(theme).bg}"`);
+    // Before the scripts, so that nothing is drawn without styles.
+    expect(html).toContain('<link rel="stylesheet" href="/src/styles.css" />');
+    expect(html).toMatch(/<svg class="brand-icon[^>]* width="26" height="26"/);
+  });
+
   function tokens(theme: string): Record<string, string> {
     // The last block is the theme's own; an earlier one holds what light and dark share.
     const blocks = [...css.matchAll(new RegExp(`\\[data-theme="${theme}"\\] \\{([\\s\\S]*?)\\n\\}`, "g"))];

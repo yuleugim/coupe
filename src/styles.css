@@ -237,6 +237,8 @@
 }
 
 :root {
+  /* Ends the plain color that index.html sets until these styles arrive */
+  background-color: transparent !important;
   color-scheme: var(--scheme);
 }
 
@@ -2631,9 +2633,21 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
   .suggestion-card {
     overflow: hidden;
-    padding: 18px 18px 0;
-    border-bottom: 6px solid var(--shelf);
-    background: var(--surface-raised);
+    padding: 18px 18px 6px;
+    background: linear-gradient(var(--shelf) 0 0) bottom / 100% 6px no-repeat var(--surface-raised);
+  }
+
+  /* The shelf is a band inside the card's own shape, not a border, which would thin out
+     around the corners. The outline has the shelf's color there, so the two meet. */
+  .suggestion-card::before,
+  .suggestion-card:hover::before {
+    background:
+      linear-gradient(var(--shelf) 0 0) bottom / 100% 6px no-repeat,
+      linear-gradient(var(--card-outline, var(--card-edge)) 0 0);
+  }
+
+  .suggestion-card:hover {
+    --card-outline: var(--accent);
   }
 
   .suggestion-card :is(h2, h3) {
@@ -2700,6 +2714,8 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 .suggestion-footer {
   --footer-inset: 0px;
   --footer-raise: 0px;
+  --glass-size: 84px;
+  --glass-right: 14px;
   position: relative;
   justify-content: flex-start;
   gap: 10px;
@@ -2720,10 +2736,10 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
 .card-glass {
   position: absolute;
-  right: calc(14px - var(--footer-inset));
+  right: calc(var(--glass-right) - var(--footer-inset));
   bottom: calc(1px - var(--footer-raise));
-  width: 84px;
-  height: 84px;
+  width: var(--glass-size);
+  height: var(--glass-size);
   fill: none;
   stroke: var(--icon);
   stroke-width: 1;
@@ -2732,21 +2748,24 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   pointer-events: none;
 }
 
-/* The light behind the glass, and behind the text */
+/* The light behind the glass. It is as wide as the glass plus the room on its right, twice,
+   so it is centered on the glass at every size and ends where the card does. */
 .suggestion-footer:has(.card-glass)::before {
   content: "";
   position: absolute;
   right: calc(0px - var(--footer-inset));
   bottom: calc(0px - var(--footer-raise));
   z-index: -1;
-  width: 180px;
-  height: 150px;
-  background: radial-gradient(ellipse 60% 80% at 62% 100%, var(--glow), transparent 72%);
+  width: calc(var(--glass-size) + 2 * var(--glass-right));
+  height: calc(var(--glass-size) * 1.2);
+  background: radial-gradient(50% 100% at 50% 100%, var(--glow), transparent);
   pointer-events: none;
 }
 
 @container (max-width: 356px) {
   .suggestion-footer {
+    --glass-size: 68px;
+    --glass-right: 8px;
     gap: 4px;
   }
 
@@ -2756,12 +2775,6 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
   .mark-icons .toggle-button {
     width: 40px;
-  }
-
-  .card-glass {
-    right: calc(8px - var(--footer-inset));
-    width: 68px;
-    height: 68px;
   }
 
   .suggestion-card:has(.card-glass) :is(p, .card-details) {

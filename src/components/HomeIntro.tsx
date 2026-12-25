@@ -5,7 +5,7 @@ import { glassIcons } from "./RecipeIcon";
 export function BrandName() {
   return (
     <>
-      <svg className="brand-icon back-bar-only" viewBox="0 0 24 24" aria-hidden="true">
+      <svg className="brand-icon back-bar-only" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
         <path d={glassIcons.Coupe} />
       </svg>
       Coupe

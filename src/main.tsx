@@ -5,7 +5,6 @@ import { startInstall } from "./lib/install";
 import { startMeasures } from "./lib/measures";
 import { startTheme } from "./lib/theme";
 import { reloadWhenPartIsGone } from "./lib/updates";
-import "./styles.css";
 
 startTheme();
 startMeasures();
