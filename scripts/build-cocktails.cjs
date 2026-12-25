@@ -7,6 +7,7 @@ const { buildIngredientRecipes } = require("./build-ingredient-recipes.cjs");
 const { barAssistant, indexotica } = require("./data-sources.cjs");
 const { fetchSource } = require("./fetch-sources.cjs");
 const { addTastingNotes } = require("./tasting-notes.cjs");
+const { movedPages, removedPages } = require("./iba-pages.json");
 const { addFormerNames, mergeIngredients, setAsideOtherNames } = require("./merge-ingredients.cjs");
 
 const defaultOutputDir = path.resolve(__dirname, "../src/data");
@@ -61,7 +62,8 @@ function buildReferences({ source }) {
       type: site === "youtube.com" ? "Video" : "Website",
       title: site === "iba-world.com" ? "IBA" : site,
       detail: null,
-      url: text
+      // A page that is gone still gets the credit, without a link.
+      url: removedPages.includes(text) ? null : (movedPages[text] ?? text)
     }
   ];
 }

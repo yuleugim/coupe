@@ -38,7 +38,7 @@ Log only names and numbers of Coupe's own, through `worker/log.ts`. Never log wh
 `src/lib/reportErrors.ts` sends errors that nothing in Coupe handled to `/api/errors`, and the Worker logs them. A report has the kind of error, the places in the code, the kind of page (such as `/recipes/:id`, not which recipe), the browser, the operating system, and the version, which is the name of the site's main file.
 
 - Each tab sends an error once, and at most five in total. Errors of browser extensions, lost connections, and anything offline are left out.
-- The Worker accepts only values that Coupe itself could have sent, and about 10 reports a minute from one visitor. That limit is under `ratelimits` in `wrangler.jsonc`.
+- The Worker accepts only values that Coupe itself could have sent, and limits how many reports it takes from one visitor. The limit is loose: it is set to 10 a minute, under `ratelimits` in `wrangler.jsonc`, but Cloudflare counts approximately, so several times as many can arrive before it applies.
 - `npm run dev` sends nothing.
 
 To find a place such as `index-B8IFTi1M.js:12:3456` in the source code:

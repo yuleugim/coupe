@@ -1,0 +1,13 @@
+{
+  "movedPages": {
+    "https://iba-world.com/692/": "https://iba-world.com/iba-cocktail/aviation/",
+    "https://iba-world.com/cachanchara/": "https://iba-world.com/iba-cocktail/canchanchara/",
+    "https://iba-world.com/long-island-ice-tea/": "https://iba-world.com/iba-cocktail/long-island-iced-tea/",
+    "https://iba-world.com/southside/": "https://iba-world.com/iba-cocktail/south-side/"
+  },
+  "removedPages": [
+    "https://iba-world.com/barracuda/",
+    "https://iba-world.com/golden-dream/",
+    "https://iba-world.com/yellow-bird/"
+  ]
+}

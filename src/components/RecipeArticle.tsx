@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { Cocktail } from "../lib/recipes";
+import { getShownTags, type Cocktail } from "../lib/recipes";
 import { RecipeBasics } from "./RecipeBasics";
 import { TastingNotes } from "./TastingNotes";
 
@@ -19,6 +19,7 @@ export function RecipeArticle({
   ...shown
 }: RecipeArticleProps) {
   const { source, attributions, references } = recipe;
+  const tags = getShownTags(recipe);
 
   return (
     <article className="recipe-detail" aria-labelledby="recipe-title">
@@ -29,7 +30,7 @@ export function RecipeArticle({
           <h1 id="recipe-title">{recipe.name}</h1>
           <TastingNotes notes={recipe.tastingNotes} />
         </div>
-        {recipe.tags.length > 0 && <p className="tag-list">{recipe.tags.join(" · ")}</p>}
+        {tags.length > 0 && <p className="tag-list">{tags.join(" · ")}</p>}
       </header>
 
       <RecipeBasics recipe={recipe} heading="h2" {...shown} />

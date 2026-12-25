@@ -122,6 +122,13 @@ export interface CocktailCatalog {
   sources: CatalogSource[];
 }
 
+// The references credit the IBA, so its tag and categories aren't shown.
+const ibaTags = ["IBA Cocktail", "The Unforgettables", "Contemporary Classics", "New Era Drinks"];
+
+export function getShownTags({ tags }: Pick<Cocktail, "tags">): string[] {
+  return tags.filter((tag) => !ibaTags.includes(tag));
+}
+
 export const cocktailCatalog = catalogJson as CocktailCatalog;
 export const cocktails = cocktailCatalog.recipes;
 

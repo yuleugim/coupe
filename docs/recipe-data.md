@@ -42,6 +42,12 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 
 To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
 
+## IBA cocktails
+
+Bar Assistant tags 89 recipes "IBA Cocktail", with a category such as The Unforgettables and a link to the International Bartenders Association. Coupe credits the IBA with that link, under **References**. It doesn't show the tag or the categories, but search pages depend on the tag, so keep it in the data.
+
+`scripts/iba-pages.json` corrects links that no longer open, as checked on December 25, 2026. `movedPages` has the new address of a page that moved, and `removedPages` lists pages that are gone, whose recipes credit the IBA without a link. To change one, edit the file and run `npm run build:data`.
+
 ## Brands
 
 A brand that is a version of a common ingredient is listed as that ingredient, so any version counts as having it. The brand stays on the recipe as the ingredient's `variant`, which the site shows as "Recipe specifies Cointreau" and agents get as `recipe_specifies`. Steps keep the source's wording.
