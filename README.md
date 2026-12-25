@@ -1,6 +1,6 @@
 # Coupe
 
-Coupe finds cocktails that people can make from the ingredients in their home bar. It runs at <https://coupe.migueluy.workers.dev>. Visitors can use it right away without an account, with the bar saved in their browser, or sign in with Google to keep the bar in an account. AI agents can use it too.
+Coupe finds cocktails that people can make from the ingredients in their home bar. It runs at <https://coupe.migueluy.workers.dev>. Visitors can use it right away without an account, with the bar saved in their browser, or sign in with Google to keep the bar in an account. It can be installed on a phone or computer, where it also opens without a connection. AI agents can use it too.
 
 It is built with Vite, React, and TypeScript, has 2,918 recipes from two open collections, and uses Supabase for sign-in and saved data. A Cloudflare Worker serves the site, saves changes, and answers AI agents.
 
@@ -54,7 +54,7 @@ You need Node.js 22.22.2 or later in version 22, 24.15 or later in version 24, o
 
 | Command | What it does |
 | --- | --- |
-| `npm run dev` | Runs the app and the save endpoint. It doesn't run the endpoint for AI agents or make the page files |
+| `npm run dev` | Runs the app and the save endpoint. It doesn't run the endpoint for AI agents, make the page files, or open offline |
 | `npm test` | Runs the tests with Vitest |
 | `npm run validate:cocktails` | Checks both recipe catalogs: their structure, ingredient names, ranking examples, credits, and license notices |
 | `npm run build` | Checks the types, then builds the site into `dist` and the Worker into `dist-worker` |
@@ -63,7 +63,7 @@ You need Node.js 22.22.2 or later in version 22, 24.15 or later in version 24, o
 
 The commands for recipe data are in [Recipe data](docs/recipe-data.md#commands).
 
-The build warns about one large chunk. That is the recipe catalog, about 5 MB (645 kB gzip), which loads after the home page's introduction.
+The build warns about large chunks. The largest is the recipe catalog, about 5 MB (650 kB gzip), which loads after the home page's introduction.
 
 ## License
 

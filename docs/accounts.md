@@ -23,6 +23,8 @@ An account comes before data in the browser. When a guest signs in:
 - If the account has a bar, a shopping list, or marks, Coupe uses those. The guest's data stays in the browser, unused, until someone uses Coupe signed out there again.
 - If the account is empty, Coupe copies the guest's data into it through the save endpoint and then removes it from the browser. If the copy is interrupted, it continues on the next visit.
 
+The installed app also keeps a copy of an account for opening it offline; see [Installed app](website.md#installed-app).
+
 ## Saving changes
 
 The app reads an account's data from Supabase directly, but saves through an endpoint in the same Cloudflare Worker that serves the site. The code is in `worker/handleRequest.ts`.

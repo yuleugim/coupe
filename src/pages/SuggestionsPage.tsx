@@ -35,7 +35,7 @@ export function SuggestionsPage() {
   usePageTitle(pages[isGuest ? "/" : "/suggestions"].title);
   const bar = useBar();
   const { ingredients, loading, error } = bar;
-  const { marks, ready: marksReady, error: marksError, noteStates, setMark } = useRecipeMarks();
+  const { marks, ready: marksReady, readOnly, error: marksError, noteStates, setMark } = useRecipeMarks();
   const location = useLocation();
   const navigate = useNavigate();
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
@@ -86,7 +86,7 @@ export function SuggestionsPage() {
         recipeName={recipe.name}
         tried={marks.get(recipe.id)?.tried ?? false}
         favorite={marks.get(recipe.id)?.favorite ?? false}
-        disabled={!marksReady}
+        disabled={!marksReady || readOnly}
         iconsOnly={iconsOnly}
         onToggle={setMark}
       />

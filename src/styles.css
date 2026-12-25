@@ -240,6 +240,27 @@ a:hover {
   grid-row: 4;
 }
 
+.app-notices {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.app-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.app-notice p {
+  margin: 0;
+}
+
+.app-notice .button {
+  flex: none;
+}
+
 /* Above the page, so the settings panel covers it */
 .app-header {
   position: relative;
@@ -405,6 +426,16 @@ a:hover {
 
 .theme-swatch::after {
   background: var(--highlight);
+}
+
+.settings-install {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.settings-install .button {
+  width: 100%;
 }
 
 .settings-link {
@@ -2317,6 +2348,10 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 
   .app-main {
     padding: 24px 16px 40px;
+  }
+
+  .app-notices {
+    padding: 0 16px;
   }
 
   .page-heading,

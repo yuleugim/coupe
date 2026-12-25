@@ -9,7 +9,7 @@ export function AddIngredientForm({ bar }: { bar: Bar }) {
   const [selected, setSelected] = useState<IngredientOption | null>(null);
   const savedNames = bar.ingredients.map(({ normalized_name }) => toCanonicalName(normalized_name));
   const isDuplicate = selected !== null && savedNames.includes(selected.value);
-  const disabled = bar.loading || bar.saving;
+  const disabled = bar.loading || bar.locked;
 
   async function handleAdd(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -71,7 +71,7 @@ export function BarIngredientList({ bar, compact = false }: { bar: Bar; compact?
             className="button button-small button-secondary"
             type="button"
             onClick={() => void bar.remove(ingredient.id)}
-            disabled={bar.saving}
+            disabled={bar.locked}
             aria-label={`Remove ${ingredient.name}`}
           >
             {compact ? "×" : "Remove"}

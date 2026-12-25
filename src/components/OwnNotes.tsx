@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { maxNoteLength, maxRating, noMarks, type RecipeMarks } from "../lib/recipeMarks";
 import { useAuth } from "./AuthProvider";
+import { useReadOnly } from "./useReadOnly";
 import type { NoteState, SetRecipeMark } from "./useRecipeMarks";
 
 const starPath = "m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1-5.4-3-5.4 3 1.1-6.1-4.5-4.2 6.1-.8Z";
@@ -40,10 +41,11 @@ function Rating({ rating, onChange }: {
   onChange: (rating: number | null) => void;
 }) {
   const name = useId();
+  const readOnly = useReadOnly();
   const group = useRef<HTMLFieldSetElement>(null);
 
   return (
-    <fieldset ref={group} className="rating">
+    <fieldset ref={group} className="rating" disabled={readOnly}>
       <legend>Your rating</legend>
       <div className="rating-stars">
         {stars.map((star) => (
@@ -86,6 +88,7 @@ function Note({ note, state, onSave, onWriting }: {
   onWriting: (writing: boolean) => void;
 }) {
   const { isGuest } = useAuth();
+  const readOnly = useReadOnly();
   const id = useId();
   const [text, setText] = useState(note);
   const unsaved = useRef<string | null>(null);
@@ -106,6 +109,7 @@ function Note({ note, state, onSave, onWriting }: {
         id={id}
         rows={2}
         maxLength={maxNoteLength}
+        readOnly={readOnly}
         placeholder="Such as “less syrup next time”"
         aria-describedby={`${id}-hint`}
         value={text}

@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useAccountReloads } from "../lib/connection";
 import {
   noMarks,
   type RecipeMark,
   type RecipeMarks,
   type RecipeMarksById,
 } from "../lib/recipeMarks";
+import { useReadOnly } from "./useReadOnly";
 import { useSavedData } from "./useSavedData";
 
 export type SetRecipeMark = <Mark extends RecipeMark>(
@@ -21,6 +23,9 @@ const saves = new Map<string, Promise<void>>();
 
 export function useRecipeMarks() {
   const savedData = useSavedData();
+  const readOnly = useReadOnly();
+  const reloads = useAccountReloads();
+  const loadedFrom = useRef<typeof savedData>(null);
   const [marks, setMarks] = useState<RecipeMarksById>(new Map());
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -32,14 +37,18 @@ export function useRecipeMarks() {
     if (!savedData) return;
 
     let active = true;
-    setReady(false);
+    // Loading the same account again keeps the page, and a note being written, as they are.
+    if (loadedFrom.current !== savedData) {
+      loadedFrom.current = savedData;
+      setReady(false);
+      setNoteStates(new Map());
+    }
     Promise.allSettled(saves.values())
       .then(() => savedData.listMarks())
       .then((loaded) => {
         if (!active) return;
         saved.current = new Map(loaded);
         setMarks(loaded);
-        setNoteStates(new Map());
         setError(null);
         setReady(true);
       })
@@ -49,7 +58,7 @@ export function useRecipeMarks() {
     return () => {
       active = false;
     };
-  }, [savedData]);
+  }, [savedData, reloads]);
 
   // Shows the change right away. If saving fails, it is undone, except for a
   // note, because nobody wants to write that again.
@@ -108,5 +117,5 @@ export function useRecipeMarks() {
     [savedData],
   );
 
-  return { marks, ready, error, noteStates, setMark };
+  return { marks, ready, readOnly, error, noteStates, setMark };
 }

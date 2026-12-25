@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { install, useInstallWay } from "../lib/install";
 import { chooseMeasures, type Measures } from "../lib/measures";
 import { chooseTheme, currentThemeChoice, type Theme, type ThemeChoice } from "../lib/theme";
 import { useDropdown } from "./useDropdown";
@@ -22,6 +23,7 @@ export function Settings({ signedIn = false }: { signedIn?: boolean }) {
   const { open, setOpen, container, button } = useDropdown();
   const [theme, setTheme] = useState(currentThemeChoice);
   const measures = useMeasures();
+  const installWay = useInstallWay();
   const [error, setError] = useState<string | null>(null);
 
   function save(choose: () => void) {
@@ -98,6 +100,27 @@ export function Settings({ signedIn = false }: { signedIn?: boolean }) {
             <p className="message message-error" role="alert">{error}</p>
           ) : (
             <p className="settings-note">Saved in this browser only.</p>
+          )}
+          {installWay === "button" && (
+            <div className="settings-install">
+              <button className="button button-secondary" type="button" onClick={() => void install()}>
+                Install Coupe
+              </button>
+              <p className="settings-note">Adds an icon that also opens without a connection.</p>
+            </div>
+          )}
+          {installWay === "share-menu" && (
+            <div className="settings-install">
+              <p>
+                To install Coupe, tap your browser's Share button, then <strong>Add to Home Screen</strong>. It
+                also opens without a connection.
+              </p>
+              {!signedIn && (
+                <p className="settings-note">
+                  The installed app starts with an empty bar. Sign in here and there to use the same one.
+                </p>
+              )}
+            </div>
           )}
           {signedIn && (
             <p className="settings-link">

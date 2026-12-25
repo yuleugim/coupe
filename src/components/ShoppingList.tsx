@@ -15,7 +15,7 @@ export function ShoppingList({ bar }: { bar: Bar }) {
   const [ticked, setTicked] = useState<string | null>(null);
   const [moved, setMoved] = useState<ShoppingItem | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
-  const { shopping, shoppingError, saving } = bar;
+  const { shopping, shoppingError, locked } = bar;
   const movedToBar =
     moved && bar.ingredients.find(({ normalized_name }) => normalized_name === moved.normalized_name);
   if (shopping.length === 0 && !movedToBar && !shoppingError) return null;
@@ -59,7 +59,7 @@ export function ShoppingList({ bar }: { bar: Bar }) {
                   <input
                     type="checkbox"
                     checked={ticked === item.id}
-                    disabled={saving}
+                    disabled={locked}
                     onChange={() => void tickOff(item)}
                   />
                   {item.name}
@@ -67,7 +67,7 @@ export function ShoppingList({ bar }: { bar: Bar }) {
                 <button
                   className="button button-small button-secondary"
                   type="button"
-                  disabled={saving}
+                  disabled={locked}
                   aria-label={`Remove ${item.name} from your shopping list`}
                   onClick={() => void remove(item)}
                 >
@@ -84,7 +84,7 @@ export function ShoppingList({ bar }: { bar: Bar }) {
           <button
             className="button button-link"
             type="button"
-            disabled={saving}
+            disabled={locked}
             onClick={() => void undo(moved, movedToBar.id)}
           >
             Undo
@@ -144,7 +144,7 @@ export function AddToShoppingList({ names, bar }: { names: string[]; bar: Bar })
         <button
           className="button button-secondary"
           type="button"
-          disabled={bar.saving}
+          disabled={bar.locked}
           onClick={() => void add()}
         >
           Add to shopping list

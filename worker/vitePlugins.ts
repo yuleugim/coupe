@@ -6,6 +6,7 @@ import { isAlwaysAvailable } from "../src/lib/alwaysAvailable.ts";
 import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "./agentRecipe.ts";
 import { toIndexedRecipe } from "./recipeIndex.ts";
+import { createServiceWorker } from "./serviceWorkerFile.ts";
 
 const moduleId = "virtual:saveable-items";
 const recipeIndexId = "virtual:recipe-index";
@@ -56,6 +57,30 @@ export function pageFiles(): Plugin {
           if (fileName === "index.html") index.source = source;
           else this.emitFile({ type: "asset", fileName, source });
         }
+      },
+    },
+  };
+}
+
+// Writes the service worker for the installed app. Goes after pageFiles, which
+// finishes index.html.
+export function offlineApp(): Plugin {
+  return {
+    name: "coupe-offline-app",
+    apply: "build",
+    generateBundle: {
+      order: "post",
+      handler(_options, bundle) {
+        const index = bundle["index.html"];
+        // The build of the endpoint has no pages.
+        if (index?.type !== "asset") return;
+        const files = Object.keys(bundle)
+          .filter((name) => name.startsWith("assets/"))
+          .sort()
+          .map((name) => `/${name}`);
+        const code = readFileSync(new URL("../src/serviceWorker.js", import.meta.url), "utf8");
+        const source = createServiceWorker(code, files, String(index.source));
+        this.emitFile({ type: "asset", fileName: "sw.js", source });
       },
     },
   };

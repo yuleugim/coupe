@@ -1,14 +1,19 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { BarIngredient } from "../lib/bar";
+import { useAccountReloads } from "../lib/connection";
 import { toBarNames, toCanonicalName } from "../lib/matching";
 import type { IngredientOption } from "../lib/recipes";
 import type { NewShoppingItem, ShoppingItem } from "../lib/shoppingList";
+import { useReadOnly } from "./useReadOnly";
 import { useSavedData } from "./useSavedData";
 
 // The ingredients someone has and those on their shopping list, together because
 // what gets into the bar leaves the list.
 export function useBar() {
   const savedData = useSavedData();
+  const readOnly = useReadOnly();
+  const reloads = useAccountReloads();
+  const loadedFrom = useRef<typeof savedData>(null);
   const [ingredients, setIngredients] = useState<BarIngredient[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -26,10 +31,14 @@ export function useBar() {
     }
 
     let active = true;
-    setLoading(true);
+    // Loading the same account again keeps the page as it is until that is done.
+    if (loadedFrom.current !== savedData) {
+      loadedFrom.current = savedData;
+      setLoading(true);
+      setBarLoaded(false);
+      setSavedShopping(null);
+    }
     setError(null);
-    setBarLoaded(false);
-    setSavedShopping(null);
     setShoppingError(null);
     savedData
       .listIngredients()
@@ -55,7 +64,7 @@ export function useBar() {
     return () => {
       active = false;
     };
-  }, [savedData]);
+  }, [savedData, reloads]);
 
   // Returns whether the change was saved.
   const change = useCallback(
@@ -114,6 +123,8 @@ export function useBar() {
     ingredients,
     loading,
     saving,
+    // Whether nothing can be changed right now.
+    locked: saving || readOnly,
     error,
     add: ({ label, value }: Pick<IngredientOption, "label" | "value">) =>
       change(async () => savedData?.addIngredient(label, value), "Could not add the ingredient."),

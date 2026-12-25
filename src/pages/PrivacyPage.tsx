@@ -11,7 +11,7 @@ export function PrivacyPage() {
       <article className="card text-page">
         <p className="eyebrow">Coupe</p>
         <h1>Privacy policy</h1>
-        <p>Last updated December 24, 2026</p>
+        <p>Last updated December 25, 2026</p>
         <p>
           Coupe is a personal hobby project, not a commercial product or service. It suggests
           cocktails from the ingredients you own. It has no ads and no analytics, and it does not
@@ -36,6 +36,11 @@ export function PrivacyPage() {
             <strong>In your browser.</strong> Coupe keeps your login in your browser's storage so
             you stay logged in. Logging out removes it. The theme and measurements you pick in settings
             are also kept there, and stay until you clear your browser data.
+          </li>
+          <li>
+            <strong>In the installed app.</strong> If you install Coupe, your device also keeps the
+            app itself and a copy of your bar, shopping list, marks, ratings, and notes, so you can
+            see them without a connection. Logging out removes that copy.
           </li>
           <li>
             <strong>Without an account.</strong> Your bar, your shopping list, the recipes you mark, and

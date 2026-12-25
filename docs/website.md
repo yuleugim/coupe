@@ -60,6 +60,35 @@ The screen stays on while the view is open, through the browser's Screen Wake Lo
 
 The view is a step in the browser's history, so Back closes it. The servings are kept there too, because phones reload pages that were in the background. Nothing is saved to the account or local storage.
 
+## Installed app
+
+People can install Coupe, which adds an icon that opens it in its own window, also without a connection. The settings panel has a button for it in Chrome, Edge, and similar browsers, and explains the Share menu on iPhones and iPads. Other browsers may offer it in their own menu. On an iPhone or iPad the installed app has its own storage, so a guest's bar doesn't come along.
+
+Only installed apps keep anything for later. Someone who just visits gets no service worker and no copy of their account, so nothing changes for them.
+
+| Part | Kept on the device | Where |
+| --- | --- | --- |
+| The app and all recipes, about 6 MB (850 kB to download) | From the first time the installed app opens with a connection | The service worker, `src/serviceWorker.js`, served as `/sw.js` |
+| A copy of the account's bar, shopping list, and marks | Each time they load; removed when logging out | Local storage, under `coupe-offline-copy`; `src/lib/offlineCopy.ts` |
+| A guest's data | As always | Local storage, under `coupe-guest` |
+
+Without a connection, guests can do everything. Signed-in people can look at everything but not change it, and a line at the top of the page says so. Changes aren't kept for later, because they could then be lost or undo what was changed on another device. Logging out needs a connection too, because Supabase has to end the login.
+
+### New versions
+
+- Pages come from the network first. The kept page opens only when there is no connection or it takes more than 4 seconds, so reloading always gets the newest version.
+- An installed app can stay open for days and has no reload button. It looks for a new version each time someone returns to it, and then offers to update.
+- The build puts the names of the app's files and a version into `/sw.js`. A new build therefore has a new service worker, which downloads only the files that changed and then removes the old ones. The recipes are a file of their own, so most updates don't download them again.
+- A page that was open during an update can ask for a part that no longer exists. It then reloads once.
+
+The service worker answers only for the app's own files and for opening pages. `/api/`, `/mcp`, `/.well-known/`, `/login`, `/connect`, and Supabase always go to the network. A new address that must never open from the device goes in `neverKept`.
+
+To take the service worker away again, keep serving a `/sw.js` that deletes the caches and unregisters itself. Without the file, installed apps would keep the last one.
+
+`npm run dev` has no service worker. To try it, run `npm run build` and `npx wrangler dev`, and install Coupe from `http://localhost:8787`.
+
+The icons in `public/manifest.webmanifest` are drawn from `favicon.svg`. The maskable one has a smaller glass and no rounded corners, because Android cuts it to its own shape.
+
 ## Feedback
 
 The feedback button opens a form on GitHub, in a new tab. People need a GitHub account, and what they send is a public issue in their own name. Coupe fills nothing in for them.

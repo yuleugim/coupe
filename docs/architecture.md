@@ -17,6 +17,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Without an account:** Guests' bars, shopping lists, and marks are kept in local storage. IndexedDB would add complexity without a benefit for a short list. Pages use the `SavedData` interface, so they don't need to know which place is in use. An account with saved data always wins over the browser's; only an empty account gets a copy. This avoids merging two bars. See [Using Coupe without an account](accounts.md#using-coupe-without-an-account).
 - **Home page:** Guests' suggestions double as the home page, instead of a separate landing page, so new visitors can try the real app right away. Its introduction is repeated in `index.html` for search engines and AI tools that don't run JavaScript. See [Pages](website.md#pages).
 - **Page files:** The build writes each page's title, description, and text to its own file, because many AI crawlers and link previews don't run JavaScript. This was chosen over building pages in the Worker, because files are free to serve and don't use up the daily requests that saves need. Only well-known recipes may be listed by search engines. See [Pages](website.md#pages) and [Search engines](website.md#search-engines).
+- **Installed app:** A manifest and a small service worker of Coupe's own, without a library, because it has only two jobs. It is registered only once Coupe is installed, so visitors don't store several MB for nothing and can't get stuck on an old version. Pages come from the network first, which is slower than opening the kept one, but Coupe is updated often. Offline, an account can be read but not changed: keeping changes for later would need rules for what happens when another device or an agent changed the same thing. See [Installed app](website.md#installed-app).
 - **Theme:** Kept in local storage for everyone, not in the account. It works for guests, can differ between devices, and is available before the page first draws; a database setting would arrive after the wrong theme had already shown. A small script in `index.html` sets it first, and `src/lib/theme.ts` takes over. See [Themes](website.md#themes).
 - **Measurements:** Amounts are converted when a recipe is drawn, not in the recipe data, so the source's amounts are kept and rounding never adds up. The choice is kept in local storage, like the theme. The default is each recipe's own amounts, so Coupe doesn't have to guess from a language or location. See [Measurements](website.md#measurements).
 - **Personal bar:** A user-specific `bar_ingredients` table in Supabase, protected by Row Level Security. The app stores normalized names and supports ingredient aliases. The data layer implements list, add, and remove; it does not implement update.
@@ -76,11 +77,13 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `NextIngredients.tsx` — what to get next on My bar, and the panel with what an ingredient unlocks.
   - `RecipeCard.tsx` — a cocktail's card, on the suggestions page and in that panel.
   - `SidePanel.tsx` — the panel itself: opening, closing, and keeping its scroll position.
+  - `AppNotices.tsx` — says that the installed app is offline or has a new version. `useReadOnly.ts` keeps an account from being changed offline.
   - `FeedbackButton.tsx` — the link to the feedback form, on every page and in the panels.
   - `ScrollPosition.tsx` — opens pages at their top and returns to where they were left.
   - `RecipeIcon.tsx` — an icon for each preparation and glass. A test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
+- `src/serviceWorker.js` — opens the installed app offline. The build turns it into `/sw.js`.
 - `src/styles.css` — all styles, with the themes at the top.
-- `public/` — `_headers`, which Cloudflare adds to every page, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
+- `public/` — `_headers`, which Cloudflare adds to every page, `manifest.webmanifest` with its `icon-*.png` files for the installed app, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
 
 ### Shared modules in `src/lib`
 
@@ -96,6 +99,10 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `savedData.ts` — one interface for a bar, a shopping list, and marks, kept in an account or in the browser.
 - `bar.ts`, `shoppingList.ts`, and `recipeMarks.ts` — an account's ingredients, its shopping list, and its tried and favorite marks, ratings, and notes.
 - `guestStorage.ts` and `guestTransfer.ts` — a guest's data in local storage, and what happens to it at sign-in.
+- `offlineCopy.ts` — the installed app's copy of an account, and when it is used.
+- `connection.ts` — whether the account can be reached, and when to load it again.
+- `install.ts` and `installed.ts` — offering to install Coupe, and whether it is.
+- `updates.ts` — finds a new version while the app is open.
 - `saveApi.ts` — sends changes to the save endpoint.
 - `supabase.ts` — public Supabase client and configuration detection.
 - `agents.ts` — which agents may connect to an account, by the address that receives the login.
@@ -118,6 +125,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `worker/database.ts` — sends the Worker's requests to Supabase.
 - `worker/agentRecipe.ts` and `recipeIndex.ts` — recipes in the form agents get, and the smaller list for searches.
 - `worker/pageFiles.tsx` — makes a file for every page, the sitemap, `robots.txt`, and `404.html` during the build.
+- `worker/serviceWorkerFile.ts` — fills in the service worker's files and version.
 - `worker/vitePlugins.ts` — the Vite plugins that connect all of this to the build and to `npm run dev`.
 - `supabase/schema.sql` — tables, access rules, save keys, and the nightly cleanup for a Supabase project.
 - `wrangler.jsonc` — which addresses the Worker answers; see [Hosting](website.md#hosting).

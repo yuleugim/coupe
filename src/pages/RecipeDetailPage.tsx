@@ -14,7 +14,7 @@ export function RecipeDetailPage() {
   const { recipeId } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
-  const { marks, ready: marksReady, error: marksError, noteStates, setMark } = useRecipeMarks();
+  const { marks, ready: marksReady, readOnly, error: marksError, noteStates, setMark } = useRecipeMarks();
   const bar = useBar();
   const openedFrom = getOpenedFrom(location.state);
   const { path: backPath, name: backName } = openedFrom ?? {
@@ -57,7 +57,7 @@ export function RecipeDetailPage() {
           recipeName={recipe.name}
           tried={marks.get(recipe.id)?.tried ?? false}
           favorite={marks.get(recipe.id)?.favorite ?? false}
-          disabled={!marksReady}
+          disabled={!marksReady || readOnly}
           onToggle={setMark}
         />
       }

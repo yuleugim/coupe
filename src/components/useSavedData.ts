@@ -1,5 +1,6 @@
 import { useMemo } from "react";
-import { accountData, guestData, type SavedData } from "../lib/savedData";
+import { accountDataWithCopy } from "../lib/offlineCopy";
+import { guestData, type SavedData } from "../lib/savedData";
 import { supabase } from "../lib/supabase";
 import { useAuth } from "./AuthProvider";
 
@@ -8,7 +9,7 @@ export function useSavedData(): SavedData | null {
   const { user, isGuest } = useAuth();
   const userId = user?.id;
   return useMemo(() => {
-    if (supabase && userId) return accountData(supabase);
+    if (supabase && userId) return accountDataWithCopy(supabase, userId);
     return isGuest ? guestData : null;
   }, [userId, isGuest]);
 }

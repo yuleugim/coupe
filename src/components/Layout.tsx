@@ -1,5 +1,6 @@
 import { Suspense, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
+import { AppNotices } from "./AppNotices";
 import { useAuth } from "./AuthProvider";
 import { FeedbackButton } from "./FeedbackButton";
 import { HomeIntro } from "./HomeIntro";
@@ -48,9 +49,12 @@ export function Layout() {
           )}
         </div>
       </header>
-      {(error || transferError) && (
-        <p className="message message-error" role="alert">{error ?? transferError}</p>
-      )}
+      <div className="app-notices">
+        {(error || transferError) && (
+          <p className="message message-error" role="alert">{error ?? transferError}</p>
+        )}
+        <AppNotices />
+      </div>
       <main className="app-main">
         <Suspense
           fallback={
