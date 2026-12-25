@@ -7,10 +7,20 @@ import {
   recipeFiles,
   recipeIndex,
   saveableItems,
+  siteHeaders,
 } from "./worker/vitePlugins.ts";
 
 export default defineConfig({
-  plugins: [react(), saveableItems(), recipeIndex(), recipeFiles(), devEndpoint(), pageFiles(), offlineApp()],
+  plugins: [
+    react(),
+    saveableItems(),
+    recipeIndex(),
+    recipeFiles(),
+    devEndpoint(),
+    pageFiles(),
+    siteHeaders(),
+    offlineApp(),
+  ],
   build: {
     rolldownOptions: {
       output: {

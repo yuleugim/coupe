@@ -152,6 +152,20 @@ describe("endpoint for AI agents", () => {
     expect((await search(["x".repeat(20_000)])).status).toBe(413);
   });
 
+  it("takes up to 20 actions in one request", async () => {
+    const batch = (length: number) =>
+      post(Array.from({ length }, (_, id) => ({ jsonrpc: "2.0", id, method: "tools/list" })));
+    expect((await batch(20)).status).toBe(200);
+
+    const refused = await batch(21);
+    expect(refused.status).toBe(400);
+    expect(await refused.json()).toMatchObject({
+      jsonrpc: "2.0",
+      id: null,
+      error: { message: expect.stringContaining("at most 20 actions") },
+    });
+  });
+
   it("leaves saving to the other endpoint", async () => {
     const response = await worker.fetch(
       new Request("https://coupe.example.test/api/bar-ingredients", { method: "POST" }),

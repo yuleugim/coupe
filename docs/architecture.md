@@ -85,7 +85,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `RecipeIcon.tsx` — an icon for each preparation and glass. A test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `src/serviceWorker.js` — opens the installed app offline. The build turns it into `/sw.js`.
 - `src/styles.css` — all styles, with the themes at the top.
-- `public/` — `_headers`, which Cloudflare adds to every page, `manifest.webmanifest` with its `icon-*.png` files for the installed app, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
+- `public/` — `manifest.webmanifest` with its `icon-*.png` files for the installed app, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
 
 ### Shared modules in `src/lib`
 
@@ -128,6 +128,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `worker/agentRecipe.ts` and `recipeIndex.ts` — recipes in the form agents get, and the smaller list for searches.
 - `worker/pageFiles.tsx` — makes a file for every page, the sitemap, `robots.txt`, and `404.html` during the build.
 - `worker/serviceWorkerFile.ts` — fills in the service worker's files and version.
+- `worker/siteHeaders.ts` — the headers that Cloudflare adds to every page, with what a page may load.
 - `worker/vitePlugins.ts` — the Vite plugins that connect all of this to the build and to `npm run dev`.
 - `supabase/schema.sql` — tables, access rules, save keys, and the nightly cleanup for a Supabase project.
 - `wrangler.jsonc` — which addresses the Worker answers; see [Hosting](website.md#hosting).

@@ -3,7 +3,13 @@ import { z } from "zod";
 import { recipeIds } from "virtual:saveable-items";
 import { siteAddress } from "../src/lib/pages";
 import { sourceCodeUrl } from "../src/lib/sourceCode";
-import { isAgentToken, LoginError, readToken, type SaveConfig } from "./database";
+import {
+  DailyLimitError,
+  isAgentToken,
+  LoginError,
+  readToken,
+  type SaveConfig,
+} from "./database";
 import { findCocktails, findCocktailsForBar } from "./findCocktails";
 import { suggestNextForBar, suggestNextIngredients } from "./nextIngredients";
 import { SavedBar } from "./savedBar";
@@ -15,6 +21,8 @@ export type ReadSiteFile = (path: string) => Promise<Response>;
 
 // Enough for the longest allowed ingredient list.
 const maxRequestLength = 20_000;
+// Agents normally send one at a time.
+const maxActionsPerRequest = 20;
 const knownRecipeIds = new Set(recipeIds);
 const readOnly = { readOnlyHint: true, openWorldHint: false };
 
@@ -238,6 +246,11 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       if (data instanceof Error) throw data;
       if (data) return answer(await use(data));
     } catch (cause) {
+      if (cause instanceof DailyLimitError) {
+        return failure(
+          "Nothing was changed. Agents have reached the number of changes they can make to this Coupe account in one day. Tell the person, and try again tomorrow, after midnight UTC. You can still look at what is saved, and the person can make changes in Coupe themselves.",
+        );
+      }
       console.error("A tool for saved data failed", cause);
     }
     return failure(
@@ -492,6 +505,24 @@ async function readText(request: Request): Promise<string | null> {
   }
 }
 
+function countActions(body: string): number {
+  try {
+    const messages: unknown = JSON.parse(body);
+    return Array.isArray(messages) ? messages.length : 1;
+  } catch {
+    // The MCP handler explains what is wrong with it.
+    return 0;
+  }
+}
+
+function refuseTooManyActions(): Response {
+  const message = `Nothing was done. Send at most ${maxActionsPerRequest} actions in one request, and the rest in the next ones.`;
+  return Response.json(
+    { jsonrpc: "2.0", id: null, error: { code: -32600, message } },
+    { status: 400 },
+  );
+}
+
 // What the tools that a request calls need from an account.
 function findNeeds(body: string): Set<keyof Saved> {
   try {
@@ -582,6 +613,7 @@ export async function handleMcp(
   if (request.method === "POST") {
     const body = await readText(request);
     if (body === null) return Response.json({ error: "Request is too large." }, { status: 413 });
+    if (countActions(body) > maxActionsPerRequest) return refuseTooManyActions();
     checked = new Request(request.url, { method: "POST", headers: request.headers, body });
 
     const needs = findNeeds(body);

@@ -38,7 +38,8 @@ The tools without an account only read the public recipes. Every answer links to
 - **Water and ice:** Coupe assumes everyone has them, so they are never missing. An agent that names them gets them back under `everyone_has`, and they aren't added to a bar.
 - **Recipe files:** the build writes each recipe to `dist/recipe-data/`, because reading the whole catalog would take longer than a request may on Cloudflare's free plan.
 - **Limits:** a search takes up to 100 ingredients and returns up to 25 cocktails, 10 unless the agent asks for more. It includes cocktails that are up to 3 ingredients short, 1 unless the agent asks for more.
-- **No rate limit:** a refused request would count toward the Worker's daily limit just the same. If agents use up that limit, saving to accounts stops until midnight UTC while the pages keep working.
+- **Requests:** one request can hold up to 20 actions. A larger one is refused as a whole, and the agent is told to send fewer.
+- **Changes:** agents can make up to 1,000 changes a day to one account, counted together and from midnight UTC. After that they are told to try again the next day, and can still read. What people change themselves doesn't count, and neither does undoing. The database keeps count in `private.save_agent_change`, from the same notes that Undo uses.
 
 ## Agents and accounts
 

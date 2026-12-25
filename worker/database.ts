@@ -14,6 +14,9 @@ export interface DatabaseRequest {
 // The login is missing, expired, or no longer allowed.
 export class LoginError extends Error {}
 
+// Agents have made as many changes to the account as they may in one day.
+export class DailyLimitError extends Error {}
+
 // Sends a request as the person whose login it carries. Supabase checks the
 // login, so the Worker never handles user ids.
 export async function sendToDatabase(
@@ -36,7 +39,19 @@ export async function sendToDatabase(
   });
   if (response.ok) return response;
   if (response.status === 401) throw new LoginError("Supabase refused the login.");
+  if (response.status === 429 && (await isDailyLimit(response.clone()))) {
+    throw new DailyLimitError("Agents reached the daily limit.");
+  }
   throw new Error(`Supabase answered ${response.status}: ${await response.text()}`);
+}
+
+// Supabase can also answer 429 for reasons of its own. This code is from schema.sql.
+async function isDailyLimit(response: Response): Promise<boolean> {
+  try {
+    return ((await response.json()) as { code?: unknown }).code === "PT429";
+  } catch {
+    return false;
+  }
 }
 
 export function readToken(request: Request): string | undefined {

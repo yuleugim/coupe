@@ -109,6 +109,10 @@ create index if not exists bar_ingredients_user_id_idx
 
 alter table public.bar_ingredients enable row level security;
 
+-- Only signed-in people have rows. Every table here says so.
+revoke all on public.bar_ingredients from public, anon;
+grant select, insert, update, delete on public.bar_ingredients to authenticated;
+
 drop policy if exists "Users can view their own bar ingredients" on public.bar_ingredients;
 create policy "Users can view their own bar ingredients"
   on public.bar_ingredients for select to authenticated
@@ -148,6 +152,7 @@ create table if not exists public.shopping_items (
 
 alter table public.shopping_items enable row level security;
 
+revoke all on public.shopping_items from public, anon;
 grant select, insert, delete on public.shopping_items to authenticated;
 
 drop policy if exists "Users can view their own shopping list" on public.shopping_items;
@@ -209,6 +214,7 @@ alter table public.recipe_marks
 
 alter table public.recipe_marks enable row level security;
 
+revoke all on public.recipe_marks from public, anon;
 grant select, insert, update, delete on public.recipe_marks to authenticated;
 
 drop policy if exists "Users can view their own recipe marks" on public.recipe_marks;
@@ -313,11 +319,22 @@ create policy "Agents can't use agent changes"
   with check (not (select private.is_agent()));
 
 -- The triggers below note every change that comes from an agent, in the same
--- transaction, so none can be saved without a note.
+-- transaction, so none can be saved without a note. Agents can make up to 1,000
+-- changes a day to one account. PT429 makes the API answer 429.
 create or replace function private.save_agent_change(
   person uuid, kind text, is_added boolean, name text, normalized_name text, was_on_list boolean
 )
-returns void language sql security definer set search_path = '' as $$
+returns void language plpgsql security definer set search_path = '' as $$
+begin
+  -- One at a time for each person, so the count is right.
+  perform pg_advisory_xact_lock(hashtextextended('agent_changes ' || person, 0));
+  if (
+    select count(*) from public.agent_changes
+    where user_id = person and created_at >= date_trunc('day', now(), 'UTC')
+  ) >= 1000 then
+    raise sqlstate 'PT429' using message = 'Agents can make no more changes today.';
+  end if;
+
   insert into public.agent_changes
     (user_id, client_name, kind, action, name, normalized_name, was_on_list)
   values (
@@ -333,6 +350,7 @@ returns void language sql security definer set search_path = '' as $$
     normalized_name,
     was_on_list
   );
+end;
 $$;
 revoke all on function private.save_agent_change(uuid, text, boolean, text, text, boolean)
   from public, anon, authenticated;
@@ -440,6 +458,16 @@ end;
 $$;
 revoke all on function public.undo_agent_change(uuid) from public, anon;
 grant execute on function public.undo_agent_change(uuid) to authenticated;
+
+-- Supabase adds this function to some projects, to switch on row level security for
+-- new tables. An event trigger runs it, so nobody has to call it.
+do $$
+begin
+  if to_regprocedure('public.rls_auto_enable()') is not null then
+    revoke all on function public.rls_auto_enable() from public, anon, authenticated;
+  end if;
+end;
+$$;
 
 -- Deletes the notes after 30 days, every night.
 create extension if not exists pg_cron;

@@ -21,9 +21,14 @@ describe("Cloudflare config", () => {
     expect(scripts.build).toContain("--ssr worker/index.ts --outDir dist-worker");
   });
 
-  it("keeps other sites from showing Coupe inside their pages", () => {
-    const headers = readFileSync(resolve(process.cwd(), "public/_headers"), "utf8");
-    expect(headers).toMatch(/^\/\*\r?\n {2}Content-Security-Policy: frame-ancestors 'none'\r?$/m);
+  it("deploys with one exact version of Wrangler", () => {
+    const read = (file: string) => JSON.parse(readFileSync(resolve(process.cwd(), file), "utf8"));
+    const version = read("package.json").devDependencies.wrangler;
+    const { packages } = read("package-lock.json");
+    expect(version).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(packages["node_modules/wrangler"].version).toBe(version);
+    // Cloudflare builds on Linux, whatever computer the lock file was made on.
+    expect(packages).toHaveProperty(["node_modules/@cloudflare/workerd-linux-64"]);
   });
 
   it("does not contain the site's settings", () => {

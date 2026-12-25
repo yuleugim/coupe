@@ -7,6 +7,7 @@ import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "./agentRecipe.ts";
 import { toIndexedRecipe } from "./recipeIndex.ts";
 import { createServiceWorker } from "./serviceWorkerFile.ts";
+import { createHeadersFile } from "./siteHeaders.ts";
 
 const moduleId = "virtual:saveable-items";
 const recipeIndexId = "virtual:recipe-index";
@@ -57,6 +58,30 @@ export function pageFiles(): Plugin {
           if (fileName === "index.html") index.source = source;
           else this.emitFile({ type: "asset", fileName, source });
         }
+      },
+    },
+  };
+}
+
+// Writes the headers that Cloudflare adds to every page. Goes after pageFiles, which
+// finishes index.html.
+export function siteHeaders(): Plugin {
+  let supabaseUrl: string | undefined;
+  return {
+    name: "coupe-site-headers",
+    apply: "build",
+    configResolved(config) {
+      // The same setting that src/lib/supabase.ts connects to.
+      supabaseUrl = config.env.VITE_SUPABASE_URL;
+    },
+    generateBundle: {
+      order: "post",
+      handler(_options, bundle) {
+        const index = bundle["index.html"];
+        // The build of the endpoint has no pages.
+        if (index?.type !== "asset") return;
+        const source = createHeadersFile(String(index.source), supabaseUrl);
+        this.emitFile({ type: "asset", fileName: "_headers", source });
       },
     },
   };

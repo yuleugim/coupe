@@ -18,6 +18,15 @@ const supabaseParts = `
     $$ select coalesce(nullif(current_setting('request.jwt.claims', true), ''), '{}')::jsonb $$;
   create function auth.uid() returns uuid language sql stable as
     $$ select (auth.jwt() ->> 'sub')::uuid $$;
+  create function public.rls_auto_enable() returns event_trigger language plpgsql security definer as $$
+    declare command record;
+    begin
+      for command in select * from pg_event_trigger_ddl_commands() where command_tag = 'CREATE TABLE' loop
+        execute format('alter table %s enable row level security', command.object_identity);
+      end loop;
+    end $$;
+  create event trigger ensure_rls on ddl_command_end when tag in ('CREATE TABLE') execute function public.rls_auto_enable();
+  grant execute on function public.rls_auto_enable() to anon, authenticated;
   create schema cron;
   create function cron.schedule(text, text, text) returns bigint language sql as 'select 1::bigint';
 `;
@@ -99,7 +108,7 @@ describe("ratings and notes in the database", () => {
       await transaction.exec("set local role anon");
       return transaction.query("select * from recipe_marks");
     });
-    expect((await read).rows).toEqual([]);
+    await expect(read).rejects.toThrow(/permission denied/);
   });
 
   it("can only be changed through Coupe", async () => {
@@ -123,6 +132,52 @@ describe("ratings and notes in the database", () => {
     expect(rows).toEqual([
       { recipe_id: "negroni", tried: true, favorite: false, rating: null, note: "" },
     ]);
+  });
+});
+
+describe("permissions in the database", () => {
+  it("gives visitors who aren't signed in nothing, in any table", async () => {
+    const { rows } = await database.query<{ name: string; allowed: boolean }>(`
+      select relname as name,
+        has_table_privilege('anon', oid, 'select, insert, update, delete, truncate, references, trigger')
+          or has_any_column_privilege('anon', oid, 'select, insert, update, references') as allowed
+      from pg_class where relnamespace = 'public'::regnamespace and relkind = 'r' order by relname`);
+    expect(rows).toEqual(
+      ["agent_changes", "bar_ingredients", "recipe_marks", "shopping_items"].map((name) => ({
+        name,
+        allowed: false,
+      })),
+    );
+  });
+
+  it("lets people call only the function that undoes a change", async () => {
+    const { rows } = await database.query(`
+      select proname as name, has_function_privilege('anon', oid, 'execute') as visitors,
+        has_function_privilege('authenticated', oid, 'execute') as people
+      from pg_proc where pronamespace = 'public'::regnamespace order by proname`);
+    expect(rows).toEqual([
+      { name: "rls_auto_enable", visitors: false, people: false },
+      { name: "undo_agent_change", visitors: false, people: true },
+    ]);
+  });
+
+  it("still switches on row level security for a new table, whoever creates it", async () => {
+    await database.exec(`
+      create role builder;
+      grant create, usage on schema public to builder;
+      set role builder;
+      create table public.new_table (id int);
+      reset role;`);
+    const { rows } = await database.query(
+      "select relrowsecurity as enabled from pg_class where relname = 'new_table'",
+    );
+    await database.exec("drop table public.new_table");
+    expect(rows).toEqual([{ enabled: true }]);
+  });
+
+  it("can be set up in a project without Supabase's own function", async () => {
+    await database.exec("drop event trigger ensure_rls; drop function public.rls_auto_enable()");
+    await expect(database.exec(schema)).resolves.toBeDefined();
   });
 });
 
@@ -306,6 +361,63 @@ describe("connected agents in the database", () => {
     await asAgent("delete from bar_ingredients where name = 'rum'");
     await undoLast();
     expect(await names("bar_ingredients")).toEqual(["rum", "vodka"]);
+  });
+
+  describe("after 1,000 changes in a day", () => {
+    // Midnight UTC, whatever time zone the database is in.
+    const today = "date_trunc('day', now(), 'UTC')";
+    const fill = (count: number, person = ana, at = today) =>
+      database.exec(`insert into agent_changes (user_id, client_name, action, name, normalized_name, created_at)
+        select '${person}', 'Agent', 'added', 'filler', 'filler', ${at} from generate_series(1, ${count})`);
+    const countChanges = async () =>
+      (await database.query<{ total: number }>("select count(*)::int as total from agent_changes")).rows[0].total;
+
+    it("can make the last one, and then no kind of change", async () => {
+      await fill(999);
+      await asAgent(add("bar_ingredients", "rum"));
+      for (const sql of [
+        add("bar_ingredients", "gin"),
+        "delete from bar_ingredients",
+        add("shopping_items", "campari"),
+        "delete from shopping_items",
+        mark("tried", true),
+      ]) {
+        await expect(asAgent(sql)).rejects.toMatchObject({ code: "PT429" });
+      }
+      expect(await names("bar_ingredients")).toEqual(["rum", "vodka"]);
+      expect(await names("shopping_items")).toEqual(["gin"]);
+      expect(await marks()).toMatchObject([{ tried: false }]);
+      // Every earlier change is still there to undo.
+      expect(await countChanges()).toBe(1_000);
+    });
+
+    it("can't save part of what goes over", async () => {
+      await fill(999);
+      await expect(
+        asAgent("insert into bar_ingredients (name, normalized_name) values ('rum', 'rum'), ('gin', 'gin')"),
+      ).rejects.toMatchObject({ code: "PT429" });
+      expect(await names("bar_ingredients")).toEqual(["vodka"]);
+      expect(await countChanges()).toBe(999);
+    });
+
+    it("can still read, and people can still change and undo everything", async () => {
+      await asAgent(add("bar_ingredients", "rum"));
+      await fill(999);
+      expect((await asAgent("select name from shopping_items")).rows).toEqual([{ name: "gin" }]);
+      await as(ana, add("bar_ingredients", "gin"));
+      const { rows } = await as(ana, "select id from agent_changes where name = 'rum'");
+      await as(ana, `select undo_agent_change('${rows[0].id}')`);
+      expect(await names("bar_ingredients")).toEqual(["gin", "vodka"]);
+      // Undoing doesn't make room for more.
+      await expect(asAgent(add("bar_ingredients", "rum"))).rejects.toMatchObject({ code: "PT429" });
+    });
+
+    it("can go on the next day, and in other accounts", async () => {
+      await fill(1_000, ana, `${today} - interval '1 second'`);
+      await fill(1_000, ben);
+      await asAgent(add("bar_ingredients", "rum"));
+      expect(await names("bar_ingredients")).toEqual(["rum", "vodka"]);
+    });
   });
 
   it("leave no trace of what people change themselves", async () => {

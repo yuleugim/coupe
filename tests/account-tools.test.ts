@@ -135,6 +135,43 @@ describe("access to the shopping list and marks", () => {
   });
 });
 
+describe("the daily limit", () => {
+  const changes: [string, object][] = [
+    ["add_to_my_bar", { ingredients: ["campari"] }],
+    ["remove_from_my_bar", { ingredients: ["gin"] }],
+    ["add_to_my_shopping_list", { ingredients: ["campari"] }],
+    ["check_off_my_shopping_list", { ingredients: ["cointreau"] }],
+    ["remove_from_my_shopping_list", { ingredients: ["cointreau"] }],
+    ["mark_recipe", { id: "negroni", tried: true }],
+  ];
+  const refuseChanges = (answer: () => Response) =>
+    database.mockImplementation(async (input, init) => {
+      if (init?.method !== "GET") return answer();
+      const table = new URL(String(input)).pathname.replace("/rest/v1/", "");
+      return Response.json(table === "recipe_marks" ? marks : tables[table as keyof typeof tables]);
+    });
+
+  beforeEach(() => {
+    tables = { bar_ingredients: [toRow("Gin")], shopping_items: [toRow("Cointreau")] };
+  });
+
+  it("tells the agent to try again the next day, for every kind of change", async () => {
+    refuseChanges(() => Response.json({ code: "PT429", message: "No more" }, { status: 429 }));
+    for (const [tool, args] of changes) {
+      const { error } = await call(tool, args);
+      expect(error, tool).toMatch(/^Nothing was changed\..+try again tomorrow/);
+    }
+    expect(await call("get_my_shopping_list")).toMatchObject({ ingredients: ["Cointreau"] });
+  });
+
+  it("isn't blamed when Supabase itself is busy", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    refuseChanges(() => new Response("Too many requests", { status: 429 }));
+    const { error } = await call(...changes[0]);
+    expect(error).toContain("could not finish");
+  });
+});
+
 describe("the shopping list", () => {
   it("lists what is on it, without what is in the bar under another name", async () => {
     tables.shopping_items = [toRow("Campari"), toRow("Cointreau")];
