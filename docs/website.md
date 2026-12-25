@@ -115,11 +115,11 @@ Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrang
 
 | Address | Answered by |
 | --- | --- |
-| `/api/*` | The Worker, which saves changes; see [Accounts and saving](accounts.md#saving-changes) |
+| `/api/*` | The Worker, which saves changes; see [Accounts and saving](accounts.md#saving-changes). `/api/errors` and `/api/health` are for [monitoring](monitoring.md) |
 | `/mcp` and `/.well-known/oauth-protected-resource*` | The Worker, for [AI agents](agents.md) |
 | Everything else | A file in `dist`, so `/bar` gives `bar.html`. Without a match, `404.html` with a 404 status |
 
-Pages are plain files, so opening them doesn't count toward the Worker's daily request limit; only saves and AI agents do.
+Pages are plain files, so opening them doesn't count toward the Worker's daily request limit; only saves, AI agents, and [monitoring](monitoring.md) do.
 
 The build writes `dist/_headers`, which Cloudflare adds to every page. It keeps other sites from showing Coupe inside their pages, and lets a page load only Coupe's own files and connect only to Coupe and the project in `VITE_SUPABASE_URL`. The short script in `index.html` is allowed by its hash, which the build works out, so it can be edited freely. To use another service in the browser, add its address in `worker/siteHeaders.ts`. `npm run dev` and `npm run preview` don't send these headers, so try such a change with `npx wrangler dev`.
 
@@ -128,7 +128,7 @@ Every push to `main` builds and deploys the live site. Cloudflare's build settin
 - Repository `yuleugim/coupe`, branch `main`
 - Build command `npm run build`
 - Deploy command `npx wrangler deploy`, which uses the version in `package.json`. To update it, run `npm install --save-dev --save-exact wrangler@latest`, and try `npx wrangler dev` before pushing
-- `VITE_SOURCE_CODE_URL`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_ANON_KEY` under **Settings → Build → Build variables and secrets**
+- `VITE_SOURCE_CODE_URL`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_ANON_KEY` under **Settings → Build → Build variables and secrets**, and `VITE_WEB_ANALYTICS_TOKEN` to [count visits](monitoring.md#visits)
 
 Vite writes those values into the JavaScript during the build. Setting them under the Worker's regular **Variables and Secrets** has no effect, and a changed value needs a new build. Don't commit the values to this repository.
 

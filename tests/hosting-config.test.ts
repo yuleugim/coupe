@@ -31,6 +31,14 @@ describe("Cloudflare config", () => {
     expect(packages).toHaveProperty(["node_modules/@cloudflare/workerd-linux-64"]);
   });
 
+  it("keeps logs, but not Cloudflare's own line with each visitor's address", () => {
+    expect(config.observability).toEqual({
+      redact_query_string: true,
+      logs: { enabled: true, invocation_logs: false },
+    });
+    expect(config.ratelimits).toMatchObject([{ name: "ERROR_REPORT_LIMIT", simple: { period: 60 } }]);
+  });
+
   it("does not contain the site's settings", () => {
     expect(text).not.toMatch(/VITE_|supabase|COUPE_SAVE_KEY/i);
     expect(config.vars).toBeUndefined();

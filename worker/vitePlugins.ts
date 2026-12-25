@@ -3,11 +3,12 @@ import type { IncomingMessage } from "node:http";
 import { fileURLToPath } from "node:url";
 import { loadEnv, runnerImport, type Plugin } from "vite";
 import { isAlwaysAvailable } from "../src/lib/alwaysAvailable.ts";
+import { readVisitsToken } from "../src/lib/visitsToken.ts";
 import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "./agentRecipe.ts";
 import { toIndexedRecipe } from "./recipeIndex.ts";
 import { createServiceWorker } from "./serviceWorkerFile.ts";
-import { createHeadersFile } from "./siteHeaders.ts";
+import { createHeadersFile, type HeaderSettings } from "./siteHeaders.ts";
 
 const moduleId = "virtual:saveable-items";
 const recipeIndexId = "virtual:recipe-index";
@@ -66,13 +67,16 @@ export function pageFiles(): Plugin {
 // Writes the headers that Cloudflare adds to every page. Goes after pageFiles, which
 // finishes index.html.
 export function siteHeaders(): Plugin {
-  let supabaseUrl: string | undefined;
+  let settings: HeaderSettings = {};
   return {
     name: "coupe-site-headers",
     apply: "build",
     configResolved(config) {
-      // The same setting that src/lib/supabase.ts connects to.
-      supabaseUrl = config.env.VITE_SUPABASE_URL;
+      settings = {
+        // The same setting that src/lib/supabase.ts connects to.
+        supabaseUrl: config.env.VITE_SUPABASE_URL,
+        countsVisits: readVisitsToken(config.env.VITE_WEB_ANALYTICS_TOKEN) !== null,
+      };
     },
     generateBundle: {
       order: "post",
@@ -80,7 +84,7 @@ export function siteHeaders(): Plugin {
         const index = bundle["index.html"];
         // The build of the endpoint has no pages.
         if (index?.type !== "asset") return;
-        const source = createHeadersFile(String(index.source), supabaseUrl);
+        const source = createHeadersFile(String(index.source), settings);
         this.emitFile({ type: "asset", fileName: "_headers", source });
       },
     },
@@ -100,7 +104,7 @@ export function offlineApp(): Plugin {
         // The build of the endpoint has no pages.
         if (index?.type !== "asset") return;
         const files = Object.keys(bundle)
-          .filter((name) => name.startsWith("assets/"))
+          .filter((name) => name.startsWith("assets/") && !name.endsWith(".map"))
           .sort()
           .map((name) => `/${name}`);
         const code = readFileSync(new URL("../src/serviceWorker.js", import.meta.url), "utf8");

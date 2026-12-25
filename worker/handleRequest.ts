@@ -8,6 +8,7 @@ import {
   type DatabaseRequest,
   type SaveConfig,
 } from "./database";
+import { logProblem, routeName } from "./log";
 
 // More than any recipe has.
 const maxShoppingItems = 50;
@@ -42,7 +43,7 @@ export async function handleRequest(request: Request, config: SaveConfig): Promi
   } catch (cause) {
     if (cause instanceof LoginError) return errorResponse(401, "Sign in to save changes.");
     if (cause instanceof RequestError) return errorResponse(cause.status, cause.message);
-    console.error("Saving failed", cause);
+    logProblem("save_failed", { route: routeName(request) }, cause);
     return errorResponse(502, "Could not save the change.");
   }
 }

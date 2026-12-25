@@ -47,6 +47,14 @@ describe("privacy policy", () => {
     expect(item).toMatch(/read your ratings and the notes you wrote, but not change them/);
   });
 
+  it("says what is noted when something breaks, and mentions visits only when they are counted", async () => {
+    renderAt("/privacy", null);
+
+    const items = (await screen.findAllByRole("listitem")).map((item) => item.textContent);
+    expect(items.find((text) => text?.startsWith("When something breaks."))).toMatch(/after 7\s+days/);
+    expect(items.some((text) => text?.startsWith("Visits."))).toBe(false);
+  });
+
   it("is linked from the login page", async () => {
     const user = userEvent.setup();
     renderAt("/login", null);

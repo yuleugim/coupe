@@ -12,6 +12,7 @@ import {
 } from "./database";
 import { findCocktails, findCocktailsForBar } from "./findCocktails";
 import { suggestNextForBar, suggestNextIngredients } from "./nextIngredients";
+import { logNotice, logProblem, noteIfSlow } from "./log";
 import { SavedBar } from "./savedBar";
 import { markFilters, SavedMarks } from "./savedMarks";
 import { SavedShoppingList } from "./savedShoppingList";
@@ -178,6 +179,16 @@ function failure(text: string) {
   return { content: [{ type: "text" as const, text }], isError: true };
 }
 
+// Without this, the MCP package would answer the agent and nobody would hear of it.
+async function useRecipes(tool: string, use: () => object | Promise<object>) {
+  try {
+    return answer(await use());
+  } catch (cause) {
+    logProblem("agent_tool_failed", { tool }, cause);
+    return failure("Coupe could not finish this. Try again later.");
+  }
+}
+
 function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
   const server = new McpServer(
     { name: "coupe", title: "Coupe", version: "1.0.0", websiteUrl: siteAddress },
@@ -198,7 +209,9 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       }),
     },
     ({ ingredients, max_missing, limit }) =>
-      answer(findCocktails({ ingredients, maxMissing: max_missing, limit })),
+      useRecipes("find_cocktails", () =>
+        findCocktails({ ingredients, maxMissing: max_missing, limit }),
+      ),
   );
 
   server.registerTool(
@@ -216,9 +229,9 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       if (!knownRecipeIds.has(id)) {
         return failure(unknownRecipe);
       }
-      const file = await readSiteFile(`/recipe-data/${id}.json`);
+      const file = await readSiteFile(`/recipe-data/${id}.json`).catch(() => new Response(null, { status: 503 }));
       if (!file.ok) {
-        console.error(`Recipe file for ${id} answered ${file.status}`);
+        logProblem("agent_tool_failed", { tool: "get_recipe", status: file.status });
         return failure("Coupe could not load this recipe. Try again later.");
       }
       return answer((await file.json()) as object);
@@ -234,24 +247,31 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       _meta: forEveryone,
       inputSchema: z.object({ ingredients: ingredientsInput, limit: nextLimitInput }),
     },
-    ({ ingredients, limit }) => answer(suggestNextIngredients(ingredients, limit)),
+    ({ ingredients, limit }) =>
+      useRecipes("suggest_next_ingredients", () => suggestNextIngredients(ingredients, limit)),
   );
 
   // Runs a tool that needs something from the person's account.
   async function useSaved<T extends object>(
+    tool: string,
     data: T | Error | undefined,
     use: (data: T) => object | Promise<object>,
   ) {
+    // An answer to an agent starts before the tool is done, so index.ts can't time this.
+    const started = Date.now();
     try {
       if (data instanceof Error) throw data;
       if (data) return answer(await use(data));
     } catch (cause) {
       if (cause instanceof DailyLimitError) {
+        logNotice("agent_daily_limit", { tool });
         return failure(
           "Nothing was changed. Agents have reached the number of changes they can make to this Coupe account in one day. Tell the person, and try again tomorrow, after midnight UTC. You can still look at what is saved, and the person can make changes in Coupe themselves.",
         );
       }
-      console.error("A tool for saved data failed", cause);
+      logProblem("agent_tool_failed", { tool }, cause);
+    } finally {
+      noteIfSlow(started, { route: "POST /mcp", tool });
     }
     return failure(
       "Coupe could not finish this. Look at what is saved now, for example with get_my_bar, then try again.",
@@ -268,7 +288,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       _meta: forConnected,
       inputSchema: z.object({}),
     },
-    () => useSaved(saved.bar, ({ names }) => ({ ingredients: names })),
+    () => useSaved("get_my_bar", saved.bar, ({ names }) => ({ ingredients: names })),
   );
 
   server.registerTool(
@@ -281,7 +301,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       inputSchema: z.object({ max_missing: maxMissingInput, limit: limitInput }),
     },
     ({ max_missing, limit }) =>
-      useSaved(saved.bar, ({ names, ingredients }) => ({
+      useSaved("find_cocktails_for_my_bar", saved.bar, ({ names, ingredients }) => ({
         ingredients: names,
         ...findCocktailsForBar(ingredients, max_missing, limit),
       })),
@@ -297,7 +317,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       inputSchema: z.object({ limit: nextLimitInput }),
     },
     ({ limit }) =>
-      useSaved(saved.bar, ({ normalizedNames }) => suggestNextForBar(normalizedNames, limit)),
+      useSaved("suggest_next_ingredients_for_my_bar", saved.bar, ({ normalizedNames }) => suggestNextForBar(normalizedNames, limit)),
   );
 
   server.registerTool(
@@ -322,7 +342,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       }),
     },
     ({ ingredients, exact_names }) => 
-      useSaved(saved.bar, (bar) => bar.add(ingredients, exact_names)),
+      useSaved("add_to_my_bar", saved.bar, (bar) => bar.add(ingredients, exact_names)),
   );
 
   server.registerTool(
@@ -347,7 +367,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       }),
     },
     ({ ingredients, exact_names }) => 
-      useSaved(saved.bar, (bar) => bar.remove(ingredients, exact_names)),
+      useSaved("remove_from_my_bar", saved.bar, (bar) => bar.remove(ingredients, exact_names)),
   );
 
   server.registerTool(
@@ -360,7 +380,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       _meta: forConnected,
       inputSchema: z.object({}),
     },
-    () => useSaved(saved.list, ({ names }) => ({ ingredients: names })),
+    () => useSaved("get_my_shopping_list", saved.list, ({ names }) => ({ ingredients: names })),
   );
 
   server.registerTool(
@@ -385,7 +405,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       }),
     },
     ({ ingredients, exact_names }) =>
-      useSaved(saved.list, (list) => list.add(ingredients, exact_names)),
+      useSaved("add_to_my_shopping_list", saved.list, (list) => list.add(ingredients, exact_names)),
   );
 
   server.registerTool(
@@ -410,7 +430,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       }),
     },
     ({ ingredients, exact_names }) =>
-      useSaved(saved.list, (list) => list.checkOff(ingredients, exact_names)),
+      useSaved("check_off_my_shopping_list", saved.list, (list) => list.checkOff(ingredients, exact_names)),
   );
 
   server.registerTool(
@@ -435,7 +455,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       }),
     },
     ({ ingredients, exact_names }) =>
-      useSaved(saved.list, (list) => list.remove(ingredients, exact_names)),
+      useSaved("remove_from_my_shopping_list", saved.list, (list) => list.remove(ingredients, exact_names)),
   );
 
   server.registerTool(
@@ -453,7 +473,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
         limit: z.number().int().min(1).max(200).default(50).describe("How many cocktails to list."),
       }),
     },
-    ({ show, limit }) => useSaved(saved.marks, (marks) => marks.list(show, limit)),
+    ({ show, limit }) => useSaved("get_my_recipe_marks", saved.marks, (marks) => marks.list(show, limit)),
   );
 
   server.registerTool(
@@ -479,7 +499,7 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       if (tried === undefined && favorite === undefined) {
         return failure("Set tried, favorite, or both.");
       }
-      return useSaved(saved.marks, (marks) => marks.set(id, { tried, favorite }));
+      return useSaved("mark_recipe", saved.marks, (marks) => marks.set(id, { tried, favorite }));
     },
   );
 

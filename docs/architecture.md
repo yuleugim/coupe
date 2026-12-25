@@ -34,6 +34,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Recipe controls:** Everything to press is together above the recipe, in the panel and on the full page: Start mixing, Tried, and Favorite in one row, then the servings, what is missing with its button for the shopping list, and the rating and note. Only the link to the full recipe stays at the bottom of the panel. The tasting notes are beside the name.
 - **Mixing view:** One page with everything needed to make the drink, instead of a screen for each step, so nothing has to be tapped along the way. It opens over the panel or the full page, and is a step in the browser's history like the panels. See [Mixing view](website.md#mixing-view).
 - **Feedback:** A link to an issue form on GitHub, instead of a form in Coupe. It needs no endpoint, access token, or spam protection, and people can be answered there. The cost is that they need a GitHub account and that feedback is public. See [Feedback](website.md#feedback).
+- **Monitoring:** Errors go to the Worker's own logs instead of an error service, so nobody else gets them and there is nothing more to sign up for. Log lines hold only texts and numbers of Coupe's own, because error messages can quote what someone saved. The cost is that an unknown message has to be worked out from its place in the code. See [Monitoring](monitoring.md).
 - **Scroll position:** Pages open at their top, and going back or reloading returns to where the page was left. Coupe does this itself, because the browser scrolls before a page has loaded its content. Positions are kept in session storage, for one tab.
 - **Homemade ingredients:** Coupe suggests making 18 ingredients instead of buying them, as a subtitle under the ingredient. It doesn't affect matching, because few people make an ingredient for a single drink: once made, it goes in the bar like a bought one. See [Ingredients to make at home](recipe-data.md#ingredients-to-make-at-home).
 - **Tasting notes:** Estimated from each drink's ingredients when the data is built, wherever the source gives none. No openly licensed collection of tasting notes was found, and writing them by hand would leave out new recipes. Estimates are marked in the data, but not on the site. See [Tasting notes](recipe-data.md#tasting-notes).
@@ -115,6 +116,8 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `servings.ts` — scales amounts to a number of servings.
 - `deviceSettings.ts` — reads and saves settings that stay in this browser.
 - `feedback.ts` — the address of the feedback form on GitHub.
+- `reportErrors.ts` — sends unexpected errors to the Worker. `errorReport.ts` says what a report may hold, and `errorDetails.ts` what is kept of an error; the Worker uses both too.
+- `visits.ts` and `visitsToken.ts` — count visits, when that is set up.
 - `sourceCode.ts` — the link to Coupe's source code.
 
 ### Worker and database
@@ -125,6 +128,8 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `worker/findCocktails.ts` — an agent's search. `worker/nextIngredients.ts` suggests what to get next. `readIngredients.ts` and `ingredientWords.ts` read loose wording, and `simpleSyrup.ts` explains how to make syrup.
 - `worker/savedBar.ts` — reads and changes a saved bar for a connected agent. `savedShoppingList.ts` and `savedMarks.ts` do the same for the shopping list and the recipe marks.
 - `worker/database.ts` — sends the Worker's requests to Supabase.
+- `worker/log.ts` — what the Worker logs, and the names to filter by; see [Monitoring](monitoring.md#logs).
+- `worker/errorReports.ts` and `worker/health.ts` — take errors from the browser, and answer the uptime check.
 - `worker/agentRecipe.ts` and `recipeIndex.ts` — recipes in the form agents get, and the smaller list for searches.
 - `worker/pageFiles.tsx` — makes a file for every page, the sitemap, `robots.txt`, and `404.html` during the build.
 - `worker/serviceWorkerFile.ts` — fills in the service worker's files and version.

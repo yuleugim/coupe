@@ -26,7 +26,7 @@ const hashOf = (script: string) =>
   `'sha256-${createHash("sha256").update(script).digest("base64")}'`;
 
 describe("Site headers", () => {
-  const headers = createHeadersFile(indexHtml, supabaseUrl);
+  const headers = createHeadersFile(indexHtml, { supabaseUrl });
   const policy = readPolicy(headers);
 
   it("allow only Coupe's own files, and connections to Coupe and Supabase", () => {
@@ -56,12 +56,14 @@ describe("Site headers", () => {
 
   it("are the same when the files have Windows line endings", () => {
     const windows = indexHtml.replace(/\r?\n/g, "\r\n");
-    expect(createHeadersFile(windows, supabaseUrl)).toBe(createHeadersFile(indexHtml.replace(/\r\n/g, "\n"), supabaseUrl));
+    expect(createHeadersFile(windows, { supabaseUrl })).toBe(
+      createHeadersFile(indexHtml.replace(/\r\n/g, "\n"), { supabaseUrl }),
+    );
   });
 
   it("work without accounts, and use only the address of the Supabase setting", () => {
     expect(readPolicy(createHeadersFile(indexHtml))["connect-src"]).toEqual(["'self'"]);
-    expect(readPolicy(createHeadersFile(indexHtml, `${supabaseUrl}/`))["connect-src"]).toEqual([
+    expect(readPolicy(createHeadersFile(indexHtml, { supabaseUrl: `${supabaseUrl}/` }))["connect-src"]).toEqual([
       "'self'",
       supabaseUrl,
     ]);

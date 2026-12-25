@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { FeedbackButton, FeedbackLink } from "../components/FeedbackButton";
 import { usePageTitle } from "../components/usePageTitle";
 import { pages } from "../lib/pages";
+import { visitsToken } from "../lib/visits";
 
 export function PrivacyPage() {
   usePageTitle(pages["/privacy"].title);
@@ -14,8 +15,7 @@ export function PrivacyPage() {
         <p>Last updated December 25, 2026</p>
         <p>
           Coupe is a personal hobby project, not a commercial product or service. It suggests
-          cocktails from the ingredients you own. It has no ads and no analytics, and it does not
-          sell your data.
+          cocktails from the ingredients you own. It has no ads, and it does not sell your data.
         </p>
 
         <h2>What Coupe stores</h2>
@@ -66,6 +66,23 @@ export function PrivacyPage() {
             email address, Google account ID, bar, shopping list, marks, ratings, and notes. What you
             delete can stay in those copies for that long.
           </li>
+          <li>
+            <strong>When something breaks.</strong> If a page runs into an unexpected error, your
+            browser tells Coupe the kind of error, where in Coupe's code it happened, the kind of
+            page, your browser and operating system, and Coupe's version. When saving or an AI
+            agent's request fails, Coupe notes what kind of request it was and why. These notes never
+            contain your name, email address, login, or anything you saved, and are deleted after 7
+            days.
+          </li>
+          {visitsToken && (
+            <li>
+              <strong>Visits.</strong> Coupe uses Cloudflare Web Analytics to count visits and
+              measure how fast pages load. Your browser sends Cloudflare the page's address, the site
+              you came from, load times, and your browser type, and sees your IP address as with any
+              request. Coupe gets totals, such as visits for each page and country. It uses no
+              cookies and doesn't follow you to other sites.
+            </li>
+          )}
         </ul>
 
         <h2>How it is used</h2>
