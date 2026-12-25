@@ -37,8 +37,8 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 - Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle, as described under [Brands](#brands), and searching for the bottle finds the ingredient.
 - An ingredient that matches nothing in Coupe becomes a new ingredient.
 - Steps for Indexotica's book recipes, and for its recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied.
-- `scripts/ice.cjs` adds the ice in the finished drink, for the drawing of its glass. Indexotica has a serving style for every recipe. For Bar Assistant it reads the steps, and leaves out ice that is only for shaking or stirring. A recipe that doesn't say clearly gets no ice, because a glass drawn without ice is better than one with the wrong ice.
-- Indexotica has no garnish field. `scripts/indexotica-garnish.cjs` takes only the garnish from the written instructions. It is missing when a recipe has no instructions or they don't name one.
+- `scripts/ice.cjs` adds the ice in the finished drink, for the drawing of its glass. Indexotica gives it with the serving style. For Bar Assistant it is read from the steps, without ice that is only for shaking or stirring. A recipe that doesn't say clearly gets none, because no ice is better than the wrong ice.
+- Indexotica has no garnish field, so `scripts/indexotica-garnish.cjs` takes the garnish from the written instructions, when they name one.
 - Both sources give attributions (who made a drink) and references (where it was published), which are stored apart. Only Bar Assistant has descriptions, and only Indexotica says how a drink is served and how many servings a recipe makes.
 
 To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
@@ -47,7 +47,7 @@ To change how a name is matched, edit `scripts/indexotica-names.json` and run `n
 
 Bar Assistant tags 89 recipes "IBA Cocktail", with a category such as The Unforgettables and a link to the International Bartenders Association. Coupe credits the IBA with that link, under **References**. It doesn't show the tag or the categories, but search pages depend on the tag, so keep it in the data.
 
-`scripts/iba-pages.json` corrects links that no longer open, as checked on December 25, 2026. `movedPages` has the new address of a page that moved, and `removedPages` lists pages that are gone, whose recipes credit the IBA without a link. To change one, edit the file and run `npm run build:data`.
+`scripts/iba-pages.json` corrects links that no longer open. `movedPages` has the new address of a page that moved, and `removedPages` lists pages that are gone, whose recipes credit the IBA without a link. To change one, edit the file and run `npm run build:data`.
 
 ## Brands
 
@@ -65,12 +65,12 @@ Every recipe has up to three tasting notes, or more when its source gives more. 
 - **From the source:** 513 Bar Assistant recipes have tags that are tasting notes. The build moves those from `tags` to `tastingNotes`, under one name each: "Smokey" becomes Smoky, "Sour" becomes Citrusy. Indexotica has none.
 - **Estimated:** the rest come from what is in the drink and how much of it, and have `estimated` set to `true`. The source's notes always stay and come first. The site doesn't say which notes are estimated.
 - **Sweet** depends on how much of the drink is sugar, less what its citrus and bitter ingredients balance, so a normal sour isn't Sweet. **Boozy** means nearly all spirits, with next to nothing to lengthen them.
-- **How good they are:** where the source gives at least two notes, about three in four estimated notes are among them. The source is uneven, so this is a rough guide. Boozy can't be checked this way.
-- **To change them:** edit the lists of ingredients or the thresholds in the script and run `npm run build:data`. A new ingredient gets its notes from the words in its name; if those mislead, add it to `exceptions`. A new note also needs a color in `src/styles.css` and its name in `tastingNoteNames` in `src/lib/recipes.ts`, which tests check.
+- **How good they are:** where the source gives at least two notes, about three in four estimated notes are among them. This is a rough guide, because the source is uneven, and it can't check Boozy.
+- **To change them:** edit the lists of ingredients or the thresholds in the script and run `npm run build:data`. A new ingredient gets its notes from the words in its name; if those mislead, add it to `exceptions`. A new note also needs a color in `src/styles.css` and its name in `src/lib/tastingNotes.ts`, which tests check.
 
 ## Ingredients to make at home
 
-A recipe shows how to make an ingredient under its name, for ingredients that are simple to make instead of buying. This doesn't change which cocktails count as ready to make.
+A recipe shows how to make an ingredient under its name, when that is simple. This doesn't change which cocktails count as ready to make.
 
 - **To add or change one:** edit `scripts/homemade-ingredients.json` and run `npm run build:data`. The key is the ingredient's normalized name. The build stops if Coupe has no such ingredient, so renaming one means renaming it here too.
 - **Where a recipe comes from:** `from` is `indexotica`, `bar-assistant`, or `coupe` for the ones written for Coupe. For the first two, `record` names the source's file, and amounts come from there unless the entry gives its own. Steps come from Indexotica unless the recipe is from a book or the entry gives its own. Bar Assistant's wording is never copied, because it doesn't say where it is from.

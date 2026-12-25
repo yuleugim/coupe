@@ -14,7 +14,7 @@ To set up Google for a Supabase project:
 
 ## Using Coupe without an account
 
-Everyone who isn't signed in is a guest, and gets every page without passing the login page. For guests, the suggestions are the home page at `/`, with a short introduction and the ingredient picker on top. Signed-in people go from `/` to `/suggestions`. Connected agents need an account, so that page only asks guests to sign in.
+Everyone who isn't signed in is a guest, and gets every page without passing the login page. For guests, the suggestions are the home page at `/`, with a short introduction and the ingredient picker on top. Signed-in people go from `/` to `/suggestions`. The page for connected agents only asks guests to sign in.
 
 A guest's bar, shopping list, and marks, which include ratings and notes, stay in the browser's local storage, under the key `coupe-guest`, and never reach the save endpoint or the database.
 
@@ -27,7 +27,7 @@ The installed app also keeps a copy of an account for opening it offline; see [I
 
 ## Saving changes
 
-The app reads an account's data from Supabase directly, but saves through an endpoint in the same Cloudflare Worker that serves the site. The code is in `worker/handleRequest.ts`.
+The app reads an account's data from Supabase directly, but saves through an endpoint in the Cloudflare Worker, `worker/handleRequest.ts`.
 
 | Request | Saves |
 | --- | --- |
@@ -40,9 +40,9 @@ The app reads an account's data from Supabase directly, but saves through an end
 | `PUT /api/recipe-marks` with `{ "recipeId": "negroni", "mark": "note", "value": "Less syrup" }` | A note of up to 500 characters, or empty text to remove it |
 | `POST /api/agent-changes/:id/undo` | The undoing of a change by an AI agent |
 
-Ticking something off the shopping list saves it to the bar with the first request. A database trigger then takes it off the list in the same transaction, also when it was added in the ingredient picker or by an AI agent.
+Ticking something off the shopping list saves it to the bar with the first request. Whenever something is added to a bar, a database trigger takes it off the list in the same transaction.
 
-The endpoint accepts only ingredients and recipes in `src/data`. Notes are the only free text. The build takes that list from the same files as the app, so there is nothing extra to update. It then forwards the change to Supabase with the person's own login and a **save key**. The database accepts a change only with both, and only to that person's rows. The save key alone gives no access to anyone's data, so the endpoint needs no service-role key.
+The endpoint accepts only ingredients and recipes in `src/data`, which the build gives it, so there is nothing extra to update. Notes are the only free text. It forwards the change to Supabase with the person's own login and a **save key**. The database accepts a change only with both, and only to that person's rows. The save key alone gives no access to anyone's data.
 
 AI agents can't use these addresses. They have their own tools; see [AI agents](agents.md).
 
@@ -60,9 +60,6 @@ For local development, create another with `new_save_key('local')` and put it in
 
 Running a line again replaces the key with that name, and the old one stops working. For `cloudflare`, that stops saving on the live site until the Worker has the new key.
 
-## What was checked
+## Changing the database
 
-- **On the live site (2026-12-23):** Google login works. Row Level Security keeps accounts apart when reading: one account sees none of another account's ingredients or recipe marks.
-- **Locally (2026-12-23):** with the built Worker, Postgres 16, and PostgREST 14, saving works, unknown items are refused, one account can't remove another's ingredient, and changes sent straight to the database are refused.
-
-`npm test` checks the endpoint and the text of the database rules. It also runs `supabase/schema.sql` in PGlite, a Postgres that needs no installation, to check who can read and change shopping lists, ratings, and notes. Supabase's own parts are stand-ins there, so after changing the schema, also try it in a real project.
+Everything in the database comes from `supabase/schema.sql`, which is safe to run again on an existing project. `npm test` runs it in PGlite, a Postgres that needs no installation, to check who can read and change shopping lists, ratings, and notes. Supabase's own parts are stand-ins there, so after changing the schema, also try it in a real project.

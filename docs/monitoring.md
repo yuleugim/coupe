@@ -1,6 +1,6 @@
 # Monitoring
 
-How to see whether Coupe is working, and where to look when it isn't. Everything here is on free plans.
+How to see whether Coupe is working, and where to look when it isn't. Everything here is on free plans. The dashboards need access to the live site's accounts; for a copy of your own, set up the same things in yours.
 
 | Question | Where to look |
 | --- | --- |
@@ -38,7 +38,7 @@ Log only names and numbers of Coupe's own, through `worker/log.ts`. Never log wh
 `src/lib/reportErrors.ts` sends errors that nothing in Coupe handled to `/api/errors`, and the Worker logs them. A report has the kind of error, the places in the code, the kind of page (such as `/recipes/:id`, not which recipe), the browser, the operating system, and the version, which is the name of the site's main file.
 
 - Each tab sends an error once, and at most five in total. Errors of browser extensions, lost connections, and anything offline are left out.
-- The Worker accepts only values that Coupe itself could have sent, and limits how many reports it takes from one visitor. The limit is loose: it is set to 10 a minute, under `ratelimits` in `wrangler.jsonc`, but Cloudflare counts approximately, so several times as many can arrive before it applies.
+- The Worker accepts only values that Coupe itself could have sent, and about 10 reports a minute from one visitor, set under `ratelimits` in `wrangler.jsonc`.
 - `npm run dev` sends nothing.
 
 To find a place such as `index-B8IFTi1M.js:12:3456` in the source code:
@@ -51,12 +51,12 @@ It works for places in the Worker too, which start with `index.js`.
 
 ## Uptime
 
-[UptimeRobot](https://dashboard.uptimerobot.com/) opens two addresses every 5 minutes and sends an email when one stops answering:
+[UptimeRobot](https://uptimerobot.com/) opens two addresses every 5 minutes and sends an email when one stops answering:
 
 - `https://coupe.migueluy.workers.dev/` for the site.
 - `https://coupe.migueluy.workers.dev/api/health` for agents. `/mcp` itself answers only agents, so this asks it for a cocktail the way an agent does. It answers 200 if that works and 503 if not. It doesn't check the database.
 
-Opening a page is free. The health check uses about 290 of the 100,000 requests a day that the Worker may answer.
+The health check uses about 290 of the 100,000 requests a day that the Worker may answer. Opening a page uses none.
 
 ## Visits
 

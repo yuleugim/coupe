@@ -93,8 +93,9 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
         the last 30 days. You can undo each change there, or disconnect Claude.
       </p>
       <p>
-        If you connected Claude before and it can't find your shopping list or marks, disconnect
-        Coupe in Claude and connect it again, so it loads the new tools.
+        Coupe gets new tools now and then, and a chat that is already open can keep the old ones. If
+        Claude can't find something that's listed here, ask in a new chat. If that doesn't help,
+        disconnect Coupe in Claude and connect it again.
       </p>
       <p>Coupe accounts haven't been tried with ChatGPT yet.</p>
 

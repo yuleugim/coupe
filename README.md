@@ -1,8 +1,15 @@
 # Coupe
 
-Coupe finds cocktails that people can make from the ingredients in their home bar. It runs at <https://coupe.migueluy.workers.dev>. Visitors can use it right away without an account, with the bar saved in their browser, or sign in with Google to keep the bar in an account. It can be installed on a phone or computer, where it also opens without a connection. AI agents can use it too.
+Coupe finds cocktails that people can make from the ingredients in their home bar. Try it at <https://coupe.migueluy.workers.dev>.
 
-It is built with Vite, React, and TypeScript, has 2,918 recipes from two open collections, and uses Supabase for sign-in and saved data. A Cloudflare Worker serves the site, saves changes, and answers AI agents.
+![Coupe's suggestions, with cocktails that are ready to make shown as cards with a drawing of each drink](docs/images/coupe.webp)
+
+- It has 2,918 recipes from two open collections.
+- It works right away without an account, with the bar saved in the browser. Signing in with Google keeps the bar in an account.
+- It can be installed on a phone or computer, where it also opens without a connection.
+- [AI agents](docs/agents.md) can use it too, over MCP.
+
+It is built with Vite, React, and TypeScript. A Cloudflare Worker serves the site, saves changes, and answers AI agents, and Supabase handles sign-in and saved data.
 
 ## Documentation
 
@@ -10,8 +17,8 @@ It is built with Vite, React, and TypeScript, has 2,918 recipes from two open co
 | --- | --- |
 | [Recipe data](docs/recipe-data.md) | Where the recipes come from, how the two sources are combined, and how to rebuild or update them |
 | [Accounts and saving](docs/accounts.md) | Google sign-in, using Coupe without an account, and the endpoint and key that save changes |
-| [AI agents](docs/agents.md) | The MCP tools, how agents reach an account, and how to set that up or switch it off |
-| [Website and hosting](docs/website.md) | Pages, search engines, themes, names, measurements, feedback, and Cloudflare |
+| [AI agents](docs/agents.md) | Connecting an agent, the MCP tools, how agents reach an account, and how to set that up or switch it off |
+| [Website and hosting](docs/website.md) | Pages, search engines, themes, names, measurements, servings, the installed app, feedback, and Cloudflare |
 | [Monitoring](docs/monitoring.md) | Where to look when something breaks: logs, uptime checks, errors in the browser, and visits |
 | [Architecture](docs/architecture.md) | Why Coupe is built this way, and what each file does |
 
