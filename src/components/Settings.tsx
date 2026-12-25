@@ -21,8 +21,9 @@ const measureOptions: { value: Measures; name: string }[] = [
 interface SettingsPanelProps {
   signedIn: boolean;
   onLeave: () => void;
-  // When the panel takes the place of what was tapped, so the keyboard continues in it.
-  takeFocus?: boolean;
+  // Where the settings are a submenu: shows an X that goes back to the menu. The
+  // panel took the place of what was tapped, so the keyboard continues in it.
+  onBack?: () => void;
 }
 
 // On phones it opens from HeaderMenu instead of its own button.
@@ -52,15 +53,16 @@ export function Settings({ signedIn }: { signedIn: boolean }) {
   );
 }
 
-export function SettingsPanel({ signedIn, onLeave, takeFocus = false }: SettingsPanelProps) {
+export function SettingsPanel({ signedIn, onLeave, onBack }: SettingsPanelProps) {
   const panel = useRef<HTMLElement>(null);
   const [theme, setTheme] = useState(currentThemeChoice);
   const measures = useMeasures();
   const [error, setError] = useState<string | null>(null);
 
+  const isSubmenu = Boolean(onBack);
   useEffect(() => {
-    if (takeFocus) panel.current?.focus({ preventScroll: true });
-  }, [takeFocus]);
+    if (isSubmenu) panel.current?.focus({ preventScroll: true });
+  }, [isSubmenu]);
 
   function save(choose: () => void) {
     setError(null);
@@ -84,7 +86,22 @@ export function SettingsPanel({ signedIn, onLeave, takeFocus = false }: Settings
       aria-labelledby="settings-title"
       tabIndex={-1}
     >
-      <h2 id="settings-title">Settings</h2>
+      <div className="settings-heading">
+        <h2 id="settings-title">Settings</h2>
+        {onBack && (
+          <button
+            className="button button-secondary icon-button"
+            type="button"
+            aria-label="Back to menu"
+            title="Back to menu"
+            onClick={onBack}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        )}
+      </div>
       <fieldset className="setting-choices">
         <legend>Theme</legend>
         {themes.map(({ value, name, swatches }) => (

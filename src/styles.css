@@ -424,8 +424,16 @@ a:hover {
   color: var(--accent-bright);
 }
 
-.settings-panel h2 {
+.settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   margin-bottom: 14px;
+}
+
+/* In the corner, without making the heading taller */
+.settings-heading .button {
+  margin: -8px -8px -8px 0;
 }
 
 .setting-choices {

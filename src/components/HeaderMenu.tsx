@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { SettingsPanel } from "./Settings";
 import { useDropdown } from "./useDropdown";
@@ -16,7 +17,14 @@ export function HeaderMenu({ pages, signedIn, isGuest, onSignOut }: Props) {
   const { open, setOpen, container, button } = useDropdown();
   const [inSettings, setInSettings] = useState(false);
   const location = useLocation();
+  const settingsItem = useRef<HTMLButtonElement>(null);
   const close = () => setOpen(false);
+
+  function backToMenu() {
+    // The item has to be there again before it can get the focus back.
+    flushSync(() => setInSettings(false));
+    settingsItem.current?.focus({ preventScroll: true });
+  }
 
   return (
     <div className="header-menu" ref={container}>
@@ -34,10 +42,11 @@ export function HeaderMenu({ pages, signedIn, isGuest, onSignOut }: Props) {
         }}
       >
         <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d={open ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} />
+          {/* Not an X while open: the one in the settings goes back instead of closing. */}
+          <path d="M4 7h16M4 12h16M4 17h16" />
         </svg>
       </button>
-      {open && inSettings && <SettingsPanel signedIn={signedIn} onLeave={close} takeFocus />}
+      {open && inSettings && <SettingsPanel signedIn={signedIn} onLeave={close} onBack={backToMenu} />}
       {open && !inSettings && (
         <div id="header-menu-panel" className="header-menu-panel">
           <nav aria-label="Menu">
@@ -46,7 +55,9 @@ export function HeaderMenu({ pages, signedIn, isGuest, onSignOut }: Props) {
             ))}
           </nav>
           <div className="header-menu-more">
-            <button type="button" onClick={() => setInSettings(true)}>Settings</button>
+            <button ref={settingsItem} type="button" onClick={() => setInSettings(true)}>
+              Settings
+            </button>
             {signedIn && (
               <button
                 type="button"

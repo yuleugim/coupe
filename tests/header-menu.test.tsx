@@ -68,6 +68,25 @@ describe("Menu on phones", () => {
     expect(panel()).toBeInTheDocument();
   });
 
+  it("goes back from the settings to the menu with the X", async () => {
+    const { user, menu } = await openMenu({ signedIn: false });
+    await user.click(menu.getByRole("button", { name: "Settings" }));
+    await user.click(screen.getByRole("button", { name: "Back to menu" }));
+
+    expect(screen.queryByRole("region", { name: "Settings" })).not.toBeInTheDocument();
+    const again = within(panel()!);
+    expect(again.getByRole("link", { name: "My bar" })).toBeInTheDocument();
+    expect(again.getByRole("button", { name: "Settings" })).toHaveFocus();
+  });
+
+  it("has no X in the settings that open from their own button", async () => {
+    const { user } = await openMenu({ signedIn: false });
+    await user.keyboard("{Escape}");
+    await user.click(screen.getByRole("button", { name: "Settings" }));
+    expect(screen.getByRole("region", { name: "Settings" })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Back to menu" })).not.toBeInTheDocument();
+  });
+
   it("closes with its button, Escape, or a tap outside", async () => {
     const { user } = await openMenu({ signedIn: false });
     const button = screen.getByRole("button", { name: "Menu" });
