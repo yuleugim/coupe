@@ -3,6 +3,8 @@ import { useLocation, useNavigate } from "react-router-dom";
 
 interface SidePanelProps {
   title: string;
+  // Beside the title, or below it when there is no room.
+  titleNotes?: ReactNode;
   closeLabel: string;
   // How many steps in the browser's history the panel takes up now.
   steps?: number;
@@ -18,7 +20,15 @@ const scrollTops = new Map<string, number>();
 
 // A panel over the page, which stays as it was. What it shows is kept in the
 // browser's history; see lib/recipePanel.ts.
-export function SidePanel({ title, closeLabel, steps = 1, back, footer, children }: SidePanelProps) {
+export function SidePanel({
+  title,
+  titleNotes,
+  closeLabel,
+  steps = 1,
+  back,
+  footer,
+  children,
+}: SidePanelProps) {
   const navigate = useNavigate();
   const { key } = useLocation();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -78,7 +88,10 @@ export function SidePanel({ title, closeLabel, steps = 1, back, footer, children
               </svg>
             </button>
           )}
-          <h2 id="panel-title">{title}</h2>
+          <div className="recipe-title">
+            <h2 id="panel-title">{title}</h2>
+            {titleNotes}
+          </div>
           <button
             className="button button-secondary icon-button"
             type="button"

@@ -1453,7 +1453,6 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 10px 16px;
-  margin-top: 14px;
 }
 
 .next-ingredient-note .add-to-shopping-list {
@@ -1464,8 +1463,23 @@ button {
   margin: 10px 0 0;
 }
 
-.recipe-header .mark-buttons {
-  margin-top: 14px;
+.recipe-controls {
+  display: grid;
+  gap: 14px;
+}
+
+.recipe-controls .message {
+  margin: 0;
+}
+
+.recipe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recipe-actions .toggle-button {
+  min-height: 42px;
 }
 
 .toggle-button {
@@ -1664,17 +1678,24 @@ button {
 [data-note="Savory"] { --note-hue: 195; --note-chroma: 0.09; }
 [data-note="Boozy"] { --note-hue: 280; --note-chroma: 0.12; }
 
-.recipe-tasting-notes {
-  margin: 10px 0;
+/* A recipe's name with its notes beside it, or below it when there is no room */
+.recipe-title {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  min-width: 0;
 }
 
-.recipe-tasting-notes .tasting-notes {
-  margin-bottom: 6px;
+.recipe-title .tasting-notes {
+  margin: 0;
 }
 
-.recipe-tasting-notes p {
-  color: var(--muted);
-  font-size: 13px;
+/* The buttons stay level with the first line of a long name */
+.recipe-panel-header .recipe-title {
+  align-content: center;
+  min-height: 42px;
 }
 
 .optional-note,
@@ -1902,33 +1923,14 @@ button {
   color: var(--accent);
 }
 
-.recipe-section-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 16px;
-  margin-bottom: 12px;
-}
-
-/* In the middle of the stepper beside it, with or without the reset below */
-.recipe-section-heading > :first-child {
-  align-self: flex-start;
-  margin: 0;
-  line-height: 44px;
-}
-
 .servings {
-  display: grid;
-  grid-template-columns: auto auto;
+  display: flex;
   align-items: center;
-  gap: 0 10px;
-  margin-left: auto;
+  gap: 10px;
 }
 
 .servings-reset {
-  grid-column: 1 / -1;
-  justify-self: end;
+  margin-top: 0;
 }
 
 .servings label {
@@ -2092,14 +2094,13 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 .recipe-panel-header {
   top: 0;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 16px;
   border-bottom: 1px solid var(--line);
 }
 
 .recipe-panel-header h2 {
-  flex: 1;
   min-width: 0;
   font-size: 24px;
   overflow-wrap: anywhere;
@@ -2154,38 +2155,36 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
   max-height: none;
   margin: 0;
   padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 0;
   background: var(--surface-raised);
   color: var(--text);
-  overscroll-behavior: contain;
   animation: fade-in 200ms ease-out;
 }
 
-.mixing-view[open] {
-  display: flex;
-  flex-direction: column;
-}
-
 .mixing-header,
-.mixing-body,
-.mixing-footer {
+.mixing-body {
   width: min(100%, 760px);
   margin: 0 auto;
   padding: 14px 20px;
 }
 
 .mixing-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding-top: max(14px, env(safe-area-inset-top));
+  background: var(--surface-raised);
 }
 
 .mixing-header h2 {
-  margin: 0;
-  font-size: 22px;
   min-width: 0;
+  margin: 0;
+  font-size: 24px;
   overflow-wrap: anywhere;
 }
 
@@ -2195,34 +2194,20 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 
 .mixing-body {
   display: grid;
-  flex: 1;
-  align-content: start;
   gap: 28px;
-  min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
+  padding-bottom: 48px;
+  font-size: 20px;
 }
 
-.mixing-body .eyebrow {
-  margin-bottom: 10px;
-  font-size: 13px;
-}
-
-.mixing-step {
-  font-size: 30px;
-  font-weight: 600;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-
-.mixing-step-long {
-  font-size: 22px;
+.mixing-body h3 {
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 18px;
 }
 
 .mixing-ingredients {
   margin: 0;
   padding: 0;
-  font-size: 19px;
   list-style: none;
 }
 
@@ -2240,42 +2225,28 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
   font-weight: 700;
 }
 
-.mixing-ingredients p,
-.mixing-details {
+.mixing-ingredients p {
   color: var(--muted);
   font-size: 16px;
 }
 
-.mixing-details {
+.mixing-steps {
   display: grid;
-  gap: 4px;
+  gap: 18px;
+  margin: 0;
+  padding-left: 1.4em;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
-.mixing-details strong {
+.mixing-steps li {
+  padding-left: 4px;
+  overflow-wrap: anywhere;
+}
+
+.mixing-steps li::marker {
   color: var(--accent);
-}
-
-.mixing-footer {
-  display: flex;
-  gap: 12px;
-  padding-bottom: max(14px, env(safe-area-inset-bottom));
-  border-top: 1px solid var(--line);
-}
-
-/* Easy to hit with a wet hand */
-.mixing-footer .button {
-  flex: 1;
-  min-height: 60px;
-  font-size: 17px;
-}
-
-.mixing-footer .button + .button {
-  flex: 2;
-}
-
-.mixing-footer .button[aria-disabled="true"] {
-  cursor: not-allowed;
-  opacity: 0.45;
 }
 
 @media (max-width: 960px) {

@@ -41,7 +41,7 @@ The same panel sets how recipes show their amounts: **As written** (the default)
 
 ## Servings
 
-The control next to a recipe's ingredients changes how many servings the amounts are for, from 1 to 99. It starts at the recipe's own number, where every amount stays exactly as it was. `src/lib/servings.ts` holds the rules. It scales the source's amount and rounds once, in whichever measurements are chosen.
+The control above a recipe changes how many servings the amounts are for, from 1 to 99. It starts at the recipe's own number, where every amount stays exactly as it was. `src/lib/servings.ts` holds the rules. It scales the source's amount and rounds once, in whichever measurements are chosen.
 
 - Poured amounts use the same jigger sizes as above. Small ones become teaspoons, and many teaspoons become tablespoons, then cups, or millilitres in metric.
 - Dashes are rounded to halves below 3. Drops, pinches, leaves, eggs, and other pieces stay whole. When a whole number would be far off, both neighbors are shown, such as "1 to 2".
@@ -54,11 +54,11 @@ The number is not saved. It lasts from the recipe panel to the full page and the
 
 ## Mixing view
 
-**Start mixing**, next to a recipe's steps, fills the screen with one step at a time in large text. The amounts are below each step, for the servings and measurements that were chosen, because most steps only say "all of the ingredients". Buttons at the bottom go to the next step and back.
+**Start mixing**, next to Tried and Favorite, fills the screen with one page in large text: the ingredients, the glass, the garnish, and then the steps. The amounts are for the servings and measurements that were chosen.
 
 The screen stays on while the view is open, through the browser's Screen Wake Lock. The browser lets go of it whenever people switch to another app, so `src/components/useScreenAwake.ts` asks again when they return. A phone can refuse, for example to save battery, and older browsers can't do it at all. A line in the view then says that the screen may turn off.
 
-The view is a step in the browser's history, so Back closes it. The step and the servings are kept there too, because phones reload pages that were in the background. Nothing is saved to the account or local storage.
+The view is a step in the browser's history, so Back closes it. The servings are kept there too, because phones reload pages that were in the background. Nothing is saved to the account or local storage.
 
 ## Hosting
 

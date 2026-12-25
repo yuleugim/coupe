@@ -1,24 +1,27 @@
-import { useEffect, useLayoutEffect, useRef, type ReactNode } from "react";
+import { useLayoutEffect, useRef, type ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { getMixing, type MixingState } from "../lib/recipePanel";
 import type { Cocktail, CocktailIngredient } from "../lib/recipes";
 import { useScreenAwake } from "./useScreenAwake";
 
-interface MixingProps {
+interface MixingViewProps {
   recipe: Cocktail;
+  // As the recipe shows them, for the chosen servings and measurements.
+  ingredients: { ingredient: CocktailIngredient; shown: { amount: string; note: string | null } }[];
+  // Such as the glass and the garnish.
+  details: { label: string; value: ReactNode }[];
+  stepsNote: string | null;
+}
+
+interface MixingProps extends MixingViewProps {
   servings: number;
   // After a reload, the servings come back from the browser's history.
   onRestoreServings: (servings: number) => void;
-  // As the recipe shows them, for the chosen servings and measurements.
-  ingredients: { ingredient: CocktailIngredient; shown: { amount: string; note: string | null } }[];
-  details: { label: string; value: ReactNode }[];
-  // What to say about the amounts in a step, if anything.
-  stepNote: (step: string) => string | null;
 }
 
 // The button that opens the mixing view, and the view while it is open. It is a
-// step in the browser's history, like the panels, so Back closes it. The step it
-// is at is kept there too, because phones reload pages that were in the background.
+// step in the browser's history, like the panels, so Back closes it. The servings
+// are kept there too, because phones reload pages that were in the background.
 export function Mixing({ servings, onRestoreServings, ...shown }: MixingProps) {
   const { pathname, search, state } = useLocation();
   const navigate = useNavigate();
@@ -29,40 +32,32 @@ export function Mixing({ servings, onRestoreServings, ...shown }: MixingProps) {
     // Only what was open from the start. Later, the recipe has the right number.
   }, []);
 
-  function show(step: number, replace: boolean) {
-    navigate(
-      { pathname, search },
-      { replace, state: { ...state, mixing: { step, servings } } satisfies MixingState },
-    );
-  }
-
   return (
     <>
-      <button className="button" type="button" aria-haspopup="dialog" onClick={() => show(0, false)}>
+      <button
+        className="button"
+        type="button"
+        aria-haspopup="dialog"
+        onClick={() =>
+          navigate(
+            { pathname, search },
+            { state: { ...state, mixing: { servings } } satisfies MixingState },
+          )
+        }
+      >
         Start mixing
       </button>
-      {mixing && <MixingView {...shown} step={mixing.step} onStep={(step) => show(step, true)} />}
+      {mixing && <MixingView {...shown} />}
     </>
   );
 }
 
-interface MixingViewProps extends Omit<MixingProps, "servings" | "onRestoreServings"> {
-  step: number;
-  onStep: (step: number) => void;
-}
-
-// One step at a time, large enough to read from the counter, with the amounts
-// below it, because most steps only say "all of the ingredients".
-function MixingView({ recipe, ingredients, details, stepNote, step, onStep }: MixingViewProps) {
+// The recipe on one page, in the order it is needed and large enough to read
+// from the counter.
+function MixingView({ recipe, ingredients, details, stepsNote }: MixingViewProps) {
   const navigate = useNavigate();
   const dialog = useRef<HTMLDialogElement>(null);
-  const body = useRef<HTMLDivElement>(null);
   const awake = useScreenAwake();
-  const { steps } = recipe;
-  const current = Math.min(step, steps.length - 1);
-  const text = steps[current]!;
-  const note = stepNote(text);
-  const isLast = current === steps.length - 1;
 
   // As in SidePanel: closing steps back in the history, which removes the view.
   useLayoutEffect(() => {
@@ -75,10 +70,6 @@ function MixingView({ recipe, ingredients, details, stepNote, step, onStep }: Mi
       element.close();
     };
   }, []);
-
-  useEffect(() => {
-    body.current!.scrollTop = 0;
-  }, [current]);
 
   return (
     <dialog ref={dialog} className="mixing-view" aria-labelledby="mixing-title">
@@ -97,62 +88,42 @@ function MixingView({ recipe, ingredients, details, stepNote, step, onStep }: Mi
         </button>
       </header>
 
-      <div className="mixing-body" ref={body}>
-        <div aria-live="polite">
-          {steps.length > 1 && <p className="eyebrow">Step {current + 1} of {steps.length}</p>}
-          {/* A few steps are whole paragraphs, which would need scrolling. */}
-          <p className={text.length > 180 ? "mixing-step mixing-step-long" : "mixing-step"}>{text}</p>
-          {note && <p className="steps-note">{note}</p>}
-        </div>
-
-        <ul className="mixing-ingredients" aria-label="Ingredients">
-          {ingredients.map(({ ingredient, shown }, index) => (
-            <li key={index}>
-              <span>{shown.amount}</span>
-              <div>
-                <strong>{ingredient.name}</strong>
-                {ingredient.variant && <p>Recipe specifies {ingredient.variant}</p>}
-                {ingredient.optional && <p>Optional</p>}
-                {shown.note && <p>{shown.note}</p>}
-              </div>
-            </li>
-          ))}
-        </ul>
-
-        {details.length > 0 && (
-          <div className="mixing-details">
-            {details.map(({ label, value }) => (
-              <p key={label}><strong>{label}:</strong> {value}</p>
-            ))}
-          </div>
-        )}
+      <div className="mixing-body">
         {!awake && (
           <p className="steps-note" role="status">
             Your screen may turn off, because this browser isn't letting Coupe keep it on.
           </p>
         )}
+        <section>
+          <h3>Ingredients</h3>
+          <ul className="mixing-ingredients">
+            {ingredients.map(({ ingredient, shown }, index) => (
+              <li key={index}>
+                <span>{shown.amount}</span>
+                <div>
+                  <strong>{ingredient.name}</strong>
+                  {ingredient.variant && <p>Recipe specifies {ingredient.variant}</p>}
+                  {ingredient.optional && <p>Optional</p>}
+                  {shown.note && <p>{shown.note}</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+        {details.map(({ label, value }) => (
+          <section key={label}>
+            <h3>{label}</h3>
+            <p>{value}</p>
+          </section>
+        ))}
+        <section>
+          <h3>Steps</h3>
+          <ol className="mixing-steps">
+            {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
+          </ol>
+          {stepsNote && <p className="steps-note">{stepsNote}</p>}
+        </section>
       </div>
-
-      <footer className="mixing-footer">
-        {steps.length > 1 && (
-          // Not disabled at the start, because that would drop the keyboard's focus.
-          <button
-            className="button button-secondary"
-            type="button"
-            aria-disabled={current === 0}
-            onClick={() => current > 0 && onStep(current - 1)}
-          >
-            Back
-          </button>
-        )}
-        <button
-          className="button"
-          type="button"
-          onClick={() => (isLast ? dialog.current?.close() : onStep(current + 1))}
-        >
-          {isLast ? "Done" : "Next"}
-        </button>
-      </footer>
     </dialog>
   );
 }

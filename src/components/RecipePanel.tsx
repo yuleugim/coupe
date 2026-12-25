@@ -20,6 +20,7 @@ export function RecipePanel({ recipe, openedFrom, ...shown }: RecipePanelProps) 
   return (
     <SidePanel
       title={recipe.name}
+      titleNotes={<TastingNotes notes={recipe.tastingNotes} />}
       closeLabel="Close recipe"
       footer={<FullRecipeLink recipe={recipe} openedFrom={openedFrom} />}
     >
@@ -28,21 +29,11 @@ export function RecipePanel({ recipe, openedFrom, ...shown }: RecipePanelProps) 
   );
 }
 
-export function PanelRecipe({
-  recipe,
-  markButtons,
-  ownNotes,
-  missing,
-  error,
-}: Omit<RecipePanelProps, "openedFrom">) {
+export function PanelRecipe({ recipe, ...shown }: Omit<RecipePanelProps, "openedFrom">) {
   return (
     <>
-      <TastingNotes notes={recipe.tastingNotes} />
       {recipe.tags.length > 0 && <p className="tag-list">{recipe.tags.join(" · ")}</p>}
-      {markButtons}
-      {error && <p className="message message-error" role="alert">{error}</p>}
-      {ownNotes}
-      <RecipeBasics recipe={recipe} heading="h3" missing={missing} />
+      <RecipeBasics recipe={recipe} heading="h3" {...shown} />
     </>
   );
 }

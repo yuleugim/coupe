@@ -16,10 +16,7 @@ interface RecipeArticleProps {
 export function RecipeArticle({
   recipe,
   backLink,
-  markButtons,
-  ownNotes,
-  missing,
-  error,
+  ...shown
 }: RecipeArticleProps) {
   const { source, attributions, references } = recipe;
 
@@ -28,15 +25,14 @@ export function RecipeArticle({
       {backLink}
       <header className="recipe-header">
         <p className="eyebrow">Cocktail recipe</p>
-        <h1 id="recipe-title">{recipe.name}</h1>
-        <TastingNotes notes={recipe.tastingNotes} />
+        <div className="recipe-title">
+          <h1 id="recipe-title">{recipe.name}</h1>
+          <TastingNotes notes={recipe.tastingNotes} />
+        </div>
         {recipe.tags.length > 0 && <p className="tag-list">{recipe.tags.join(" · ")}</p>}
-        {markButtons}
       </header>
-      {error && <p className="message message-error" role="alert">{error}</p>}
-      {ownNotes}
 
-      <RecipeBasics recipe={recipe} heading="h2" missing={missing} />
+      <RecipeBasics recipe={recipe} heading="h2" {...shown} />
 
       {attributions.length > 0 && (
         <section aria-labelledby="attributions-title">

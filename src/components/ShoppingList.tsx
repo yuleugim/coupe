@@ -100,7 +100,7 @@ const toNewItem = ({ name, normalized_name }: NewShoppingItem): NewShoppingItem 
   normalized_name,
 });
 
-// Under a recipe's ingredients: which required ones aren't in the bar.
+// With a recipe's other controls: which required ingredients aren't in the bar.
 export function MissingIngredients({ recipe, bar }: { recipe: Cocktail; bar: Bar }) {
   if (!bar.shoppingReady) return null;
   const barNames = bar.ingredients.map(({ name }) => name);

@@ -25,22 +25,7 @@ export function CardTastingNotes({ notes, picked = [] }: CardTastingNotesProps) 
   return <NoteList notes={notes.filter((note) => shown.has(note))} />;
 }
 
-function describeEstimates(notes: TastingNote[]): string | null {
-  const estimated = notes.filter((note) => note.estimated).map(({ name }) => name);
-  if (estimated.length === 0) return null;
-  if (estimated.length === notes.length) return "Estimated from the ingredients";
-  const names = new Intl.ListFormat("en").format(estimated);
-  return `${names} ${estimated.length === 1 ? "is" : "are"} estimated from the ingredients`;
-}
-
-// Every note, and which of them the source doesn't give.
+// Every note, beside the recipe's name.
 export function TastingNotes({ notes }: { notes: TastingNote[] }) {
-  if (notes.length === 0) return null;
-  const estimates = describeEstimates(notes);
-  return (
-    <div className="recipe-tasting-notes">
-      <NoteList notes={notes} />
-      {estimates && <p>{estimates}</p>}
-    </div>
-  );
+  return notes.length > 0 && <NoteList notes={notes} />;
 }

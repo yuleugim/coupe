@@ -31,17 +31,28 @@ interface RecipeBasicsProps {
   recipe: Cocktail;
   // One level below the recipe's name.
   heading: "h2" | "h3";
-  // What isn't in the bar. The recipe files leave it out.
+  // What only works once Coupe has loaded. The recipe files leave these out.
+  markButtons?: ReactNode;
+  ownNotes?: ReactNode;
   missing?: ReactNode;
+  error?: string | null;
 }
 
-// What you need to make the drink, shown on the recipe page and in the panel.
+// Everything to press, and below it what you need to make the drink. Shown on the
+// recipe page and in the panel.
 export function RecipeBasics(props: RecipeBasicsProps) {
   // Each recipe starts at its own number of servings.
   return <Basics key={props.recipe.id} {...props} />;
 }
 
-function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
+function Basics({
+  recipe,
+  heading: Heading,
+  markButtons,
+  ownNotes,
+  missing,
+  error,
+}: RecipeBasicsProps) {
   const measures = useMeasures();
   const inBrowser = useIsInBrowser();
   const size = recipeSize(recipe);
@@ -68,19 +79,37 @@ function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
     { label: "Makes", value: !inBrowser && recipe.servings && countServings(recipe.servings, "serving") },
   ].filter(({ value }) => value && value !== unspecified);
 
-  function stepsNote(steps: string[]): string | null {
-    if (scaled && stepsGiveAmounts(steps)) {
-      const counted = size.counts === "batch" ? "batches" : "servings";
-      return `Amounts in the steps are as the source wrote them, and don't change with the ${counted}.`;
-    }
-    return stepsUseOtherMeasures(steps, measures)
-      ? "Amounts in the steps are as the source wrote them."
-      : null;
+  let stepsNote: string | null = null;
+  if (scaled && stepsGiveAmounts(recipe.steps)) {
+    const counted = size.counts === "batch" ? "batches" : "servings";
+    stepsNote = `Amounts in the steps are as the source wrote them, and don't change with the ${counted}.`;
+  } else if (stepsUseOtherMeasures(recipe.steps, measures)) {
+    stepsNote = "Amounts in the steps are as the source wrote them.";
   }
-  const note = stepsNote(recipe.steps);
 
   return (
     <>
+      {inBrowser && (
+        <div className="recipe-controls">
+          <div className="recipe-actions">
+            <Mixing
+              recipe={recipe}
+              servings={servings}
+              onRestoreServings={setServings}
+              ingredients={ingredients}
+              details={details.filter(({ label }) => label !== "Preparation")}
+              stepsNote={stepsNote}
+            />
+            {markButtons}
+          </div>
+          {error && <p className="message message-error" role="alert">{error}</p>}
+          <ServingsControl size={size} servings={servings} onChange={setServings} />
+          {missing}
+          {/* Last, because it is tall and only comes up once Tried is on. */}
+          {ownNotes}
+        </div>
+      )}
+
       <div className="recipe-meta">
         {details.map(({ label, value, icon }) => (
           <p key={label}><RecipeIcon path={icon} /><strong>{label}:</strong> {value}</p>
@@ -88,10 +117,7 @@ function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
       </div>
 
       <section aria-labelledby="ingredients-title">
-        <div className="recipe-section-heading">
-          <Heading id="ingredients-title">Ingredients</Heading>
-          {inBrowser && <ServingsControl size={size} servings={servings} onChange={setServings} />}
-        </div>
+        <Heading id="ingredients-title">Ingredients</Heading>
         <ul className="recipe-ingredients">
           {ingredients.map(({ ingredient, shown }, index) => (
             <li key={`${ingredient.normalizedName}-${index}`}>
@@ -114,27 +140,14 @@ function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
             </li>
           ))}
         </ul>
-        {missing}
       </section>
 
       <section aria-labelledby="steps-title">
-        <div className="recipe-section-heading">
-          <Heading id="steps-title">Steps</Heading>
-          {inBrowser && (
-            <Mixing
-              recipe={recipe}
-              servings={servings}
-              onRestoreServings={setServings}
-              ingredients={ingredients}
-              details={details.filter(({ label }) => label !== "Preparation")}
-              stepNote={(step) => stepsNote([step])}
-            />
-          )}
-        </div>
+        <Heading id="steps-title">Steps</Heading>
         <ol className="recipe-steps">
           {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
         </ol>
-        {note && <p className="steps-note">{note}</p>}
+        {stepsNote && <p className="steps-note">{stepsNote}</p>}
       </section>
 
       {recipe.description && (

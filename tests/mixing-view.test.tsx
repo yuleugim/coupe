@@ -2,7 +2,7 @@ import { act, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../src/App";
-import { cocktails, getRecipeById } from "../src/lib/recipes";
+import { getRecipeById } from "../src/lib/recipes";
 import { createMockSupabase, mockSession, setMockClient } from "./helpers/mockSupabase";
 
 vi.mock("../src/lib/supabase", async () => {
@@ -27,99 +27,87 @@ const viewIsClosed = () =>
   waitFor(() => expect(document.querySelector(".mixing-view")).not.toBeInTheDocument());
 
 describe("mixing view", () => {
-  it("goes through the steps one at a time, with the amounts on each", async () => {
-    const { steps } = getRecipeById("daiquiri")!;
-    expect(steps).toHaveLength(4);
+  it("shows the ingredients, glass, garnish, and every step on one page, in that order", async () => {
+    const { steps, glass, garnish } = getRecipeById("daiquiri")!;
     const { user } = open("/recipes/daiquiri");
     await user.click(await start());
 
     const view = await findView("Daiquiri");
-    for (const [index, step] of steps.entries()) {
-      expect(view.getByText(step)).toBeInTheDocument();
-      expect(view.getByText(`Step ${index + 1} of 4`)).toBeInTheDocument();
-      expect(view.getByRole("list", { name: "Ingredients" })).toHaveTextContent("Lime juice");
-      if (index < 3) await user.click(button("Next"));
-    }
+    const headings = view.getAllByRole("heading", { level: 3 }).map((heading) => heading.textContent);
+    expect(headings).toEqual(["Ingredients", "Glass", "Garnish", "Steps"]);
+    for (const text of [...steps, glass, garnish]) expect(view.getByText(text)).toBeInTheDocument();
 
-    await user.click(button("Back"));
-    expect(view.getByText(steps[2]!)).toBeInTheDocument();
-    await user.click(button("Next"));
-    await user.click(button("Done"));
+    await user.click(button("Close mixing view"));
     await viewIsClosed();
     expect(window.location.pathname).toBe("/recipes/daiquiri");
   });
 
-  it("stays on the first step when there is nothing to go back to", async () => {
-    const { user } = open("/recipes/daiquiri");
-    await user.click(await start());
-    const view = await findView("Daiquiri");
-    expect(button("Back")).toHaveAttribute("aria-disabled", "true");
-    await user.click(button("Back"));
-    expect(view.getByText("Step 1 of 4")).toBeInTheDocument();
-  });
-
-  it("has only a Done button for a recipe with one step", async () => {
-    const recipe = cocktails.find(({ steps }) => steps.length === 1)!;
-    const { user } = open(`/recipes/${recipe.id}`);
-    await user.click(await start());
-    const view = await findView(recipe.name);
-    expect(view.queryByText(/^Step 1/)).not.toBeInTheDocument();
-    expect(view.queryByRole("button", { name: "Back" })).not.toBeInTheDocument();
-    expect(view.getByRole("button", { name: "Done" })).toBeInTheDocument();
-  });
-
   it("shows the same amounts as the recipe, for its servings and measurements", async () => {
     localStorage.setItem("coupe-measures", "metric");
-    const { user } = open("/recipes/margarita");
+    const { user } = open("/recipes/daiquiri");
     const recipe = within(await screen.findByRole("region", { name: "Ingredients" }));
     await user.click(button("More servings"));
     const amounts = recipe.getAllByRole("listitem").map((item) => item.lastElementChild!.textContent);
     expect(amounts.some((amount) => /\d ml$/.test(amount!))).toBe(true);
 
     await user.click(await start());
-    const list = within((await findView("Margarita")).getByRole("list", { name: "Ingredients" }));
-    expect(list.getAllByRole("listitem").map((item) => item.firstElementChild!.textContent)).toEqual(amounts);
+    const [list] = (await findView("Daiquiri")).getAllByRole("list");
+    expect(
+      within(list!).getAllByRole("listitem").map((item) => item.firstElementChild!.textContent),
+    ).toEqual(amounts);
   });
 
-  it("says when the amounts in a step don't change, only on that step", async () => {
-    const { steps } = getRecipeById("blue-hawaii")!;
+  it("says when the amounts in the steps don't change", async () => {
     const { user } = open("/recipes/blue-hawaii");
     await screen.findByRole("region", { name: "Ingredients" });
     await user.click(button("More servings"));
     await user.click(await start());
     const view = await findView("Blue Hawaii");
-    const noted: boolean[] = [];
-    for (const index of steps.keys()) {
-      noted.push(view.queryByText(/don't change with the servings/) !== null);
-      if (index < steps.length - 1) await user.click(button("Next"));
-    }
-    expect(noted).toContain(true);
-    expect(noted).toContain(false);
+    expect(view.getByText(/don't change with the servings/)).toBeInTheDocument();
   });
 
   it("opens over the recipe panel, and closing it returns there", async () => {
-    const { user } = open("/suggestions?q=margarita");
-    await user.click(await screen.findByRole("link", { name: "Margarita" }));
-    await user.click(await start());
-    await waitFor(() => expect(document.querySelector(".mixing-view")).toBeInTheDocument());
-    await user.click(button("Next"));
-    window.history.back();
-    await viewIsClosed();
-    expect(screen.getByRole("dialog", { name: "Margarita" })).toBeInTheDocument();
-    expect(window.location.pathname + window.location.search).toBe("/suggestions?q=margarita");
-
-    await user.click(await start());
-    await user.click(button("Close mixing view"));
-    await viewIsClosed();
-    expect(screen.getByRole("dialog", { name: "Margarita" })).toBeInTheDocument();
+    const { user } = open("/suggestions?q=daiquiri");
+    await user.click(await screen.findByRole("link", { name: "Daiquiri" }));
+    for (const close of [() => window.history.back(), () => user.click(button("Close mixing view"))]) {
+      await user.click(await start());
+      await waitFor(() => expect(document.querySelector(".mixing-view")).toBeInTheDocument());
+      await close();
+      await viewIsClosed();
+      expect(screen.getByRole("dialog", { name: "Daiquiri" })).toBeInTheDocument();
+      expect(window.location.pathname + window.location.search).toBe("/suggestions?q=daiquiri");
+    }
   });
 
-  it("is at the same step with the same servings after a reload", async () => {
+  it("is still open with the same servings after a reload", async () => {
     // How the router keeps its state in the browser's history.
-    open("/recipes/daiquiri", { usr: { mixing: { step: 1, servings: 3 } }, key: "mixing", idx: 1 });
-    const view = await findView("Daiquiri");
-    expect(view.getByText("Step 2 of 4")).toBeInTheDocument();
+    open("/recipes/daiquiri", { usr: { mixing: { servings: 3 } }, key: "mixing", idx: 1 });
+    await findView("Daiquiri");
     expect(screen.getByLabelText("Servings")).toHaveValue(3);
+  });
+});
+
+describe("a recipe's controls", () => {
+  it("are together above the recipe, in the panel and on the full page", async () => {
+    const { user } = open("/suggestions?q=daiquiri");
+    await user.click(await screen.findByRole("link", { name: "Daiquiri" }));
+
+    const expectTogether = async () => {
+      const controls = (await start()).closest<HTMLElement>(".recipe-controls")!;
+      const inControls = within(controls);
+      const favorite = await inControls.findByRole("button", { name: "Favorite: Daiquiri" });
+      for (const name of ["Tried: Daiquiri", "More servings"]) {
+        expect(inControls.getByRole("button", { name })).toBeInTheDocument();
+      }
+      expect(await inControls.findByRole("button", { name: "Add to shopping list" })).toBeInTheDocument();
+      expect(favorite.closest(".recipe-actions")).toContainElement(await start());
+      const ingredients = screen.getByRole("region", { name: "Ingredients" });
+      expect(controls.compareDocumentPosition(ingredients)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    };
+    await expectTogether();
+    await user.click(screen.getByRole("link", { name: "Full recipe and credits" }));
+    await screen.findByRole("region", { name: "Recipe data" });
+    await expectTogether();
   });
 });
 
@@ -164,7 +152,6 @@ describe("keeping the screen on", () => {
   it("lasts from opening the view to closing it", async () => {
     const user = await startMixing();
     await waitFor(() => expect(locks).toHaveLength(1));
-    await user.click(button("Next"));
     expect(request).toHaveBeenCalledTimes(1);
     expect(locks[0]!.released).toBe(false);
     expect(note()).not.toBeInTheDocument();

@@ -11,7 +11,7 @@ export interface PanelState {
 
 // The mixing view over a recipe, whether that is in a panel or on its own page.
 export interface MixingState {
-  mixing: { step: number; servings: number };
+  mixing: { servings: number };
 }
 
 const readState = (state: unknown) =>

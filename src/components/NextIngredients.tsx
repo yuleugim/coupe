@@ -16,6 +16,7 @@ import { RecipeMarkButtons } from "./RecipeMarkButtons";
 import { FullRecipeLink, PanelRecipe } from "./RecipePanel";
 import { AddToShoppingList, MissingIngredients } from "./ShoppingList";
 import { SidePanel } from "./SidePanel";
+import { TastingNotes } from "./TastingNotes";
 import type { Bar } from "./useBar";
 import { useRecipeMarks } from "./useRecipeMarks";
 
@@ -128,6 +129,7 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
     return (
       <SidePanel
         title={recipe.name}
+        titleNotes={<TastingNotes notes={recipe.tastingNotes} />}
         closeLabel="Close recipe"
         steps={2}
         back={{ label: `Back to what ${ingredient.label} unlocks` }}

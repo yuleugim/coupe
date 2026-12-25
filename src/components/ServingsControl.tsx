@@ -7,7 +7,7 @@ interface ServingsControlProps {
   onChange: (servings: number) => void;
 }
 
-// Sits next to the ingredients heading: two buttons, and a number to type over.
+// Two buttons, and a number to type over.
 export function ServingsControl({ size, servings, onChange }: ServingsControlProps) {
   // What is typed, until it is a number of servings.
   const [draft, setDraft] = useState<string | null>(null);
@@ -54,7 +54,7 @@ export function ServingsControl({ size, servings, onChange }: ServingsControlPro
         />
         {step(1, `More ${plural}`, "M6 12h12M12 6v12")}
       </div>
-      {/* On a line below, so the buttons stay under the finger when it appears. */}
+      {/* At the end, so the buttons stay under the finger when it appears. */}
       {changed && (
         <button
           className="button button-link servings-reset"
