@@ -53,7 +53,7 @@
   --danger: #ff6b81;
   --success: #6cf2c0;
   --icon: var(--accent);
-  --glow: rgba(255, 79, 216, 0.3);
+  --drink: #a8339a;
   --ready: var(--highlight-strong);
   --ready-dot: var(--highlight-strong);
   --quote-line: var(--highlight);
@@ -183,7 +183,7 @@
   --disabled-bg: #c9c3bd;
   --disabled-text: #655e58;
   --shelf: #5b3420;
-  --glow: rgba(255, 206, 130, 0.55);
+  --drink: #f6b95a;
   --panel-shadow: 0 1px 2px rgba(50, 28, 16, 0.16), 0 10px 22px rgba(50, 28, 16, 0.2);
   --popup-shadow: 0 12px 28px rgba(50, 28, 16, 0.3);
 }
@@ -225,7 +225,7 @@
   --disabled-bg: #3b3632;
   --disabled-text: #a39b94;
   --shelf: #a8783c;
-  --glow: rgba(245, 165, 65, 0.42);
+  --drink: #b5732b;
   --panel-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 26px rgba(0, 0, 0, 0.6);
   --popup-shadow: 0 14px 30px rgba(0, 0, 0, 0.65);
 }
@@ -2741,39 +2741,21 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   bottom: calc(1px + 0.02em - var(--footer-raise));
   z-index: -1;
   transform: translateX(50%);
-  font-size: var(--glass-size);
-  line-height: 0;
-  pointer-events: none;
-}
-
-.card-glass svg {
-  position: relative;
   overflow: visible;
   fill: none;
   stroke: var(--icon);
   stroke-width: 1;
   stroke-linecap: round;
   stroke-linejoin: round;
+  font-size: var(--glass-size);
+  pointer-events: none;
 }
 
-/* The light behind the glass. It belongs to the glass and is centered on it, so it must
-   not get a position of its own. It has faded out before the card's edge. */
-.card-glass::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 1.3em;
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  background: radial-gradient(
-    closest-side,
-    var(--glow),
-    color-mix(in srgb, var(--glow) 78%, transparent) 25%,
-    color-mix(in srgb, var(--glow) 36%, transparent) 52%,
-    color-mix(in srgb, var(--glow) 9%, transparent) 78%,
-    transparent
-  );
+/* The drink is what glows */
+.card-glass .drink {
+  fill: var(--drink);
+  stroke: none;
+  filter: drop-shadow(0 0 1.6px var(--drink));
 }
 
 @container (max-width: 356px) {
@@ -2871,7 +2853,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     border-image: linear-gradient(90deg, var(--line) 45%, transparent 75%) 1;
   }
 
-  .card-glass svg {
+  .card-glass {
     stroke-linecap: square;
     stroke-linejoin: miter;
     filter: drop-shadow(0 0 5px rgba(94, 227, 255, 0.55));

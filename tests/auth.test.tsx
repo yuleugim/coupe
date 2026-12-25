@@ -1,4 +1,4 @@
-import { render, screen, within } from "@testing-library/react";
+import { render, screen, within, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
@@ -56,7 +56,8 @@ describe("authentication UI with a synthetic Supabase user", () => {
     renderAt("/login");
 
     expect(await screen.findByRole("button", { name: "Sign out" })).toBeInTheDocument();
-    expect(window.location.pathname).toBe("/suggestions");
+    // It passes through "/" first.
+    await waitFor(() => expect(window.location.pathname).toBe("/suggestions"));
   });
 
   it("starts Google sign-in and asks to return to the requested page", async () => {

@@ -93,23 +93,55 @@ function drawnArea(path: string) {
   return { x, y, width: Math.max(...xs) - x, height: Math.max(...ys) - y };
 }
 
-// The glass of a card, standing on the card's lower edge. The drawing is cut to the glass,
-// so the light that styles.css centers on this element is centered on the glass itself.
+// Where the drink starts below the rim, in glasses that are drawn with a line for it.
+const drinkLines: Record<string, number> = {
+  Champagne: 6.5, Collins: 10.5, "Copper mug": 9.5, "Glass mug": 7.5, Highball: 8, Julep: 12,
+  Lowball: 11, Pilsner: 6.5, Snifter: 9, Tiki: 5.5, Wine: 7.5,
+};
+// The part under this line is solid glass.
+const solidBases: Record<string, number> = { Shot: 17 };
+
+// Every drawing starts with the outline of what holds the drink.
+const bowlOf = (path: string) => path.slice(0, path.search(/z/i) + 1);
+
+// The bowl again, filled. The inner svg cuts it off above the drink.
+function Drink({ glass, path }: { glass: string; path: string }) {
+  const bowl = drawnArea(bowlOf(angularGlasses[glass]));
+  const top = drinkLines[glass] ?? bowl.y + bowl.height * 0.24;
+  const height = (solidBases[glass] ?? bowl.y + bowl.height) - top;
+  return (
+    <g className="drink">
+      <svg x="0" y={top} width="24" height={height} viewBox={`0 ${top} 24 ${height}`}>
+        <path d={bowlOf(path)} />
+      </svg>
+    </g>
+  );
+}
+
+// The glass of a card, standing on the card's lower edge. The light on the shelf is its
+// drink, so it has the shape of the glass and needs no size or position in styles.css.
 export function CardGlass({ glass }: { glass: string }) {
   const path = glassIcons[glass];
   if (!path) return null;
   const { x, y, width, height } = drawnArea(angularGlasses[glass]);
   return (
-    <span className="card-glass" aria-hidden="true">
-      <svg
-        viewBox={`${x} ${y} ${width} ${height}`}
-        width={`${width / 24}em`}
-        height={`${height / 24}em`}
-      >
-        <path className="back-bar-only" d={path} />
-        <path className="cyberpunk-only" d={angularGlasses[glass]} />
-      </svg>
-    </span>
+    <svg
+      className="card-glass"
+      viewBox={`${x} ${y} ${width} ${height}`}
+      width={`${width / 24}em`}
+      height={`${height / 24}em`}
+      aria-hidden="true"
+    >
+      {[
+        { look: "back-bar-only", drawing: path },
+        { look: "cyberpunk-only", drawing: angularGlasses[glass] },
+      ].map(({ look, drawing }) => (
+        <g key={look} className={look}>
+          <Drink glass={glass} path={drawing} />
+          <path d={drawing} />
+        </g>
+      ))}
+    </svg>
   );
 }
 

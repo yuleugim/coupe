@@ -36,8 +36,8 @@ describe("ingredient names as shown", () => {
 describe("drawings", () => {
   it("shows a large glass only when the recipe names one", () => {
     const { container, rerender } = render(<CardGlass glass="Coupe" />);
-    expect(container.querySelector(".back-bar-only")).toHaveAttribute("d", glassIcons.Coupe);
-    expect(container.querySelector(".cyberpunk-only")).toHaveAttribute("d", angularGlasses.Coupe);
+    expect(container.querySelector(".back-bar-only > path")).toHaveAttribute("d", glassIcons.Coupe);
+    expect(container.querySelector(".cyberpunk-only > path")).toHaveAttribute("d", angularGlasses.Coupe);
     rerender(<CardGlass glass="Not specified" />);
     expect(container).toBeEmptyDOMElement();
   });
@@ -49,21 +49,30 @@ describe("drawings", () => {
     }
   });
 
-  it("cuts the drawing to the glass, so the light behind it is centered on it", () => {
-    const { container } = render(<CardGlass glass="Shot" />);
-    expect(container.querySelector("svg")).toHaveAttribute("viewBox", "7 7 10 13");
+  it("fills the bowl of every glass, below its rim and inside its outline", () => {
+    for (const glass of Object.keys(glassIcons)) {
+      const { container, unmount } = render(<CardGlass glass={glass} />);
+      const drinks = container.querySelectorAll(".drink");
+      expect(drinks, glass).toHaveLength(2);
+      [glassIcons, angularGlasses].forEach((drawings, index) => {
+        const bowl = drinks[index].querySelector("path")!.getAttribute("d")!;
+        expect(bowl, glass).toMatch(/^M[^M]+z$/i);
+        expect(drawings[glass].startsWith(bowl), glass).toBe(true);
+      });
+      const [, y, , height] = container.querySelector(".card-glass")!.getAttribute("viewBox")!.split(" ").map(Number);
+      const [, top, , depth] = drinks[0].querySelector("svg")!.getAttribute("viewBox")!.split(" ").map(Number);
+      expect(top, glass).toBeGreaterThan(y);
+      expect(depth, glass).toBeGreaterThan(3);
+      expect(top + depth, glass).toBeLessThanOrEqual(y + height);
+      unmount();
+    }
   });
 
-  it("gives the light no position of its own", () => {
+  it("leaves the light its place inside the glass", () => {
     const css = readFileSync(resolve(process.cwd(), "src/styles.css"), "utf8");
-    const rules = [...css.matchAll(/([^{}]*card-glass[^{}]*::(?:before|after)[^{}]*)\{([^}]*)\}/g)];
-    expect(rules).toHaveLength(1);
-    const [, selector, light] = rules[0];
-    expect(selector.trim().endsWith("\n.card-glass::before")).toBe(true);
-    expect(light).toContain("top: 50%;");
-    expect(light).toContain("left: 50%;");
-    expect(light).toContain("transform: translate(-50%, -50%);");
-    expect(light).not.toMatch(/\dpx|right|bottom|inset|margin/);
+    expect(css).not.toMatch(/card-glass[^{}]*::(?:before|after)/);
+    const drink = css.match(/\.card-glass \.drink \{([^}]*)\}/)![1];
+    expect(drink).not.toMatch(/position|top|right|bottom|left|transform|inset/);
   });
 
   it("puts an icon beside an error", () => {
