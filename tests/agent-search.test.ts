@@ -129,6 +129,18 @@ describe("finding cocktails for agents", () => {
       "sweet vermouth",
     ]);
   });
+
+  it("lists cocktails that use something from the list by how little is missing", () => {
+    const { can_make, cocktails: found } = search(["gin", "campari", "sweet vermouth"], 3);
+    const others = found.slice(can_make);
+    const unused = others.findIndex(({ uses }) => uses.length === 0);
+    expect(unused).toBeGreaterThan(0);
+    expect(others.slice(unused).every(({ uses }) => uses.length === 0)).toBe(true);
+    for (const group of [others.slice(0, unused), others.slice(unused)]) {
+      const missing = group.map((cocktail) => cocktail.missing.length);
+      expect(missing).toEqual([...missing].sort((a, b) => a - b));
+    }
+  });
 });
 
 describe("what a cocktail uses", () => {

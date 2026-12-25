@@ -106,13 +106,17 @@ describe("deterministic cocktail matching", () => {
     expect(teaCount).toBeGreaterThan(0);
     expect(usesTea.lastIndexOf(true)).toBe(teaCount - 1);
     expect(matches.map((match) => match.usedCount)).toEqual(usesTea.map(Number));
+    const missing = matches.map((match) => match.missingRequired.length);
+    for (const group of [missing.slice(0, teaCount), missing.slice(teaCount)]) {
+      expect(group).toEqual([...group].sort((a, b) => a - b));
+    }
     // Shorter recipes without tea exist, so the number missing alone would put them first.
     expect(matches[teaCount].missingRequired.length).toBeLessThan(
       matches[0].missingRequired.length,
     );
   });
 
-  it("puts ready cocktails first, then those that use the most of the bar", () => {
+  it("puts ready cocktails first, then those missing the fewest ingredients", () => {
     const matches = rankCocktails(catalog, ["gin", "campari", "sweet vermouth"]);
     const place = (id: string) => matches.findIndex((match) => match.recipe.id === id);
 
@@ -122,9 +126,17 @@ describe("deterministic cocktail matching", () => {
     expect(place("indexotica-campari-shakerato")).toBeGreaterThan(place("negroni"));
     const readyCount = matches.filter((match) => match.ready).length;
     expect(matches.slice(0, readyCount).every((match) => match.ready)).toBe(true);
-    const others = matches.slice(readyCount).map((match) => match.usedCount);
-    expect(others).toEqual([...others].sort((a, b) => b - a));
-    expect(others[0]).toBe(3);
+    const others = matches.slice(readyCount).filter((match) => match.usedCount > 0);
+    expect(matches.slice(readyCount, readyCount + others.length)).toEqual(others);
+    const missing = others.map((match) => match.missingRequired.length);
+    expect(missing[0]).toBe(1);
+    expect(missing).toEqual([...missing].sort((a, b) => a - b));
+    // Ties go to the cocktail that uses more of the bar.
+    const usedWithOneMissing = others
+      .filter((match) => match.missingRequired.length === 1)
+      .map((match) => match.usedCount);
+    expect(usedWithOneMissing).toEqual([...usedWithOneMissing].sort((a, b) => b - a));
+    expect(new Set(usedWithOneMissing).size).toBeGreaterThan(1);
     expect(matches).toHaveLength(catalog.recipes.length);
   });
 

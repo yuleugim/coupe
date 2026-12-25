@@ -231,10 +231,12 @@ function rank(catalogData, barIngredients) {
     .map((recipe) => evaluate(recipe, bar))
     .sort((a, b) => {
       if (a.ready !== b.ready) return a.ready ? -1 : 1;
-      if (a.usedCount !== b.usedCount) return b.usedCount - a.usedCount;
+      const usesBar = a.usedCount > 0;
+      if (usesBar !== b.usedCount > 0) return usesBar ? -1 : 1;
       if (a.missingRequired.length !== b.missingRequired.length) {
         return a.missingRequired.length - b.missingRequired.length;
       }
+      if (a.usedCount !== b.usedCount) return b.usedCount - a.usedCount;
       if (a.name !== b.name) return a.name < b.name ? -1 : 1;
       return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
     });

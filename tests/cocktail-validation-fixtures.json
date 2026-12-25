@@ -97,6 +97,21 @@
         }
       ],
       "ranking": ["indexotica-campari-shakerato", "hot-toddy"]
+    },
+    {
+      "id": "fewest-missing-before-most-used",
+      "bar": ["gin", "lime juice", "simple syrup"],
+      "checks": [
+        { "recipe": "daiquiri", "ready": false },
+        { "recipe": "martini", "ready": false },
+        { "recipe": "eastside", "ready": false },
+        {
+          "recipe": "indexotica-campari-shakerato",
+          "ready": false,
+          "missingRequired": ["campari"]
+        }
+      ],
+      "ranking": ["daiquiri", "martini", "eastside", "indexotica-campari-shakerato"]
     }
   ]
 }

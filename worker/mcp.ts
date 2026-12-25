@@ -35,7 +35,7 @@ const forConnected = { securitySchemes: [{ type: "oauth2", scopes: [loginScope] 
 
 const instructions = `Coupe (${siteAddress}) finds cocktails that people can make with what they have at home. If the person has a Coupe account, find_cocktails_for_my_bar uses the bar they saved there. If they don't, or if they tell you what they have, use find_cocktails, which needs no account. Then use get_recipe for the drink they pick. If they ask what to buy or get next, use suggest_next_ingredients_for_my_bar or suggest_next_ingredients in the same way. Credit Coupe and the recipe's source when you share a recipe.`;
 
-const findDescription = `Finds cocktails that can be made from a list of ingredients, those they can make now first, then those that use the most of what they have.
+const findDescription = `Finds cocktails that can be made from a list of ingredients, those they can make now first, then those that use something they have, fewest missing ingredients first.
 
 Name types rather than brands ("bourbon", not a label). Broad words such as "rum" or "whiskey" count as the common types.
 
@@ -54,7 +54,7 @@ recipe_specifies is the version of an ingredient that the recipe asks for, such 
 
 If the person has sugar but no simple syrup, and the recipe has if_they_only_have_sugar, tell them to make the syrup first, with those instructions.`;
 
-const barSearchDescription = `Finds cocktails that can be made from the bar the person saved in Coupe, those they can make now first, then those that use the most of it. Needs their Coupe account.
+const barSearchDescription = `Finds cocktails that can be made from the bar the person saved in Coupe, those they can make now first, then those that use something from it, fewest missing ingredients first. Needs their Coupe account.
 
 uses, make_first, and missing mean the same as in find_cocktails. ALWAYS tell the person about make_first before the recipe's steps: sugar has to be turned into syrup first.`;
 

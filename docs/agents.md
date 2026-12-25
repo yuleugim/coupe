@@ -14,7 +14,7 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 
 | Tool | What it does | Needs an account |
 | --- | --- | --- |
-| `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use the most of the list | No |
+| `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use something from the list, fewest missing first | No |
 | `get_recipe` | Takes a recipe id and returns the full recipe with its credits | No |
 | `suggest_next_ingredients` | Takes a list of ingredients and returns those that would each make the most new cocktails ready | No |
 | `get_my_bar` | Lists the bar saved in the person's account | Yes |

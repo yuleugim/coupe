@@ -97,10 +97,12 @@ export function rankCocktails<Recipe extends MatchableRecipe>(
     .sort((a, b) => {
       if (a.ready !== b.ready) return a.ready ? -1 : 1;
       // Before the number missing, or a small bar gets short recipes that use nothing in it.
-      if (a.usedCount !== b.usedCount) return b.usedCount - a.usedCount;
+      const usesBar = a.usedCount > 0;
+      if (usesBar !== b.usedCount > 0) return usesBar ? -1 : 1;
       if (a.missingRequired.length !== b.missingRequired.length) {
         return a.missingRequired.length - b.missingRequired.length;
       }
+      if (a.usedCount !== b.usedCount) return b.usedCount - a.usedCount;
       const byName = compareText(a.recipe.name, b.recipe.name);
       if (byName !== 0) return byName;
       return compareText(a.recipe.id, b.recipe.id);

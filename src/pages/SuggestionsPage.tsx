@@ -150,7 +150,7 @@ export function SuggestionsPage() {
         <>
           {!isGuest && ingredients.length === 0 && !needsBar && (
             <div className="message message-warning" role="status">
-              Your bar is empty. Add what you have at home to see the cocktails you can make first, then those that use the most of your bar.
+              Your bar is empty. Add what you have at home to see the cocktails you can make first, then those that are missing the least.
             </div>
           )}
           <form className="suggestion-controls" role="search" onSubmit={(event) => event.preventDefault()}>
