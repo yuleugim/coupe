@@ -44,52 +44,72 @@ export const glassIcons: Record<string, string> = {
   Wine: "M7.5 3h9c1.2 5.5-.8 10-4.5 10S6.3 8.5 7.5 3ZM7 7.5h10M12 13v7.5M8.5 20.5h7",
 };
 
-// The same glasses without curves, for Cyberpunk's cards. The others have none anyway.
+// The same glasses without curves, for Cyberpunk's cards. They use only M, L, H, V, and Z
+// with positions on the grid, so `drawnArea` can read where each glass is.
 export const angularGlasses: Record<string, string> = {
   Absinthe:
     "M7 3H17L14.5 10.5H9.5ZM9.5 10.5L8.5 13.5L12 15.5L15.5 13.5L14.5 10.5M12 15.5V20.5M8.5 20.5H15.5",
   Champagne:
-    "M9 2.5H15L14.75 10.25L12 13.5L9.25 10.25L9 2.5ZM9 6.5H15M12 13.5V20.5M8.5 20.5H15.5",
+    "M9 2.5H15L14.7 10.25L12 13.5L9.3 10.25L9 2.5ZM8.9 6.5H15.1M12 13.5V20.5M8.5 20.5H15.5",
+  Cocktail: "M3.5 4.5H20.5L12 13.5ZM12 13.5V20.5M8 20.5H16",
   "Coconut shell":
-    "M3.5 10H20.5L18 17.5L12 20.5L6 17.5L3.5 10ZM13 10L15.5 3M8 14v.01M11 16.5v.01M15 14v.01",
+    "M3.5 10H20.5L18 17.5L12 20.5L6 17.5L3.5 10ZM13 10L15.5 3M8 14V14.01M11 16.5V16.51M15 14V14.01",
+  Collins: "M8 6H16V21H8ZM8 10.5H16M12 10.5L14.5 2",
   "Copper mug":
     "M5 6H16V17L15.25 18.75L13.5 19.5H7.5L5.75 18.75L5 17ZM16 8.5H17.5L20 11V12.5L17.5 15H16M5 9.5H16",
   Coupe: "M3.5 5H20.5L18 10.25L12 12L6 10.25L3.5 5ZM12 12V20.5M8 20.5H16",
+  Fizzio: "M8 3H16L14.5 14H9.5ZM12 14V20.5M8.5 20.5H15.5M11 10.5V10.51M13 7V7.01",
   "Glass mug":
     "M6 3.5H16V14L15 16.25L13 17H9L7 16.25L6 14ZM16 6.5H19V12.5H16M6 7.5H16M11 17V20.5M7.5 20.5H14.5",
   Goblet:
     "M6 4H18V8.5L16.25 12.5L12 14L7.75 12.5L6 8.5ZM12 14V17.5M8 20.5L9.25 18.25L12 17.5L14.75 18.25L16 20.5Z",
+  Highball: "M7 3H17L16.3 21H7.7ZM7.2 8H16.8",
   Hurricane:
     "M8 3H16L15 6.5L14 9L15.25 11.5L16.5 14.5L15.25 17.25L12 18L8.75 17.25L7.5 14.5L8.75 11.5L10 9L9 6.5L8 3ZM12 18V20.5M8.5 20.5H15.5",
   Julep:
-    "M6.5 9H17.5L15.75 21H8.25ZM7 12H17M12 9L13.25 4.75L16.5 2.5L15.5 6.5L12 9ZM12 9L10 6L7 5L8.75 8L12 9Z",
+    "M6.5 9H17.5L15.7 21H8.3ZM7 12H17M12 9L13.25 4.75L16.5 2.5L15.5 6.5L12 9ZM12 9L10 6L7 5L8.75 8L12 9Z",
+  Lowball: "M4.5 7H19.5L18.3 20H5.7ZM5 11H19M9.5 13.5H13.5V17.5H9.5Z",
   Margarita:
     "M3.5 4H20.5L18.75 8L15 9.5L14.25 13L12 14L9.75 13L9 9.5L5.25 8L3.5 4ZM12 14V20.5M8 20.5H16",
   "Nick and Nora": "M7 3.5H17L16 10.5L12 13L8 10.5L7 3.5ZM12 13V20.5M8.5 20.5H15.5",
+  Pilsner: "M7 3H17L14 17H10ZM7.7 6.5H16.3M10 17L8.5 20.5M14 17L15.5 20.5M7.5 20.5H16.5",
   Punch: "M3 9H21L18.5 15.5L12 18L5.5 15.5L3 9ZM8 20.5H16M14 9L18 2.5",
+  Shot: "M7 7H17L15.5 20H8.5ZM8.2 17H15.8",
   Snifter:
     "M8.5 3.5H15.5L17.5 10L12 13.5L6.5 10L8.5 3.5ZM6.75 9H17.25M12 13.5V20.5M8 20.5H16",
+  Tiki: "M7 3H17V21H7ZM7 5.5H17M9 9L11 10M15 9L13 10M9.5 14H14.5V17.5H9.5ZM12 14V17.5",
   Wine: "M7.5 3H16.5L16 10L12 13L8 10L7.5 3ZM7.75 7.5H16.25M12 13V20.5M8.5 20.5H15.5",
 };
 
-// Where a glass ends below, when that isn't 20.5 as for most.
-const glassBases: Record<string, number> = {
-  Collins: 21, "Copper mug": 19.5, Highball: 21, Julep: 21, Lowball: 20, Shot: 20, Tiki: 21,
-};
+function drawnArea(path: string) {
+  const xs: number[] = [];
+  const ys: number[] = [];
+  for (const [, command, values] of path.matchAll(/([MLHV])([^MLHVZ]*)/g)) {
+    const numbers = values.trim().split(" ").map(Number);
+    if (command !== "V") xs.push(numbers[0]);
+    if (command !== "H") ys.push(numbers.at(-1)!);
+  }
+  const [x, y] = [Math.min(...xs), Math.min(...ys)];
+  return { x, y, width: Math.max(...xs) - x, height: Math.max(...ys) - y };
+}
 
-// The glass of a card, standing on the card's lower edge.
+// The glass of a card, standing on the card's lower edge. The drawing is cut to the glass,
+// so the light that styles.css centers on this element is centered on the glass itself.
 export function CardGlass({ glass }: { glass: string }) {
   const path = glassIcons[glass];
   if (!path) return null;
+  const { x, y, width, height } = drawnArea(angularGlasses[glass]);
   return (
-    <svg
-      className="card-glass"
-      viewBox={`0 ${(glassBases[glass] ?? 20.5) - 23.5} 24 24`}
-      aria-hidden="true"
-    >
-      <path className="back-bar-only" d={path} />
-      <path className="cyberpunk-only" d={angularGlasses[glass] ?? path} />
-    </svg>
+    <span className="card-glass" aria-hidden="true">
+      <svg
+        viewBox={`${x} ${y} ${width} ${height}`}
+        width={`${width / 24}em`}
+        height={`${height / 24}em`}
+      >
+        <path className="back-bar-only" d={path} />
+        <path className="cyberpunk-only" d={angularGlasses[glass]} />
+      </svg>
+    </span>
   );
 }
 

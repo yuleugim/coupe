@@ -2715,7 +2715,8 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   --footer-inset: 0px;
   --footer-raise: 0px;
   --glass-size: 84px;
-  --glass-right: 14px;
+  /* From the card's right edge to the middle of the glass */
+  --glass-middle: 56px;
   position: relative;
   justify-content: flex-start;
   gap: 10px;
@@ -2734,38 +2735,52 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   padding-right: 104px;
 }
 
+/* One em is the size of the grid the glasses are drawn on */
 .card-glass {
   position: absolute;
-  right: calc(var(--glass-right) - var(--footer-inset));
-  bottom: calc(1px - var(--footer-raise));
-  width: var(--glass-size);
-  height: var(--glass-size);
+  right: calc(var(--glass-middle) - var(--footer-inset));
+  bottom: calc(1px + 0.02em - var(--footer-raise));
+  z-index: -1;
+  transform: translateX(50%);
+  font-size: var(--glass-size);
+  line-height: 0;
+  pointer-events: none;
+}
+
+.card-glass svg {
+  position: relative;
+  overflow: visible;
   fill: none;
   stroke: var(--icon);
   stroke-width: 1;
   stroke-linecap: round;
   stroke-linejoin: round;
-  pointer-events: none;
 }
 
-/* The light behind the glass. It is as wide as the glass plus the room on its right, twice,
-   so it is centered on the glass at every size and ends where the card does. */
-.suggestion-footer:has(.card-glass)::before {
+/* The light behind the glass. It belongs to the glass and is centered on it, so it must
+   not get a position of its own. It has faded out before the card's edge. */
+.card-glass::before {
   content: "";
   position: absolute;
-  right: calc(0px - var(--footer-inset));
-  bottom: calc(0px - var(--footer-raise));
-  z-index: -1;
-  width: calc(var(--glass-size) + 2 * var(--glass-right));
-  height: calc(var(--glass-size) * 1.2);
-  background: radial-gradient(50% 100% at 50% 100%, var(--glow), transparent);
-  pointer-events: none;
+  top: 50%;
+  left: 50%;
+  width: 1.3em;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    closest-side,
+    var(--glow),
+    color-mix(in srgb, var(--glow) 78%, transparent) 25%,
+    color-mix(in srgb, var(--glow) 36%, transparent) 52%,
+    color-mix(in srgb, var(--glow) 9%, transparent) 78%,
+    transparent
+  );
 }
 
 @container (max-width: 356px) {
   .suggestion-footer {
     --glass-size: 68px;
-    --glass-right: 8px;
+    --glass-middle: 42px;
     gap: 4px;
   }
 
@@ -2783,8 +2798,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 }
 
 @container (max-width: 319px) {
-  .card-glass,
-  .suggestion-footer:has(.card-glass)::before {
+  .card-glass {
     display: none;
   }
 
@@ -2858,7 +2872,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     border-image: linear-gradient(90deg, var(--line) 45%, transparent 75%) 1;
   }
 
-  .card-glass {
+  .card-glass svg {
     stroke-linecap: square;
     stroke-linejoin: miter;
     filter: drop-shadow(0 0 5px rgba(94, 227, 255, 0.55));
