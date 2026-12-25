@@ -306,6 +306,13 @@ describe("recipe marks", () => {
     ]);
   });
 
+  it("marks a drink found by name", async () => {
+    // The first match of several, because the recipe files aren't here.
+    const { cocktails } = await call("get_recipe", { name: "Corpse Reviver" });
+    const { id, name } = cocktails[0];
+    expect(await call("mark_recipe", { id, tried: true })).toMatchObject({ name, changed: ["tried"] });
+  });
+
   it("can take a mark away, and saves nothing when it is already so", async () => {
     expect(await call("mark_recipe", { id: "negroni", favorite: false })).toMatchObject({
       favorite: false,

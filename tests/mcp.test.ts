@@ -131,6 +131,30 @@ describe("endpoint for AI agents", () => {
     expect(data.ingredients).toHaveLength(5);
   });
 
+  it("gets a recipe by the name of the drink in one call", async () => {
+    for (const args of [{ name: "last word" }, { id: "Last Word" }, { id: "last-word" }]) {
+      const { data } = await callTool("get_recipe", args);
+      expect(data).toMatchObject({ id: "last-word", steps: expect.any(Array) });
+      expect(data).not.toHaveProperty("spelling_note");
+    }
+    const { data } = await callTool("get_recipe", { name: "Negorni" });
+    expect(data).toMatchObject({ id: "negroni", spelling_note: expect.stringContaining("Negorni") });
+  });
+
+  it("offers a choice instead of guessing which drink is meant", async () => {
+    const several = await callTool("get_recipe", { name: "Irish Coffee" });
+    expect(several.data).toMatchObject({
+      several_match: "Irish Coffee",
+      total: 2,
+      cocktails: [{ id: "irish-coffee" }, { id: "irish-coffee-2" }],
+    });
+    const similar = await callTool("get_recipe", { name: "Godmother" });
+    expect(similar.data).toMatchObject({ not_found: "Godmother", similar: [{ id: "godfather" }] });
+    const none = await callTool("get_recipe", { name: "Purple Unicorn Fizz" });
+    expect(none).toMatchObject({ isError: true, text: expect.stringContaining("no cocktail") });
+    expect(readFile).not.toHaveBeenCalled();
+  });
+
   it("links to the source code in every answer", async () => {
     vi.resetModules();
     vi.stubEnv("VITE_SOURCE_CODE_URL", "https://example.test/coupe");
@@ -153,9 +177,10 @@ describe("endpoint for AI agents", () => {
   });
 
   it("refuses unknown recipes without looking for a file", async () => {
-    for (const id of ["unknown", "../index", "mojito.json"]) {
+    for (const id of ["zzz", "../index", "mojito.json"]) {
       expect(await callTool("get_recipe", { id })).toMatchObject({ isError: true });
     }
+    expect(await callTool("get_recipe", {})).toMatchObject({ isError: true });
     expect(readFile).not.toHaveBeenCalled();
   });
 

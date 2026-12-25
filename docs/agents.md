@@ -19,7 +19,7 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 | Tool | What it does | Needs an account |
 | --- | --- | --- |
 | `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use something from the list, fewest missing first. Can also filter by tasting note and by what a cocktail must or must not include, with or without a list | No |
-| `get_recipe` | Takes a recipe id and returns the full recipe with its credits | No |
+| `get_recipe` | Takes the name of a drink or a recipe id and returns the full recipe with its credits, or a list to choose from when the name isn't clear | No |
 | `suggest_next_ingredients` | Takes a list of ingredients and returns those that would each make the most new cocktails ready | No |
 | `get_my_bar` | Lists the bar saved in the person's account | Yes |
 | `find_cocktails_for_my_bar` | Like `find_cocktails`, with the saved bar and the same filters | Yes |
@@ -41,6 +41,10 @@ The tools are in `worker/mcp.ts`. Every answer links to `VITE_SOURCE_CODE_URL`, 
 - **Sugar and simple syrup:** a search counts sugar as simple syrup, but every affected drink says that the person has to make the syrup first, and how. Suggestions for what to get next don't count it, so that a saved bar gets the same numbers as on My bar. They explain how to make syrup instead.
 - **Water and ice:** Coupe assumes everyone has them, so they are never missing and aren't added to a bar. An agent that names them gets them back under `everyone_has`.
 - **What a cocktail uses:** a search lists under `uses` which of the person's ingredients go into each cocktail, in their own words or as they are named in their bar.
+
+### Finding a drink by name
+
+`get_recipe` ignores capitals, accents, punctuation, spaces, and small words such as "the". A small spelling mistake is forgiven: "Negorni" returns the Negroni, with a note that it was spelled differently. When several drinks fit, such as "Corpse Reviver", the agent gets up to 8 to choose from. A different name, such as "Godmother" for the Godfather, only gives suggestions. The code is in `worker/findByName.ts`.
 
 ### Searching by taste
 

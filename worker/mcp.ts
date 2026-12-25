@@ -12,6 +12,7 @@ import {
   type SaveConfig,
 } from "./database";
 import { findCocktails, findCocktailsByTaste, findCocktailsForBar } from "./findCocktails";
+import { describeChoice, findByName } from "./findByName";
 import { suggestNextForBar, suggestNextIngredients } from "./nextIngredients";
 import { logNotice, logProblem, noteIfSlow } from "./log";
 import { SavedBar } from "./savedBar";
@@ -59,7 +60,7 @@ interface Saved {
 const forEveryone = { securitySchemes: [{ type: "noauth" }] };
 const forConnected = { securitySchemes: [{ type: "oauth2", scopes: [loginScope] }] };
 
-const instructions = `Coupe (${siteAddress}) finds cocktails that people can make with what they have at home. If the person has a Coupe account, find_cocktails_for_my_bar uses the bar they saved there. If they don't, or if they tell you what they have, use find_cocktails, which needs no account. If they describe a drink instead, such as "a smoky sour without egg white", turn that into tasting_notes, must_include, and leave_out: both searches take those, and find_cocktails also works with only those. Then use get_recipe for the drink they pick. If they ask what to buy or get next, use suggest_next_ingredients_for_my_bar or suggest_next_ingredients in the same way. With an account you can also use their shopping list, and the cocktails they tried, marked as favorites, rated, or wrote notes about: look at those with get_my_recipe_marks before you suggest something to their taste. Credit Coupe and the recipe's source when you share a recipe.`;
+const instructions = `Coupe (${siteAddress}) finds cocktails that people can make with what they have at home. If the person has a Coupe account, find_cocktails_for_my_bar uses the bar they saved there. If they don't, or if they tell you what they have, use find_cocktails, which needs no account. If they describe a drink instead, such as "a smoky sour without egg white", turn that into tasting_notes, must_include, and leave_out: both searches take those, and find_cocktails also works with only those. Then use get_recipe for the drink they pick. If they name a drink, use get_recipe with that name right away, without searching first. If they ask what to buy or get next, use suggest_next_ingredients_for_my_bar or suggest_next_ingredients in the same way. With an account you can also use their shopping list, and the cocktails they tried, marked as favorites, rated, or wrote notes about: look at those with get_my_recipe_marks before you suggest something to their taste. Credit Coupe and the recipe's source when you share a recipe.`;
 
 const filterRules = `Turn a description into filters yourself. "A smoky sour without egg white" is tasting_notes ["Smoky", "Citrusy"], must_include ["lemon or lime"], and leave_out ["egg white"]. A cocktail has to pass every filter.
 - tasting_notes: a cocktail has about three at most, so one or two find more. Some come from the recipe's source, and many are estimated by Coupe from the ingredients, so call those a guess. There is no note for sour: use Citrusy, with "lemon or lime" in must_include, because orange peel or liqueur also makes a drink citrusy.
@@ -85,7 +86,13 @@ In the answer:
 - everyone_has: water and ice. Coupe assumes that everyone has them, so they are never missing.
 - missing: what they would need to buy.`;
 
-const recipeDescription = `Gets a full cocktail recipe by the id that find_cocktails returns: amounts, steps, glass, garnish, and credits.
+const recipeDescription = `Gets a full cocktail recipe: amounts, steps, glass, garnish, and credits. Takes the name of a drink as the person said it, or the id that another tool returned. Capitals, accents, and small spelling mistakes in a name don't matter.
+
+The answer to a name is one of these:
+- The recipe. If it has spelling_note, the name was spelled differently: tell the person which drink this is.
+- several_match: more than one drink fits. Ask the person which one they mean, then call this again with its id. If two have the same name and the same ingredients, use the first without asking. total can be more than are listed.
+- not_found, with similar: Coupe has no drink with this name. Say so, and offer the similar ones as other drinks. NEVER present one of them as the drink they asked for.
+- An error: Coupe has nothing like it. Say so. If you know a recipe from elsewhere, don't present it as Coupe's.
 
 recipe_specifies is the version of an ingredient that the recipe asks for, such as Cointreau for triple sec. Always mention it. Another version works, but the drink may taste different.
 
@@ -150,7 +157,10 @@ const markDescription = `Marks a cocktail as tried or as a favorite in Coupe, or
 
 changed lists the marks that are different now. It is empty when they were already set that way.`;
 
-const unknownRecipe = "There is no recipe with this id. Use an id from find_cocktails.";
+const unknownRecipe =
+  "There is no recipe with this id. Use an id that another tool returned. get_recipe finds it by the name of the drink.";
+const unknownName =
+  "Coupe has no cocktail with this name, and none with a similar one. Tell the person. find_cocktails can search by ingredients and taste instead.";
 
 const ingredientsInput = z
   .array(z.string().max(80))
@@ -270,19 +280,46 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       annotations: readOnly,
       _meta: forEveryone,
       inputSchema: z.object({
-        id: z.string().max(200).describe('A recipe id from find_cocktails, such as "mojito".'),
+        name: z
+          .string()
+          .max(200)
+          .optional()
+          .describe('The name of a drink, such as "Last Word". Leave it out if you have the id.'),
+        id: z
+          .string()
+          .max(200)
+          .optional()
+          .describe('A recipe id that another tool returned, such as "mojito".'),
       }),
     },
-    async ({ id }) => {
-      if (!knownRecipeIds.has(id)) {
-        return failure(unknownRecipe);
+    async (request) => {
+      let { id } = request;
+      let spellingNote: string | undefined;
+      if (id === undefined || !knownRecipeIds.has(id)) {
+        // Agents also put names where the id goes.
+        const name = request.name ?? id;
+        if (name === undefined) return failure("Give the name of a drink, or its id.");
+        const result = findByName(name);
+        if (result.kind === "none") return failure(unknownName);
+        if (result.kind !== "found") {
+          const choices = result.recipes.map(describeChoice);
+          return answer(
+            result.kind === "several"
+              ? { several_match: name, total: result.total, cocktails: choices }
+              : { not_found: name, similar: choices },
+          );
+        }
+        id = result.id;
+        if (result.misspelled) {
+          spellingNote = `Coupe has no "${name}". This is the drink with almost the same spelling. Tell the person its name.`;
+        }
       }
       const file = await readSiteFile(`/recipe-data/${id}.json`).catch(() => new Response(null, { status: 503 }));
       if (!file.ok) {
         logProblem("agent_tool_failed", { tool: "get_recipe", status: file.status });
         return failure("Coupe could not load this recipe. Try again later.");
       }
-      return answer((await file.json()) as object);
+      return answer({ spelling_note: spellingNote, ...((await file.json()) as object) });
     },
   );
 
@@ -540,7 +577,10 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       },
       _meta: forConnected,
       inputSchema: z.object({
-        id: z.string().max(200).describe('A recipe id from find_cocktails, such as "mojito".'),
+        id: z
+          .string()
+          .max(200)
+          .describe('A recipe id that another tool returned, such as "mojito". If you only have a name, get the id with get_recipe.'),
         tried: z.boolean().optional().describe("Leave out to keep it as it is."),
         favorite: z.boolean().optional().describe("Leave out to keep it as it is."),
       }),
