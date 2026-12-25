@@ -1327,7 +1327,8 @@ button {
   background: var(--note);
 }
 
-.next-ingredients h2 {
+.next-ingredients h2,
+.shopping-list h2 {
   margin-bottom: 8px;
   color: var(--muted);
   font-family: var(--label);
@@ -1369,6 +1370,98 @@ button {
 
 .next-ingredient-note {
   color: var(--muted);
+}
+
+/* Not only right after it, because an open panel comes in between */
+.next-ingredients ~ .shopping-list {
+  margin-top: 24px;
+}
+
+.shopping-list + .empty-state {
+  margin-top: 24px;
+}
+
+.shopping-list > p:not(.message),
+.shopping-list-moved {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.shopping-list ul {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Dashed, so it doesn't look like what is in the bar */
+.shopping-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 6px;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-control);
+}
+
+.shopping-list label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 46px;
+  padding: 6px 0 6px 14px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.shopping-list input {
+  flex: none;
+  width: 20px;
+  min-height: 20px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  clip-path: none;
+  accent-color: var(--accent);
+  color-scheme: var(--control-scheme);
+  cursor: pointer;
+}
+
+.shopping-list li .button {
+  min-width: 34px;
+  padding: 0;
+  font-size: 16px;
+}
+
+.shopping-list-moved {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 10px;
+}
+
+.shopping-list-moved .button {
+  margin-top: 0;
+}
+
+.missing-ingredients {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-top: 14px;
+}
+
+.next-ingredient-note .add-to-shopping-list {
+  margin-top: 12px;
+}
+
+.add-to-shopping-list .message {
+  margin: 10px 0 0;
 }
 
 .recipe-header .mark-buttons {

@@ -19,6 +19,9 @@ export interface BarRow {
   created_at: string;
 }
 
+// The shopping list has the same columns as the bar.
+export type ShoppingRow = BarRow;
+
 export interface MarkRow {
   user_id: string;
   recipe_id: string;
@@ -51,6 +54,9 @@ export interface MockSupabaseOptions {
   listError?: string;
   insertError?: string;
   deleteError?: string;
+  shopping?: ShoppingRow[];
+  shoppingListError?: string;
+  shoppingSaveError?: string;
   marks?: MarkRow[];
   marksListError?: string;
   marksSaveError?: string;
@@ -64,6 +70,7 @@ export interface MockSupabaseOptions {
 interface MockState {
   session: typeof mockSession | null;
   rows: BarRow[];
+  shopping: ShoppingRow[];
   marks: MarkRow[];
   changes: ChangeRow[];
   grants: MockGrant[];
@@ -81,14 +88,14 @@ export function makeBarRow(overrides: Partial<BarRow> = {}): BarRow {
   };
 }
 
-function fakeBarTable(state: MockState, options: MockSupabaseOptions) {
+function fakeIngredientTable(state: MockState, table: "rows" | "shopping", listError?: string) {
   return {
     select: (_columns: string) => ({
       order: async (_column: string, _options?: { ascending?: boolean }) =>
-        options.listError
-          ? { data: null, error: { message: options.listError } }
+        listError
+          ? { data: null, error: { message: listError } }
           : {
-              data: state.rows
+              data: state[table]
                 .filter((row) => row.user_id === state.session?.user.id)
                 .sort((a, b) => a.name.localeCompare(b.name)),
               error: null,
@@ -164,14 +171,17 @@ function writeToDatabase(
   const failure = {
     "POST bar_ingredients": options.insertError,
     "DELETE bar_ingredients": options.deleteError,
+    "POST shopping_items": options.shoppingSaveError,
+    "DELETE shopping_items": options.shoppingSaveError,
     "POST recipe_marks": options.marksSaveError,
     "POST rpc/undo_agent_change": options.undoError,
   }[operation];
   if (failure) return new Response(failure, { status: 500 });
 
-  if (operation === "DELETE bar_ingredients") {
+  if (init?.method === "DELETE") {
     const id = url.searchParams.get("id")?.replace("eq.", "");
-    state.rows = state.rows.filter((row) => !(row.id === id && row.user_id === userId));
+    const table = operation === "DELETE bar_ingredients" ? "rows" : "shopping";
+    state[table] = state[table].filter((row) => !(row.id === id && row.user_id === userId));
     return new Response(null, { status: 204 });
   }
 
@@ -194,6 +204,15 @@ function writeToDatabase(
     state.rows.push(
       makeBarRow({ id: crypto.randomUUID(), ...payload, user_id: userId }),
     );
+    // As the database's trigger does.
+    state.shopping = state.shopping.filter(
+      (row) => row.normalized_name !== payload.normalized_name,
+    );
+  } else if (operation === "POST shopping_items") {
+    for (const item of payload) {
+      if (state.shopping.some((row) => row.normalized_name === item.normalized_name)) continue;
+      state.shopping.push(makeBarRow({ id: crypto.randomUUID(), ...item, user_id: userId }));
+    }
   } else {
     // Like the real API, this leaves columns it was not given unchanged.
     const existing = state.marks.find(
@@ -209,6 +228,7 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
   const state: MockState = {
     session: options.session === undefined ? mockSession : options.session,
     rows: [...(options.rows ?? [])],
+    shopping: [...(options.shopping ?? [])],
     marks: [...(options.marks ?? [])],
     changes: [...(options.changes ?? [])],
     grants: [...(options.grants ?? [])],
@@ -268,9 +288,12 @@ export function createMockSupabase(options: MockSupabaseOptions = {}) {
     },
     from: vi.fn((table: string) => {
       if (table === "recipe_marks") return fakeMarksTable(state, options);
+      if (table === "shopping_items") {
+        return fakeIngredientTable(state, "shopping", options.shoppingListError);
+      }
       if (table === "agent_changes") return fakeChangesTable(state);
       if (table !== "bar_ingredients") throw new Error(`Unexpected table: ${table}`);
-      return fakeBarTable(state, options);
+      return fakeIngredientTable(state, "rows", options.listError);
     }),
   };
 

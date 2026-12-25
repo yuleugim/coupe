@@ -11,18 +11,19 @@ interface RecipePanelProps {
   openedFrom: RecipePageState["openedFrom"];
   markButtons: ReactNode;
   ownNotes: ReactNode;
+  missing: ReactNode;
   error: string | null;
 }
 
 // Shows a recipe over the suggestions. Credits and sources are on the full page.
-export function RecipePanel({ recipe, openedFrom, markButtons, ownNotes, error }: RecipePanelProps) {
+export function RecipePanel({ recipe, openedFrom, ...shown }: RecipePanelProps) {
   return (
     <SidePanel
       title={recipe.name}
       closeLabel="Close recipe"
       footer={<FullRecipeLink recipe={recipe} openedFrom={openedFrom} />}
     >
-      <PanelRecipe recipe={recipe} markButtons={markButtons} ownNotes={ownNotes} error={error} />
+      <PanelRecipe recipe={recipe} {...shown} />
     </SidePanel>
   );
 }
@@ -31,6 +32,7 @@ export function PanelRecipe({
   recipe,
   markButtons,
   ownNotes,
+  missing,
   error,
 }: Omit<RecipePanelProps, "openedFrom">) {
   return (
@@ -40,7 +42,7 @@ export function PanelRecipe({
       {markButtons}
       {error && <p className="message message-error" role="alert">{error}</p>}
       {ownNotes}
-      <RecipeBasics recipe={recipe} heading="h3" />
+      <RecipeBasics recipe={recipe} heading="h3" missing={missing} />
     </>
   );
 }

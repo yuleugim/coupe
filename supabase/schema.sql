@@ -136,6 +136,59 @@ create policy "Agents need Coupe's tools and a connection"
   using ((select private.allow_connected_agent()))
   with check ((select private.allow_connected_agent()));
 
+-- What each person wants to buy. Moving something to the bar takes it off.
+create table if not exists public.shopping_items (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade default auth.uid(),
+  name text not null,
+  normalized_name text not null,
+  created_at timestamptz not null default now(),
+  unique (user_id, normalized_name)
+);
+
+alter table public.shopping_items enable row level security;
+
+grant select, insert, delete on public.shopping_items to authenticated;
+
+drop policy if exists "Users can view their own shopping list" on public.shopping_items;
+create policy "Users can view their own shopping list"
+  on public.shopping_items for select to authenticated
+  using (auth.uid() = user_id);
+
+drop policy if exists "Users can add to their own shopping list" on public.shopping_items;
+create policy "Users can add to their own shopping list"
+  on public.shopping_items for insert to authenticated
+  with check (auth.uid() = user_id and (select private.require_save_key()));
+
+drop policy if exists "Users can remove from their own shopping list" on public.shopping_items;
+create policy "Users can remove from their own shopping list"
+  on public.shopping_items for delete to authenticated
+  using (auth.uid() = user_id and (select private.require_save_key()));
+
+drop policy if exists "Agents can't use shopping lists" on public.shopping_items;
+create policy "Agents can't use shopping lists"
+  on public.shopping_items as restrictive for all to authenticated
+  using (not (select private.is_agent()))
+  with check (not (select private.is_agent()));
+
+-- Takes an ingredient off the list once it is in the bar, however it got there,
+-- in the same transaction. Runs with its own access, because agents can add to
+-- a bar but can't use the list.
+create or replace function private.take_off_shopping_list()
+returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  delete from public.shopping_items
+  where user_id = new.user_id and normalized_name = new.normalized_name;
+  return null;
+end;
+$$;
+revoke all on function private.take_off_shopping_list() from public, anon, authenticated;
+
+drop trigger if exists take_off_shopping_list on public.bar_ingredients;
+create trigger take_off_shopping_list
+  after insert on public.bar_ingredients
+  for each row execute function private.take_off_shopping_list();
+
 -- Which recipes each person has tried or marked as a favorite, with their own
 -- rating and note.
 create table if not exists public.recipe_marks (

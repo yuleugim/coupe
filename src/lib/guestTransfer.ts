@@ -3,6 +3,7 @@ import {
   hasGuestData,
   readGuestRecord,
   removeGuestIngredient,
+  removeGuestShoppingItem,
   saveGuestMark,
   updateGuestRecord,
 } from "./guestStorage";
@@ -22,11 +23,12 @@ export async function moveGuestDataToAccount(account: SavedData, userId: string)
   if (hasGuestData(record)) {
     // A copy that stopped halfway leaves the account no longer empty.
     if (record.copyingTo !== userId) {
-      const [savedIngredients, savedMarks] = await Promise.all([
+      const [savedIngredients, savedShopping, savedMarks] = await Promise.all([
         account.listIngredients(),
+        account.listShoppingItems(),
         account.listMarks(),
       ]);
-      if (savedIngredients.length > 0 || savedMarks.size > 0) {
+      if (savedIngredients.length > 0 || savedShopping.length > 0 || savedMarks.size > 0) {
         updateGuestRecord(() => ({ active: false, copyingTo: undefined }));
         return;
       }
@@ -40,11 +42,17 @@ export async function moveGuestDataToAccount(account: SavedData, userId: string)
 // Removes each item from the browser once the account has it, so trying again
 // after a failure continues with the rest.
 async function copyGuestData(account: SavedData): Promise<void> {
-  const { ingredients, marks } = readGuestRecord();
+  const { ingredients, shopping, marks } = readGuestRecord();
   const saves = ingredients.map(({ id, name, normalized_name }) => async () => {
     await skipUnknown(account.addIngredient(name, normalized_name));
     removeGuestIngredient(id);
   });
+  for (const { id, name, normalized_name } of shopping) {
+    saves.push(async () => {
+      await skipUnknown(account.addShoppingItems([{ name, normalized_name }]));
+      removeGuestShoppingItem(id);
+    });
+  }
   for (const [recipeId, values] of Object.entries(marks)) {
     for (const mark of Object.keys(noMarks) as RecipeMark[]) {
       const value = values[mark];

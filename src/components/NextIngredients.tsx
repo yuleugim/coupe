@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, type MouseEvent } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { rankCocktails } from "../lib/matching";
+import { rankCocktails, toBarNames } from "../lib/matching";
 import { findNextIngredients, type NextIngredient } from "../lib/nextIngredients";
 import {
   getPanelIngredient,
@@ -14,6 +14,7 @@ import { OwnNotes } from "./OwnNotes";
 import { RecipeCard } from "./RecipeCard";
 import { RecipeMarkButtons } from "./RecipeMarkButtons";
 import { FullRecipeLink, PanelRecipe } from "./RecipePanel";
+import { AddToShoppingList, MissingIngredients } from "./ShoppingList";
 import { SidePanel } from "./SidePanel";
 import type { Bar } from "./useBar";
 import { useRecipeMarks } from "./useRecipeMarks";
@@ -32,39 +33,46 @@ export function NextIngredients({ bar }: { bar: Bar }) {
   const barNames = useMemo(() => bar.ingredients.map(({ name }) => name), [bar.ingredients]);
   const ingredients = useMemo(() => findNextIngredients(cocktailCatalog, barNames), [barNames]);
   const opened = ingredients.find(({ value }) => value === getPanelIngredient(state));
-  if (ingredients.length === 0) return null;
+  // What is on the shopping list is already going to be bought.
+  const suggested = useMemo(() => {
+    const listed = toBarNames(bar.shopping.map(({ name }) => name));
+    return ingredients.filter(({ value }) => !listed.has(value)).slice(0, suggestedCount);
+  }, [ingredients, bar.shopping]);
 
   return (
     <>
-      <section className="next-ingredients" aria-labelledby="next-ingredients-title">
-        <h2 id="next-ingredients-title">What to get next</h2>
-        <ul>
-          {ingredients.slice(0, suggestedCount).map((ingredient) => (
-            <li key={ingredient.value}>
-              <button
-                type="button"
-                aria-haspopup="dialog"
-                onClick={() =>
-                  navigate(pathname, {
-                    state: { panelIngredient: ingredient.value } satisfies PanelState,
-                  })
-                }
-              >
-                <strong>{ingredient.label}</strong> unlocks {countRecipes(ingredient)}
-              </button>
-            </li>
-          ))}
-        </ul>
-      </section>
-      {opened && <NextIngredientPanel ingredient={opened} barNames={barNames} />}
+      {suggested.length > 0 && (
+        <section className="next-ingredients" aria-labelledby="next-ingredients-title">
+          <h2 id="next-ingredients-title">What to get next</h2>
+          <ul>
+            {suggested.map((ingredient) => (
+              <li key={ingredient.value}>
+                <button
+                  type="button"
+                  aria-haspopup="dialog"
+                  onClick={() =>
+                    navigate(pathname, {
+                      state: { panelIngredient: ingredient.value } satisfies PanelState,
+                    })
+                  }
+                >
+                  <strong>{ingredient.label}</strong> unlocks {countRecipes(ingredient)}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {opened && <NextIngredientPanel ingredient={opened} bar={bar} barNames={barNames} />}
     </>
   );
 }
 
 // Lists what the ingredient unlocks, and shows a recipe from that list in its
 // place. Each is a step in the browser's history.
-function NextIngredientPanel({ ingredient, barNames }: {
+function NextIngredientPanel({ ingredient, bar, barNames }: {
   ingredient: NextIngredient;
+  bar: Bar;
   barNames: string[];
 }) {
   const { pathname, state } = useLocation();
@@ -143,6 +151,7 @@ function NextIngredientPanel({ ingredient, barNames }: {
               onChange={setMark}
             />
           }
+          missing={<MissingIngredients recipe={recipe} bar={bar} />}
           error={error}
         />
       </SidePanel>
@@ -154,6 +163,7 @@ function NextIngredientPanel({ ingredient, barNames }: {
       <div className="next-ingredient-note">
         <p>Unlocks {countRecipes(ingredient)}. It isn't in your bar yet.</p>
         <MakeYourOwn ingredient={{ name: ingredient.label, normalizedName: ingredient.value }} />
+        <AddToShoppingList names={[ingredient.value]} bar={bar} />
       </div>
       {error && <p className="message message-error" role="alert">{error}</p>}
       <ul ref={list} className="suggestion-list" aria-label={`Unlocked by ${ingredient.label}`}>

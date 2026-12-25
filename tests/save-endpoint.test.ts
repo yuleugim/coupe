@@ -86,6 +86,27 @@ describe("save endpoint", () => {
     expect(url).toBe(`https://supabase.example.test/rest/v1/bar_ingredients?id=eq.${id}`);
   });
 
+  it("adds several ingredients to the shopping list at once", async () => {
+    const ingredients = ["gin", "lime juice"];
+    expect((await send("POST", "shopping-items", { ingredients })).status).toBe(204);
+    const { url, method, headers, body } = sentToDatabase();
+    expect(method).toBe("POST");
+    expect(url).toContain("/shopping_items?on_conflict=user_id,normalized_name");
+    expect(headers.get("prefer")).toContain("ignore-duplicates");
+    expect(body).toEqual([
+      { name: "Gin", normalized_name: "gin" },
+      { name: "Lime juice", normalized_name: "lime juice" },
+    ]);
+  });
+
+  it("removes one item from the shopping list by its id", async () => {
+    const id = "00000000-0000-4000-8000-000000000001";
+    expect((await send("DELETE", `shopping-items/${id}`)).status).toBe(204);
+    const { url, method } = sentToDatabase();
+    expect(method).toBe("DELETE");
+    expect(url).toBe(`https://supabase.example.test/rest/v1/shopping_items?id=eq.${id}`);
+  });
+
   it("ignores extra fields, such as another person's id", async () => {
     await send("POST", "bar-ingredients", {
       ingredient: "gin",
@@ -99,6 +120,13 @@ describe("save endpoint", () => {
     ["an unknown ingredient", "POST", "bar-ingredients", { ingredient: "junk" }, 400],
     ["a built-in object name", "POST", "bar-ingredients", { ingredient: "constructor" }, 400],
     ["an ingredient that is not text", "POST", "bar-ingredients", { ingredient: ["gin"] }, 400],
+    ["a shopping list with one unknown ingredient", "POST", "shopping-items", { ingredients: ["gin", "junk"] }, 400],
+    ["water on a shopping list", "POST", "shopping-items", { ingredients: ["water"] }, 400],
+    ["an empty shopping list", "POST", "shopping-items", { ingredients: [] }, 400],
+    ["a shopping list that is not a list", "POST", "shopping-items", { ingredients: "gin" }, 400],
+    ["a shopping list that is too long", "POST", "shopping-items", { ingredients: Array(51).fill("gin") }, 400],
+    ["a shopping item id that adds a filter", "DELETE", "shopping-items/1&or=(id.neq.1)", undefined, 400],
+    ["removing the whole shopping list", "DELETE", "shopping-items", undefined, 404],
     ["an unknown recipe", "PUT", "recipe-marks", { recipeId: "junk", mark: "tried", value: true }, 400],
     ["an unknown mark", "PUT", "recipe-marks", { recipeId: "negroni", mark: "user_id", value: true }, 400],
     ["a mark that is not true or false", "PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: "yes" }, 400],
@@ -139,6 +167,7 @@ describe("save endpoint", () => {
     const payload = btoa(JSON.stringify({ sub: "someone", client_id: "agent" }));
     for (const [method, path, body] of [
       ["POST", "bar-ingredients", { ingredient: "gin" }],
+      ["POST", "shopping-items", { ingredients: ["gin"] }],
       ["PUT", "recipe-marks", { recipeId: "negroni", mark: "tried", value: true }],
       ["PUT", "recipe-marks", { recipeId: "negroni", mark: "note", value: "Mine" }],
       ["POST", "agent-changes/00000000-0000-4000-8000-000000000001/undo", undefined],

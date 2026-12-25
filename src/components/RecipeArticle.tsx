@@ -9,10 +9,18 @@ interface RecipeArticleProps {
   backLink?: ReactNode;
   markButtons?: ReactNode;
   ownNotes?: ReactNode;
+  missing?: ReactNode;
   error?: string | null;
 }
 
-export function RecipeArticle({ recipe, backLink, markButtons, ownNotes, error }: RecipeArticleProps) {
+export function RecipeArticle({
+  recipe,
+  backLink,
+  markButtons,
+  ownNotes,
+  missing,
+  error,
+}: RecipeArticleProps) {
   const { source, attributions, references } = recipe;
 
   return (
@@ -28,7 +36,7 @@ export function RecipeArticle({ recipe, backLink, markButtons, ownNotes, error }
       {error && <p className="message message-error" role="alert">{error}</p>}
       {ownNotes}
 
-      <RecipeBasics recipe={recipe} heading="h2" />
+      <RecipeBasics recipe={recipe} heading="h2" missing={missing} />
 
       {attributions.length > 0 && (
         <section aria-labelledby="attributions-title">

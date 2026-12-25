@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { PGlite } from "@electric-sql/pglite";
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 
 // Runs the schema in a real Postgres, with stand-ins for what Supabase adds.
 const supabaseParts = `
@@ -126,5 +126,61 @@ describe("ratings and notes in the database", () => {
     expect(rows).toEqual([
       { recipe_id: "negroni", tried: true, favorite: false, rating: null, note: "" },
     ]);
+  });
+});
+
+describe("shopping lists in the database", () => {
+  const add = (name: string) =>
+    `insert into shopping_items (name, normalized_name) values ('${name}', '${name}')`;
+  const list = async (userId: string) =>
+    (await as(userId, "select name from shopping_items order by name")).rows.map(({ name }) => name);
+
+  beforeEach(async () => {
+    await database.exec("delete from shopping_items; delete from bar_ingredients");
+    await as(ana, add("gin"));
+    await as(ana, add("campari"));
+    await as(ben, add("gin"));
+  });
+
+  it("can't be read, changed, or added to by another account", async () => {
+    expect(await list(ben)).toEqual(["gin"]);
+    await as(ben, "delete from shopping_items");
+    expect(await list(ana)).toEqual(["campari", "gin"]);
+    await expect(
+      as(ben, `insert into shopping_items (user_id, name, normalized_name) values ('${ana}', 'rum', 'rum')`),
+    ).rejects.toThrow(/row-level security/);
+  });
+
+  it("can't be read or changed by a person's own agent", async () => {
+    expect((await as(ana, "select * from shopping_items", { agent: true })).rows).toEqual([]);
+    expect((await as(ana, "delete from shopping_items", { agent: true })).affectedRows).toBe(0);
+    await expect(as(ana, add("rum"), { agent: true })).rejects.toThrow(/row-level security/);
+  });
+
+  it("can only be changed through Coupe", async () => {
+    for (const change of [add("rum"), "delete from shopping_items"]) {
+      await expect(as(ana, change, { key: "wrong" })).rejects.toThrow(
+        "Changes must be saved through Coupe.",
+      );
+    }
+  });
+
+  it("lose what gets into that person's bar, and nothing else", async () => {
+    await as(ana, "insert into bar_ingredients (name, normalized_name) values ('gin', 'gin')");
+    expect(await list(ana)).toEqual(["campari"]);
+    expect(await list(ben)).toEqual(["gin"]);
+  });
+
+  it("also lose what an agent adds to the bar", async () => {
+    await database.query("insert into auth.sessions values ($1, $2, $1)", [ben, ana]);
+    await as(ana, "insert into bar_ingredients (name, normalized_name) values ('gin', 'gin')", {
+      agent: true,
+    });
+    expect(await list(ana)).toEqual(["campari"]);
+  });
+
+  it("stay as they are when the schema runs again", async () => {
+    await database.exec(schema);
+    expect(await list(ana)).toEqual(["campari", "gin"]);
   });
 });

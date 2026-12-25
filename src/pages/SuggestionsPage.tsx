@@ -7,6 +7,7 @@ import { OwnNotes } from "../components/OwnNotes";
 import { RecipeCard } from "../components/RecipeCard";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
+import { MissingIngredients } from "../components/ShoppingList";
 import { FilterMenu, PickedFilters } from "../components/SuggestionFilters";
 import { useDropdown } from "../components/useDropdown";
 import { useRecipeMarks } from "../components/useRecipeMarks";
@@ -272,6 +273,7 @@ export function SuggestionsPage() {
               onChange={setMark}
             />
           }
+          missing={<MissingIngredients recipe={panelRecipe} bar={bar} />}
           error={marksError}
         />
       )}

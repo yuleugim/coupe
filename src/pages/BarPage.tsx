@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
 import { NextIngredients } from "../components/NextIngredients";
+import { ShoppingList } from "../components/ShoppingList";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { pages } from "../lib/pages";
@@ -35,15 +36,19 @@ export function BarPage() {
       {bar.error && <p className="message message-error" role="alert">{bar.error}</p>}
       {bar.loading ? (
         <p>Loading your ingredients…</p>
-      ) : bar.ingredients.length === 0 ? (
-        <div className="empty-state">
-          <h2>Your bar is empty</h2>
-          <p>Add an ingredient above to start finding cocktails.</p>
-        </div>
       ) : (
         <>
+          {/* Also when the bar is empty, and in one place so that Undo stays. */}
           <NextIngredients bar={bar} />
-          <BarIngredientList bar={bar} />
+          <ShoppingList bar={bar} />
+          {bar.ingredients.length === 0 ? (
+            <div className="empty-state">
+              <h2>Your bar is empty</h2>
+              <p>Add an ingredient above to start finding cocktails.</p>
+            </div>
+          ) : (
+            <BarIngredientList bar={bar} />
+          )}
         </>
       )}
       {!isGuest && (

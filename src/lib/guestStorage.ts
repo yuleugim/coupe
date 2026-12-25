@@ -1,5 +1,6 @@
 import type { BarIngredient } from "./bar";
 import type { RecipeMark, RecipeMarks } from "./recipeMarks";
+import type { NewShoppingItem, ShoppingItem } from "./shoppingList";
 
 export interface GuestRecord {
   // Whether the next account to sign in may get this data. Off once an account
@@ -8,6 +9,7 @@ export interface GuestRecord {
   // The account this data is being copied to, kept so an interrupted copy can finish.
   copyingTo?: string;
   ingredients: BarIngredient[];
+  shopping: ShoppingItem[];
   // Holds only what was set, so data saved before ratings and notes still fits.
   marks: Record<string, Partial<RecipeMarks>>;
 }
@@ -25,6 +27,7 @@ export function readGuestRecord(): GuestRecord {
     active: saved?.active === true,
     copyingTo: saved?.copyingTo,
     ingredients: Array.isArray(saved?.ingredients) ? saved.ingredients : [],
+    shopping: Array.isArray(saved?.shopping) ? saved.shopping : [],
     marks: saved?.marks ?? {},
   };
 }
@@ -39,8 +42,10 @@ export function updateGuestRecord(change: (record: GuestRecord) => Partial<Guest
   }
 }
 
-export function hasGuestData({ ingredients, marks }: GuestRecord = readGuestRecord()): boolean {
-  return ingredients.length > 0 || Object.keys(marks).length > 0;
+export function hasGuestData(
+  { ingredients, shopping, marks }: GuestRecord = readGuestRecord(),
+): boolean {
+  return ingredients.length > 0 || shopping.length > 0 || Object.keys(marks).length > 0;
 }
 
 // Runs when someone uses Coupe signed out, since they can see this data again.
@@ -59,8 +64,9 @@ export function clearGuestRecord(): void {
 }
 
 export function addGuestIngredient(name: string, normalizedName: string): void {
-  updateGuestRecord(({ ingredients }) => ({
+  updateGuestRecord(({ ingredients, shopping }) => ({
     active: true,
+    shopping: shopping.filter((item) => item.id !== normalizedName),
     ingredients: [
       ...ingredients.filter((ingredient) => ingredient.id !== normalizedName),
       { id: normalizedName, name, normalized_name: normalizedName },
@@ -72,6 +78,18 @@ export function removeGuestIngredient(id: string): void {
   updateGuestRecord(({ ingredients }) => ({
     ingredients: ingredients.filter((ingredient) => ingredient.id !== id),
   }));
+}
+
+export function addGuestShoppingItems(items: NewShoppingItem[]): void {
+  updateGuestRecord(({ shopping }) => {
+    const added = items.map((item) => ({ id: item.normalized_name, ...item }));
+    const addedIds = new Set(added.map(({ id }) => id));
+    return { active: true, shopping: [...shopping.filter(({ id }) => !addedIds.has(id)), ...added] };
+  });
+}
+
+export function removeGuestShoppingItem(id: string): void {
+  updateGuestRecord(({ shopping }) => ({ shopping: shopping.filter((item) => item.id !== id) }));
 }
 
 export function saveGuestMark<Mark extends RecipeMark>(

@@ -9,6 +9,8 @@ import {
   type SaveConfig,
 } from "./database";
 
+// More than any recipe has.
+const maxShoppingItems = 50;
 // Fits the longest note when each of its characters takes several bytes.
 const maxBodyLength = 4_000;
 const uuidPattern = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
@@ -51,13 +53,11 @@ async function readChange(request: Request): Promise<DatabaseRequest> {
 
   if (route === "POST /api/bar-ingredients") {
     const { ingredient } = await readBody(request);
-    const name = typeof ingredient === "string" ? ingredientNames.get(ingredient) : undefined;
-    if (!name) throw new RequestError(400, "Unknown ingredient.");
     return {
       method: "POST",
       path: "bar_ingredients?on_conflict=user_id,normalized_name",
       prefer: "resolution=ignore-duplicates,return=minimal",
-      body: { name, normalized_name: ingredient },
+      body: toRow(ingredient),
     };
   }
 
@@ -65,6 +65,25 @@ async function readChange(request: Request): Promise<DatabaseRequest> {
   if (rowId) {
     if (!uuidPattern.test(rowId)) throw new RequestError(400, "Invalid ingredient id.");
     return { method: "DELETE", path: `bar_ingredients?id=eq.${rowId}`, prefer: "return=minimal" };
+  }
+
+  if (route === "POST /api/shopping-items") {
+    const { ingredients: added } = await readBody(request);
+    if (!Array.isArray(added) || added.length === 0 || added.length > maxShoppingItems) {
+      throw new RequestError(400, "Invalid list of ingredients.");
+    }
+    return {
+      method: "POST",
+      path: "shopping_items?on_conflict=user_id,normalized_name",
+      prefer: "resolution=ignore-duplicates,return=minimal",
+      body: added.map(toRow),
+    };
+  }
+
+  const itemId = /^DELETE \/api\/shopping-items\/([^/]+)$/.exec(route)?.[1];
+  if (itemId) {
+    if (!uuidPattern.test(itemId)) throw new RequestError(400, "Invalid item id.");
+    return { method: "DELETE", path: `shopping_items?id=eq.${itemId}`, prefer: "return=minimal" };
   }
 
   const changeId = /^POST \/api\/agent-changes\/([^/]+)\/undo$/.exec(route)?.[1];
@@ -91,6 +110,12 @@ async function readChange(request: Request): Promise<DatabaseRequest> {
   }
 
   throw new RequestError(404, "Not found.");
+}
+
+function toRow(ingredient: unknown) {
+  const name = typeof ingredient === "string" ? ingredientNames.get(ingredient) : undefined;
+  if (!name) throw new RequestError(400, "Unknown ingredient.");
+  return { name, normalized_name: ingredient };
 }
 
 function isValidMark(mark: string, value: unknown): boolean {

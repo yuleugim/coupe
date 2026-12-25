@@ -92,8 +92,8 @@ export function LoginPage() {
         <p className="auth-note">New to Coupe? This creates your account.</p>
         {hasGuestData() && (
           <p className="auth-note">
-            A new account starts with the bar and marks saved in this browser. An account that
-            already has its own keeps those instead.
+            A new account starts with the bar, shopping list, and marks saved in this browser. An
+            account that already has its own keeps those instead.
           </p>
         )}
         <button

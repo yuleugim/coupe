@@ -2,6 +2,8 @@ import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { OwnNotes } from "../components/OwnNotes";
 import { RecipeArticle } from "../components/RecipeArticle";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
+import { MissingIngredients } from "../components/ShoppingList";
+import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { notFoundPage, recipePage } from "../lib/pages";
@@ -13,6 +15,7 @@ export function RecipeDetailPage() {
   const location = useLocation();
   const navigate = useNavigate();
   const { marks, ready: marksReady, error: marksError, noteStates, setMark } = useRecipeMarks();
+  const bar = useBar();
   const openedFrom = getOpenedFrom(location.state);
   const { path: backPath, name: backName } = openedFrom ?? {
     path: "/suggestions",
@@ -68,6 +71,7 @@ export function RecipeDetailPage() {
           onChange={setMark}
         />
       }
+      missing={<MissingIngredients recipe={recipe} bar={bar} />}
       error={marksError}
     />
   );

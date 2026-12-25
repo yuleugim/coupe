@@ -1,4 +1,4 @@
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { stepsUseOtherMeasures } from "../lib/measures";
 import { unspecified, type Cocktail, type CocktailIngredient } from "../lib/recipes";
 import {
@@ -30,6 +30,8 @@ interface RecipeBasicsProps {
   recipe: Cocktail;
   // One level below the recipe's name.
   heading: "h2" | "h3";
+  // What isn't in the bar. The recipe files leave it out.
+  missing?: ReactNode;
 }
 
 // What you need to make the drink, shown on the recipe page and in the panel.
@@ -38,7 +40,7 @@ export function RecipeBasics(props: RecipeBasicsProps) {
   return <Basics key={props.recipe.id} {...props} />;
 }
 
-function Basics({ recipe, heading: Heading }: RecipeBasicsProps) {
+function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
   const measures = useMeasures();
   const inBrowser = useIsInBrowser();
   const size = recipeSize(recipe);
@@ -100,6 +102,7 @@ function Basics({ recipe, heading: Heading }: RecipeBasicsProps) {
             </li>
           ))}
         </ul>
+        {missing}
       </section>
 
       <section aria-labelledby="steps-title">

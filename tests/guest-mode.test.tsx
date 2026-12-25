@@ -31,6 +31,7 @@ const savedAsGuest: GuestRecord = {
     { id: "gin", name: "Gin", normalized_name: "gin" },
     { id: "lime juice", name: "Lime juice", normalized_name: "lime juice" },
   ],
+  shopping: [{ id: "campari", name: "Campari", normalized_name: "campari" }],
   marks: { negroni: { tried: true, favorite: true } },
 };
 
@@ -201,7 +202,7 @@ describe("the home page", () => {
 });
 
 describe("signing in after using Coupe without an account", () => {
-  it("copies the bar and marks to an empty account and clears the browser", async () => {
+  it("copies the bar, shopping list, and marks to an empty account and clears the browser", async () => {
     updateGuestRecord(() => savedAsGuest);
     const mock = open("/bar", { session: mockSession });
 
@@ -210,7 +211,8 @@ describe("signing in after using Coupe without an account", () => {
     expect(mock.state.marks).toEqual([
       { user_id: mockUser.id, recipe_id: "negroni", tried: true, favorite: true },
     ]);
-    expect(readGuestRecord()).toMatchObject({ active: false, ingredients: [], marks: {} });
+    expect(mock.state.shopping.map((row) => row.normalized_name)).toEqual(["campari"]);
+    expect(readGuestRecord()).toMatchObject({ active: false, ingredients: [], shopping: [], marks: {} });
   });
 
   it("copies ratings and notes, also of a drink that isn't marked", async () => {
@@ -234,6 +236,7 @@ describe("signing in after using Coupe without an account", () => {
 
   it.each<[string, MockSupabaseOptions]>([
     ["a bar", { rows: [makeBarRow({ name: "Rum", normalized_name: "rum" })] }],
+    ["a shopping list", { shopping: [makeBarRow({ name: "Rum", normalized_name: "rum" })] }],
     [
       "marks",
       { marks: [{ user_id: mockUser.id, recipe_id: "margarita", tried: true, favorite: false }] },
@@ -244,6 +247,7 @@ describe("signing in after using Coupe without an account", () => {
 
     expect(await screen.findByRole("button", { name: "Log out" })).toBeInTheDocument();
     expect(mock.state.rows).toEqual(saved.rows ?? []);
+    expect(mock.state.shopping).toEqual(saved.shopping ?? []);
     expect(mock.state.marks).toEqual(saved.marks ?? []);
     expect(fetch).not.toHaveBeenCalled();
     expect(readGuestRecord()).toMatchObject({ ...savedAsGuest, active: false });
