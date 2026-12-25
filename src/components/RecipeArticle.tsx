@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { getShownTags, type Cocktail } from "../lib/recipes";
 import { RecipeBasics } from "./RecipeBasics";
+import { CardGlass } from "./RecipeIcon";
 import { TastingNotes } from "./TastingNotes";
 
 interface RecipeArticleProps {
@@ -25,12 +26,15 @@ export function RecipeArticle({
     <article className="recipe-detail" aria-labelledby="recipe-title">
       {backLink}
       <header className="recipe-header">
-        <p className="eyebrow">Cocktail recipe</p>
-        <div className="recipe-title">
-          <h1 id="recipe-title">{recipe.name}</h1>
-          <TastingNotes notes={recipe.tastingNotes} />
+        <div className="recipe-header-text">
+          <p className="eyebrow">Cocktail recipe</p>
+          <div className="recipe-title">
+            <h1 id="recipe-title">{recipe.name}</h1>
+            <TastingNotes notes={recipe.tastingNotes} />
+          </div>
+          {tags.length > 0 && <p className="tag-list">{tags.join(" · ")}</p>}
         </div>
-        {tags.length > 0 && <p className="tag-list">{tags.join(" · ")}</p>}
+        <CardGlass glass={recipe.glass} ice={recipe.ice} />
       </header>
 
       <RecipeBasics recipe={recipe} heading="h2" {...shown} />

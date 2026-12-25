@@ -131,7 +131,7 @@ function Drink({ glass, path, top, ice }: { glass: string; path: string; top: nu
   );
 }
 
-// The glass of a card, standing on the card's lower edge. The light on the shelf is its
+// The large glass of a card or a recipe page, standing on its lower edge. The light on the shelf is its
 // drink, so it has the shape of the glass and needs no size or position in styles.css.
 export function CardGlass({ glass, ice }: { glass: string; ice?: Ice }) {
   const path = glassIcons[glass];

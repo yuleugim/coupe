@@ -1,7 +1,9 @@
 import { render } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
+import { RecipeArticle } from "../src/components/RecipeArticle";
 import { CardGlass, glassIcons } from "../src/components/RecipeIcon";
-import { cocktails, type Ice } from "../src/lib/recipes";
+import { cocktails, getRecipeById, type Ice } from "../src/lib/recipes";
 
 const kinds: Ice[] = ["cubes", "large", "crushed", "blended"];
 
@@ -58,5 +60,33 @@ describe("the ice in a card's glass", () => {
 
   it("only knows kinds of ice that can be drawn", () => {
     for (const { id, ice } of cocktails) if (ice) expect(kinds, id).toContain(ice);
+  });
+});
+
+describe("the large glass on a recipe page", () => {
+  const open = (id: string) =>
+    render(<RecipeArticle recipe={getRecipeById(id)!} />, { wrapper: MemoryRouter }).container;
+
+  it("stands beside the name, with the recipe's ice", () => {
+    const page = open("negroni");
+    expect(page.querySelectorAll(".recipe-header .card-glass")).toHaveLength(1);
+    expect(page.querySelectorAll(".recipe-header .back-bar-only .ice-cube").length).toBeGreaterThan(1);
+  });
+
+  it("has no ice when the recipe has none", () => {
+    const page = open("sazerac");
+    expect(page.querySelector(".recipe-header .card-glass")).not.toBeNull();
+    expect(page.querySelector(".ice")).toBeNull();
+  });
+
+  it("leaves the small icon beside the glass's name without ice", () => {
+    const page = open("bramble");
+    expect(page.querySelector(".recipe-meta .recipe-icon")).not.toBeNull();
+    expect(page.querySelector(".recipe-meta .ice")).toBeNull();
+  });
+
+  it("is left out when the recipe names no glass", () => {
+    const { id } = cocktails.find(({ glass }) => glass === "Not specified")!;
+    expect(open(id).querySelector(".card-glass")).toBeNull();
   });
 });

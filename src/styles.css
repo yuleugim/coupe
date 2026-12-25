@@ -1966,6 +1966,10 @@ button {
   min-width: 0;
 }
 
+.recipe-title h1 {
+  min-width: 0;
+}
+
 .recipe-title .tasting-notes {
   margin: 0;
 }
@@ -2161,10 +2165,32 @@ button {
 }
 
 .recipe-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  column-gap: 20px;
+  min-width: 0;
   border-radius: 0 var(--radius) var(--radius) 0;
-  padding: 12px 0 12px 18px;
+  padding-left: 18px;
   border-left: 2px solid var(--accent);
   background: var(--recipe-header-bg);
+}
+
+.recipe-header-text {
+  /* When the longest word needs the glass's place, the glass goes below. */
+  flex: 1 1 min-content;
+  min-width: 0;
+  padding: 12px 0;
+  /* For a word that is wider than a phone */
+  overflow-wrap: break-word;
+}
+
+/* Stands on the header's lower edge, beside the text */
+.recipe-header .card-glass {
+  flex: none;
+  /* Above is room for a heap of ice, and below for the outline. */
+  margin: 0.16em 0.15em 0.02em auto;
+  font-size: clamp(88px, 14vw, 132px);
 }
 
 .tag-list {
@@ -2687,10 +2713,14 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   }
 
   .recipe-header {
-    padding: 0 0 14px;
+    padding: 0;
     border-bottom: 5px solid var(--shelf);
     border-left: 0;
     border-radius: 0;
+  }
+
+  .recipe-header-text {
+    padding: 0 0 14px;
   }
 
   .recipe-panel-header {
@@ -2739,19 +2769,22 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
 /* One em is the size of the grid the glasses are drawn on */
 .card-glass {
-  position: absolute;
-  right: calc(var(--glass-middle) - var(--footer-inset));
-  bottom: calc(1px + 0.02em - var(--footer-raise));
-  z-index: -1;
-  transform: translateX(50%);
   overflow: visible;
   fill: none;
   stroke: var(--icon);
   stroke-width: 1;
   stroke-linecap: round;
   stroke-linejoin: round;
-  font-size: var(--glass-size);
   pointer-events: none;
+}
+
+.suggestion-footer .card-glass {
+  position: absolute;
+  right: calc(var(--glass-middle) - var(--footer-inset));
+  bottom: calc(1px + 0.02em - var(--footer-raise));
+  z-index: -1;
+  transform: translateX(50%);
+  font-size: var(--glass-size);
 }
 
 /* The drink is what glows */
