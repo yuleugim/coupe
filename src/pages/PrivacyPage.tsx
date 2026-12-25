@@ -51,13 +51,14 @@ export function PrivacyPage() {
           <li>
             <strong>Through an AI agent.</strong> When an AI agent asks Coupe for cocktails, the
             ingredients it sends are used only to answer, and Coupe doesn't store them. It can't see
-            your saved bar or your account unless you connect it.
+            your account or anything you saved unless you connect it.
           </li>
           <li>
             <strong>Agents you connect.</strong> If you allow an AI agent to use your account, it
-            can see your bar, add and remove ingredients, and see your name, email address, and
-            profile picture. Coupe stores which agents you connected, and notes what they change in
-            your bar so you can undo it. Those notes are deleted after 30 days.
+            can see and change your bar, your shopping list, and which cocktails you marked as tried
+            or favorite. It can read your ratings and the notes you wrote, but not change them. It
+            can also see your name, email address, and profile picture. Coupe stores
+            which agents you connected, and keeps a record of what they change so you can undo it. That record is deleted after 30 days.
           </li>
         </ul>
 
@@ -78,11 +79,11 @@ export function PrivacyPage() {
 
         <h2>Connected agents</h2>
         <p>
-          An agent gets access only after you approve it. What it sees goes to the company that runs
+          An agent gets access only after you approve it. What it sees, including your notes, goes to the company that runs
           it, such as Anthropic for Claude or OpenAI for ChatGPT, under that company's own privacy
           policy. You can disconnect an agent under{" "}
           <Link to="/connected-agents">Connected agents</Link> in Coupe's settings. It then loses
-          access to your bar right away, but the company may keep what the agent already saw.
+          access to your account right away, but the company may keep what the agent already saw.
         </p>
 
         <h2>Google access</h2>

@@ -35,6 +35,8 @@ export interface ChangeRow {
   id: string;
   user_id: string;
   client_name: string;
+  kind: "bar" | "list" | "tried" | "favorite";
+  was_on_list: boolean;
   action: "added" | "removed";
   name: string;
   normalized_name: string;
@@ -191,11 +193,20 @@ function writeToDatabase(
       (row) => row.id === payload.change_id && row.user_id === userId && !row.undone_at,
     );
     if (change) {
-      const { name, normalized_name } = change;
+      const { name, normalized_name, kind, action, was_on_list } = change;
+      const row = makeBarRow({ id: crypto.randomUUID(), name, normalized_name });
+      const isOther = (other: BarRow) => other.normalized_name !== normalized_name;
       change.undone_at = "2026-01-02T00:00:00.000Z";
-      state.rows = state.rows.filter((row) => row.normalized_name !== normalized_name);
-      if (change.action === "removed") {
-        state.rows.push(makeBarRow({ id: crypto.randomUUID(), name, normalized_name }));
+      if (kind === "bar") {
+        state.rows = state.rows.filter(isOther);
+        if (action === "removed") state.rows.push(row);
+        if (was_on_list) state.shopping.push(row);
+      } else if (kind === "list") {
+        state.shopping = state.shopping.filter(isOther);
+        if (action === "removed") state.shopping.push(row);
+      } else {
+        const marks = state.marks.find(({ recipe_id }) => recipe_id === normalized_name);
+        if (marks) marks[kind] = action === "removed";
       }
     }
     return new Response(null, { status: 204 });

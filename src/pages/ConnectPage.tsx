@@ -90,14 +90,14 @@ export function ConnectPage() {
           <>
             <h1 id="connect-title">Connect your agent</h1>
             <p>
-              An AI agent wants to use the bar saved in your Coupe account. Sign in first, then
+              An AI agent wants to use what you saved in your Coupe account. Sign in first, then
               choose whether to allow it.
             </p>
             <Link className="button" to="/login" state={{ from: location }}>Sign in</Link>
           </>
         ) : request.state === "asking" ? (
           <>
-            <h1 id="connect-title">Let {request.agent.name} use your bar?</h1>
+            <h1 id="connect-title">Let {request.agent.name} use your Coupe account?</h1>
             <p>
               {request.agent.isLocal
                 ? `The app asking is at ${request.agent.address}, on the computer you're using now. Coupe can't check which app it is, so continue only if you just started this yourself, for example in Claude Code.`
@@ -105,14 +105,16 @@ export function ConnectPage() {
             </p>
             <h2>It will be able to</h2>
             <ul>
-              <li>See the ingredients in your bar</li>
-              <li><strong>Add and remove ingredients in your bar</strong></li>
+              <li>See your bar and your shopping list</li>
+              <li><strong>Add and remove ingredients in both</strong></li>
+              <li>See the cocktails you tried and your favorites</li>
+              <li><strong>Mark cocktails as tried or favorite, and remove those marks</strong></li>
+              <li><strong>Read your ratings and the notes you wrote</strong></li>
               <li>See your name, email address, and profile picture</li>
             </ul>
             <h2>It won't be able to</h2>
             <ul>
-              <li>See your shopping list</li>
-              <li>See or change your tried and favorite cocktails, ratings, or notes</li>
+              <li>Change your ratings or notes</li>
               <li>Change your account</li>
             </ul>
             {error && <p className="message message-error" role="alert">{error}</p>}
@@ -150,7 +152,7 @@ export function ConnectPage() {
           <>
             <h1 id="connect-title">Coupe can't connect this app</h1>
             <p>
-              Only Claude, Claude Code, and ChatGPT can use a saved bar for now. This app got no
+              Only Claude, Claude Code, and ChatGPT can use a Coupe account for now. This app got no
               access. It can still find cocktails without an account.
             </p>
             <Link to="/agents">Use Coupe with an AI agent</Link>

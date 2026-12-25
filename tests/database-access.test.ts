@@ -62,6 +62,12 @@ function as(userId: string, sql: string, { key = saveKey, agent = false }: Login
   });
 }
 
+// Connects the agent to someone's account.
+async function connect(userId: string) {
+  await database.exec("delete from auth.sessions");
+  await database.query("insert into auth.sessions values ($1, $2, $1)", [ben, userId]);
+}
+
 const anasNote = async () =>
   (await as(ana, "select rating, note from recipe_marks where recipe_id = 'negroni'")).rows;
 
@@ -86,15 +92,6 @@ describe("ratings and notes in the database", () => {
         on conflict (user_id, recipe_id) do update set note = excluded.note`),
     ).rejects.toThrow(/row-level security/);
     expect(await anasNote()).toEqual([{ rating: 4, note: "Ana only" }]);
-  });
-
-  it("can't be read or changed by a person's own agent", async () => {
-    expect((await as(ana, "select * from recipe_marks", { agent: true })).rows).toEqual([]);
-    const changed = await as(ana, "update recipe_marks set note = 'Agent'", { agent: true });
-    expect(changed.affectedRows).toBe(0);
-    await expect(
-      as(ana, "insert into recipe_marks (recipe_id, note) values ('gimlet', 'Agent')", { agent: true }),
-    ).rejects.toThrow(/row-level security/);
   });
 
   it("can't be read without logging in", async () => {
@@ -151,12 +148,6 @@ describe("shopping lists in the database", () => {
     ).rejects.toThrow(/row-level security/);
   });
 
-  it("can't be read or changed by a person's own agent", async () => {
-    expect((await as(ana, "select * from shopping_items", { agent: true })).rows).toEqual([]);
-    expect((await as(ana, "delete from shopping_items", { agent: true })).affectedRows).toBe(0);
-    await expect(as(ana, add("rum"), { agent: true })).rejects.toThrow(/row-level security/);
-  });
-
   it("can only be changed through Coupe", async () => {
     for (const change of [add("rum"), "delete from shopping_items"]) {
       await expect(as(ana, change, { key: "wrong" })).rejects.toThrow(
@@ -172,7 +163,7 @@ describe("shopping lists in the database", () => {
   });
 
   it("also lose what an agent adds to the bar", async () => {
-    await database.query("insert into auth.sessions values ($1, $2, $1)", [ben, ana]);
+    await connect(ana);
     await as(ana, "insert into bar_ingredients (name, normalized_name) values ('gin', 'gin')", {
       agent: true,
     });
@@ -182,5 +173,145 @@ describe("shopping lists in the database", () => {
   it("stay as they are when the schema runs again", async () => {
     await database.exec(schema);
     expect(await list(ana)).toEqual(["campari", "gin"]);
+  });
+});
+
+describe("connected agents in the database", () => {
+  const agent = { agent: true };
+  const asAgent = (sql: string, login: Login = {}) => as(ana, sql, { ...agent, ...login });
+  const add = (table: string, name: string) =>
+    `insert into ${table} (name, normalized_name) values ('${name}', '${name}')`;
+  const names = async (table: string) =>
+    (await as(ana, `select name from ${table} order by name`)).rows.map(({ name }) => name);
+  const marks = async () =>
+    (await as(ana, "select recipe_id, tried, favorite, rating, note from recipe_marks order by recipe_id"))
+      .rows;
+  const changes = async () =>
+    (
+      await as(
+        ana,
+        "select id, kind, action, name, was_on_list from agent_changes where undone_at is null order by created_at desc",
+      )
+    ).rows;
+  const undoLast = async () => {
+    const [{ id }] = await changes();
+    await as(ana, `select undo_agent_change('${id}')`);
+  };
+  const mark = (column: string, value: boolean) =>
+    `insert into recipe_marks (recipe_id, ${column}) values ('negroni', ${value})
+     on conflict (user_id, recipe_id) do update set ${column} = excluded.${column}`;
+
+  beforeEach(async () => {
+    await database.exec(
+      "delete from shopping_items; delete from bar_ingredients; delete from recipe_marks; delete from agent_changes",
+    );
+    await connect(ana);
+    await as(ana, add("bar_ingredients", "vodka"));
+    await as(ana, "insert into recipe_marks (recipe_id, rating, note) values ('negroni', 4, 'Mine')");
+    await as(ana, add("shopping_items", "gin"));
+  });
+
+  it("lose all access when disconnected", async () => {
+    await database.exec("delete from auth.sessions");
+    for (const table of ["bar_ingredients", "shopping_items", "recipe_marks"]) {
+      await expect(asAgent(`select * from ${table}`)).rejects.toMatchObject({ code: "PT401" });
+    }
+  });
+
+  it("need Coupe's own tools", async () => {
+    for (const table of ["shopping_items", "recipe_marks"]) {
+      await expect(asAgent(`select * from ${table}`, { key: "wrong" })).rejects.toThrow(
+        "Agents must use Coupe's own tools.",
+      );
+    }
+  });
+
+  it("only see that person's data", async () => {
+    await as(ben, add("shopping_items", "rum"));
+    await as(ben, "insert into recipe_marks (recipe_id, note) values ('gimlet', 'Ben only')");
+    expect((await asAgent("select name from shopping_items")).rows).toEqual([{ name: "gin" }]);
+    expect((await asAgent("select note from recipe_marks")).rows).toEqual([{ note: "Mine" }]);
+  });
+
+  it("can mark a recipe without touching its rating and note, which can be undone", async () => {
+    await asAgent(mark("tried", true));
+    expect(await marks()).toEqual([
+      { recipe_id: "negroni", tried: true, favorite: false, rating: 4, note: "Mine" },
+    ]);
+    expect(await changes()).toMatchObject([{ kind: "tried", action: "added", name: "negroni" }]);
+
+    await as(ana, mark("favorite", true));
+    await undoLast();
+    expect(await marks()).toEqual([
+      { recipe_id: "negroni", tried: false, favorite: true, rating: 4, note: "Mine" },
+    ]);
+
+    await asAgent(mark("favorite", false));
+    expect(await changes()).toMatchObject([{ kind: "favorite", action: "removed" }]);
+    await undoLast();
+    expect(await marks()).toMatchObject([{ favorite: true, note: "Mine" }]);
+  });
+
+  it("can mark a recipe that has no marks yet, and leave no note when nothing changes", async () => {
+    await asAgent("insert into recipe_marks (recipe_id, tried, favorite) values ('gimlet', true, true)");
+    expect((await changes()).map(({ kind }) => kind).sort()).toEqual(["favorite", "tried"]);
+    await asAgent("update recipe_marks set tried = true where recipe_id = 'gimlet'");
+    expect(await changes()).toHaveLength(2);
+  });
+
+  it.each([
+    ["change a rating", "update recipe_marks set rating = 1"],
+    ["remove a rating", "update recipe_marks set rating = null"],
+    ["change a note", "update recipe_marks set note = 'Agent'"],
+    ["add a note", "insert into recipe_marks (recipe_id, note) values ('gimlet', 'Agent')"],
+    ["add a rating", "insert into recipe_marks (recipe_id, rating) values ('gimlet', 5)"],
+  ])("can't %s", async (_name, sql) => {
+    await expect(asAgent(sql)).rejects.toThrow("Agents can't change ratings or notes.");
+    expect(await marks()).toMatchObject([{ rating: 4, note: "Mine" }]);
+  });
+
+  it("can't delete marks, because ratings and notes would go with them", async () => {
+    expect((await asAgent("delete from recipe_marks")).affectedRows).toBe(0);
+    expect(await marks()).toHaveLength(1);
+  });
+
+  it("can change the shopping list, which can be undone", async () => {
+    await asAgent(add("shopping_items", "rum"));
+    expect(await changes()).toMatchObject([{ kind: "list", action: "added", name: "rum" }]);
+    await undoLast();
+    expect(await names("shopping_items")).toEqual(["gin"]);
+
+    await asAgent("delete from shopping_items where name = 'gin'");
+    expect(await changes()).toMatchObject([{ kind: "list", action: "removed", name: "gin" }]);
+    await undoLast();
+    expect(await names("shopping_items")).toEqual(["gin"]);
+  });
+
+  it("move something to the bar as one change, and undoing it puts it back on the list", async () => {
+    await asAgent(add("bar_ingredients", "gin"));
+    expect(await names("shopping_items")).toEqual([]);
+    expect(await changes()).toMatchObject([
+      { kind: "bar", action: "added", name: "gin", was_on_list: true },
+    ]);
+    await undoLast();
+    expect(await names("bar_ingredients")).toEqual(["vodka"]);
+    expect(await names("shopping_items")).toEqual(["gin"]);
+  });
+
+  it("have bar changes undone as before", async () => {
+    await asAgent(add("bar_ingredients", "rum"));
+    await undoLast();
+    expect([await names("bar_ingredients"), await names("shopping_items")]).toEqual([["vodka"], ["gin"]]);
+    await as(ana, add("bar_ingredients", "rum"));
+    await asAgent("delete from bar_ingredients where name = 'rum'");
+    await undoLast();
+    expect(await names("bar_ingredients")).toEqual(["rum", "vodka"]);
+  });
+
+  it("leave no trace of what people change themselves", async () => {
+    await as(ana, add("shopping_items", "rum"));
+    await as(ana, add("bar_ingredients", "rum"));
+    await as(ana, mark("tried", true));
+    expect(await changes()).toEqual([]);
   });
 });

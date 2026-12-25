@@ -1,0 +1,292 @@
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { handleMcp } from "../worker/mcp";
+
+// The agent's tools for the shopping list and the recipe marks. The database's
+// own rules are in database-access.test.ts.
+const config = {
+  supabaseUrl: "https://supabase.example.test",
+  supabaseAnonKey: "anon-key",
+  saveKey: "save-key",
+};
+const agentToken = `header.${btoa(JSON.stringify({ sub: "someone", client_id: "agent" }))}.signature`;
+
+interface Row {
+  id: string;
+  name: string;
+  normalized_name: string;
+}
+interface MarksRow {
+  recipe_id: string;
+  tried: boolean;
+  favorite: boolean;
+  rating: number | null;
+  note: string;
+}
+
+let tables: { bar_ingredients: Row[]; shopping_items: Row[] };
+let marks: MarksRow[];
+const database = vi.fn<typeof fetch>();
+
+const toRow = (name: string): Row => ({ id: `id-${name}`, name, normalized_name: name.toLowerCase() });
+const toMarks = (recipe_id: string, values: Partial<MarksRow> = {}): MarksRow => ({
+  recipe_id,
+  tried: false,
+  favorite: false,
+  rating: null,
+  note: "",
+  ...values,
+});
+
+beforeEach(() => {
+  tables = { bar_ingredients: [], shopping_items: [] };
+  marks = [];
+  database.mockReset().mockImplementation(async (input, init) => {
+    const url = new URL(String(input));
+    const table = url.pathname.replace("/rest/v1/", "");
+    if (table === "recipe_marks") {
+      return init?.method === "GET" ? Response.json(marks) : new Response(null, { status: 201 });
+    }
+    const name = table as keyof typeof tables;
+    if (init?.method === "POST") {
+      const rows = (JSON.parse(String(init.body)) as Row[]).map((row) => ({ ...row, id: `id-${row.name}` }));
+      tables[name].push(...rows);
+      return Response.json(rows, { status: 201 });
+    }
+    if (init?.method === "DELETE") {
+      const ids = /^in\.\((.+)\)$/.exec(url.searchParams.get("id")!)![1].split(",");
+      const removed = tables[name].filter(({ id }) => ids.includes(id));
+      tables[name] = tables[name].filter(({ id }) => !ids.includes(id));
+      return Response.json(removed);
+    }
+    return Response.json(tables[name]);
+  });
+  vi.stubGlobal("fetch", database);
+  return () => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  };
+});
+
+function send(name: string, args: object, token: string | null = agentToken) {
+  return handleMcp(
+    new Request("https://coupe.example.test/mcp", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        accept: "application/json, text/event-stream",
+        "mcp-protocol-version": "2025-11-25",
+        ...(token && { authorization: `Bearer ${token}` }),
+      },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name, arguments: args } }),
+    }),
+    async () => new Response(null, { status: 404 }),
+    config,
+  );
+}
+
+async function call(name: string, args: object = {}) {
+  const response = await send(name, args);
+  expect(response.status).toBe(200);
+  const text = await response.text();
+  const { result } = JSON.parse(/^data: (.+)$/m.exec(text)?.[1] ?? text);
+  const answer = result.content[0].text;
+  return result.isError ? { error: answer } : JSON.parse(answer);
+}
+
+const writes = () =>
+  database.mock.calls
+    .filter(([, init]) => init?.method !== "GET")
+    .map(([input, init]) => ({
+      method: init?.method,
+      table: new URL(String(input)).pathname.replace("/rest/v1/", ""),
+      body: init?.body ? JSON.parse(String(init.body)) : undefined,
+    }));
+
+const newTools: [string, object][] = [
+  ["get_my_shopping_list", {}],
+  ["add_to_my_shopping_list", { ingredients: ["gin"] }],
+  ["check_off_my_shopping_list", { ingredients: ["gin"] }],
+  ["remove_from_my_shopping_list", { ingredients: ["gin"] }],
+  ["get_my_recipe_marks", {}],
+  ["mark_recipe", { id: "negroni", tried: true }],
+];
+
+describe("access to the shopping list and marks", () => {
+  it.each(newTools)("%s asks for a login", async (tool, args) => {
+    expect((await send(tool, args, null)).status).toBe(401);
+    expect(database).not.toHaveBeenCalled();
+  });
+
+  it("asks for a new login when the agent was disconnected", async () => {
+    database.mockImplementation(async () => new Response(null, { status: 401 }));
+    for (const [tool, args] of newTools) expect((await send(tool, args)).status).toBe(401);
+  });
+
+  it("reports other refusals and problems without details", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    for (const status of [403, 500]) {
+      database.mockImplementation(async () => new Response("secret detail", { status }));
+      for (const [tool, args] of newTools) {
+        const { error } = await call(tool, args);
+        expect(error).toContain("could not finish");
+        expect(error).not.toContain("secret");
+      }
+    }
+  });
+});
+
+describe("the shopping list", () => {
+  it("lists what is on it, without what is in the bar under another name", async () => {
+    tables.shopping_items = [toRow("Campari"), toRow("Cointreau")];
+    tables.bar_ingredients = [toRow("Triple Sec")];
+    expect(await call("get_my_shopping_list")).toMatchObject({ ingredients: ["Campari"] });
+  });
+
+  it("adds what is clear, and says what is there already", async () => {
+    tables.shopping_items = [toRow("Campari")];
+    tables.bar_ingredients = [toRow("Gin")];
+    expect(
+      await call("add_to_my_shopping_list", {
+        ingredients: ["sweet vermouth", "campari", "gin", "ice", "unicorn tears"],
+      }),
+    ).toMatchObject({
+      added: ["Sweet Vermouth"],
+      already_on_list: ["Campari"],
+      already_in_bar: ["Gin"],
+      ask_the_person: [],
+      not_recognized: ["unicorn tears"],
+      everyone_has: ["ice"],
+    });
+    expect(writes()).toMatchObject([
+      { method: "POST", table: "shopping_items", body: [{ normalized_name: "sweet vermouth" }] },
+    ]);
+  });
+
+  it("asks which one instead of guessing, and says which are there", async () => {
+    tables.shopping_items = [toRow("Dark Rum")];
+    tables.bar_ingredients = [toRow("Light Rum")];
+    const { ask_the_person } = await call("add_to_my_shopping_list", { ingredients: ["rum"] });
+    expect(ask_the_person).toMatchObject([
+      { said: "rum", already_on_list: ["Dark Rum"], already_in_bar: ["Light Rum"] },
+    ]);
+    expect(writes()).toEqual([]);
+
+    await call("add_to_my_shopping_list", { ingredients: ["Overproof Rum"], exact_names: true });
+    expect(writes()).toHaveLength(1);
+  });
+
+  it("checks things off by adding them to the bar, under the name on the list", async () => {
+    tables.shopping_items = [toRow("Dark Rum"), toRow("Cointreau")];
+    expect(
+      await call("check_off_my_shopping_list", { ingredients: ["rum", "triple sec", "gin"] }),
+    ).toMatchObject({ moved_to_bar: ["Cointreau", "Dark Rum"], not_on_list: ["gin"] });
+    // The database takes them off the list.
+    expect(writes()).toEqual([
+      {
+        method: "POST",
+        table: "bar_ingredients",
+        body: [
+          { name: "Dark Rum", normalized_name: "dark rum" },
+          { name: "Cointreau", normalized_name: "cointreau" },
+        ],
+      },
+    ]);
+  });
+
+  it("asks when several things on the list fit", async () => {
+    tables.shopping_items = [toRow("Dark Rum"), toRow("Light Rum")];
+    for (const tool of ["check_off_my_shopping_list", "remove_from_my_shopping_list"]) {
+      const { ask_the_person } = await call(tool, { ingredients: ["rum"] });
+      expect(ask_the_person).toEqual([{ said: "rum", could_be: ["Dark Rum", "Light Rum"] }]);
+    }
+    expect(writes()).toEqual([]);
+  });
+
+  it("removes things without adding them to the bar", async () => {
+    tables.shopping_items = [toRow("Gin"), toRow("Campari")];
+    expect(
+      await call("remove_from_my_shopping_list", { ingredients: ["gin", "vodka"] }),
+    ).toMatchObject({ removed: ["Gin"], not_on_list: ["vodka"] });
+    expect(tables.shopping_items.map(({ name }) => name)).toEqual(["Campari"]);
+    expect(tables.bar_ingredients).toEqual([]);
+  });
+
+  it.each([["everything"], ["all"], ["*"], [""]])("removes nothing for %j", async (said) => {
+    tables.shopping_items = [toRow("Gin")];
+    await call("remove_from_my_shopping_list", { ingredients: [said] });
+    expect(writes()).toEqual([]);
+  });
+});
+
+describe("recipe marks", () => {
+  beforeEach(() => {
+    marks = [
+      toMarks("mojito", { tried: true, rating: 2 }),
+      toMarks("negroni", { favorite: true, rating: 5, note: "Less syrup" }),
+      toMarks("daiquiri", { tried: true, rating: 4 }),
+      toMarks("margarita"),
+      toMarks("left-the-catalog", { tried: true }),
+    ];
+  });
+  const ids = async (args: object) =>
+    (await call("get_my_recipe_marks", args)).cocktails.map(({ id }: { id: string }) => id);
+
+  it("lists them with ratings and notes, favorites and best rated first", async () => {
+    const { total, cocktails } = await call("get_my_recipe_marks");
+    expect(total).toBe(3);
+    expect(cocktails).toHaveLength(3);
+    expect(cocktails[0]).toMatchObject({
+      id: "negroni",
+      name: "Negroni",
+      url: expect.stringMatching(/\/recipes\/negroni$/),
+      tried: false,
+      favorite: true,
+      rating: 5,
+      note: "Less syrup",
+    });
+    expect(cocktails.slice(1).map(({ id }: { id: string }) => id)).toEqual(["daiquiri", "mojito"]);
+  });
+
+  it("can list only some of them, and says how many there are", async () => {
+    expect(await ids({ show: "tried" })).toEqual(["daiquiri", "mojito"]);
+    expect(await ids({ show: "favorite" })).toEqual(["negroni"]);
+    expect(await ids({ show: "with_note" })).toEqual(["negroni"]);
+    expect(await call("get_my_recipe_marks", { show: "rated", limit: 1 })).toMatchObject({
+      total: 3,
+      cocktails: [{ id: "negroni" }],
+    });
+  });
+
+  it("sends only the mark that changes", async () => {
+    expect(await call("mark_recipe", { id: "negroni", tried: true, favorite: true })).toMatchObject({
+      name: "Negroni",
+      tried: true,
+      favorite: true,
+      changed: ["tried"],
+    });
+    expect(writes()).toEqual([
+      { method: "POST", table: "recipe_marks", body: { recipe_id: "negroni", tried: true } },
+    ]);
+  });
+
+  it("can take a mark away, and saves nothing when it is already so", async () => {
+    expect(await call("mark_recipe", { id: "negroni", favorite: false })).toMatchObject({
+      favorite: false,
+      changed: ["favorite"],
+    });
+    expect(writes()).toHaveLength(1);
+    expect(await call("mark_recipe", { id: "gimlet", tried: false })).toMatchObject({ changed: [] });
+    expect(writes()).toHaveLength(1);
+  });
+
+  it("refuses unknown recipes and requests without a mark", async () => {
+    expect(await call("mark_recipe", { id: "junk", tried: true })).toHaveProperty("error");
+    expect(await call("mark_recipe", { id: "negroni" })).toHaveProperty("error");
+    expect(writes()).toEqual([]);
+  });
+
+  it("never sends a rating or a note", async () => {
+    await call("mark_recipe", { id: "gimlet", tried: true, rating: 1, note: "Agent" });
+    expect(writes().map(({ body }) => body)).toEqual([{ recipe_id: "gimlet", tried: true }]);
+  });
+});

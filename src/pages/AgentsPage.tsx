@@ -13,8 +13,8 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <p>
         Connect Claude, ChatGPT, or another AI agent to Coupe, then tell it what you have at home.
         It can find the cocktails you can make, say what you're missing for others, suggest what to
-        get next, and walk you through a recipe. It's free, and you don't need a Coupe account. If you have one, Claude can
-        also use the bar you saved.
+        get next, and walk you through a recipe. It's free, and you don't need a Coupe account. If you
+        have one, Claude can also use your bar, your shopping list, and the cocktails you marked.
       </p>
 
       {signedIn && (
@@ -47,7 +47,7 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
         <li>Select <strong>Add</strong>, then <strong>Add custom connector</strong>.</li>
         <li>
           Paste the address. If Claude asks about sign-in, choose to sign in when it's needed. With{" "}
-          <strong>No sign-in</strong>, it can find cocktails but can't use your saved bar.
+          <strong>No sign-in</strong>, it can find cocktails but can't use your Coupe account.
         </li>
         <li>Select <strong>Add</strong>, then ask your question in a new chat.</li>
       </ol>
@@ -61,13 +61,22 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
         label="Copy the Claude Code command"
       />
 
-      <h2>Use your saved bar</h2>
-      <p>
-        With a Coupe account, you don't have to tell Claude what you have. It can also add what you
-        bought and remove what ran out.
-      </p>
+      <h2>Use your Coupe account</h2>
+      <p>With a Coupe account, you don't have to tell Claude what you have. It can:</p>
+      <ul>
+        <li>See your bar, add what you bought, and remove what ran out.</li>
+        <li>See your shopping list, add to it, and check things off, which moves them to your bar.</li>
+        <li>See which cocktails you tried and which are your favorites, and mark them for you.</li>
+        <li>
+          Read your ratings and notes, to suggest what you might like. It can't change those.
+        </li>
+      </ul>
       <blockquote>
         What can I make from my Coupe bar? And add Campari, I just bought some.
+      </blockquote>
+      <blockquote>
+        Look at my favorites in Coupe and suggest something similar that I haven't tried. Put what
+        I'm missing on my shopping list.
       </blockquote>
       <ol>
         <li>
@@ -78,16 +87,20 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
         <li>Go back to Claude and ask again.</li>
       </ol>
       <p>
-        <Link to="/connected-agents">Connected agents</Link> shows what Claude changed in your bar in
+        <Link to="/connected-agents">Connected agents</Link> shows what Claude changed in
         the last 30 days. You can undo each change there, or disconnect Claude.
       </p>
-      <p>Saved bars haven't been tried with ChatGPT yet.</p>
+      <p>
+        If you connected Claude before and it can't find your shopping list or marks, disconnect
+        Coupe in Claude and connect it again, so it loads the new tools.
+      </p>
+      <p>Coupe accounts haven't been tried with ChatGPT yet.</p>
 
       <h2>If signing in doesn't work</h2>
       <ul>
         <li>
           <strong>Claude says you need to sign in again, but shows no button:</strong> remove Coupe
-          under Connectors, add it again, and ask in a new chat. Your bar stays as it is.
+          under Connectors, add it again, and ask in a new chat. What you saved stays as it is.
         </li>
         <li>
           <strong>Coupe says the request has expired:</strong> go back to Claude and connect again.
@@ -121,8 +134,8 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <h2>Good to know</h2>
       <ul>
         <li>
-          Your agent sees the bar you saved in Coupe only if you allow it. Otherwise, tell it what
-          you have.
+          Your agent sees what you saved in Coupe only if you allow it. Otherwise, tell it what you
+          have.
         </li>
         <li>
           Everyday words are fine: "rum" covers the common types. Your agent can tell you when a

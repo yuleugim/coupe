@@ -46,12 +46,12 @@ export const pages = {
   },
   "/connected-agents": {
     title: "Connected agents | Coupe",
-    description: "The AI agents that can use your bar, and what they changed.",
+    description: "The AI agents that can use your account, and what they changed.",
     listed: false,
   },
   "/connect": {
     title: "Connect your agent | Coupe",
-    description: "Choose whether an AI agent may use your bar.",
+    description: "Choose whether an AI agent may use your account.",
     listed: false,
   },
   "/login": {

@@ -4,9 +4,13 @@ import { saveChange } from "./saveApi";
 export interface AgentChange {
   id: string;
   client_name: string;
+  kind: "bar" | "list" | "tried" | "favorite";
   action: "added" | "removed";
+  // For a mark, both names hold the recipe's id.
   name: string;
   normalized_name: string;
+  // Whether adding this to the bar took it off the shopping list.
+  was_on_list: boolean;
   created_at: string;
   undone_at: string | null;
 }
@@ -16,7 +20,7 @@ const maxShown = 100;
 export async function listAgentChanges(client: SupabaseClient): Promise<AgentChange[]> {
   const { data, error } = await client
     .from("agent_changes")
-    .select("id, client_name, action, name, normalized_name, created_at, undone_at")
+    .select("id, client_name, kind, action, name, normalized_name, was_on_list, created_at, undone_at")
     .order("created_at", { ascending: false })
     .limit(maxShown);
 

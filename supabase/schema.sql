@@ -166,14 +166,15 @@ create policy "Users can remove from their own shopping list"
   using (auth.uid() = user_id and (select private.require_save_key()));
 
 drop policy if exists "Agents can't use shopping lists" on public.shopping_items;
-create policy "Agents can't use shopping lists"
+drop policy if exists "Agents need Coupe's tools and a connection" on public.shopping_items;
+create policy "Agents need Coupe's tools and a connection"
   on public.shopping_items as restrictive for all to authenticated
-  using (not (select private.is_agent()))
-  with check (not (select private.is_agent()));
+  using ((select private.allow_connected_agent()))
+  with check ((select private.allow_connected_agent()));
 
 -- Takes an ingredient off the list once it is in the bar, however it got there,
--- in the same transaction. Runs with its own access, because agents can add to
--- a bar but can't use the list.
+-- in the same transaction. Runs with its own access, so it works for everyone
+-- who can add to the bar.
 create or replace function private.take_off_shopping_list()
 returns trigger language plpgsql security definer set search_path = '' as $$
 begin
@@ -232,12 +233,39 @@ create policy "Users can delete their own recipe marks"
   using (auth.uid() = user_id and (select private.require_save_key()));
 
 drop policy if exists "Agents can't use recipe marks" on public.recipe_marks;
-create policy "Agents can't use recipe marks"
+drop policy if exists "Agents need Coupe's tools and a connection" on public.recipe_marks;
+create policy "Agents need Coupe's tools and a connection"
   on public.recipe_marks as restrictive for all to authenticated
-  using (not (select private.is_agent()))
-  with check (not (select private.is_agent()));
+  using ((select private.allow_connected_agent()))
+  with check ((select private.allow_connected_agent()));
 
--- What agents changed in each bar, so people can check it and undo it.
+-- Agents can mark recipes, but ratings and notes are the person's own words.
+-- Removing a row would remove those too.
+drop policy if exists "Agents can't delete recipe marks" on public.recipe_marks;
+create policy "Agents can't delete recipe marks"
+  on public.recipe_marks as restrictive for delete to authenticated
+  using (not (select private.is_agent()));
+
+create or replace function private.protect_ratings_and_notes()
+returns trigger language plpgsql set search_path = '' as $$
+begin
+  -- For a new row, old is empty.
+  if private.is_agent() and (
+    new.rating is distinct from old.rating or new.note is distinct from coalesce(old.note, '')
+  ) then
+    raise insufficient_privilege using message = 'Agents can''t change ratings or notes.';
+  end if;
+  return new;
+end;
+$$;
+revoke all on function private.protect_ratings_and_notes() from public, anon, authenticated;
+
+drop trigger if exists protect_ratings_and_notes on public.recipe_marks;
+create trigger protect_ratings_and_notes
+  before insert or update on public.recipe_marks
+  for each row execute function private.protect_ratings_and_notes();
+
+-- What agents changed for each person, so they can check it and undo it.
 create table if not exists public.agent_changes (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users(id) on delete cascade,
@@ -249,6 +277,13 @@ create table if not exists public.agent_changes (
   undone_at timestamptz
 );
 
+-- Added later. For a mark, both names hold the recipe's id.
+alter table public.agent_changes
+  add column if not exists kind text not null default 'bar'
+    check (kind in ('bar', 'list', 'tried', 'favorite')),
+  -- Whether adding this to the bar took it off the shopping list.
+  add column if not exists was_on_list boolean not null default false;
+
 create index if not exists agent_changes_user_id_idx
   on public.agent_changes (user_id, created_at desc);
 create index if not exists agent_changes_created_at_idx
@@ -256,7 +291,7 @@ create index if not exists agent_changes_created_at_idx
 
 alter table public.agent_changes enable row level security;
 
--- Rows are only written by the trigger below.
+-- Rows are only written by the triggers below.
 revoke all on public.agent_changes from public, anon, authenticated;
 grant select, update (undone_at) on public.agent_changes to authenticated;
 
@@ -277,25 +312,49 @@ create policy "Agents can't use agent changes"
   using (not (select private.is_agent()))
   with check (not (select private.is_agent()));
 
--- Notes every change that comes from an agent, in the same transaction, so none
--- can be saved without a note.
+-- The triggers below note every change that comes from an agent, in the same
+-- transaction, so none can be saved without a note.
+create or replace function private.save_agent_change(
+  person uuid, kind text, is_added boolean, name text, normalized_name text, was_on_list boolean
+)
+returns void language sql security definer set search_path = '' as $$
+  insert into public.agent_changes
+    (user_id, client_name, kind, action, name, normalized_name, was_on_list)
+  values (
+    person,
+    coalesce(
+      (select left(client_name, 100) from auth.oauth_clients
+       where id = (auth.jwt() ->> 'client_id')::uuid),
+      'An agent'
+    ),
+    kind,
+    case when is_added then 'added' else 'removed' end,
+    name,
+    normalized_name,
+    was_on_list
+  );
+$$;
+revoke all on function private.save_agent_change(uuid, text, boolean, text, text, boolean)
+  from public, anon, authenticated;
+
 create or replace function private.note_agent_change()
 returns trigger language plpgsql security definer set search_path = '' as $$
 declare
-  changed public.bar_ingredients := case when tg_op = 'DELETE' then old else new end;
+  changed record := case when tg_op = 'DELETE' then old else new end;
+  is_bar boolean := tg_table_name = 'bar_ingredients';
 begin
-  if private.is_agent() then
-    insert into public.agent_changes (user_id, client_name, action, name, normalized_name)
-    values (
+  -- What leaves the list because it got into the bar is part of that change.
+  if private.is_agent() and (is_bar or pg_trigger_depth() = 1) then
+    perform private.save_agent_change(
       changed.user_id,
-      coalesce(
-        (select left(client_name, 100) from auth.oauth_clients
-         where id = (auth.jwt() ->> 'client_id')::uuid),
-        'An agent'
-      ),
-      case when tg_op = 'DELETE' then 'removed' else 'added' end,
+      case when is_bar then 'bar' else 'list' end,
+      tg_op = 'INSERT',
       changed.name,
-      changed.normalized_name
+      changed.normalized_name,
+      is_bar and tg_op = 'INSERT' and exists (
+        select 1 from public.shopping_items
+        where user_id = changed.user_id and normalized_name = changed.normalized_name
+      )
     );
   end if;
   return null;
@@ -303,13 +362,46 @@ end;
 $$;
 revoke all on function private.note_agent_change() from public, anon, authenticated;
 
+-- Runs before take_off_shopping_list, because triggers run in the order of
+-- their names. That is how it can tell what was on the list.
 drop trigger if exists note_agent_change on public.bar_ingredients;
 create trigger note_agent_change
   after insert or delete on public.bar_ingredients
   for each row execute function private.note_agent_change();
 
--- Puts one ingredient back the way it was before an agent changed it. It runs
--- with the person's own access, so the policies above apply.
+drop trigger if exists note_agent_change on public.shopping_items;
+create trigger note_agent_change
+  after insert or delete on public.shopping_items
+  for each row execute function private.note_agent_change();
+
+create or replace function private.note_agent_mark()
+returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  if private.is_agent() then
+    -- For a new row, old is empty.
+    if new.tried <> coalesce(old.tried, false) then
+      perform private.save_agent_change(
+        new.user_id, 'tried', new.tried, new.recipe_id, new.recipe_id, false
+      );
+    end if;
+    if new.favorite <> coalesce(old.favorite, false) then
+      perform private.save_agent_change(
+        new.user_id, 'favorite', new.favorite, new.recipe_id, new.recipe_id, false
+      );
+    end if;
+  end if;
+  return null;
+end;
+$$;
+revoke all on function private.note_agent_mark() from public, anon, authenticated;
+
+drop trigger if exists note_agent_mark on public.recipe_marks;
+create trigger note_agent_mark
+  after insert or update on public.recipe_marks
+  for each row execute function private.note_agent_mark();
+
+-- Puts one thing back the way it was before an agent changed it. It runs with
+-- the person's own access, so the policies above apply.
 create or replace function public.undo_agent_change(change_id uuid)
 returns void language plpgsql set search_path = '' as $$
 declare
@@ -319,11 +411,28 @@ begin
   where id = change_id and undone_at is null
   returning * into change;
 
-  if change.action = 'added' then
+  if change.kind = 'bar' and change.action = 'added' then
     delete from public.bar_ingredients
     where user_id = auth.uid() and normalized_name = change.normalized_name;
-  elsif change.action = 'removed' then
+  elsif change.kind = 'bar' then
     insert into public.bar_ingredients (name, normalized_name)
+    values (change.name, change.normalized_name)
+    on conflict (user_id, normalized_name) do nothing;
+  elsif change.kind = 'list' and change.action = 'added' then
+    delete from public.shopping_items
+    where user_id = auth.uid() and normalized_name = change.normalized_name;
+  elsif change.kind = 'tried' then
+    insert into public.recipe_marks (recipe_id, tried)
+    values (change.normalized_name, change.action = 'removed')
+    on conflict (user_id, recipe_id) do update set tried = excluded.tried;
+  elsif change.kind = 'favorite' then
+    insert into public.recipe_marks (recipe_id, favorite)
+    values (change.normalized_name, change.action = 'removed')
+    on conflict (user_id, recipe_id) do update set favorite = excluded.favorite;
+  end if;
+
+  if change.was_on_list or (change.kind = 'list' and change.action = 'removed') then
+    insert into public.shopping_items (name, normalized_name)
     values (change.name, change.normalized_name)
     on conflict (user_id, normalized_name) do nothing;
   end if;

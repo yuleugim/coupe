@@ -22,6 +22,12 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 | `suggest_next_ingredients_for_my_bar` | Like `suggest_next_ingredients`, with the saved bar | Yes |
 | `add_to_my_bar` | Adds up to 10 ingredients | Yes |
 | `remove_from_my_bar` | Removes up to 5 ingredients | Yes |
+| `get_my_shopping_list` | Lists the shopping list | Yes |
+| `add_to_my_shopping_list` | Adds up to 10 ingredients | Yes |
+| `check_off_my_shopping_list` | Moves up to 10 bought ingredients to the bar | Yes |
+| `remove_from_my_shopping_list` | Removes up to 5 ingredients without adding them to the bar | Yes |
+| `get_my_recipe_marks` | Lists tried, favorite, and rated cocktails and those with a note, up to 200 at a time | Yes |
+| `mark_recipe` | Sets or removes the tried and favorite marks of one recipe | Yes |
 
 The tools without an account only read the public recipes. Every answer links to `VITE_SOURCE_CODE_URL`, as the AGPL asks. The tools are in `worker/mcp.ts`.
 
@@ -34,16 +40,18 @@ The tools without an account only read the public recipes. Every answer links to
 - **Limits:** a search takes up to 100 ingredients and returns up to 25 cocktails, 10 unless the agent asks for more. It includes cocktails that are up to 3 ingredients short, 1 unless the agent asks for more.
 - **No rate limit:** a refused request would count toward the Worker's daily limit just the same. If agents use up that limit, saving to accounts stops until midnight UTC while the pages keep working.
 
-## Agents and saved bars
+## Agents and accounts
 
-A person can let an agent see and change the bar in their account. When an agent first uses one of those tools, the endpoint answers 401 and points to Supabase's OAuth server, which sends the person to `/connect` (`src/pages/ConnectPage.tsx`) to allow or refuse it. **Connected agents** in settings lists who has access and what they changed, with buttons to disconnect and undo.
+A person can let an agent use their account: see and change the bar, the shopping list, and the tried and favorite marks, and read ratings and notes. When an agent first uses one of those tools, the endpoint answers 401 and points to Supabase's OAuth server, which sends the person to `/connect` (`src/pages/ConnectPage.tsx`) to allow or refuse it. **Connected agents** in settings lists who has access and what they changed, with buttons to disconnect and undo.
 
 - **Which agents:** `src/lib/agents.ts` lists the addresses that may receive a login: Claude, ChatGPT, and apps on the person's own computer, such as Claude Code. Coupe goes by the address, because an app can register under any name.
-- **What they can reach:** Supabase gives a connected agent the person's own access, so the database rules limit it. An agent can use `bar_ingredients` only through this endpoint and only while it is connected, and can't use other tables. A new table with personal data needs such a rule too; a test fails without one. An agent can also see the person's name, email address, and profile picture.
-- **Changes:** only ingredients in the catalog can be added, and there is no tool to clear a bar. When a word such as "rum" could mean several ingredients, nothing changes for that word and the agent is told to ask. When adding, it gets the common types and any others in the bar, and which of them the person has. When removing, it gets the matching ingredients in the bar.
-- **Undo:** a database trigger notes each change by an agent in `agent_changes`. A nightly `pg_cron` job deletes notes after 30 days.
+- **What they can reach:** Supabase gives a connected agent the person's own access, so the database rules limit it. An agent can use `bar_ingredients`, `shopping_items`, and `recipe_marks` only through this endpoint and only while it is connected, and can't use other tables. A new table with personal data needs such a rule too; a test fails without one. An agent can also see the person's name, email address, and profile picture.
+- **Ratings and notes:** agents can read them but not change them. There is no tool for it, and a database trigger refuses it. Agents can't delete rows of `recipe_marks` either, because that would remove a note.
+- **Earlier connections:** agents that were connected when Coupe offered only the bar got the rest without a new approval, because the only account was the owner's. Before giving agents access to more kinds of data, decide how other people agree to it: Supabase doesn't show `/connect` again to someone who approved an agent before.
+- **Changes:** only ingredients in the catalog can be added, and there is no tool to clear a bar. When a word such as "rum" could mean several ingredients, nothing changes for that word and the agent is told to ask. When adding, it gets the common types and any others in the bar, and which of them the person has. When removing, it gets the matching ingredients in the bar. The shopping list works the same way.
+- **Undo:** database triggers note each change by an agent in `agent_changes`. Something that an agent moves from the shopping list to the bar is one change, and undoing it puts it back on the list. A nightly `pg_cron` job deletes notes after 30 days.
 
-## Setting up saved bars in Supabase
+## Setting up accounts for agents in Supabase
 
 1. Run `supabase/schema.sql`.
 2. Check that the project has an asymmetric JWT signing key.
@@ -51,7 +59,7 @@ A person can let an agent see and change the bar in their account. When an agent
 
 ## Switching agents off
 
-- **Only saved bars:** switch the OAuth server off in Supabase. The tools without an account keep working. This stops new logins, but an agent that is already connected may keep access until its current login expires, which can take up to an hour. Disconnecting it in Coupe works right away.
+- **Only accounts:** switch the OAuth server off in Supabase. The tools without an account keep working. This stops new logins, but an agent that is already connected may keep access until its current login expires, which can take up to an hour. Disconnecting it in Coupe works right away.
 - **Everything:** remove `/mcp` from `run_worker_first` in `wrangler.jsonc`, change `tests/hosting-config.test.ts` to match, and push.
 
 ## Trying it locally
@@ -60,4 +68,6 @@ A person can let an agent see and change the bar in their account. When an agent
 
 ## What was checked
 
-Locally on 2026-12-24, with the built Worker, Postgres 16, PostgREST 14, and Supabase's own login server: an MCP client connected through `/connect`, read and changed a bar, and lost access as soon as it was disconnected. It could not reach the database directly, recipe marks, another account's bar, or the account itself. The nightly deletion was not run. Saved bars have not been tried with ChatGPT.
+Locally on 2026-12-24, with the built Worker, Postgres 16, PostgREST 14, and Supabase's own login server: an MCP client connected through `/connect`, read and changed a bar, and lost access as soon as it was disconnected. It could not reach the database directly, recipe marks, another account's bar, or the account itself. The nightly deletion was not run. Accounts have not been tried with ChatGPT.
+
+The shopping list and marks came later. Their database rules are tested in Postgres by `tests/database-access.test.ts`, and the tools with a stand-in for the database.

@@ -77,11 +77,12 @@ describe("page about AI agents", () => {
     expect(await screen.findByRole("heading", { name: "Connected agents", level: 1 })).toBeInTheDocument();
   });
 
-  it("explains saved bars and what to do when signing in fails", async () => {
+  it("explains accounts and what to do when signing in fails", async () => {
     renderAt("/agents");
-    expect(await screen.findByRole("heading", { name: "Use your saved bar" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Use your Coupe account" })).toBeInTheDocument();
+    expect(screen.getByText(/Read your ratings and notes/)).toHaveTextContent("It can't change those.");
     expect(screen.getByText(/remove Coupe\s+under Connectors, add it again/)).toBeInTheDocument();
-    expect(screen.getByText("Saved bars haven't been tried with ChatGPT yet.")).toBeInTheDocument();
+    expect(screen.getByText("Coupe accounts haven't been tried with ChatGPT yet.")).toBeInTheDocument();
   });
 
   it("shows guests no button for connected agents, only the link in the explanation", async () => {

@@ -26,12 +26,13 @@ vi.mock("../src/lib/supabase", async () => {
 beforeEach(() => vi.mocked(leaveSite).mockClear());
 
 const claude = "https://claude.ai/api/mcp/auth_callback";
+const clientId = "00000000-0000-4000-8000-0000000000c1";
 
 function askFrom(redirect_uri: string, name = "Claude") {
   return {
     authorization_id: "request-1",
     redirect_uri,
-    client: { id: "client-1", name, uri: "", logo_uri: "" },
+    client: { id: clientId, name, uri: "", logo_uri: "" },
     user: mockUser,
     scope: "email",
   };
@@ -78,10 +79,16 @@ describe("which agents may connect", () => {
 describe("approval page", () => {
   it("says what the agent can do, and lets it in only after a click", async () => {
     const user = userEvent.setup();
-    const { client } = open("/connect?authorization_id=request-1", { authorization: askFrom(claude) });
+    const { client } = open("/connect?authorization_id=request-1", {
+      authorization: askFrom(claude),
+    });
 
-    expect(await screen.findByRole("heading", { name: "Let Claude use your bar?" })).toBeInTheDocument();
-    expect(screen.getByText("Add and remove ingredients in your bar")).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Let Claude use your Coupe account?" })).toBeInTheDocument();
+    expect(screen.getByText("See your bar and your shopping list")).toBeInTheDocument();
+    expect(screen.getByText("Add and remove ingredients in both")).toBeInTheDocument();
+    expect(screen.getByText(/Mark cocktails as tried or favorite/)).toBeInTheDocument();
+    expect(screen.getByText("Read your ratings and the notes you wrote")).toBeInTheDocument();
+    expect(screen.getByText("Change your ratings or notes")).toBeInTheDocument();
     expect(screen.getByText(/name, email address/)).toBeInTheDocument();
     expect(screen.getByText(/go back to claude\.ai/)).toBeInTheDocument();
     expect(client.auth.oauth.approveAuthorization).not.toHaveBeenCalled();
@@ -95,7 +102,9 @@ describe("approval page", () => {
 
   it("goes back without access when the person refuses", async () => {
     const user = userEvent.setup();
-    const { client } = open("/connect?authorization_id=request-1", { authorization: askFrom(claude) });
+    const { client } = open("/connect?authorization_id=request-1", {
+      authorization: askFrom(claude),
+    });
     await user.click(await screen.findByRole("button", { name: "Don't allow" }));
     expect(client.auth.oauth.approveAuthorization).not.toHaveBeenCalled();
     expect(leaveSite).toHaveBeenCalledWith(`${claude}?error=access_denied`);
@@ -114,13 +123,15 @@ describe("approval page", () => {
       authorization: askFrom("http://localhost:53122/callback", "Claude"),
     });
     expect(
-      await screen.findByRole("heading", { name: "Let an app on this computer use your bar?" }),
+      await screen.findByRole("heading", { name: "Let an app on this computer use your Coupe account?" }),
     ).toBeInTheDocument();
     expect(screen.getByText(/can't check which app it is/)).toBeInTheDocument();
   });
 
   it("returns an agent that was approved before, but only to an allowed address", async () => {
-    open("/connect?authorization_id=request-1", { authorization: { redirect_url: `${claude}?code=1` } });
+    open("/connect?authorization_id=request-1", {
+      authorization: { redirect_url: `${claude}?code=1` },
+    });
     await waitFor(() => expect(leaveSite).toHaveBeenCalledWith(`${claude}?code=1`));
   });
 
@@ -163,6 +174,8 @@ function makeChange(overrides: Partial<ChangeRow>): ChangeRow {
     id: crypto.randomUUID(),
     user_id: mockUser.id,
     client_name: "Claude",
+    kind: "bar",
+    was_on_list: false,
     action: "added",
     name: "Campari",
     normalized_name: "campari",
@@ -175,7 +188,7 @@ function makeChange(overrides: Partial<ChangeRow>): ChangeRow {
 describe("connected agents page", () => {
   const grants = [
     {
-      client: { id: "client-1", name: "Claude", uri: "", logo_uri: "" },
+      client: { id: clientId, name: "Claude", uri: "", logo_uri: "" },
       scopes: ["email"],
       granted_at: "2026-01-01T12:00:00.000Z",
     },
@@ -187,9 +200,10 @@ describe("connected agents page", () => {
     await user.click(await screen.findByRole("button", { name: "Settings" }));
     await user.click(screen.getByRole("link", { name: "Connected agents" }));
 
+    expect(await screen.findByText(/They can also read your ratings and the notes/)).toBeInTheDocument();
     await user.click(await screen.findByRole("button", { name: /^Disconnect Claude/ }));
     expect(await screen.findByText("No agents are connected.")).toBeInTheDocument();
-    expect(client.auth.oauth.revokeGrant).toHaveBeenCalledWith({ clientId: "client-1" });
+    expect(client.auth.oauth.revokeGrant).toHaveBeenCalledWith({ clientId });
   });
 
   it("undoes an added and a removed ingredient", async () => {
@@ -202,11 +216,50 @@ describe("connected agents page", () => {
       ],
     });
 
-    await user.click(await screen.findByRole("button", { name: "Undo: added Campari" }));
+    await user.click(await screen.findByRole("button", { name: "Undo: Added Campari to your bar" }));
     await waitFor(() => expect(screen.getAllByText("Undone")).toHaveLength(1));
-    await user.click(screen.getByRole("button", { name: "Undo: removed Gin" }));
+    await user.click(screen.getByRole("button", { name: "Undo: Removed Gin from your bar" }));
     await waitFor(() => expect(screen.getAllByText("Undone")).toHaveLength(2));
     expect(state.rows.map(({ normalized_name }) => normalized_name)).toEqual(["gin"]);
+  });
+
+  it("undoes changes to the shopping list and to marks", async () => {
+    const user = userEvent.setup();
+    const { state } = open("/connected-agents", {
+      rows: [makeBarRow({ name: "Campari", normalized_name: "campari" })],
+      shopping: [makeBarRow({ name: "Gin", normalized_name: "gin" })],
+      marks: [{ user_id: mockUser.id, recipe_id: "negroni", tried: true, favorite: false, note: "Mine" }],
+      changes: [
+        makeChange({ was_on_list: true }),
+        makeChange({ kind: "list", name: "Gin", normalized_name: "gin" }),
+        makeChange({ kind: "tried", name: "negroni", normalized_name: "negroni" }),
+        makeChange({ kind: "favorite", action: "removed", name: "negroni", normalized_name: "negroni" }),
+      ],
+    });
+
+    let undone = 0;
+    for (const change of [
+      "Moved Campari from your shopping list to your bar",
+      "Added Gin to your shopping list",
+      "Marked Negroni as tried",
+      "Removed Negroni from your favorites",
+    ]) {
+      await user.click(await screen.findByRole("button", { name: `Undo: ${change}` }));
+      undone += 1;
+      await waitFor(() => expect(screen.queryAllByText("Undone")).toHaveLength(undone));
+    }
+    expect(state.rows).toEqual([]);
+    expect(state.shopping.map(({ name }) => name)).toEqual(["Campari"]);
+    expect(state.marks).toMatchObject([{ tried: false, favorite: true, note: "Mine" }]);
+  });
+
+  it("doesn't offer to put back on the list what was bought since", async () => {
+    open("/connected-agents", {
+      rows: [makeBarRow({ name: "Gin", normalized_name: "gin" })],
+      changes: [makeChange({ kind: "list", action: "removed", name: "Gin", normalized_name: "gin" })],
+    });
+    expect(await screen.findByText("Removed Gin from your shopping list")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /^Undo/ })).not.toBeInTheDocument();
   });
 
   it("offers no undo when the person already changed it back", async () => {
@@ -224,7 +277,7 @@ describe("connected agents page", () => {
       changes: [makeChange({})],
       undoError: "broken",
     });
-    await user.click(await screen.findByRole("button", { name: "Undo: added Campari" }));
+    await user.click(await screen.findByRole("button", { name: "Undo: Added Campari to your bar" }));
     expect(await screen.findByRole("alert")).toHaveTextContent("Could not undo the change");
   });
 

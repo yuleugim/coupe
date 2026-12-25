@@ -38,6 +38,15 @@ describe("privacy policy", () => {
     }
   });
 
+  it("says what connected agents can see and change, notes included", async () => {
+    renderAt("/privacy", null);
+
+    const items = (await screen.findAllByRole("listitem")).map((item) => item.textContent);
+    const item = items.find((text) => text?.startsWith("Agents you connect."));
+    expect(item).toMatch(/see and change your bar, your shopping list/);
+    expect(item).toMatch(/read your ratings and the notes you wrote, but not change them/);
+  });
+
   it("is linked from the login page", async () => {
     const user = userEvent.setup();
     renderAt("/login", null);

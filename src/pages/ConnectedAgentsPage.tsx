@@ -6,13 +6,18 @@ import { usePageTitle } from "../components/usePageTitle";
 import { listAgentChanges, undoAgentChange, type AgentChange } from "../lib/agentChanges";
 import { listBarIngredients } from "../lib/bar";
 import { pages } from "../lib/pages";
+import { listRecipeMarks, type RecipeMarksById } from "../lib/recipeMarks";
+import { listShoppingItems } from "../lib/shoppingList";
 import { requireSupabase } from "../lib/supabase";
 
 interface Loaded {
   agents: OAuthGrant[];
   changes: AgentChange[];
-  // Normalized names of what is in the bar now.
+  // Normalized names of what is in the bar and on the shopping list now.
   bar: Set<string>;
+  list: Set<string>;
+  marks: RecipeMarksById;
+  recipeNames: Map<string, string>;
 }
 
 const formatDay = (time: string) => new Date(time).toLocaleDateString("en", { dateStyle: "medium" });
@@ -21,10 +26,12 @@ const formatTime = (time: string) =>
 
 async function load(): Promise<Loaded> {
   const client = requireSupabase();
-  const [grants, changes, bar] = await Promise.all([
+  const [grants, changes, bar, list, marks] = await Promise.all([
     client.auth.oauth.listGrants(),
     listAgentChanges(client),
     listBarIngredients(client),
+    listShoppingItems(client),
+    listRecipeMarks(client),
   ]);
   // Supabase answers this while sign-in for agents is switched off.
   if (grants.error && grants.error.code !== "feature_disabled") throw grants.error;
@@ -32,7 +39,51 @@ async function load(): Promise<Loaded> {
     agents: grants.data ?? [],
     changes,
     bar: new Set(bar.map(({ normalized_name }) => normalized_name)),
+    list: new Set(list.map(({ normalized_name }) => normalized_name)),
+    marks,
+    recipeNames: await findRecipeNames(changes),
   };
+}
+
+const isMark = ({ kind }: AgentChange) => kind === "tried" || kind === "favorite";
+
+// The recipes are several MB, so they load only when a change is about one.
+async function findRecipeNames(changes: AgentChange[]): Promise<Map<string, string>> {
+  const ids = new Set(changes.filter(isMark).map(({ name }) => name));
+  if (ids.size === 0) return new Map();
+  const { getRecipeById } = await import("../lib/recipes");
+  return new Map([...ids].map((id) => [id, getRecipeById(id)?.name ?? id]));
+}
+
+function describe({ kind, action, name, was_on_list }: AgentChange, recipeNames: Map<string, string>) {
+  const added = action === "added";
+  const recipe = recipeNames.get(name) ?? name;
+  switch (kind) {
+    case "bar":
+      if (added && was_on_list) return `Moved ${name} from your shopping list to your bar`;
+      return added ? `Added ${name} to your bar` : `Removed ${name} from your bar`;
+    case "list":
+      return added ? `Added ${name} to your shopping list` : `Removed ${name} from your shopping list`;
+    case "tried":
+      return added ? `Marked ${recipe} as tried` : `Marked ${recipe} as not tried`;
+    case "favorite":
+      return added ? `Added ${recipe} to your favorites` : `Removed ${recipe} from your favorites`;
+  }
+}
+
+// Whether things are still as the agent left them. Someone may have changed
+// them back or again since.
+function isAsLeft({ kind, action, normalized_name }: AgentChange, { bar, list, marks }: Loaded) {
+  const added = action === "added";
+  switch (kind) {
+    case "bar":
+      return bar.has(normalized_name) === added;
+    case "list":
+      // What was bought since doesn't need to go back on the list.
+      return list.has(normalized_name) === added && (added || !bar.has(normalized_name));
+    default:
+      return (marks.get(normalized_name)?.[kind] ?? false) === added;
+  }
 }
 
 export function ConnectedAgentsPage() {
@@ -94,7 +145,7 @@ export function ConnectedAgentsPage() {
       {!user ? (
         <p>
           <Link to="/login" state={{ from: location }}>Sign in</Link> to see which agents can use
-          your bar.
+          your account.
         </p>
       ) : !loaded ? (
         !error && <p>Loading your agents…</p>
@@ -104,7 +155,10 @@ export function ConnectedAgentsPage() {
             <p className="empty-note">No agents are connected.</p>
           ) : (
             <>
-              <p>These can see your bar, and add and remove ingredients.</p>
+              <p>
+                These can see and change your bar, your shopping list, and your tried and favorite
+                cocktails. They can also read your ratings and the notes you wrote.
+              </p>
               <ul className="ingredient-list agent-list" aria-label="Connected agents">
                 {loaded.agents.map((grant) => (
                   <li key={grant.client.id}>
@@ -128,19 +182,18 @@ export function ConnectedAgentsPage() {
           )}
 
           <h2 className="agent-changes-title">Recent changes by agents</h2>
-          <p>What agents changed in your bar in the last 30 days, newest first.</p>
+          <p>What agents changed in your account in the last 30 days, newest first.</p>
           {loaded.changes.length === 0 ? (
             <p className="empty-note">Agents haven't changed anything.</p>
           ) : (
             <ul className="ingredient-list agent-list" aria-label="Recent changes by agents">
               {loaded.changes.map((change) => {
-                const inBar = loaded.bar.has(change.normalized_name);
-                // Someone may have changed it back or again since.
-                const canUndo = !change.undone_at && inBar === (change.action === "added");
+                const description = describe(change, loaded.recipeNames);
+                const canUndo = !change.undone_at && isAsLeft(change, loaded);
                 return (
                   <li key={change.id}>
                     <span>
-                      {change.action === "added" ? "Added" : "Removed"} {change.name}
+                      {description}
                       <small>{change.client_name}, {formatTime(change.created_at)}</small>
                     </span>
                     {canUndo ? (
@@ -149,7 +202,7 @@ export function ConnectedAgentsPage() {
                         type="button"
                         disabled={saving}
                         onClick={() => void undo(change)}
-                        aria-label={`Undo: ${change.action} ${change.name}`}
+                        aria-label={`Undo: ${description}`}
                       >
                         Undo
                       </button>
