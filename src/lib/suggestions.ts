@@ -1,3 +1,4 @@
+import { parseIngredientFilter, type IngredientFilters } from "./ingredientFilters";
 import type { RecipeMatch } from "./matching";
 import { noMarks, type RecipeMarksById } from "./recipeMarks";
 import { tastingNoteNames, type Cocktail } from "./recipes";
@@ -17,7 +18,7 @@ export function parseSort(value: string | null): SuggestionSort {
 // Drawing thousands of cards at once makes the page slow, so show some at a time.
 export const pageSize = 60;
 
-export interface SuggestionFilters {
+export interface SuggestionFilters extends IngredientFilters {
   readyOnly: boolean;
   favoritesOnly: boolean;
   untriedOnly: boolean;
@@ -30,6 +31,8 @@ export const noFilters: SuggestionFilters = {
   favoritesOnly: false,
   untriedOnly: false,
   notes: [],
+  mustInclude: [],
+  leaveOut: [],
 };
 
 export interface SuggestionView extends SuggestionFilters {
@@ -50,6 +53,8 @@ export function parseView(search: string): SuggestionView {
     favoritesOnly: params.get("favorites") === "1",
     untriedOnly: params.get("untried") === "1",
     notes: tastingNoteNames.filter((name) => notes.includes(name.toLowerCase())),
+    mustInclude: parseIngredientFilter(params.getAll("with")),
+    leaveOut: parseIngredientFilter(params.getAll("without")),
     shown: Number.isInteger(shown) && shown > pageSize ? shown : pageSize,
   };
 }
@@ -63,6 +68,8 @@ export function toSearchString(view: SuggestionView): string {
   if (view.favoritesOnly) params.set("favorites", "1");
   if (view.untriedOnly) params.set("untried", "1");
   for (const note of view.notes) params.append("note", note.toLowerCase());
+  for (const name of view.mustInclude) params.append("with", name);
+  for (const name of view.leaveOut) params.append("without", name);
   if (view.shown > pageSize) params.set("shown", String(view.shown));
   const search = params.toString();
   return search ? `?${search}` : "";
@@ -127,11 +134,11 @@ export function searchMatches(matches: RecipeMatch[], query: string): RecipeMatc
 }
 
 // A recipe has to pass every filter that is on, and have every note that is
-// picked, estimated or not.
+// picked, estimated or not. Ingredients are filtered earlier, by rankWithFilters.
 export function filterMatches(
   matches: RecipeMatch[],
   marks: RecipeMarksById,
-  { readyOnly, favoritesOnly, untriedOnly, notes }: SuggestionFilters,
+  { readyOnly, favoritesOnly, untriedOnly, notes }: Omit<SuggestionFilters, keyof IngredientFilters>,
 ): RecipeMatch[] {
   return matches.filter(({ recipe, ready }) => {
     const { tried, favorite } = marks.get(recipe.id) ?? noMarks;

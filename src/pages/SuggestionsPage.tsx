@@ -14,7 +14,7 @@ import { useDropdown } from "../components/useDropdown";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
-import { rankCocktails } from "../lib/matching";
+import { rankWithFilters } from "../lib/ingredientFilters";
 import { pages } from "../lib/pages";
 import { getPanelRecipeId, isPlainClick, type PanelState } from "../lib/recipePanel";
 import { cocktailCatalog, getRecipeById, type Cocktail } from "../lib/recipes";
@@ -40,10 +40,11 @@ export function SuggestionsPage() {
   const location = useLocation();
   const navigate = useNavigate();
   const [view, setView] = useState<SuggestionView>(() => parseView(location.search));
-  const { query, sort, readyOnly, favoritesOnly, untriedOnly, notes, shown } = view;
+  const { query, sort, readyOnly, favoritesOnly, untriedOnly, notes, mustInclude, leaveOut, shown } = view;
   const deferredQuery = useDeferredValue(query);
   const filteringByMarks = favoritesOnly || untriedOnly;
-  const filtering = readyOnly || filteringByMarks || notes.length > 0;
+  const filteringByIngredients = mustInclude.length + leaveOut.length > 0;
+  const filtering = readyOnly || filteringByMarks || notes.length > 0 || filteringByIngredients;
   const filterMenu = useDropdown();
   // Stays until they leave the page, so they can tap several. The introduction stays
   // just as long, because without it the buttons would move away from the finger.
@@ -100,9 +101,9 @@ export function SuggestionsPage() {
     );
   }
 
-  const matches = useMemo(
-    () => rankCocktails(cocktailCatalog, ingredients.map((ingredient) => ingredient.name)),
-    [ingredients],
+  const { matches, hints } = useMemo(
+    () => rankWithFilters(ingredients.map(({ name }) => name), { mustInclude, leaveOut }),
+    [ingredients, mustInclude, leaveOut],
   );
   const visibleMatches = useMemo(
     () => {
@@ -120,7 +121,7 @@ export function SuggestionsPage() {
   );
 
   const foundCount = visibleMatches.length;
-  const showsAll = foundCount === matches.length;
+  const showsAll = foundCount === cocktailCatalog.recipes.length;
   const needsBar = readyOnly && ingredients.length === 0 && !error;
 
   return (
@@ -217,9 +218,11 @@ export function SuggestionsPage() {
                   ? "Add what you have at home to see the cocktails that are ready to make."
                   : deferredQuery.trim()
                     ? `Nothing matches “${deferredQuery.trim()}”${filtering ? " with these filters" : ""}.`
-                    : notes.length > 1
-                      ? "Nothing matches these filters. Try picking fewer tasting notes."
-                      : "Nothing matches these filters."}
+                    : filteringByIngredients
+                      ? "Nothing matches these filters. Try removing an ingredient."
+                      : notes.length > 1
+                        ? "Nothing matches these filters. Try picking fewer tasting notes."
+                        : "Nothing matches these filters."}
               </p>
               <div className="empty-state-buttons">
                 {needsBar && !isGuest && <Link className="button" to="/bar">Add ingredients</Link>}
@@ -241,6 +244,7 @@ export function SuggestionsPage() {
                       match={match}
                       heading="h2"
                       pickedNotes={notes}
+                      hints={hints.get(match.recipe.id)}
                       markButtons={markButtons(match.recipe, true)}
                       onOpen={openPanel}
                     />

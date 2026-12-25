@@ -29,6 +29,8 @@ interface RecipeCardProps {
   status?: string;
   // The tasting notes the list is filtered by.
   pickedNotes?: string[];
+  // What to do differently, because of the filters.
+  hints?: string[];
   markButtons: ReactNode;
   onOpen: (event: MouseEvent, recipeId: string) => void;
 }
@@ -38,6 +40,7 @@ export function RecipeCard({
   heading: Heading,
   status,
   pickedNotes,
+  hints = [],
   markButtons,
   onOpen,
 }: RecipeCardProps) {
@@ -64,6 +67,7 @@ export function RecipeCard({
       {missingOptional.length > 0 && (
         <p className="optional-note"><strong>Optional:</strong> {missingOptional.join(", ")}</p>
       )}
+      {hints.map((hint) => <p key={hint}>{hint}</p>)}
       <div className="suggestion-footer">
         <span className={isReady ? "card-status card-status-ready" : "card-status"}>
           {status ?? (ready ? "Ready to make" : `${missingRequired.length} missing`)}

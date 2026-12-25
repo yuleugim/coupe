@@ -121,6 +121,8 @@ describe("suggestion search and sorting", () => {
       favoritesOnly: true,
       untriedOnly: true,
       notes: ["Bitter", "Smoky"],
+      mustInclude: ["any rum", "lime juice"],
+      leaveOut: ["crème de cacao (dark)"],
       shown: 120,
     } satisfies SuggestionView;
 

@@ -37,7 +37,7 @@ The tools are in `worker/mcp.ts`. Every answer links to `VITE_SOURCE_CODE_URL`, 
 
 ### Ingredients
 
-- **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. `find_cocktails` says how it read every ingredient. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
+- **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. `find_cocktails` says how it read every ingredient. To change what a word covers, edit that file. A bar on the site doesn't use it, because people pick exact ingredients there, but the groups in the site's filters do.
 - **Sugar and simple syrup:** a search counts sugar as simple syrup, but every affected drink says that the person has to make the syrup first, and how. Suggestions for what to get next don't count it, so that a saved bar gets the same numbers as on My bar. They explain how to make syrup instead.
 - **Water and ice:** Coupe assumes everyone has them, so they are never missing and aren't added to a bar. An agent that names them gets them back under `everyone_has`.
 - **What a cocktail uses:** a search lists under `uses` which of the person's ingredients go into each cocktail, in their own words or as they are named in their bar.

@@ -1,6 +1,8 @@
-import { useEffect, useRef, type RefObject } from "react";
+import { useEffect, useRef, useState, type RefObject } from "react";
+import { findFilterOptions, type IngredientFilters } from "../lib/ingredientFilters";
 import { tastingNoteNames } from "../lib/recipes";
 import { noFilters, type SuggestionFilters } from "../lib/suggestions";
+import { IngredientCombobox } from "./IngredientCombobox";
 import { useDropdown } from "./useDropdown";
 
 interface FilterOption {
@@ -9,11 +11,22 @@ interface FilterOption {
   // Needs to know what someone tried and likes.
   usesMarks?: boolean;
   isNote?: boolean;
+  // Chosen in its own list instead of with a checkbox that is always there.
+  isIngredient?: boolean;
   // What changes when it is switched.
   change: Partial<SuggestionFilters>;
 }
 
-function getOptions({ readyOnly, favoritesOnly, untriedOnly, notes }: SuggestionFilters): FilterOption[] {
+const withoutName = (names: string[], removed: string) => names.filter((name) => name !== removed);
+
+function getOptions({
+  readyOnly,
+  favoritesOnly,
+  untriedOnly,
+  notes,
+  mustInclude,
+  leaveOut,
+}: SuggestionFilters): FilterOption[] {
   return [
     { name: "Ready to make", on: readyOnly, change: { readyOnly: !readyOnly } },
     { name: "Favorites", on: favoritesOnly, usesMarks: true, change: { favoritesOnly: !favoritesOnly } },
@@ -24,7 +37,70 @@ function getOptions({ readyOnly, favoritesOnly, untriedOnly, notes }: Suggestion
       isNote: true,
       change: { notes: tastingNoteNames.filter((note) => notes.includes(note) !== (note === name)) },
     })),
+    ...mustInclude.map((name) => ({
+      name: `With ${name}`,
+      on: true,
+      isIngredient: true,
+      change: { mustInclude: withoutName(mustInclude, name) },
+    })),
+    ...leaveOut.map((name) => ({
+      name: `Without ${name}`,
+      on: true,
+      isIngredient: true,
+      change: { leaveOut: withoutName(leaveOut, name) },
+    })),
   ];
+}
+
+interface IngredientFilterProps {
+  id: string;
+  label: string;
+  list: keyof IngredientFilters;
+  filters: SuggestionFilters;
+  onChange: (change: Partial<SuggestionFilters>) => void;
+}
+
+// Adds an ingredient as soon as it is picked, and lists the picked ones below.
+function IngredientFilter({ id, label, list, filters, onChange }: IngredientFilterProps) {
+  const [input, setInput] = useState("");
+  const group = useRef<HTMLDivElement>(null);
+  const picked = filters[list];
+
+  return (
+    <div className="filter-ingredient" role="group" aria-label={label} tabIndex={-1} ref={group}>
+      <label htmlFor={id}>{label}</label>
+      <IngredientCombobox
+        id={id}
+        value={input}
+        onValueChange={setInput}
+        onSelect={({ value }) => {
+          setInput("");
+          onChange({ [list]: [...picked, value] });
+        }}
+        search={findFilterOptions}
+        disabledValues={[...filters.mustInclude, ...filters.leaveOut]}
+        disabledNote="Already picked"
+      />
+      {picked.length > 0 && (
+        <div className="filter-choices">
+          {picked.map((name) => (
+            <label key={name} className="filter-choice">
+              <input
+                type="checkbox"
+                checked
+                onChange={() => {
+                  onChange({ [list]: withoutName(picked, name) });
+                  // The checkbox goes away, which would lose the keyboard's place.
+                  group.current?.focus();
+                }}
+              />
+              {name}
+            </label>
+          ))}
+        </div>
+      )}
+    </div>
+  );
 }
 
 interface FilterMenuProps {
@@ -85,7 +161,25 @@ export function FilterMenu({ filters, marksReady, dropdown, onChange }: FilterMe
         <div id="filter-menu" className="filter-menu" ref={menu}>
           <fieldset>
             <legend>Show only</legend>
-            {choices(options.filter(({ isNote }) => !isNote))}
+            {choices(options.filter(({ isNote, isIngredient }) => !isNote && !isIngredient))}
+          </fieldset>
+          <fieldset aria-describedby="filter-ingredients-help">
+            <legend>Ingredients</legend>
+            <p id="filter-ingredients-help">Pick exact ones, or a group such as “any rum”.</p>
+            <IngredientFilter
+              id="filter-with"
+              label="Must include"
+              list="mustInclude"
+              filters={filters}
+              onChange={onChange}
+            />
+            <IngredientFilter
+              id="filter-without"
+              label="Leave out"
+              list="leaveOut"
+              filters={filters}
+              onChange={onChange}
+            />
           </fieldset>
           <fieldset aria-describedby="filter-notes-help">
             <legend>Tasting notes</legend>

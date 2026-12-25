@@ -14,7 +14,8 @@ export function useDropdown() {
       if (!container.current?.contains(event.target as Node)) setOpen(false);
     }
     function closeWithEscape(event: KeyboardEvent) {
-      if (event.key !== "Escape") return;
+      // Something inside, such as a list of options, can close first.
+      if (event.key !== "Escape" || event.defaultPrevented) return;
       setOpen(false);
       button.current?.focus();
     }

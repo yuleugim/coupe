@@ -1,6 +1,7 @@
 // How people name what they have, and which of Coupe's ingredients that covers.
 // Broad words cover the common types that recipes name, not flavored or unusual
-// ones. Only agents use this list: on the site, people pick exact ingredients.
+// ones. In a bar, only agents use this list: on the site, people pick exact
+// ingredients. The site's filters use it for groups such as "any rum".
 // Keys are in the form that `toWord` returns.
 const whiskeys = [
   "whiskey",

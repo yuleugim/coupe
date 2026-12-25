@@ -875,6 +875,7 @@ a:hover {
 
 .form-stack label,
 .field > label,
+.filter-ingredient > label,
 .field-label {
   color: var(--muted);
   font-family: var(--label);
@@ -1579,6 +1580,21 @@ button {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0 8px;
   margin-top: 4px;
+}
+
+.filter-ingredient {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+/* Only gets the focus when a picked ingredient under it goes away */
+.filter-ingredient:focus {
+  outline: none;
+}
+
+.filter-ingredient .filter-choices {
+  margin-top: 0;
 }
 
 .filter-choice {

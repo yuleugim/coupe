@@ -9,6 +9,10 @@ interface IngredientComboboxProps {
   onSelect: (option: IngredientOption) => void;
   disabled?: boolean;
   disabledValues?: readonly string[];
+  // Says why those can't be picked.
+  disabledNote?: string;
+  // Finds the options for what is typed.
+  search?: (query: string) => IngredientOption[];
 }
 
 export function IngredientCombobox({
@@ -18,12 +22,14 @@ export function IngredientCombobox({
   onSelect,
   disabled = false,
   disabledValues = [],
+  disabledNote = "Already in your bar",
+  search = filterIngredientOptions,
 }: IngredientComboboxProps) {
   const [open, setOpen] = useState(false);
   const [activeValue, setActiveValue] = useState<string | null>(null);
   const listboxId = `${id}-listbox`;
   const noResultsId = `${id}-no-results`;
-  const filteredOptions = useMemo(() => filterIngredientOptions(value), [value]);
+  const filteredOptions = useMemo(() => search(value), [search, value]);
   const enabledOptions = filteredOptions.filter(
     (option) => !disabledValues.includes(option.value),
   );
@@ -33,7 +39,7 @@ export function IngredientCombobox({
     open && activeIndex >= 0 ? `${id}-option-${activeIndex}` : undefined;
 
   function firstEnabledOption(query: string): IngredientOption | undefined {
-    return filterIngredientOptions(query).find(
+    return search(query).find(
       (option) => !disabledValues.includes(option.value),
     );
   }
@@ -141,7 +147,7 @@ export function IngredientCombobox({
                   {toShownName(option.label)}
                   {optionDisabled && (
                     <span className="ingredient-combobox-option-note">
-                      Already in your bar
+                      {disabledNote}
                     </span>
                   )}
                 </li>

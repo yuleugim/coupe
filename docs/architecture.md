@@ -37,7 +37,8 @@ Coupe saves a person's home bar and finds cocktails they can make from it. The r
 - **The suggestions are the guests' home page:** New visitors can try the real app right away, without a separate landing page.
 - **A file for every page:** The build writes each page's title, description, and text to its own file, because many AI crawlers and link previews don't run JavaScript. The Worker could make them instead, but files are free to serve and don't use up the daily requests that saves need. See [Pages](website.md#pages).
 - **Recipes open in a panel over the list:** People keep their place. Cards still link to the recipe pages, for search engines and new tabs. Panels and the mixing view are steps in the browser's history, so Back closes them.
-- **The list's view is in its address:** `q`, `sort`, `ready`, `favorites`, `untried`, `note` (once for each), and `shown`. Reloading and sharing therefore keep the search and filters. Every filter that is on has to match.
+- **The list's view is in its address:** `q`, `sort`, `ready`, `favorites`, `untried`, `note`, `with`, and `without` (once for each), and `shown`. Reloading and sharing therefore keep the search and filters. Every filter that is on has to match.
+- **Ingredient filters take exact names and a few groups:** recipes call for a dozen kinds of rum, so people can pick "any rum" too. A group covers what the same word covers in an [agent's search](agents.md), because both use `worker/searchFilters.ts`. A cocktail stays when what is left out is optional or has a substitute, and its card says what to do. Filtering comes before ranking, so what is left out counts neither as missing nor as something from the bar.
 - **Marks show right away, and go back if saving fails:** A note is the exception. It stays in its box with a button to try again, so what someone wrote isn't lost.
 - **Scroll positions are Coupe's own:** The browser scrolls before a page has loaded its content. They are kept in session storage, for one tab.
 - **Amounts are converted when drawn:** The data keeps the source's amounts, and rounding never adds up. The default is each recipe's own amounts, so Coupe doesn't guess from a language or location. See [Measurements](website.md#measurements).
@@ -116,6 +117,7 @@ The Worker uses some of these too. Those must not load the recipe catalog, which
 | `ingredients.ts`, `ingredientNames.ts` | The ingredient catalog with name normalization, and how names are [shown](website.md#ingredient-names) |
 | `alwaysAvailable.ts` | Water and ice, from `always-available.json`, which the validation script also reads |
 | `matching.ts`, `nextIngredients.ts` | Ranking and missing ingredients, and what to get next |
+| `ingredientFilters.ts` | The ingredients and groups to filter by, and the ranking with them |
 | `suggestions.ts`, `tastingNotes.ts` | Search, filters, and sorting, and the names of the tasting notes |
 | `ingredientRecipes.ts` | How to make an ingredient at home |
 | `measures.ts`, `servings.ts` | Metric and imperial amounts, and scaling to a number of servings |

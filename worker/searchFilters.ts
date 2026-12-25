@@ -58,6 +58,19 @@ function readChoice(said: string, leavingOut: boolean): Set<string> {
   return new Set(choices.flatMap((names) => [...names]));
 }
 
+const withWhatIsMadeWith = (names: string[]) =>
+  new Set([...names, ...names.flatMap((name) => lookUp(madeWith, name) ?? [])]);
+
+// For the site, where people pick an exact ingredient, or a group by its word.
+export function readPicked(
+  name: string,
+  groupWord: string | undefined,
+  leavingOut: boolean,
+): FilterWord {
+  if (groupWord) return { said: name, names: readWord(groupWord, leavingOut) };
+  return { said: name, names: leavingOut ? withWhatIsMadeWith([name]) : new Set([name]) };
+}
+
 // Every ingredient that a word covers, or an empty set for a word Coupe doesn't know.
 function readWord(said: string, leavingOut: boolean): Set<string> {
   const forms = singularForms(toWord(said)).filter(Boolean);
@@ -68,10 +81,7 @@ function readWord(said: string, leavingOut: boolean): Set<string> {
       ...(lookUp(filterWords, form) ?? []),
       ...findNamesWith(form, leavingOut),
     ];
-    if (names.length > 0) {
-      const alsoLeftOut = leavingOut ? names.flatMap((name) => lookUp(madeWith, name) ?? []) : [];
-      return new Set([...names, ...alsoLeftOut]);
-    }
+    if (names.length > 0) return leavingOut ? withWhatIsMadeWith(names) : new Set(names);
   }
   return new Set();
 }
