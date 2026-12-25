@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { chooseMeasures, type Measures } from "../lib/measures";
 import { chooseTheme, currentThemeChoice, type Theme, type ThemeChoice } from "../lib/theme";
+import { ErrorMessage } from "./ErrorMessage";
 import { useDropdown } from "./useDropdown";
 import { useMeasures } from "./useMeasures";
 
@@ -138,7 +139,7 @@ export function SettingsPanel({ signedIn, onLeave, onBack }: SettingsPanelProps)
         ))}
       </fieldset>
       {error ? (
-        <p className="message message-error" role="alert">{error}</p>
+        <ErrorMessage>{error}</ErrorMessage>
       ) : (
         <p className="settings-note">Saved in this browser only.</p>
       )}

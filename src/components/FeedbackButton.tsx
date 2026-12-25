@@ -2,8 +2,18 @@ import { feedbackUrl } from "../lib/feedback";
 
 const label = "Send feedback on GitHub";
 
-// Floats in the lower right corner of a page. It goes inside <main>, so open
-// menus cover it. Panels cover the page, so they have their own in the footer.
+// In the menu, and in the footer where styles.css hides the floating button.
+export function FeedbackLink({ onClick }: { onClick?: () => void }) {
+  return (
+    <a href={feedbackUrl} target="_blank" rel="noreferrer" title={label} onClick={onClick}>
+      Feedback
+    </a>
+  );
+}
+
+// Floats in the lower right corner of a page, except on phones. It goes inside
+// <main>, so open menus cover it. Panels cover the page, so they have their own
+// in the footer.
 export function FeedbackButton({ inPanel = false }: { inPanel?: boolean }) {
   return (
     <a

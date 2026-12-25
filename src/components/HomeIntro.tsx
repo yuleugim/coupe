@@ -1,8 +1,22 @@
 import type { ReactNode } from "react";
+import { glassIcons } from "./RecipeIcon";
 
-export function HomeIntro() {
+// The name in the header, with the glass from the website's icon.
+export function BrandName() {
   return (
-    <div className="home-intro">
+    <>
+      <svg className="brand-icon back-bar-only" viewBox="0 0 24 24" aria-hidden="true">
+        <path d={glassIcons.Coupe} />
+      </svg>
+      Coupe
+    </>
+  );
+}
+
+// Phones show only the heading when it is short, for people who know Coupe.
+export function HomeIntro({ short = false }: { short?: boolean }) {
+  return (
+    <div className={short ? "home-intro home-intro-short" : "home-intro"}>
       <p className="eyebrow">Your home bar</p>
       <h1 id="suggestions-title">What cocktails can I make?</h1>
       <p>
@@ -25,7 +39,7 @@ export function HomePlaceholder() {
 export function PagePlaceholder({ children }: { children: ReactNode }) {
   return (
     <div className="app-shell page-placeholder">
-      <header className="app-header"><a className="brand" href="/">Coupe</a></header>
+      <header className="app-header"><a className="brand" href="/"><BrandName /></a></header>
       <main className="app-main">{children}</main>
     </div>
   );

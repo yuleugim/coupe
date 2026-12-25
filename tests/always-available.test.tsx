@@ -98,7 +98,7 @@ describe("water and ice", () => {
     setMockClient(mock.client);
     window.history.replaceState({}, "", "/bar");
     render(<App />);
-    expect(await findBarItems()).toEqual(["Bourbon Whiskey", "Honey Syrup"]);
+    expect(await findBarItems()).toEqual(["Bourbon whiskey", "Honey syrup"]);
     expect(mock.state.rows).toHaveLength(2);
     expect(readGuestRecord().ingredients).toEqual([]);
   });

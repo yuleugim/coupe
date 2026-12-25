@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { Link, NavLink, useLocation } from "react-router-dom";
+import { FeedbackLink } from "./FeedbackButton";
 import { SettingsPanel } from "./Settings";
 import { useDropdown } from "./useDropdown";
 
@@ -58,6 +59,7 @@ export function HeaderMenu({ pages, signedIn, isGuest, onSignOut }: Props) {
             <button ref={settingsItem} type="button" onClick={() => setInSettings(true)}>
               Settings
             </button>
+            <FeedbackLink onClick={close} />
             {signedIn && (
               <button
                 type="button"
@@ -66,7 +68,7 @@ export function HeaderMenu({ pages, signedIn, isGuest, onSignOut }: Props) {
                   onSignOut();
                 }}
               >
-                Log out
+                Sign out
               </button>
             )}
             {isGuest && <Link to="/login" state={{ from: location }}>Sign in</Link>}

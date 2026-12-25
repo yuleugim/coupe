@@ -44,10 +44,33 @@ export const glassIcons: Record<string, string> = {
   Wine: "M7.5 3h9c1.2 5.5-.8 10-4.5 10S6.3 8.5 7.5 3ZM7 7.5h10M12 13v7.5M8.5 20.5h7",
 };
 
-export function RecipeIcon({ path }: { path: string | undefined }) {
+// Where a glass ends below, when that isn't 20.5 as for most.
+const glassBases: Record<string, number> = {
+  Collins: 21, "Copper mug": 19.5, Highball: 21, Julep: 21, Lowball: 20, Shot: 20, Tiki: 21,
+};
+
+// The glass of a card, standing on the card's lower edge.
+export function CardGlass({ glass }: { glass: string }) {
+  const path = glassIcons[glass];
   if (!path) return null;
   return (
-    <svg className="recipe-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <svg
+      className="card-glass back-bar-only"
+      viewBox={`0 ${(glassBases[glass] ?? 20.5) - 23.5} 24 24`}
+      aria-hidden="true"
+    >
+      <path d={path} />
+    </svg>
+  );
+}
+
+export function RecipeIcon({ path, className = "" }: {
+  path: string | undefined;
+  className?: string;
+}) {
+  if (!path) return null;
+  return (
+    <svg className={`recipe-icon ${className}`.trim()} viewBox="0 0 24 24" aria-hidden="true">
       <path d={path} />
     </svg>
   );

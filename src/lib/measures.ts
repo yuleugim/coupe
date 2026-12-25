@@ -107,6 +107,25 @@ export function withFraction(amount: number): string {
   return fraction ? `${whole || ""}${fraction[1]}` : String(amount);
 }
 
+// Sources write "3 dash" and "2 drops" alike. Units that aren't here, such as oz
+// and tsp, are written the same for any amount.
+const countedUnits = [
+  ["barspoon", "barspoons"], ["bottle", "bottles"], ["capsule", "capsules"], ["chunk", "chunks"],
+  ["cube", "cubes"], ["cup", "cups"], ["dash", "dashes"], ["disc", "discs"], ["drop", "drops"],
+  ["gram", "grams"], ["leaf", "leaves"], ["part", "parts"], ["peel", "peels"], ["piece", "pieces"],
+  ["pinch", "pinches"], ["scoop", "scoops"], ["shot", "shots"], ["slice", "slices"],
+  ["spray", "sprays"], ["sprig", "sprigs"], ["stalk", "stalks"], ["stick", "sticks"],
+  ["tablespoon", "tablespoons"], ["teaspoon", "teaspoons"], ["wedge", "wedges"],
+  ["wheel", "wheels"], ["yolk", "yolks"],
+];
+const unitForms = new Map(countedUnits.flatMap((forms) => forms.map((form) => [form, forms])));
+
+// "1 dash" and "½ dash", but "3 dashes".
+export function unitFor(amount: number, unit: string): string {
+  const forms = unitForms.get(unit);
+  return forms ? forms[amount > 1 ? 1 : 0] : unit;
+}
+
 // The amount and note of an ingredient as the chosen measures show them.
 export function showMeasures(
   ingredient: CocktailIngredient,
@@ -117,7 +136,7 @@ export function showMeasures(
 
   const write = measures === "imperial" ? withFraction : String;
   const conversion = conversionFor(ingredient, measures);
-  if (!conversion) return { amount: `${write(amount)} ${unit ?? ""}`.trim(), note };
+  if (!conversion) return { amount: `${write(amount)} ${unitFor(amount, unit ?? "")}`.trim(), note };
 
   const convertedNote = note?.replace(
     rangeInNote,

@@ -174,7 +174,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   async function signOut() {
     if (!supabase) throw new Error("Supabase is not configured.");
     // Supabase has to end the login, and would only fail after trying for a while.
-    if (!navigator.onLine) throw new Error("You're offline. Connect to the internet to log out.");
+    if (!navigator.onLine) throw new Error("You're offline. Connect to the internet to sign out.");
     const { error: authError } = await supabase.auth.signOut();
     if (authError) throw authError;
   }

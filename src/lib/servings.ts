@@ -9,6 +9,7 @@ import {
   roundMl,
   roundOunces,
   showMeasures,
+  unitFor,
   withFraction,
   type Measures,
 } from "./measures";
@@ -199,7 +200,8 @@ export function showServings(
     return String(Number.isInteger(exact * 8) ? exact : Number(value.toFixed(2)));
   };
   // A stray "1" stands in for the unit of an egg white in the data.
-  const withUnit = (text: string, shown: string) => `${text} ${shown === "1" ? "" : shown}`.trim();
+  const withUnit = (text: string, last: number, shown: string) =>
+    `${text} ${shown === "1" ? "" : unitFor(last, shown)}`.trim();
 
   const { amount: from, to, lessThan, unit: shownUnit } = scaled(amount);
   const exact = (amount * servings) / size.servings;
@@ -208,16 +210,21 @@ export function showServings(
     if (Number(low) !== amount) return range;
     const start = scaled(Number(low));
     const end = scaled(Number(high));
-    const last = write(end.to ?? end.amount);
+    const lastAmount = end.to ?? end.amount;
+    const last = write(lastAmount);
     return start.unit === end.unit
       ? `${before}${write(start.amount)} to ${last}`
-      : `${before}${withUnit(write(start.amount), start.unit)} to ${withUnit(last, end.unit)}`;
+      : `${before}${withUnit(write(start.amount), start.amount, start.unit)} to ${withUnit(last, lastAmount, end.unit)}`;
   }) ?? null;
 
   return {
     amount: isHalf
       ? "about half"
-      : withUnit(`${lessThan ? "less than " : ""}${write(from)}${to ? ` to ${write(to)}` : ""}`, shownUnit),
+      : withUnit(
+          `${lessThan ? "less than " : ""}${write(from)}${to ? ` to ${write(to)}` : ""}`,
+          to ?? from,
+          shownUnit,
+        ),
     note: scaledNote && amountInNote.test(scaledNote)
       ? `${scaledNote} (for ${countServings(size.servings, size.counts)})`
       : scaledNote,

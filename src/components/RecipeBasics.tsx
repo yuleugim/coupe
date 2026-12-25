@@ -1,6 +1,6 @@
 import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { stepsUseOtherMeasures } from "../lib/measures";
-import { unspecified, type Cocktail, type CocktailIngredient } from "../lib/recipes";
+import { unspecified, type Cocktail } from "../lib/recipes";
 import {
   chosenServings,
   countServings,
@@ -9,19 +9,13 @@ import {
   showServings,
   stepsGiveAmounts,
 } from "../lib/servings";
+import { ErrorMessage } from "./ErrorMessage";
+import { IngredientName } from "./IngredientName";
 import { MakeYourOwn } from "./MakeYourOwn";
 import { glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
 import { Mixing } from "./MixingView";
 import { ServingsControl } from "./ServingsControl";
 import { useMeasures } from "./useMeasures";
-
-function ingredientFlags(ingredient: CocktailIngredient): string[] {
-  const flags: string[] = [];
-  if (ingredient.required && !ingredient.optional) flags.push("Required");
-  if (ingredient.optional) flags.push("Optional");
-  if (ingredient.garnish) flags.push("Garnish");
-  return flags;
-}
 
 const never = () => () => {};
 // The recipe files are made without a browser, where the control can't work.
@@ -102,7 +96,7 @@ function Basics({
             />
             {markButtons}
           </div>
-          {error && <p className="message message-error" role="alert">{error}</p>}
+          {error && <ErrorMessage>{error}</ErrorMessage>}
           <ServingsControl size={size} servings={servings} onChange={setServings} />
           {missing}
           {/* Last, because it is tall and only comes up once Tried is on. */}
@@ -116,39 +110,37 @@ function Basics({
         ))}
       </div>
 
-      <section aria-labelledby="ingredients-title">
-        <Heading id="ingredients-title">Ingredients</Heading>
-        <ul className="recipe-ingredients">
-          {ingredients.map(({ ingredient, shown }, index) => (
-            <li key={`${ingredient.normalizedName}-${index}`}>
-              <div>
-                <strong>{ingredient.name}</strong>
-                {ingredient.variant && (
-                  <p className="ingredient-variant">
-                    Recipe specifies <strong>{ingredient.variant}</strong>
-                  </p>
-                )}
-                <div className="badge-list">
-                  {ingredientFlags(ingredient).map((flag) => (
-                    <span className="badge" key={flag}>{flag}</span>
-                  ))}
+      {/* Side by side on the recipe page, where there is room. */}
+      <div className="recipe-columns">
+        <section aria-labelledby="ingredients-title">
+          <Heading id="ingredients-title">Ingredients</Heading>
+          <ul className="recipe-ingredients">
+            {ingredients.map(({ ingredient, shown }, index) => (
+              <li key={`${ingredient.normalizedName}-${index}`}>
+                <span>{shown.amount}</span>
+                <div>
+                  <IngredientName ingredient={ingredient} />
+                  {ingredient.variant && (
+                    <p className="ingredient-variant">
+                      Recipe specifies <strong>{ingredient.variant}</strong>
+                    </p>
+                  )}
+                  {shown.note && <p className="ingredient-note">{shown.note}</p>}
+                  <MakeYourOwn ingredient={ingredient} />
                 </div>
-                {shown.note && <p className="ingredient-note">{shown.note}</p>}
-                <MakeYourOwn ingredient={ingredient} />
-              </div>
-              <span>{shown.amount}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
+              </li>
+            ))}
+          </ul>
+        </section>
 
-      <section aria-labelledby="steps-title">
-        <Heading id="steps-title">Steps</Heading>
-        <ol className="recipe-steps">
-          {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
-        </ol>
-        {stepsNote && <p className="steps-note">{stepsNote}</p>}
-      </section>
+        <section aria-labelledby="steps-title">
+          <Heading id="steps-title">Steps</Heading>
+          <ol className="recipe-steps">
+            {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
+          </ol>
+          {stepsNote && <p className="steps-note">{stepsNote}</p>}
+        </section>
+      </div>
 
       {recipe.description && (
         <blockquote className="recipe-description">{recipe.description}</blockquote>

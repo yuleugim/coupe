@@ -61,33 +61,26 @@ describe("bar UI with mocked Supabase queries", () => {
     const list = await screen.findByRole("list", { name: "Your bar ingredients" });
     expect(within(list).getByText("Cointreau")).toBeInTheDocument();
     await user.type(screen.getByRole("combobox", { name: "Add an ingredient" }), "cointreau");
-    expect(screen.getByRole("option", { name: /^Triple Sec/ })).toHaveAttribute("aria-disabled", "true");
+    expect(screen.getByRole("option", { name: /^Triple sec/ })).toHaveAttribute("aria-disabled", "true");
   });
 
-  it("filters aliases, adds a canonical ingredient, and clears the selection", async () => {
+  it("filters aliases, and adds a canonical ingredient as soon as it is picked", async () => {
     const user = userEvent.setup();
     const mock = setup();
     renderBar();
 
     await screen.findByRole("heading", { name: "Your bar is empty" });
     const input = screen.getByRole("combobox", { name: "Add an ingredient" });
-    const addButton = screen.getByRole("button", { name: "Add" });
-    expect(addButton).toBeDisabled();
 
     await user.type(input, "lime-juice");
     const option = screen.getByRole("option", { name: "Lime juice" });
     expect(screen.getAllByRole("option")).toHaveLength(1);
-    expect(addButton).toBeDisabled();
-
     await user.click(option);
-    expect(input).toHaveValue("Lime juice");
-    expect(addButton).toBeEnabled();
-    await user.click(addButton);
 
     const list = await screen.findByRole("list", { name: "Your bar ingredients" });
     expect(within(list).getByText("Lime juice")).toBeInTheDocument();
     expect(input).toHaveValue("");
-    expect(addButton).toBeDisabled();
+    expect(screen.getByRole("status")).toHaveTextContent("Added Lime juice to your bar");
     expect(mock.state.rows).toHaveLength(1);
     expect(mock.state.rows[0]).toMatchObject({
       name: "Lime juice",
@@ -96,28 +89,30 @@ describe("bar UI with mocked Supabase queries", () => {
     });
   });
 
-  it("selects a filtered ingredient with the keyboard", async () => {
+  it("adds a filtered ingredient with the keyboard", async () => {
     const user = userEvent.setup();
-    setup();
+    const mock = setup();
     renderBar();
 
     await screen.findByRole("heading", { name: "Your bar is empty" });
     const input = screen.getByRole("combobox", { name: "Add an ingredient" });
     await user.type(input, "navy-strength-gin");
-    const option = screen.getByRole("option", { name: "Navy Strength Gin" });
+    const option = screen.getByRole("option", { name: "Navy strength gin" });
 
     await user.keyboard("{ArrowDown}");
     expect(input).toHaveAttribute("aria-activedescendant", option.id);
     await user.keyboard("{Enter}");
 
-    expect(input).toHaveValue("Navy Strength Gin");
-    expect(screen.getByRole("button", { name: "Add" })).toBeEnabled();
+    // Only what is shown changes, not the name that is saved.
+    expect(await screen.findByRole("button", { name: "Remove Navy strength gin" })).toBeInTheDocument();
+    expect(mock.state.rows[0]).toMatchObject({ name: "Navy Strength Gin" });
+    expect(input).toHaveValue("");
     expect(screen.queryByRole("listbox")).not.toBeInTheDocument();
   });
 
-  it("lists an exact match first and selects it with Enter", async () => {
+  it("lists an exact match first and adds it with Enter, but nothing without typing", async () => {
     const user = userEvent.setup();
-    setup();
+    const mock = setup();
     renderBar();
 
     await screen.findByRole("heading", { name: "Your bar is empty" });
@@ -126,7 +121,22 @@ describe("bar UI with mocked Supabase queries", () => {
     expect(screen.getAllByRole("option")[0]).toHaveTextContent(/^Gin$/);
 
     await user.keyboard("{Enter}");
-    expect(input).toHaveValue("Gin");
+    expect(await screen.findByRole("button", { name: "Remove Gin" })).toBeInTheDocument();
+
+    await user.click(input);
+    await user.keyboard("{Enter}");
+    expect(mock.state.rows).toHaveLength(1);
+  });
+
+  it("saves everything when several are picked quickly, also before the bar has loaded", async () => {
+    const user = userEvent.setup();
+    const mock = setup();
+    renderBar();
+
+    const input = await screen.findByRole("combobox", { name: "Add an ingredient" });
+    for (const name of ["Gin", "Campari", "Vodka"]) await user.type(input, `${name}{Enter}`);
+    await screen.findByRole("button", { name: "Remove Vodka" });
+    expect(mock.state.rows.map(({ name }) => name).sort()).toEqual(["Campari", "Gin", "Vodka"]);
   });
 
   it("shows a no-results message and closes the dropdown with Escape", async () => {
@@ -138,8 +148,7 @@ describe("bar UI with mocked Supabase queries", () => {
     const input = screen.getByRole("combobox", { name: "Add an ingredient" });
     await user.type(input, "not a catalog ingredient");
 
-    expect(screen.getByRole("status")).toHaveTextContent("No ingredients found");
-    expect(screen.getByRole("button", { name: "Add" })).toBeDisabled();
+    expect(screen.getByText("No ingredients found")).toHaveAttribute("role", "status");
     await user.keyboard("{Escape}");
     expect(screen.queryByRole("listbox")).not.toBeInTheDocument();
   });
@@ -158,7 +167,6 @@ describe("bar UI with mocked Supabase queries", () => {
 
     expect(option).toHaveAttribute("aria-disabled", "true");
     expect(option).toHaveTextContent("Already in your bar");
-    expect(screen.getByRole("button", { name: "Add" })).toBeDisabled();
     await user.click(option);
     await user.keyboard("{Enter}");
 
@@ -192,16 +200,16 @@ describe("bar UI with mocked Supabase queries", () => {
     const input = await screen.findByRole("combobox", { name: "Add an ingredient" });
     await user.type(input, "Gin");
     await user.click(screen.getByRole("option", { name: "Gin" }));
-    await user.click(screen.getByRole("button", { name: "Add" }));
     expect(await screen.findByRole("alert")).toHaveTextContent("Could not add the ingredient.");
+    expect(input).toHaveValue("Gin");
     expect(mock.state.rows).toHaveLength(1);
 
     await user.click(screen.getByRole("button", { name: "Remove lime juice" }));
-    expect(await screen.findByText("Could not remove the ingredient.")).toHaveAttribute("role", "alert");
+    expect(await screen.findByText("Could not remove the ingredient.")).toBeInTheDocument();
     expect(mock.state.rows).toHaveLength(1);
   });
 
-  it("asks to log in again when the session has expired", async () => {
+  it("asks to sign in again when the session has expired", async () => {
     const user = userEvent.setup();
     const mock = setup({ rows: [makeBarRow()] });
     renderBar();
@@ -210,7 +218,7 @@ describe("bar UI with mocked Supabase queries", () => {
     mock.state.session = { ...mockSession, access_token: "" };
     await user.click(remove);
 
-    expect(await screen.findByRole("alert")).toHaveTextContent("Please log in again.");
+    expect(await screen.findByRole("alert")).toHaveTextContent("Please sign in again.");
     expect(mock.state.rows).toHaveLength(1);
   });
 });

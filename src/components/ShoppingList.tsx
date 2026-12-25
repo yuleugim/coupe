@@ -1,9 +1,11 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { toShownName } from "../lib/ingredientNames";
 import { ingredientCatalog } from "../lib/ingredients";
 import { rankCocktails, toCanonicalName } from "../lib/matching";
 import type { Cocktail } from "../lib/recipes";
 import type { NewShoppingItem, ShoppingItem } from "../lib/shoppingList";
+import { ErrorMessage } from "./ErrorMessage";
 import type { Bar } from "./useBar";
 
 const labels = new Map(
@@ -48,7 +50,7 @@ export function ShoppingList({ bar }: { bar: Bar }) {
   return (
     <section className="shopping-list" aria-labelledby="shopping-list-title">
       <h2 id="shopping-list-title" ref={heading} tabIndex={-1}>Shopping list</h2>
-      {shoppingError && <p className="message message-error" role="alert">{shoppingError}</p>}
+      {shoppingError && <ErrorMessage>{shoppingError}</ErrorMessage>}
       {shopping.length > 0 && (
         <>
           <p>Tick off what you bought to move it to your bar.</p>
@@ -62,13 +64,13 @@ export function ShoppingList({ bar }: { bar: Bar }) {
                     disabled={locked}
                     onChange={() => void tickOff(item)}
                   />
-                  {item.name}
+                  {toShownName(item.name)}
                 </label>
                 <button
                   className="button button-small button-secondary"
                   type="button"
                   disabled={locked}
-                  aria-label={`Remove ${item.name} from your shopping list`}
+                  aria-label={`Remove ${toShownName(item.name)} from your shopping list`}
                   onClick={() => void remove(item)}
                 >
                   ×
@@ -79,7 +81,7 @@ export function ShoppingList({ bar }: { bar: Bar }) {
         </>
       )}
       <div className="shopping-list-moved">
-        <p role="status">{movedToBar && `${movedToBar.name} is now in your bar.`}</p>
+        <p role="status">{movedToBar && `${toShownName(movedToBar.name)} is now in your bar.`}</p>
         {moved && movedToBar && (
           <button
             className="button button-link"
@@ -113,7 +115,7 @@ export function MissingIngredients({ recipe, bar }: { recipe: Cocktail; bar: Bar
     ...barNames,
     ...listNames,
   ]);
-  const names = missingRequired.map((name) => labels.get(name) ?? name);
+  const names = missingRequired.map((name) => toShownName(labels.get(name) ?? name));
 
   return (
     <div className="missing-ingredients">
@@ -164,7 +166,7 @@ export function AddToShoppingList({ names, bar }: { names: string[]; bar: Bar })
           </Link>
         </p>
       )}
-      {bar.shoppingError && <p className="message message-error" role="alert">{bar.shoppingError}</p>}
+      {bar.shoppingError && <ErrorMessage>{bar.shoppingError}</ErrorMessage>}
     </div>
   );
 }

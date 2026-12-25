@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, type MouseEvent } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
+import { toShownName } from "../lib/ingredientNames";
 import { rankCocktails, toBarNames } from "../lib/matching";
 import { findNextIngredients, type NextIngredient } from "../lib/nextIngredients";
 import {
@@ -9,6 +10,7 @@ import {
   type PanelState,
 } from "../lib/recipePanel";
 import { cocktailCatalog, cocktails, getRecipeById, type Cocktail } from "../lib/recipes";
+import { ErrorMessage } from "./ErrorMessage";
 import { MakeYourOwn } from "./MakeYourOwn";
 import { OwnNotes } from "./OwnNotes";
 import { RecipeCard } from "./RecipeCard";
@@ -57,7 +59,7 @@ export function NextIngredients({ bar }: { bar: Bar }) {
                     })
                   }
                 >
-                  <strong>{ingredient.label}</strong> unlocks {countRecipes(ingredient)}
+                  <strong>{toShownName(ingredient.label)}</strong> unlocks {countRecipes(ingredient)}
                 </button>
               </li>
             ))}
@@ -81,6 +83,7 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
   const { marks, ready, error, noteStates, setMark } = useRecipeMarks();
   const list = useRef<HTMLUListElement>(null);
   const recipe = getRecipeById(getPanelRecipeId(state));
+  const name = toShownName(ingredient.label);
 
   // As the cards will be with the ingredient, so they don't all say it is missing.
   const matches = useMemo(
@@ -111,11 +114,11 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
     });
   }
 
-  function markButtons({ id, name }: Cocktail, iconsOnly = false) {
+  function markButtons({ id, name: recipeName }: Cocktail, iconsOnly = false) {
     return (
       <RecipeMarkButtons
         recipeId={id}
-        recipeName={name}
+        recipeName={recipeName}
         tried={marks.get(id)?.tried ?? false}
         favorite={marks.get(id)?.favorite ?? false}
         disabled={!ready}
@@ -132,7 +135,7 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
         titleNotes={<TastingNotes notes={recipe.tastingNotes} />}
         closeLabel="Close recipe"
         steps={2}
-        back={{ label: `Back to what ${ingredient.label} unlocks` }}
+        back={{ label: `Back to what ${name} unlocks` }}
         footer={
           <FullRecipeLink
             recipe={recipe}
@@ -161,20 +164,20 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
   }
 
   return (
-    <SidePanel title={ingredient.label} closeLabel="Close">
+    <SidePanel title={name} closeLabel="Close">
       <div className="next-ingredient-note">
         <p>Unlocks {countRecipes(ingredient)}. It isn't in your bar yet.</p>
         <MakeYourOwn ingredient={{ name: ingredient.label, normalizedName: ingredient.value }} />
         <AddToShoppingList names={[ingredient.value]} bar={bar} />
       </div>
-      {error && <p className="message message-error" role="alert">{error}</p>}
-      <ul ref={list} className="suggestion-list" aria-label={`Unlocked by ${ingredient.label}`}>
+      {error && <ErrorMessage>{error}</ErrorMessage>}
+      <ul ref={list} className="suggestion-list" aria-label={`Unlocked by ${name}`}>
         {matches.map((match) => (
           <li key={match.recipe.id}>
             <RecipeCard
               match={match}
               heading="h3"
-              status={`Ready with ${ingredient.label}`}
+              status={`Ready with ${name}`}
               markButtons={markButtons(match.recipe, true)}
               onOpen={openRecipe}
             />

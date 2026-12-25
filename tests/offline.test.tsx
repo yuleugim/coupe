@@ -79,7 +79,7 @@ describe("Installed app without a connection", () => {
 
     expect(await screen.findByRole("button", { name: "Remove lime juice" })).toBeDisabled();
     expect(screen.getByText(/You're offline/)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "Add" })).toBeDisabled();
+    expect(screen.getByRole("combobox", { name: "Add an ingredient" })).toBeDisabled();
   });
 
   it("shows marks, ratings, and notes, and refuses changes to them", async () => {
@@ -107,7 +107,7 @@ describe("Installed app without a connection", () => {
     render(<App />);
 
     expect(await screen.findByRole("button", { name: "Remove lime juice" })).toBeDisabled();
-    expect(screen.getByRole("button", { name: "Log out" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Sign out" })).toBeInTheDocument();
   });
 
   it("doesn't wait for a login that is still being renewed", async () => {
@@ -177,8 +177,8 @@ describe("Offline copy", () => {
   it("is removed when logging out, and a list that arrives late doesn't bring it back", async () => {
     const mock = open("/bar");
     await waitFor(() => expect(readCopy()?.userId).toBe(mockUser.id));
-    await userEvent.click(screen.getByRole("button", { name: "Log out" }));
-    await screen.findByRole("heading", { name: "Log in" });
+    await userEvent.click(screen.getByRole("button", { name: "Sign out" }));
+    await screen.findByRole("heading", { name: "Sign in" });
     expect(readCopy()).toBeNull();
 
     const { accountDataWithCopy } = await import("../src/lib/offlineCopy");
@@ -203,8 +203,8 @@ describe("Offline copy", () => {
 
   it("stays, and says so, when logging out fails for lack of a connection", async () => {
     const mock = await openOffline("/bar");
-    await userEvent.click(await screen.findByRole("button", { name: "Log out" }));
-    expect(await screen.findByText(/Connect to the internet to log out/)).toBeInTheDocument();
+    await userEvent.click(await screen.findByRole("button", { name: "Sign out" }));
+    expect(await screen.findByText(/Connect to the internet to sign out/)).toBeInTheDocument();
     expect(mock.client.auth.signOut).not.toHaveBeenCalled();
   });
 });

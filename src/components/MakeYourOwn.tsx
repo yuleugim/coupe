@@ -1,3 +1,4 @@
+import { toShownName } from "../lib/ingredientNames";
 import { getIngredientRecipe } from "../lib/ingredientRecipes";
 import type { CocktailIngredient } from "../lib/recipes";
 
@@ -17,7 +18,7 @@ export function MakeYourOwn({ ingredient }: {
       </p>
       {steps.length > 0 && (
         <details>
-          <summary aria-label={`Full instructions for ${ingredient.name}`}>Full instructions</summary>
+          <summary aria-label={`Full instructions for ${toShownName(ingredient.name)}`}>Full instructions</summary>
           <ul>
             {parts.map((part) => <li key={part}>{part}</li>)}
           </ul>

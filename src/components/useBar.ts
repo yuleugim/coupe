@@ -25,7 +25,7 @@ export function useBar() {
 
   useEffect(() => {
     if (!savedData) {
-      setError("Your session is not available. Please log in again.");
+      setError("Your session is not available. Please sign in again.");
       setLoading(false);
       return;
     }

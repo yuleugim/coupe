@@ -8,6 +8,7 @@ import {
   showMeasures,
   startMeasures,
   stepsUseOtherMeasures,
+  unitFor,
   type Measures,
 } from "../src/lib/measures";
 import { cocktails, type CocktailIngredient } from "../src/lib/recipes";
@@ -59,11 +60,19 @@ describe("converting amounts", () => {
   });
 
   it("keeps spoons, dashes, and counted items", () => {
-    for (const unit of ["tsp", "tbsp", "barspoon", "dash", "drop", "part", "leaves", "gram"]) {
+    for (const unit of ["tsp", "tbsp", "barspoons", "dashes", "drops", "parts", "leaves", "grams"]) {
       expect(show("metric", 2, unit)).toBe(`2 ${unit}`);
       expect(show("imperial", 2, unit)).toBe(`2 ${unit}`);
     }
     expect(show("metric", null, null)).toBe("Amount not specified");
+  });
+
+  it.each([
+    [3, "dash", "3 dashes"], [1, "dashes", "1 dash"], [0.5, "dash", "0.5 dash"], [1.5, "dash", "1.5 dashes"],
+    [2, "drop", "2 drops"], [1, "leaves", "1 leaf"], [12, "leaf", "12 leaves"], [2, "cup", "2 cups"],
+    [2, "oz", "2 oz"], [3, "whole", "3 whole"],
+  ])("writes %s %s as %s", (amount, unit, shown) => {
+    expect(show("original", amount, unit)).toBe(shown);
   });
 
   it("weighs solids instead of pouring them", () => {
@@ -89,7 +98,7 @@ describe("converting amounts", () => {
 });
 
 describe("every recipe", () => {
-  const inMl: Record<string, number> = { oz: 30, ml: 1, g: 1, tsp: 5, cup: 240 };
+  const inMl: Record<string, number> = { oz: 30, ml: 1, g: 1, tsp: 5, cup: 240, cups: 240 };
   const fractionValues: Record<string, number> = {
     "⅛": 1 / 8, "¼": 1 / 4, "⅓": 1 / 3, "⅜": 3 / 8, "½": 1 / 2, "⅝": 5 / 8, "⅔": 2 / 3, "¾": 3 / 4, "⅞": 7 / 8,
   };
@@ -101,7 +110,7 @@ describe("every recipe", () => {
 
   it("shows its own amounts by default", () => {
     for (const item of cocktails.flatMap((recipe) => recipe.ingredients)) {
-      const written = item.amount === null ? "Amount not specified" : `${item.amount} ${item.unit}`;
+      const written = item.amount === null ? "Amount not specified" : `${item.amount} ${unitFor(item.amount, item.unit!)}`;
       expect(showMeasures(item, "original")).toEqual({ amount: written, note: item.note });
     }
   });
@@ -148,7 +157,7 @@ describe("measurements setting", () => {
   // 7 Long Years mixes ounces and millilitres.
   const amounts = async () => {
     const list = within(await screen.findByRole("region", { name: "Ingredients" }));
-    return list.getAllByRole("listitem").map((item) => item.lastElementChild!.textContent);
+    return list.getAllByRole("listitem").map((item) => item.firstElementChild!.textContent);
   };
 
   it("changes an open recipe right away and is kept for the next visit", async () => {

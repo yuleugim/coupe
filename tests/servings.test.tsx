@@ -47,9 +47,9 @@ describe("scaling amounts", () => {
   });
 
   it.each([
-    [4, "dash", 6, 2, "1.5 dash"], [2, "dash", 6, 1, "less than 0.5 dash"], [1, "drop", 1, 5, "5 drop"],
+    [4, "dash", 6, 2, "1.5 dashes"], [2, "dash", 6, 1, "less than 0.5 dash"], [1, "drop", 1, 5, "5 drops"],
     [1, "whole", 1, 3, "3 whole"], [6, "whole", 12, 1, "about half"], [25, "whole", 6, 1, "4 whole"],
-    [8, "whole", 6, 1, "1 to 2 whole"], [4, "leaves", 6, 1, "less than 1 leaves"],
+    [8, "whole", 6, 1, "1 to 2 whole"], [4, "leaves", 6, 1, "less than 1 leaf"],
     [0.25, "whole", 1, 2, "0.5 whole"], [1, "1", 1, 2, "2"],
     [0.5, "tsp", 12, 1, "less than 0.125 tsp"], [1, "topup", 1, 4, "1 topup each"],
   ])("shows %s %s for %s servings, made for %s, as %s", (amount, unit, from, to, shown) => {
@@ -90,7 +90,7 @@ describe("every recipe", () => {
   });
 
   it("stays close to the exact amount at other sizes", () => {
-    const inMl: Record<string, number> = { oz: 30, ml: 1, g: 1, tsp: 5, tbsp: 15, cup: 240 };
+    const inMl: Record<string, number> = { oz: 30, ml: 1, g: 1, tsp: 5, tbsp: 15, cup: 240, cups: 240 };
     const wrong: string[] = [];
     for (const recipe of cocktails) {
       const size = recipeSize(recipe);
@@ -131,7 +131,7 @@ describe("servings control", () => {
   const amounts = () =>
     within(screen.getByRole("region", { name: "Ingredients" }))
       .getAllByRole("listitem")
-      .map((item) => item.lastElementChild!.textContent);
+      .map((item) => item.firstElementChild!.textContent);
 
   it("scales a punch down, says what stays the same, and resets", async () => {
     const user = open("/recipes/indexotica-billingsley-punch");
@@ -142,7 +142,7 @@ describe("servings control", () => {
 
     for (let i = 0; i < 3; i++) await user.click(screen.getByRole("button", { name: "Fewer servings" }));
     expect(input).toHaveValue(3);
-    expect(amounts()).toEqual(["6 cube", "2 dash", "1 oz", "1 oz", "1 oz", "3 oz", "4 oz"]);
+    expect(amounts()).toEqual(["6 cubes", "2 dashes", "1 oz", "1 oz", "1 oz", "3 oz", "4 oz"]);
     expect(screen.getByText("Amounts for 3 servings")).toBeInTheDocument();
     expect(screen.getByText("Garnish:").parentElement).toHaveTextContent("(for 6 servings)");
 

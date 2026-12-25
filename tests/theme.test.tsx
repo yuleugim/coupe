@@ -158,7 +158,7 @@ describe("theme colors", () => {
   it.each(["light", "dark"])("keeps text and controls readable in %s", (theme) => {
     const color = tokens(theme);
     for (const background of [
-      "bg", "bg-deep", "surface", "surface-raised", "surface-input", "header-bg", "footer-bg",
+      "bg", "bg-deep", "surface", "surface-raised", "surface-input",
     ]) {
       for (const text of [
         "text", "muted", "accent", "accent-strong", "accent-bright",
@@ -168,5 +168,20 @@ describe("theme colors", () => {
       }
       expect(contrast(color["line-strong"], color[background]), `line on ${background}`).toBeGreaterThanOrEqual(3);
     }
+    for (const background of ["header-bg", "footer-bg"]) {
+      for (const text of ["header-text", "header-muted"]) {
+        expect(contrast(color[text], color[background]), `${text} on ${background}`).toBeGreaterThanOrEqual(4.5);
+      }
+    }
+    // What cards draw, on their own color.
+    for (const drawn of ["ready-dot", "icon"]) {
+      expect(contrast(color[drawn], color["surface-raised"]), drawn).toBeGreaterThanOrEqual(3);
+    }
+    expect(contrast(color["header-control"], color["header-bg"])).toBeGreaterThanOrEqual(3);
+    for (const background of ["button-bg", "button-bg-hover"]) {
+      expect(contrast(color["on-accent"], color[background]), background).toBeGreaterThanOrEqual(4.5);
+    }
+    // People often can't press these, but still want to know what they are.
+    expect(contrast(color["disabled-text"], color["disabled-bg"])).toBeGreaterThanOrEqual(3);
   });
 });

@@ -1,10 +1,12 @@
 import { Suspense, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
+import { readGuestRecord } from "../lib/guestStorage";
 import { AppNotices } from "./AppNotices";
 import { useAuth } from "./AuthProvider";
-import { FeedbackButton } from "./FeedbackButton";
+import { ErrorMessage } from "./ErrorMessage";
+import { FeedbackButton, FeedbackLink } from "./FeedbackButton";
 import { HeaderMenu } from "./HeaderMenu";
-import { HomeIntro } from "./HomeIntro";
+import { BrandName, HomeIntro } from "./HomeIntro";
 import { InstallButton } from "./InstallButton";
 import { LicenseNotice } from "./LicenseNotice";
 import { Settings } from "./Settings";
@@ -27,7 +29,7 @@ export function Layout() {
       await signOut();
       navigate("/login", { replace: true });
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Could not log out.");
+      setError(cause instanceof Error ? cause.message : "Could not sign out.");
     }
   }
 
@@ -35,7 +37,7 @@ export function Layout() {
     <div className="app-shell">
       <header className="app-header">
         <NavLink to={suggestionsPath} className="brand" aria-label="Coupe suggestions">
-          Coupe
+          <BrandName />
         </NavLink>
         <nav className="main-nav" aria-label="Main navigation">
           {pages.map(({ to, name }) => <NavLink key={to} to={to}>{name}</NavLink>)}
@@ -45,7 +47,7 @@ export function Layout() {
           <Settings signedIn={Boolean(user)} />
           {user && (
             <button className="button button-secondary account-button" type="button" onClick={handleSignOut}>
-              Log out
+              Sign out
             </button>
           )}
           {isGuest && (
@@ -63,7 +65,7 @@ export function Layout() {
       </header>
       <div className="app-notices">
         {(error || transferError) && (
-          <p className="message message-error" role="alert">{error ?? transferError}</p>
+          <ErrorMessage>{error ?? transferError}</ErrorMessage>
         )}
         <AppNotices />
       </div>
@@ -71,7 +73,9 @@ export function Layout() {
         <Suspense
           fallback={
             <>
-              {location.pathname === "/" && <HomeIntro />}
+              {location.pathname === "/" && (
+                <HomeIntro short={readGuestRecord().ingredients.length > 0} />
+              )}
               <p>Loading recipes…</p>
             </>
           }
@@ -86,6 +90,7 @@ export function Layout() {
         <p className="footer-links">
           <Link to="/agents">Use with AI</Link>
           <Link to="/privacy">Privacy policy</Link>
+          <span className="phone-only"><FeedbackLink /></span>
         </p>
       </footer>
     </div>

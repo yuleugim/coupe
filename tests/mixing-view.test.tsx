@@ -47,7 +47,7 @@ describe("mixing view", () => {
     const { user } = open("/recipes/daiquiri");
     const recipe = within(await screen.findByRole("region", { name: "Ingredients" }));
     await user.click(button("More servings"));
-    const amounts = recipe.getAllByRole("listitem").map((item) => item.lastElementChild!.textContent);
+    const amounts = recipe.getAllByRole("listitem").map((item) => item.firstElementChild!.textContent);
     expect(amounts.some((amount) => /\d ml$/.test(amount!))).toBe(true);
 
     await user.click(await start());

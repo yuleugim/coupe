@@ -272,7 +272,7 @@ describe("the tasting note filter", () => {
     const button = await screen.findByRole("button", { name: "Filters 1 picked" });
 
     await user.click(button);
-    await user.click(screen.getByRole("button", { name: /^Show \d+ cocktails$/ }));
+    await user.click(screen.getByRole("button", { name: "Done" }));
     expect(button).toHaveAttribute("aria-expanded", "false");
     expect(button).toHaveFocus();
 

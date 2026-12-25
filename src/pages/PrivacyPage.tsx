@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FeedbackButton } from "../components/FeedbackButton";
+import { FeedbackButton, FeedbackLink } from "../components/FeedbackButton";
 import { usePageTitle } from "../components/usePageTitle";
 import { pages } from "../lib/pages";
 
@@ -29,18 +29,18 @@ export function PrivacyPage() {
             the recipes you mark as tried or favorite, and the ratings and notes you give them.
           </li>
           <li>
-            <strong>Login records.</strong> When you log in, the login service records the time,
+            <strong>Sign-in records.</strong> When you sign in, the sign-in service records the time,
             your IP address, and your browser type.
           </li>
           <li>
-            <strong>In your browser.</strong> Coupe keeps your login in your browser's storage so
-            you stay logged in. Logging out removes it. The theme and measurements you pick in settings
+            <strong>In your browser.</strong> Coupe keeps your sign-in in your browser's storage so
+            you stay signed in. Signing out removes it. The theme and measurements you pick in settings
             are also kept there, and stay until you clear your browser data.
           </li>
           <li>
             <strong>In the installed app.</strong> If you install Coupe, your device also keeps the
             app itself and a copy of your bar, shopping list, marks, ratings, and notes, so you can
-            see them without a connection. Logging out removes that copy.
+            see them without a connection. Signing out removes that copy.
           </li>
           <li>
             <strong>Without an account.</strong> Your bar, your shopping list, the recipes you mark, and
@@ -60,20 +60,26 @@ export function PrivacyPage() {
             can also see your name, email address, and profile picture. Coupe stores
             which agents you connected, and keeps a record of what they change so you can undo it. That record is deleted after 30 days.
           </li>
+          <li>
+            <strong>In backups.</strong> A copy of the database is made every week and kept on GitHub
+            for up to 12 weeks, so your data can be restored if something goes wrong. It holds your
+            email address, Google account ID, bar, shopping list, marks, ratings, and notes. What you
+            delete can stay in those copies for that long.
+          </li>
         </ul>
 
         <h2>How it is used</h2>
         <p>
-          Your data is used only to log you in, keep your account secure, and show your
+          Your data is used only to sign you in, keep your account secure, and show your
           ingredients, shopping list, recipes, ratings, and notes. Coupe never gets your Google password and can't see anything
           else in your Google account.
         </p>
 
         <h2>Who handles it</h2>
         <p>
-          Supabase runs the login service and database, in the United States. Cloudflare delivers
-          the site, and Google handles Google sign-in. They process data to provide those
-          services, under their own privacy policies. Your data is not shared with anyone else, except
+          Supabase runs the sign-in service and database, in the United States. Cloudflare delivers
+          the site, Google handles Google sign-in, and GitHub keeps the weekly backups. They process
+          data to provide those services, under their own privacy policies. Your data is not shared with anyone else, except
           with AI agents that you connect yourself.
         </p>
 
@@ -101,6 +107,7 @@ export function PrivacyPage() {
         <p>
           <Link to="/">Go to Coupe</Link>
         </p>
+        <p className="phone-only"><FeedbackLink /></p>
       </article>
       <FeedbackButton />
     </main>

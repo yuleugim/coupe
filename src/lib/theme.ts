@@ -20,7 +20,7 @@ function applyTheme(choice: ThemeChoice): void {
   document.documentElement.dataset.theme = theme;
 
   // Colors the browser's own bar on phones to match the page.
-  const background = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+  const background = getComputedStyle(document.documentElement).getPropertyValue("--browser-bar").trim();
   if (background) {
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", background);
   }

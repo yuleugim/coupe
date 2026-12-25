@@ -147,8 +147,8 @@ describe("what to get next on My bar", () => {
   it("says how to make an ingredient that people can make at home", async () => {
     const { user } = setup(["Bourbon whiskey", "Lemon juice", "Gin"]);
     const section = await findSection();
-    await user.click(section.getByRole("button", { name: /^Simple Syrup/ }));
-    expect((await findPanel("Simple Syrup")).getByText("Make your own:")).toBeInTheDocument();
+    await user.click(section.getByRole("button", { name: /^Simple syrup/ }));
+    expect((await findPanel("Simple syrup")).getByText("Make your own:")).toBeInTheDocument();
   });
 
   it("stays away while the bar is empty", async () => {

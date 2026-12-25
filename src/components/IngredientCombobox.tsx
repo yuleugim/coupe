@@ -1,10 +1,10 @@
 import { useMemo, useState, type KeyboardEvent } from "react";
+import { toShownName } from "../lib/ingredientNames";
 import { filterIngredientOptions, type IngredientOption } from "../lib/recipes";
 
 interface IngredientComboboxProps {
   id: string;
   value: string;
-  selectedValue: string | null;
   onValueChange: (value: string) => void;
   onSelect: (option: IngredientOption) => void;
   disabled?: boolean;
@@ -14,7 +14,6 @@ interface IngredientComboboxProps {
 export function IngredientCombobox({
   id,
   value,
-  selectedValue,
   onValueChange,
   onSelect,
   disabled = false,
@@ -70,7 +69,8 @@ export function IngredientCombobox({
     }
 
     if (event.key === "Enter" && open) {
-      const option = activeOption ?? enabledOptions[0];
+      // Picking adds it right away, so Enter needs something typed or chosen first.
+      const option = activeOption ?? (value.trim() ? enabledOptions[0] : undefined);
       if (option) {
         event.preventDefault();
         selectOption(option);
@@ -94,11 +94,11 @@ export function IngredientCombobox({
         onChange={(event) => {
           const nextValue = event.target.value;
           onValueChange(nextValue);
-          setActiveValue(firstEnabledOption(nextValue)?.value ?? null);
+          setActiveValue(nextValue.trim() ? (firstEnabledOption(nextValue)?.value ?? null) : null);
           setOpen(true);
         }}
         onFocus={() => {
-          setActiveValue(firstEnabledOption(value)?.value ?? null);
+          setActiveValue(value.trim() ? (firstEnabledOption(value)?.value ?? null) : null);
           setOpen(true);
         }}
         onBlur={() => {
@@ -133,12 +133,12 @@ export function IngredientCombobox({
                   key={option.value}
                   className={`ingredient-combobox-option${isActive ? " is-active" : ""}`}
                   role="option"
-                  aria-selected={selectedValue === option.value}
+                  aria-selected={isActive}
                   aria-disabled={optionDisabled}
                   onMouseDown={(event) => event.preventDefault()}
                   onClick={() => selectOption(option)}
                 >
-                  {option.label}
+                  {toShownName(option.label)}
                   {optionDisabled && (
                     <span className="ingredient-combobox-option-note">
                       Already in your bar

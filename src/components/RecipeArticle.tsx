@@ -71,7 +71,8 @@ export function RecipeArticle({
           <a href={source.url} target="_blank" rel="noreferrer">Direct source</a>
         </p>
         <p>{source.attribution}</p>
-        <p>{source.reuseNote}</p>
+        {/* Bar Assistant's only says how Coupe got the data, which its license doesn't ask for. */}
+        {source.id !== "bar-assistant-data" && <p>{source.reuseNote}</p>}
       </section>
     </article>
   );

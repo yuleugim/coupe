@@ -2,9 +2,11 @@ import { useCallback, useEffect, useState } from "react";
 import type { OAuthGrant } from "@supabase/supabase-js";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
+import { ErrorMessage } from "../components/ErrorMessage";
 import { usePageTitle } from "../components/usePageTitle";
 import { listAgentChanges, undoAgentChange, type AgentChange } from "../lib/agentChanges";
 import { listBarIngredients } from "../lib/bar";
+import { toShownName } from "../lib/ingredientNames";
 import { pages } from "../lib/pages";
 import { listRecipeMarks, type RecipeMarksById } from "../lib/recipeMarks";
 import { listShoppingItems } from "../lib/shoppingList";
@@ -55,9 +57,11 @@ async function findRecipeNames(changes: AgentChange[]): Promise<Map<string, stri
   return new Map([...ids].map((id) => [id, getRecipeById(id)?.name ?? id]));
 }
 
-function describe({ kind, action, name, was_on_list }: AgentChange, recipeNames: Map<string, string>) {
+function describe(change: AgentChange, recipeNames: Map<string, string>) {
+  const { kind, action, was_on_list } = change;
   const added = action === "added";
-  const recipe = recipeNames.get(name) ?? name;
+  const recipe = recipeNames.get(change.name) ?? change.name;
+  const name = toShownName(change.name);
   switch (kind) {
     case "bar":
       if (added && was_on_list) return `Moved ${name} from your shopping list to your bar`;
@@ -141,7 +145,7 @@ export function ConnectedAgentsPage() {
         <Link className="button button-secondary" to="/bar">My bar</Link>
       </div>
 
-      {error && <p className="message message-error" role="alert">{error}</p>}
+      {error && <ErrorMessage>{error}</ErrorMessage>}
       {!user ? (
         <p>
           <Link to="/login" state={{ from: location }}>Sign in</Link> to see which agents can use

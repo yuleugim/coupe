@@ -42,6 +42,14 @@ describe("feedback button", () => {
     expect(button).toHaveAttribute("target", "_blank");
   });
 
+  it.each(["/", "/login", "/privacy", "/connect"])("is a plain link at the end of %s on phones", async (path) => {
+    renderAt(path);
+
+    const link = await screen.findByRole("link", { name: "Feedback" });
+    expect(link).toHaveAttribute("href", feedbackUrl);
+    expect(link.closest(".phone-only")).toBeInTheDocument();
+  });
+
   it("is on the pages of an account", async () => {
     renderAt("/connected-agents", mockSession);
 

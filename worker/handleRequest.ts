@@ -40,7 +40,7 @@ export async function handleRequest(request: Request, config: SaveConfig): Promi
     await sendToDatabase(await readChange(request), token, config);
     return new Response(null, { status: 204 });
   } catch (cause) {
-    if (cause instanceof LoginError) return errorResponse(401, "Log in to save changes.");
+    if (cause instanceof LoginError) return errorResponse(401, "Sign in to save changes.");
     if (cause instanceof RequestError) return errorResponse(cause.status, cause.message);
     console.error("Saving failed", cause);
     return errorResponse(502, "Could not save the change.");

@@ -118,10 +118,12 @@ describe("tasting note colors", () => {
 
   // The card behind the notes. Cyberpunk's is nearly opaque over a darker page.
   it.each([
-    ["light", "#fbfaf9"],
-    ["dark", "#252220"],
+    ["light", "#f6f1eb"],
+    ["dark", "#2a1d14"],
     ["cyberpunk", "#0d1421"],
   ])("are readable in %s", (theme, surface) => {
+    const strength = theme === "cyberpunk" ? 1 : 0.7;
+    expect(css).toContain(`--note-strength: ${strength};`);
     const blocks = [...css.matchAll(new RegExp(`\\[data-theme="${theme}"\\] \\{([\\s\\S]*?)\\n\\}`, "g"))];
     const lightness = Number(blocks.at(-1)[1].match(/--note-lightness: ([\d.]+);/)[1]);
     const card = [1, 3, 5].map((start) => parseInt(surface.slice(start, start + 2), 16) / 255);
@@ -131,7 +133,7 @@ describe("tasting note colors", () => {
         new RegExp(`\\[data-note="${name}"\\] \\{ --note-hue: ([\\d.]+); --note-chroma: ([\\d.]+); \\}`),
       );
       expect(color, `${name} has a color`).not.toBeNull();
-      const text = toLinearRgb(lightness, Number(color[2]), Number(color[1]));
+      const text = toLinearRgb(lightness, Number(color[2]) * strength, Number(color[1]));
       const background = card.map((value, index) => toLinear(value * 0.89 + toSrgb(text[index]) * 0.11));
       const [high, low] = [luminance(text), luminance(background)].sort((x, y) => y - x);
       expect((high + 0.05) / (low + 0.05), `${name} in ${theme}`).toBeGreaterThanOrEqual(4.5);

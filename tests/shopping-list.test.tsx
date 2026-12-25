@@ -152,7 +152,6 @@ describe("the shopping list on My bar", () => {
     await findList();
     await user.type(screen.getByRole("combobox", { name: "Add an ingredient" }), "Campari");
     await user.click(screen.getByRole("option", { name: "Campari" }));
-    await user.click(screen.getByRole("button", { name: "Add" }));
     await waitFor(() => expect(queryList()).not.toBeInTheDocument());
   });
 
@@ -182,7 +181,6 @@ describe("the shopping list on My bar", () => {
     expect(await screen.findByRole("alert")).toHaveTextContent("Could not load your shopping list.");
     await user.type(screen.getByRole("combobox", { name: "Add an ingredient" }), "Campari");
     await user.click(screen.getByRole("option", { name: "Campari" }));
-    await user.click(screen.getByRole("button", { name: "Add" }));
     expect(await screen.findByRole("button", { name: "Remove Campari" })).toBeInTheDocument();
     expect(names(state.rows)).toEqual(["campari", "gin"]);
 

@@ -1,8 +1,28 @@
 /*
  * Themes. src/lib/theme.ts puts the chosen one on <html> as data-theme. The
- * rules below this section use only these tokens, so a theme is one block here.
+ * rules below this section use these tokens. Light and Dark are one look, the
+ * "back bar", and what tokens can't express for it is in its own section below.
  * Any element with data-theme shows that theme, which the settings swatches use.
  */
+/* The heading font of Light and Dark. Its license is public/libre-bodoni-license.txt. */
+@font-face {
+  font-family: "Libre Bodoni";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./fonts/libre-bodoni-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014,
+    U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: "Libre Bodoni";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./fonts/libre-bodoni-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017E, U+0218-021B, U+0237, U+0259, U+1E80-1E85,
+    U+1E92-1E93, U+1EF2-1EF9;
+}
+
 :root,
 [data-theme="cyberpunk"] {
   --scheme: normal;
@@ -14,6 +34,11 @@
   --header-bg: rgba(5, 9, 16, 0.85);
   --footer-bg: rgba(5, 9, 16, 0.75);
   --bar-line: var(--line);
+  --browser-bar: var(--bg);
+  --header-text: var(--text);
+  --header-muted: var(--muted);
+  --footer-text: var(--muted);
+  --footer-link: var(--accent);
   --text: #e9f3ff;
   --muted: #93a6c1;
   --line-faint: rgba(122, 224, 255, 0.08);
@@ -28,7 +53,12 @@
   --danger: #ff6b81;
   --success: #6cf2c0;
   --icon: var(--accent);
+  --ready: var(--highlight-strong);
+  --ready-dot: var(--highlight-strong);
+  --quote-line: var(--highlight);
+  --swatch-dot: var(--highlight);
   --note-lightness: 0.82;
+  --note-strength: 1;
   --button-bg: linear-gradient(120deg, var(--accent), #35c2ea);
   --button-bg-hover: linear-gradient(120deg, var(--accent-strong), var(--accent));
   --on-accent: #04121d;
@@ -64,95 +94,145 @@
   --clip-sm: polygon(0 8px, 8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
   --label: "JetBrains Mono", "Cascadia Mono", "IBM Plex Mono", ui-monospace, Consolas, "Courier New", monospace;
   --display: var(--label);
+  --heading-case: uppercase;
+  --label-case: uppercase;
+  --label-tracking: 1;
+  --label-size: 11px;
+  --button-size: 13px;
+  --button-small-size: 11px;
+  --fine-size: 12px;
+  --footer-size: 11px;
   --sans: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
 
-/* What the two speakeasy themes share: a base of warm grays that darkens down
-   the page, and rounded panels with a soft shadow. Color is kept for meaning:
-   red is primary, brown is secondary, and tan or amber is the accent. */
+/* What Light and Dark share: the back bar of a speakeasy. Things stand on wooden
+   shelves, lit from behind. Amber means ready, and red only errors and favorites. */
 [data-theme="light"],
 [data-theme="dark"] {
   --control-scheme: var(--scheme);
-  --bar-line: var(--line);
+  --bar-line: var(--header-line);
+  --browser-bar: var(--header-bg);
+  --footer-text: var(--header-muted);
+  --footer-link: var(--header-text);
   --page-image: linear-gradient(180deg, var(--bg), var(--bg-deep));
   --page-image-size: auto;
   --page-texture: none;
-  --panel-border: var(--line-strong);
+  --panel-border: var(--card-edge);
   --panel-border-hover: var(--accent);
   --radius: 12px;
   --radius-control: 8px;
   --radius-label: 6px;
+  --ready: var(--text);
+  --quote-line: var(--shelf);
+  --swatch-dot: var(--ready-dot);
   --message-base: var(--surface);
-  --recipe-header-bg: linear-gradient(90deg, var(--surface), transparent 85%);
+  --recipe-header-bg: none;
   --heading-glow: none;
   --brand-glow: none;
   --eyebrow-glow: none;
   --clip: none;
   --clip-sm: none;
   --label: var(--sans);
-  --display: "Bodoni 72", "Bodoni MT", Didot, Georgia, "Times New Roman", serif;
+  --display: "Libre Bodoni", "Bodoni 72", "Bodoni MT", Didot, Georgia, "Times New Roman", serif;
+  --heading-case: none;
+  --label-case: none;
+  --label-tracking: 0;
+  --label-size: 14px;
+  --button-size: 15px;
+  --button-small-size: 14px;
+  --fine-size: 13px;
+  --footer-size: 13px;
+  --note-strength: 0.7;
 }
 
 [data-theme="light"] {
   --scheme: light;
-  --bg: #f4f2f0;
-  --bg-deep: #e0dcd8;
-  --surface: #fbfaf9;
-  --surface-raised: #ffffff;
-  --surface-input: #fefdfd;
-  --header-bg: #fcfbfa;
-  --footer-bg: #cfcac5;
-  --text: #1f1c1a;
-  --muted: #554e49;
-  --line-faint: rgba(45, 36, 30, 0.1);
-  --line: rgba(45, 36, 30, 0.18);
-  --line-strong: #776f68;
-  --accent: #74401f;
-  --accent-strong: #663619;
-  --accent-bright: #4a2410;
-  --highlight: #8f1d2e;
-  --highlight-strong: #7a1524;
-  --warning: #704407;
+  --bg: #e3dad1;
+  --bg-deep: #d2c6bb;
+  --surface: #eee7e0;
+  --surface-raised: #f6f1eb;
+  --surface-input: #f3eee8;
+  --card-edge: #a08976;
+  --header-bg: #3a2217;
+  --header-text: #f0dfca;
+  --header-muted: #d0b8a0;
+  --header-line: rgba(240, 223, 202, 0.35);
+  --header-control: #a48a74;
+  --header-mark: #d99a3e;
+  --footer-bg: #3a2217;
+  --text: #22150e;
+  --muted: #584539;
+  --line-faint: rgba(58, 34, 23, 0.12);
+  --line: rgba(58, 34, 23, 0.25);
+  --line-strong: #7d6353;
+  --accent: #6b3517;
+  --accent-strong: #5a2b12;
+  --accent-bright: #3f1c0a;
+  --highlight: #8a1c2d;
+  --highlight-strong: #7d1a2a;
+  --warning: #633a04;
   --danger: #a3141c;
-  --success: #5e4526;
-  --icon: #7d4a25;
-  --note-lightness: 0.42;
-  --button-bg: #8a1c2d;
-  --button-bg-hover: #6d1221;
-  --on-accent: #fff6f2;
-  --panel-shadow: 0 1px 2px rgba(31, 26, 22, 0.1), 0 6px 16px rgba(31, 26, 22, 0.12);
-  --popup-shadow: 0 12px 28px rgba(31, 26, 22, 0.2);
+  --success: #54390f;
+  --icon: #4a2a1a;
+  --ready-dot: #a5630f;
+  --note-lightness: 0.36;
+  --button-bg: #3a2217;
+  --button-bg-hover: #53321f;
+  --on-accent: #f6e6cf;
+  --disabled-bg: #c9c3bd;
+  --disabled-text: #655e58;
+  --shelf: #5b3420;
+  --glow: rgba(255, 206, 130, 0.55);
+  --panel-shadow: 0 1px 2px rgba(50, 28, 16, 0.16), 0 10px 22px rgba(50, 28, 16, 0.2);
+  --popup-shadow: 0 12px 28px rgba(50, 28, 16, 0.3);
 }
 
 [data-theme="dark"] {
   --scheme: dark;
-  --bg: #1e1b1a;
-  --bg-deep: #0e0c0c;
-  --surface: #252220;
-  --surface-raised: #2e2a28;
-  --surface-input: #151312;
-  --header-bg: #191716;
-  --footer-bg: #0b0a0a;
-  --text: #f2efec;
-  --muted: #b0a8a1;
-  --line-faint: rgba(255, 244, 235, 0.07);
-  --line: rgba(255, 244, 235, 0.14);
-  --line-strong: #837a73;
-  --accent: #cf9d74;
-  --accent-strong: #dfb793;
-  --accent-bright: #f2d6ba;
+  --bg: #1a120d;
+  --bg-deep: #0d0806;
+  --surface: #241911;
+  --surface-raised: #2a1d14;
+  --surface-input: #0f0a07;
+  --card-edge: #5f4833;
+  --header-bg: #0d0806;
+  --header-text: #f6ead9;
+  --header-muted: #bda791;
+  --header-line: rgba(255, 220, 170, 0.25);
+  --header-control: #8c7259;
+  --header-mark: #d99a3e;
+  --footer-bg: #0d0806;
+  --text: #f6ead9;
+  --muted: #bda791;
+  --line-faint: rgba(255, 220, 170, 0.08);
+  --line: rgba(255, 220, 170, 0.16);
+  --line-strong: #8c7259;
+  --accent: #e0a556;
+  --accent-strong: #ecbd7c;
+  --accent-bright: #f8dcb0;
   --highlight: #e4716d;
-  --highlight-strong: #f09b94;
+  --highlight-strong: #f0918a;
   --warning: #dca661;
-  --danger: #ff9184;
-  --success: #d3b48f;
-  --icon: #c18d63;
+  --danger: #ff8f82;
+  --success: #d9b98d;
+  --icon: #f0c888;
+  --ready-dot: #f0b04e;
   --note-lightness: 0.82;
-  --button-bg: #9c2738;
-  --button-bg-hover: #b23346;
-  --on-accent: #fff4ef;
-  --panel-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 20px rgba(0, 0, 0, 0.45);
-  --popup-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+  --button-bg: #e3a144;
+  --button-bg-hover: #efb765;
+  --on-accent: #1d1007;
+  --disabled-bg: #3b3632;
+  --disabled-text: #a39b94;
+  --shelf: #a8783c;
+  --glow: rgba(245, 165, 65, 0.42);
+  --panel-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 26px rgba(0, 0, 0, 0.6);
+  --popup-shadow: 0 14px 30px rgba(0, 0, 0, 0.65);
+}
+
+/* Drawn in only one of the two looks */
+[data-theme="cyberpunk"] .back-bar-only,
+:is([data-theme="light"], [data-theme="dark"]) :is(.cyberpunk-only, .eyebrow) {
+  display: none;
 }
 
 :root {
@@ -200,7 +280,7 @@ h3 {
 
 h1 {
   font-size: 30px;
-  text-transform: uppercase;
+  text-transform: var(--heading-case);
 }
 
 h2 {
@@ -275,12 +355,25 @@ a:hover {
 }
 
 .brand {
-  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--header-text);
   font-family: var(--display);
   font-size: 22px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-shadow: var(--brand-glow);
+}
+
+.brand-icon {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* The settings and the menu are placed against this, so they stay on screen on phones */
@@ -457,10 +550,10 @@ a:hover {
 .filter-menu legend {
   color: var(--muted);
   font-family: var(--label);
-  font-size: 11px;
+  font-size: var(--label-size);
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: calc(0.12em * var(--label-tracking));
+  text-transform: var(--label-case);
 }
 
 .setting-choice {
@@ -535,7 +628,7 @@ a:hover {
 }
 
 .theme-swatch::after {
-  background: var(--highlight);
+  background: var(--swatch-dot);
 }
 
 .settings-link {
@@ -579,12 +672,12 @@ a:hover {
   padding: 8px 14px;
   clip-path: var(--clip-sm);
   border: 1px solid var(--line);
-  color: var(--muted);
+  color: var(--header-muted);
   font-family: var(--label);
-  font-size: 13px;
+  font-size: var(--button-size);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: calc(0.06em * var(--label-tracking));
+  text-transform: var(--label-case);
   transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
 }
 
@@ -612,11 +705,15 @@ a:hover {
   padding: 18px 24px 28px;
   border-top: 1px solid var(--bar-line);
   background: var(--footer-bg);
-  color: var(--muted);
+  color: var(--footer-text);
   font-family: var(--label);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: var(--footer-size);
+  letter-spacing: calc(0.08em * var(--label-tracking));
+  text-transform: var(--label-case);
+}
+
+.app-footer a {
+  color: var(--footer-link);
 }
 
 .app-footer p {
@@ -640,7 +737,7 @@ a:hover {
 .login-notice {
   margin-top: 16px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--fine-size);
   text-align: center;
 }
 
@@ -738,6 +835,22 @@ a:hover {
   color: var(--danger);
 }
 
+.message-error:has(.message-icon) {
+  display: flex;
+  gap: 10px;
+}
+
+.message-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
 .message-success {
   background: color-mix(in srgb, var(--success) 10%, var(--message-base));
   color: var(--success);
@@ -759,10 +872,10 @@ a:hover {
 .field-label {
   color: var(--muted);
   font-family: var(--label);
-  font-size: 11px;
+  font-size: var(--label-size);
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: calc(0.12em * var(--label-tracking));
+  text-transform: var(--label-case);
 }
 
 .form-row {
@@ -825,10 +938,10 @@ button {
   background: var(--button-bg);
   color: var(--on-accent);
   font-family: var(--label);
-  font-size: 13px;
+  font-size: var(--button-size);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: calc(0.06em * var(--label-tracking));
+  text-transform: var(--label-case);
   text-decoration: none;
   white-space: nowrap;
   transition: color 150ms ease, border-color 150ms ease, transform 150ms ease;
@@ -893,7 +1006,7 @@ button {
 .button-small {
   min-height: 34px;
   padding: 6px 12px;
-  font-size: 11px;
+  font-size: var(--button-small-size);
 }
 
 .ingredient-combobox {
@@ -937,11 +1050,6 @@ button {
   color: var(--accent-bright);
 }
 
-.ingredient-combobox-option[aria-selected="true"] {
-  color: var(--accent);
-  font-weight: 700;
-}
-
 .ingredient-combobox-option[aria-disabled="true"] {
   background: transparent;
   color: var(--muted);
@@ -950,7 +1058,7 @@ button {
 
 .ingredient-combobox-option-note {
   display: block;
-  font-size: 12px;
+  font-size: var(--fine-size);
 }
 
 .ingredient-combobox-no-results {
@@ -972,9 +1080,8 @@ button {
   margin-top: 24px;
 }
 
-/* Only direct children, because an ingredient can hold its own recipe's lists. */
-.ingredient-list li,
-.recipe-ingredients > li {
+/* A row or a card for each */
+.ingredient-list li {
   border-radius: var(--radius-control);
   display: flex;
   align-items: center;
@@ -1001,6 +1108,42 @@ button {
   min-width: 34px;
   padding: 0;
   font-size: 16px;
+}
+
+/* Outlined and unfilled, so they don't look like what is in the bar */
+.common-ingredients {
+  margin-bottom: 18px;
+}
+
+.common-ingredients p {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.common-ingredients ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.common-ingredients button {
+  min-height: 42px;
+  padding: 8px 14px;
+  clip-path: var(--clip-sm);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text);
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.common-ingredients button:hover {
+  border-color: var(--accent);
+  color: var(--accent-bright);
 }
 
 .empty-state {
@@ -1121,11 +1264,12 @@ button {
 }
 
 .card-status-ready {
-  color: var(--highlight-strong);
+  color: var(--ready);
 }
 
 .card-status-ready::before {
-  background: currentColor;
+  border-color: var(--ready-dot);
+  background: var(--ready-dot);
 }
 
 .mark-buttons {
@@ -1474,9 +1618,9 @@ button {
   margin-bottom: 8px;
   color: var(--muted);
   font-family: var(--label);
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: var(--label-size);
+  letter-spacing: calc(0.12em * var(--label-tracking));
+  text-transform: var(--label-case);
 }
 
 .next-ingredients ul {
@@ -1636,10 +1780,10 @@ button {
   background: transparent;
   color: var(--muted);
   font-family: var(--label);
-  font-size: 11px;
+  font-size: var(--button-small-size);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: calc(0.06em * var(--label-tracking));
+  text-transform: var(--label-case);
   transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
 }
 
@@ -1760,22 +1904,6 @@ button {
   stroke-linejoin: round;
 }
 
-.badge {
-  border-radius: var(--radius-label);
-  display: inline-block;
-  padding: 4px 10px;
-  clip-path: var(--clip-sm);
-  border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--accent) 5%, transparent);
-  color: var(--accent-strong);
-  font-family: var(--label);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-
 .ingredient-variant {
   font-size: 14px;
 }
@@ -1792,7 +1920,9 @@ button {
 }
 
 [data-note] {
-  --note: oklch(var(--note-lightness) var(--note-chroma, 0) var(--note-hue, 0));
+  --note: oklch(
+    var(--note-lightness) calc(var(--note-chroma, 0) * var(--note-strength)) var(--note-hue, 0)
+  );
 }
 
 .tasting-notes li {
@@ -1847,10 +1977,6 @@ button {
   font-size: 14px;
 }
 
-/* Keeps the amount next to the name when the recipe is open. */
-.recipe-ingredients > li:has(.make-your-own) {
-  align-items: flex-start;
-}
 
 .make-your-own {
   margin-top: 6px;
@@ -1975,7 +2101,7 @@ button {
 .text-page blockquote {
   margin: 12px 0 0;
   padding: 4px 0 4px 16px;
-  border-left: 3px solid var(--highlight);
+  border-left: 3px solid var(--quote-line);
   font-size: 17px;
 }
 
@@ -2044,7 +2170,7 @@ button {
   max-width: 70ch;
   margin: 0;
   padding: 4px 0 4px 18px;
-  border-left: 2px solid var(--highlight);
+  border-left: 2px solid var(--quote-line);
   color: var(--muted);
   font-style: italic;
   white-space: pre-line;
@@ -2138,17 +2264,43 @@ button {
   appearance: none;
 }
 
+.recipe-ingredients {
+  gap: 0;
+}
+
+/* The amount first, as in the mixing view. Only direct children, because an
+   ingredient can hold its own recipe's lists. */
+.recipe-ingredients > li {
+  display: grid;
+  grid-template-columns: minmax(100px, 22%) minmax(0, 1fr);
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
 .recipe-ingredients > li > span {
   color: var(--accent-strong);
   font-family: var(--label);
-  white-space: nowrap;
+  font-weight: 700;
+  overflow-wrap: anywhere;
 }
 
-.badge-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 6px;
+.optional-mark {
+  color: var(--muted);
+}
+
+/* Side by side on the page, and below each other in the panel */
+.recipe-columns {
+  display: grid;
+  gap: inherit;
+}
+
+@media (min-width: 721px) {
+  .recipe-detail .recipe-columns {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 56px;
+    align-items: start;
+  }
 }
 
 .recipe-steps {
@@ -2394,6 +2546,284 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   color: var(--accent);
 }
 
+/*
+ * The back bar, which Light and Dark share: shelves under the cards and the
+ * recipe titles, each card's glass drawn large with a light behind it, and a dark
+ * header and footer. The selectors have the weight of one class (or one more than
+ * what they change), so phones and panels can still change them below.
+ */
+:where([data-theme="light"], [data-theme="dark"]) {
+  h1 {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  h2,
+  h3 {
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  .brand {
+    font-size: 25px;
+  }
+
+  .brand:hover {
+    color: var(--header-text);
+  }
+
+  .main-nav a,
+  .main-nav a:hover {
+    border-color: transparent;
+    border-width: 0 0 2px;
+    border-radius: 0;
+    background: none;
+  }
+
+  .main-nav a:hover {
+    color: var(--header-text);
+  }
+
+  .main-nav a[aria-current="page"] {
+    border-color: var(--header-mark);
+    background: none;
+    color: var(--header-text);
+  }
+
+  /* Only the buttons in the header itself, not those in its panels */
+  .header-actions > .button,
+  :is(.settings, .header-menu) > .button {
+    border-color: var(--header-control);
+    background: none;
+    color: var(--header-text);
+  }
+
+  .header-actions > .button:hover,
+  :is(.settings, .header-menu) > .button:hover {
+    border-color: var(--header-text);
+  }
+
+  .brand:focus-visible,
+  .main-nav a:focus-visible,
+  .header-actions > .button:focus-visible,
+  :is(.settings, .header-menu) > .button:focus-visible,
+  .app-footer a:focus-visible {
+    outline-color: var(--header-text);
+  }
+
+  .app-footer a:hover {
+    color: var(--header-text);
+  }
+
+  :is(.button:not(.button-link), .common-ingredients button):disabled {
+    border-color: transparent;
+    background: var(--disabled-bg);
+    color: var(--disabled-text);
+    opacity: 1;
+  }
+
+  .suggestion-list {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
+    gap: 20px;
+  }
+
+  .suggestion-list > li {
+    container-type: inline-size;
+  }
+
+  .suggestion-card {
+    isolation: isolate;
+    overflow: hidden;
+    padding: 18px 18px 0;
+    border-bottom: 6px solid var(--shelf);
+    background: var(--surface-raised);
+  }
+
+  .suggestion-card :is(h2, h3) {
+    font-size: 23px;
+    letter-spacing: 0;
+  }
+
+  .suggestion-footer {
+    position: relative;
+    justify-content: flex-start;
+    gap: 10px;
+    margin: auto -18px 0;
+    padding: 3px 18px;
+    border-top: 0;
+  }
+
+  .mark-icons {
+    margin-right: 0;
+  }
+
+  /* Keeps the text beside the glass, which reaches a little above the status */
+  .suggestion-footer:has(.card-glass) {
+    padding-right: 98px;
+  }
+
+  .suggestion-card:has(.card-glass) :is(p, .card-details) {
+    padding-right: 104px;
+  }
+
+  .card-glass {
+    position: absolute;
+    right: 14px;
+    bottom: 1px;
+    width: 84px;
+    height: 84px;
+    fill: none;
+    stroke: var(--icon);
+    stroke-width: 1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: none;
+  }
+
+  /* The light behind the glass, and behind the text */
+  .suggestion-footer:has(.card-glass)::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    width: 180px;
+    height: 150px;
+    background: radial-gradient(ellipse 60% 80% at 62% 100%, var(--glow), transparent 72%);
+    pointer-events: none;
+  }
+
+  @container (max-width: 356px) {
+    .suggestion-footer {
+      gap: 4px;
+    }
+
+    .suggestion-footer:has(.card-glass) {
+      padding-right: 76px;
+    }
+
+    .mark-icons .toggle-button {
+      width: 40px;
+    }
+
+    .card-glass {
+      right: 8px;
+      width: 68px;
+      height: 68px;
+    }
+
+    .suggestion-card:has(.card-glass) :is(p, .card-details) {
+      padding-right: 64px;
+    }
+  }
+
+  @container (max-width: 319px) {
+    .card-glass,
+    .suggestion-footer:has(.card-glass)::before {
+      display: none;
+    }
+
+    .suggestion-footer:has(.card-glass) {
+      padding-right: 18px;
+    }
+  }
+
+  .ingredient-list li {
+    border-color: var(--card-edge);
+    background: var(--surface-raised);
+    box-shadow: var(--panel-shadow);
+  }
+
+  .ingredient-list-compact li {
+    padding: 2px 2px 2px 12px;
+    border-color: var(--line);
+    box-shadow: none;
+  }
+
+  .ingredient-list-compact .button,
+  .ingredient-list-compact .button:hover {
+    border-color: transparent;
+    background: none;
+    color: var(--muted);
+  }
+
+  .ingredient-list-compact .button:hover {
+    color: var(--accent-bright);
+  }
+
+  .recipe-header {
+    padding: 0 0 14px;
+    border-bottom: 5px solid var(--shelf);
+    border-left: 0;
+    border-radius: 0;
+  }
+
+  .recipe-panel-header {
+    border-bottom: 5px solid var(--shelf);
+  }
+
+  .recipe-steps {
+    font-size: 18px;
+  }
+}
+
+/* Cutting a corner also cuts its border, so Cyberpunk draws the line across. A
+   button's two lines take the button's own border color, whatever its state. */
+:is([data-theme="cyberpunk"]) {
+  :is(
+    .button:not(.button-link),
+    .toggle-button,
+    .main-nav a,
+    .next-ingredients button,
+    .common-ingredients button,
+    .filter-menu-button,
+    .servings-stepper
+  ) {
+    &:not(.feedback-button) {
+      position: relative;
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 0;
+      border-color: inherit;
+      border-style: solid;
+      border-width: 1px 0 0;
+      transform: rotate(-45deg);
+      pointer-events: none;
+    }
+
+    &::before {
+      top: 2.9px;
+      left: -2.6px;
+    }
+
+    &::after {
+      right: -2.6px;
+      bottom: 2.9px;
+    }
+  }
+
+  /* Fields can't hold extra lines, so theirs are in the background */
+  :is(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    background-image:
+      linear-gradient(135deg, transparent 50%, var(--line-strong) 50% calc(50% + 1px), transparent 0),
+      linear-gradient(315deg, transparent 50%, var(--line-strong) 50% calc(50% + 1px), transparent 0);
+    background-origin: border-box;
+    background-position: 0 0, 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 8px 8px;
+  }
+
+  .servings-stepper input {
+    background-image: none;
+  }
+}
+
 /* The button's words would reach over the content here, so only its icon shows.
    The page ends lower, so what is under the button can be scrolled clear of it. */
 @media (max-width: 1440px) {
@@ -2417,6 +2847,12 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   }
 }
 
+@media (min-width: 721px) {
+  .phone-only {
+    display: none;
+  }
+}
+
 @media (max-width: 960px) {
   .main-nav a {
     padding-inline: 10px;
@@ -2427,7 +2863,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     display: none;
   }
 
-  .suggestion-list {
+  :where([data-theme="cyberpunk"]) .suggestion-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -2445,12 +2881,36 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     display: none;
   }
 
+  /* In the menu and the footer instead */
+  .button.feedback-button {
+    display: none;
+  }
+
+  html {
+    scroll-padding-bottom: 0;
+  }
+
+  .app-footer {
+    padding: 18px 16px 28px;
+  }
+
+  .home-intro-short p,
+  [data-has-bar] .page-placeholder .home-intro p {
+    display: none;
+  }
+
+  .home-intro-short,
+  [data-has-bar] .page-placeholder .home-intro {
+    margin-bottom: 0;
+  }
+
   .header-menu,
   .install-button svg {
     display: block;
   }
 
-  .app-main {
+  .app-main,
+  .app-main:last-child {
     padding: 24px 16px 40px;
   }
 
@@ -2492,7 +2952,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     animation-name: panel-from-bottom;
   }
 
-  .suggestion-list {
+  :where([data-theme="cyberpunk"]) .suggestion-list {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -2500,6 +2960,10 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 @media (max-width: 480px) {
   h1 {
     font-size: 26px;
+  }
+
+  :where([data-theme="light"], [data-theme="dark"]) h1 {
+    font-size: 36px;
   }
 }
 

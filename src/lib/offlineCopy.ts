@@ -102,7 +102,7 @@ export function accountDataWithCopy(client: SupabaseClient, userId: string): Sav
       return loaded;
     } catch {
       // Someone who logged out meanwhile must not see it anymore.
-      if (owner !== userId) throw new Error("You are logged out.");
+      if (owner !== userId) throw new Error("You are signed out.");
       setCopyShown(true);
       return copied;
     }

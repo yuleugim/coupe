@@ -44,9 +44,9 @@ describe("authentication UI with a synthetic Supabase user", () => {
     renderAt("/bar");
 
     expect(await screen.findByRole("heading", { name: "Ingredients I have" })).toBeInTheDocument();
-    await user.click(screen.getByRole("button", { name: "Log out" }));
+    await user.click(screen.getByRole("button", { name: "Sign out" }));
 
-    expect(await screen.findByRole("heading", { name: "Log in" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Sign in" })).toBeInTheDocument();
     expect(window.location.pathname).toBe("/login");
     expect(mock.client.auth.signOut).toHaveBeenCalledOnce();
   });
@@ -55,7 +55,7 @@ describe("authentication UI with a synthetic Supabase user", () => {
     setup(mockSession);
     renderAt("/login");
 
-    expect(await screen.findByRole("button", { name: "Log out" })).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: "Sign out" })).toBeInTheDocument();
     expect(window.location.pathname).toBe("/suggestions");
   });
 

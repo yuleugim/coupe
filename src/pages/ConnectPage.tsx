@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
-import { FeedbackButton } from "../components/FeedbackButton";
+import { ErrorMessage } from "../components/ErrorMessage";
+import { FeedbackButton, FeedbackLink } from "../components/FeedbackButton";
 import { usePageTitle } from "../components/usePageTitle";
 import { findAgent, type KnownAgent } from "../lib/agents";
 import { leaveSite } from "../lib/leaveSite";
@@ -117,7 +118,7 @@ export function ConnectPage() {
               <li>Change your ratings or notes</li>
               <li>Change your account</li>
             </ul>
-            {error && <p className="message message-error" role="alert">{error}</p>}
+            {error && <ErrorMessage>{error}</ErrorMessage>}
             <div className="connect-actions">
               <button
                 className="button"
@@ -166,6 +167,7 @@ export function ConnectPage() {
           </>
         )}
       </section>
+      <p className="login-notice phone-only"><FeedbackLink /></p>
       <FeedbackButton />
     </main>
   );

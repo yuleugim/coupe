@@ -30,13 +30,12 @@ function getOptions({ readyOnly, favoritesOnly, untriedOnly, notes }: Suggestion
 interface FilterMenuProps {
   filters: SuggestionFilters;
   marksReady: boolean;
-  foundCount: number;
   dropdown: ReturnType<typeof useDropdown>;
   onChange: (change: Partial<SuggestionFilters>) => void;
 }
 
 // Looks like the Sort by list next to it, but stays open to pick several.
-export function FilterMenu({ filters, marksReady, foundCount, dropdown, onChange }: FilterMenuProps) {
+export function FilterMenu({ filters, marksReady, dropdown, onChange }: FilterMenuProps) {
   const { open, setOpen, container, button } = dropdown;
   const menu = useRef<HTMLDivElement>(null);
   const options = getOptions(filters);
@@ -101,7 +100,7 @@ export function FilterMenu({ filters, marksReady, foundCount, dropdown, onChange
               button.current?.focus();
             }}
           >
-            Show {foundCount} {foundCount === 1 ? "cocktail" : "cocktails"}
+            Done
           </button>
         </div>
       )}

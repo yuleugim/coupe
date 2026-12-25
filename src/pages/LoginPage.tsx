@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
-import { FeedbackButton } from "../components/FeedbackButton";
+import { ErrorMessage } from "../components/ErrorMessage";
+import { FeedbackButton, FeedbackLink } from "../components/FeedbackButton";
 import { LicenseNotice } from "../components/LicenseNotice";
 import { usePageTitle } from "../components/usePageTitle";
 import { hasGuestData } from "../lib/guestStorage";
@@ -68,7 +69,7 @@ export function LoginPage() {
     <main className="app-main login-page">
       <section className="card auth-card" aria-labelledby="auth-title">
         <p className="eyebrow">Coupe</p>
-        <h1 id="auth-title">Log in</h1>
+        <h1 id="auth-title">Sign in</h1>
         <p>Save your ingredients and find cocktails you can make.</p>
 
         {!isConfigured && (
@@ -78,7 +79,7 @@ export function LoginPage() {
           </div>
         )}
         {(error || authError) && (
-          <p className="message message-error" role="alert">{error ?? authError}</p>
+          <ErrorMessage>{error ?? authError}</ErrorMessage>
         )}
 
         <button
@@ -112,6 +113,7 @@ export function LoginPage() {
       <footer className="login-notice">
         <LicenseNotice />
         <p><Link to="/privacy">Privacy policy</Link></p>
+        <p className="phone-only"><FeedbackLink /></p>
       </footer>
       <FeedbackButton />
     </main>

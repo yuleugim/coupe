@@ -8,7 +8,7 @@ In a browser, Coupe draws the page itself, and a small script in `index.html` hi
 
 - `src/lib/pages.ts` holds the site's address and every page's title and description. A new page needs a route in `src/App.tsx` and an entry here, or its address opens as "not found". If the site moves, change `siteAddress`.
 - `worker/pageFiles.tsx` makes the files, plus `sitemap.xml`, `robots.txt`, and `404.html`.
-- The home page's introduction is in both `index.html` and `src/components/HomeIntro.tsx`. A test fails when they differ, so change both.
+- The home page's introduction is in both `index.html` and `src/components/HomeIntro.tsx`. A test fails when they differ, so change both. Once a guest's bar has something in it, only the heading stays; the script in `index.html` hides the rest before the page first draws.
 - Google sign-in requires the privacy policy, so update `src/pages/PrivacyPage.tsx` when the app stores something new or uses a new service.
 
 `npm run dev` doesn't make these files. To see them, run `npm run build` and `npx wrangler dev`.
@@ -25,7 +25,17 @@ The settings, in the header or in the menu on phones, have four themes: **Match 
 
 The choice is kept in the browser's local storage, under the key `coupe-theme`, for guests and accounts alike. Each device can therefore have its own, and it applies before the page first draws. It never reaches the database.
 
-Each theme is a block of tokens at the top of `src/styles.css`; Light and Dark also share one. To add another, add a block there and its name in `src/lib/theme.ts`, `src/components/Settings.tsx`, and the script in `index.html`. `tests/theme.test.tsx` checks that the text in Light and Dark is readable. It doesn't check Cyberpunk, so add a new theme to that test. Tasting notes share one lightness per theme, `--note-lightness`, and `tests/build-tasting-notes.test.js` checks them in all three.
+Light and Dark are one look, "Back bar": dark wood, paper cards that stand on a shelf, and the drink's glass on each card. Each theme is a block of tokens at the top of `src/styles.css`; Light and Dark also share one, and the rules that only they have are in one section below. Red is only for errors and favorites there, small text is at least 13 pixels, and only the name Coupe is in capitals. `.back-bar-only` hides something in Cyberpunk, and `.cyberpunk-only` hides it in the other two.
+
+Headings in Light and Dark use Libre Bodoni. Coupe serves it from `src/fonts`, because pages may not load anything from other sites, and its license is `public/libre-bodoni-license.txt`. To add another, add a block there and its name in `src/lib/theme.ts`, `src/components/Settings.tsx`, and the script in `index.html`. `tests/theme.test.tsx` checks that the text in Light and Dark is readable. It doesn't check Cyberpunk, so add a new theme to that test. Tasting notes share one lightness per theme, `--note-lightness`, and `tests/build-tasting-notes.test.js` checks them in all three.
+
+## Ingredient names
+
+The sources write names such as "Light Rum". Coupe shows "Light rum", but keeps saving and matching the source's name, so saved bars and lists stay valid. `src/lib/ingredientNames.ts` holds the rules, and a list of products and places that keep their capitals. Add a name there when a new recipe brings one that should.
+
+## Adding ingredients
+
+Picking an ingredient adds it right away. A guest whose bar is empty also gets six common bottles to tap; they are listed in `src/components/BarEditor.tsx`.
 
 ## Measurements
 
@@ -94,10 +104,10 @@ The icons in `public/manifest.webmanifest` are drawn from `favicon.svg`. The mas
 The feedback button opens a form on GitHub, in a new tab. People need a GitHub account, and what they send is a public issue in their own name. Coupe fills nothing in for them.
 
 - `.github/ISSUE_TEMPLATE/feedback.yml` is the form. GitHub reads it from `main`, so a change shows once it is pushed there. `src/lib/feedback.ts` holds the address, which has the file's name in it.
-- The button floats in the lower right corner of every page. Up to 1440 pixels wide it is only an icon, because its words would reach over the content, and pages end lower so that everything can be scrolled clear of it. Menus open over it.
+- On computers the button floats in the lower right corner of every page. On phones, **Feedback** is in the menu and the footer instead. Up to 1440 pixels wide it is only an icon, because its words would reach over the content, and pages end lower so that everything can be scrolled clear of it. Menus open over it.
 - Panels cover the page, so they have the button in their footer, next to **Full recipe and credits**. The mixing view has none, to keep it clear while making a drink.
 
-A new page outside `src/components/Layout.tsx` needs a `FeedbackButton` inside its `<main>`.
+A new page outside `src/components/Layout.tsx` needs a `FeedbackButton` inside its `<main>`, and a `FeedbackLink` at the bottom for phones.
 
 ## Hosting
 

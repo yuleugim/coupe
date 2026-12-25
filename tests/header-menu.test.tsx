@@ -28,10 +28,10 @@ describe("Menu on phones", () => {
   it("has the pages, marks the current one, and closes when one is opened", async () => {
     const { user, menu } = await openMenu({ signedIn: false });
     expect(menu.getAllByRole("link").map((link) => link.textContent)).toEqual([
-      "Suggestions", "My bar", "Agents", "Sign in",
+      "Suggestions", "My bar", "Agents", "Feedback", "Sign in",
     ]);
     expect(menu.getByRole("link", { name: "Agents" })).toHaveAttribute("aria-current", "page");
-    expect(menu.queryByRole("button", { name: "Log out" })).not.toBeInTheDocument();
+    expect(menu.queryByRole("button", { name: "Sign out" })).not.toBeInTheDocument();
 
     await user.click(menu.getByRole("link", { name: "My bar" }));
     expect(window.location.pathname).toBe("/bar");
@@ -44,10 +44,10 @@ describe("Menu on phones", () => {
     expect(window.location.pathname).toBe("/login");
   });
 
-  it("logs out", async () => {
+  it("signs out", async () => {
     const { user, menu } = await openMenu({ signedIn: true });
     expect(menu.queryByRole("link", { name: "Sign in" })).not.toBeInTheDocument();
-    await user.click(menu.getByRole("button", { name: "Log out" }));
+    await user.click(menu.getByRole("button", { name: "Sign out" }));
     await vi.waitFor(() => expect(window.location.pathname).toBe("/login"));
   });
 

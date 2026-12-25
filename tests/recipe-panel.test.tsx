@@ -48,7 +48,7 @@ describe("recipe panel", () => {
     const panel = within(await screen.findByRole("dialog"));
     const specified = (text: string) => (_: string, element: Element | null) =>
       element?.tagName === "P" && element.textContent === text;
-    expect(panel.getByText("Triple Sec")).toBeInTheDocument();
+    expect(panel.getByText("Triple sec")).toBeInTheDocument();
     expect(panel.getByText(specified("Recipe specifies Cointreau"))).toBeInTheDocument();
 
     await user.click(panel.getByRole("link", { name: "Full recipe and credits" }));

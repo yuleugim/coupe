@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
 import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
+import { ErrorMessage } from "../components/ErrorMessage";
 import { NextIngredients } from "../components/NextIngredients";
 import { ShoppingList } from "../components/ShoppingList";
 import { useBar } from "../components/useBar";
@@ -33,7 +34,7 @@ export function BarPage() {
       )}
 
       <AddIngredientForm bar={bar} />
-      {bar.error && <p className="message message-error" role="alert">{bar.error}</p>}
+      {bar.error && <ErrorMessage>{bar.error}</ErrorMessage>}
       {bar.loading ? (
         <p>Loading your ingredients…</p>
       ) : (

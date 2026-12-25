@@ -1,7 +1,8 @@
 import { useDeferredValue, useEffect, useMemo, useState, type MouseEvent } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
-import { AddIngredientForm, BarIngredientList } from "../components/BarEditor";
+import { AddIngredientForm, BarIngredientList, CommonIngredients } from "../components/BarEditor";
+import { ErrorMessage } from "../components/ErrorMessage";
 import { HomeIntro } from "../components/HomeIntro";
 import { OwnNotes } from "../components/OwnNotes";
 import { RecipeCard } from "../components/RecipeCard";
@@ -44,6 +45,12 @@ export function SuggestionsPage() {
   const filteringByMarks = favoritesOnly || untriedOnly;
   const filtering = readyOnly || filteringByMarks || notes.length > 0;
   const filterMenu = useDropdown();
+  // Stays until they leave the page, so they can tap several. The introduction stays
+  // just as long, because without it the buttons would move away from the finger.
+  const [offersCommon, setOffersCommon] = useState(false);
+  if (isGuest && !offersCommon && !loading && !error && ingredients.length === 0) {
+    setOffersCommon(true);
+  }
 
   const panelRecipe = getRecipeById(getPanelRecipeId(location.state));
 
@@ -120,8 +127,9 @@ export function SuggestionsPage() {
     <section aria-labelledby="suggestions-title">
       {isGuest ? (
         <>
-          <HomeIntro />
+          <HomeIntro short={ingredients.length > 0 && !offersCommon} />
           <AddIngredientForm bar={bar} />
+          {offersCommon && <CommonIngredients bar={bar} />}
           {ingredients.length > 0 && (
             <>
               <BarIngredientList bar={bar} compact />
@@ -142,8 +150,8 @@ export function SuggestionsPage() {
         </div>
       )}
 
-      {error && <p className="message message-error" role="alert">{error}</p>}
-      {marksError && <p className="message message-error" role="alert">{marksError}</p>}
+      {error && <ErrorMessage>{error}</ErrorMessage>}
+      {marksError && <ErrorMessage>{marksError}</ErrorMessage>}
       {loading || (filteringByMarks && !marksReady && !marksError) ? (
         <p>Loading your suggestions…</p>
       ) : (
@@ -180,7 +188,6 @@ export function SuggestionsPage() {
             <FilterMenu
               filters={view}
               marksReady={marksReady}
-              foundCount={foundCount}
               dropdown={filterMenu}
               onChange={updateView}
             />

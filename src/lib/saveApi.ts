@@ -20,7 +20,7 @@ export async function saveChange(
 ): Promise<void> {
   const { data } = await client.auth.getSession();
   const token = data.session?.access_token;
-  if (!token) throw new Error("Your session is not available. Please log in again.");
+  if (!token) throw new Error("Your session is not available. Please sign in again.");
 
   let response: Response;
   try {
@@ -32,6 +32,6 @@ export async function saveChange(
   } catch {
     throw new Error(errorMessage);
   }
-  if (response.status === 401) throw new Error("Your session has expired. Please log in again.");
+  if (response.status === 401) throw new Error("Your session has expired. Please sign in again.");
   if (!response.ok) throw new SaveError(errorMessage, response.status);
 }

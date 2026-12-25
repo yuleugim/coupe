@@ -52,7 +52,6 @@ async function addIngredient(name: string) {
   const user = userEvent.setup();
   await user.type(await screen.findByRole("combobox", { name: "Add an ingredient" }), name);
   await user.click(screen.getByRole("option", { name }));
-  await user.click(screen.getByRole("button", { name: "Add" }));
 }
 
 describe("using Coupe without an account", () => {
@@ -130,8 +129,8 @@ describe("the home page", () => {
     expect(screen.getAllByRole("heading", homeTitle)).toHaveLength(1);
     expect(localStorage.getItem("coupe-guest")).toBeNull();
 
-    for (const name of ["Gin", "Campari", "Sweet Vermouth"]) await addIngredient(name);
-    expect(await findBarItems()).toEqual(["Campari", "Gin", "Sweet Vermouth"]);
+    for (const name of ["Gin", "Campari", "Sweet vermouth"]) await addIngredient(name);
+    expect(await findBarItems()).toEqual(["Campari", "Gin", "Sweet vermouth"]);
     const negroni = (await screen.findByRole("heading", { name: "Negroni" })).closest("article")!;
     expect(within(negroni).getByText("Ready to make")).toBeInTheDocument();
     expect(window.location.pathname).toBe("/");
@@ -154,6 +153,30 @@ describe("the home page", () => {
       const recipe = cocktails.find(({ name }) => name === textContent)!;
       expect(recipe.ingredients.map(({ normalizedName }) => normalizedName)).toContain("tea");
     }
+  });
+
+  it("offers common bottles on a first visit, and drops the introduction after it", async () => {
+    const user = userEvent.setup();
+    open("/");
+    const offered = await screen.findByRole("list", { name: "Or tap what you have:" });
+    expect(within(offered).getAllByRole("button").map((button) => button.textContent)).toEqual([
+      "+ Gin", "+ Vodka", "+ Light rum", "+ Bourbon whiskey", "+ Tequila blanco", "+ Sweet vermouth",
+    ]);
+
+    // The others stay where they are, to tap several.
+    const intro = () => document.querySelector(".home-intro")!;
+    await user.click(within(offered).getByRole("button", { name: "Add Light rum" }));
+    expect(await findBarItems()).toEqual(["Light rum"]);
+    expect(within(offered).getAllByRole("button")).toHaveLength(5);
+    await waitFor(() => expect(within(offered).getByRole("button", { name: "Add Bourbon whiskey" })).toHaveFocus());
+    expect(intro()).not.toHaveClass("home-intro-short");
+    expect(readGuestRecord().ingredients[0].name).toBe("Light Rum");
+
+    cleanup();
+    open("/");
+    expect(await findBarItems()).toEqual(["Light rum"]);
+    expect(intro()).toHaveClass("home-intro-short");
+    expect(screen.queryByText("Or tap what you have:")).not.toBeInTheDocument();
   });
 
   it("copies a new visitor's bar to their new account", async () => {
@@ -201,6 +224,26 @@ describe("the home page", () => {
   });
 });
 
+describe("script in index.html", () => {
+  const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
+  const script = html.match(/<script>([\s\S]*?)<\/script>/)![1];
+
+  it.each([
+    ["nothing", null, false],
+    ["damaged data", "{", false],
+    ["an empty bar", JSON.stringify({ ...savedAsGuest, ingredients: [] }), false],
+    ["a bar", JSON.stringify(savedAsGuest), true],
+  ])("knows whether to leave out the introduction with %s", (_what, saved, hasBar) => {
+    vi.stubGlobal("matchMedia", () => ({ matches: false }));
+    delete document.documentElement.dataset.hasBar;
+    if (saved) localStorage.setItem("coupe-guest", saved);
+    new Function(script)();
+    expect("hasBar" in document.documentElement.dataset).toBe(hasBar);
+    delete document.documentElement.dataset.hasBar;
+    vi.unstubAllGlobals();
+  });
+});
+
 describe("signing in after using Coupe without an account", () => {
   it("copies the bar, shopping list, and marks to an empty account and clears the browser", async () => {
     updateGuestRecord(() => savedAsGuest);
@@ -245,7 +288,7 @@ describe("signing in after using Coupe without an account", () => {
     updateGuestRecord(() => savedAsGuest);
     const mock = open("/bar", { session: mockSession, ...saved });
 
-    expect(await screen.findByRole("button", { name: "Log out" })).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: "Sign out" })).toBeInTheDocument();
     expect(mock.state.rows).toEqual(saved.rows ?? []);
     expect(mock.state.shopping).toEqual(saved.shopping ?? []);
     expect(mock.state.marks).toEqual(saved.marks ?? []);
@@ -265,7 +308,7 @@ describe("signing in after using Coupe without an account", () => {
     const user = userEvent.setup();
     updateGuestRecord(() => ({ ...savedAsGuest, active: false }));
     open("/bar", { session: mockSession });
-    await user.click(await screen.findByRole("button", { name: "Log out" }));
+    await user.click(await screen.findByRole("button", { name: "Sign out" }));
 
     expect(await screen.findByText(/A new account starts with the bar/)).toBeInTheDocument();
     await waitFor(() => expect(readGuestRecord().active).toBe(true));

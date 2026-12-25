@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef, type ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { getMixing, type MixingState } from "../lib/recipePanel";
 import type { Cocktail, CocktailIngredient } from "../lib/recipes";
+import { IngredientName } from "./IngredientName";
 import { useScreenAwake } from "./useScreenAwake";
 
 interface MixingViewProps {
@@ -101,9 +102,8 @@ function MixingView({ recipe, ingredients, details, stepsNote }: MixingViewProps
               <li key={index}>
                 <span>{shown.amount}</span>
                 <div>
-                  <strong>{ingredient.name}</strong>
+                  <IngredientName ingredient={ingredient} />
                   {ingredient.variant && <p>Recipe specifies {ingredient.variant}</p>}
-                  {ingredient.optional && <p>Optional</p>}
                   {shown.note && <p>{shown.note}</p>}
                 </div>
               </li>
