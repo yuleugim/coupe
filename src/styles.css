@@ -1902,7 +1902,7 @@ button {
   color: var(--accent);
 }
 
-.ingredients-heading {
+.recipe-section-heading {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1912,7 +1912,7 @@ button {
 }
 
 /* In the middle of the stepper beside it, with or without the reset below */
-.ingredients-heading > :first-child {
+.recipe-section-heading > :first-child {
   align-self: flex-start;
   margin: 0;
   line-height: 44px;
@@ -2045,7 +2045,7 @@ button {
 }
 
 /* Over the page behind it, which stays in place. The dialog itself scrolls. */
-html:has(.recipe-panel[open]) {
+html:has(.recipe-panel[open], .mixing-view[open]) {
   overflow: hidden;
   scrollbar-gutter: stable;
 }
@@ -2142,6 +2142,140 @@ html:has(.recipe-panel[open]) {
 
 .recipe-panel-footer .button {
   width: 100%;
+}
+
+/* Covers everything, and is read from the counter, so its text is large */
+.mixing-view {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--surface-raised);
+  color: var(--text);
+  overscroll-behavior: contain;
+  animation: fade-in 200ms ease-out;
+}
+
+.mixing-view[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.mixing-header,
+.mixing-body,
+.mixing-footer {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 14px 20px;
+}
+
+.mixing-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: max(14px, env(safe-area-inset-top));
+}
+
+.mixing-header h2 {
+  margin: 0;
+  font-size: 22px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.mixing-header .button {
+  flex: none;
+}
+
+.mixing-body {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  gap: 28px;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.mixing-body .eyebrow {
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.mixing-step {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.mixing-step-long {
+  font-size: 22px;
+}
+
+.mixing-ingredients {
+  margin: 0;
+  padding: 0;
+  font-size: 19px;
+  list-style: none;
+}
+
+.mixing-ingredients li {
+  display: grid;
+  grid-template-columns: minmax(84px, 26%) minmax(0, 1fr);
+  gap: 14px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.mixing-ingredients li > span {
+  color: var(--accent-strong);
+  font-family: var(--label);
+  font-weight: 700;
+}
+
+.mixing-ingredients p,
+.mixing-details {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.mixing-details {
+  display: grid;
+  gap: 4px;
+}
+
+.mixing-details strong {
+  color: var(--accent);
+}
+
+.mixing-footer {
+  display: flex;
+  gap: 12px;
+  padding-bottom: max(14px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+
+/* Easy to hit with a wet hand */
+.mixing-footer .button {
+  flex: 1;
+  min-height: 60px;
+  font-size: 17px;
+}
+
+.mixing-footer .button + .button {
+  flex: 2;
+}
+
+.mixing-footer .button[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.45;
 }
 
 @media (max-width: 960px) {

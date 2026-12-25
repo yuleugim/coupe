@@ -50,7 +50,15 @@ The control next to a recipe's ingredients changes how many servings the amounts
 - Ranges in notes scale too. Other amounts in notes, and numbered garnishes of a punch, say how many servings they are for. Steps don't change, and a line under them says so when they give amounts.
 - Bar Assistant doesn't say how many servings its recipes make. A recipe that pours more than 600 ml without saying so counts **batches** instead, because "1 serving" would be wrong.
 
-The number is not saved. It lasts from the recipe panel to the full page, and starts over once another recipe opens. The recipes' files have no control, so they say what the recipe makes instead.
+The number is not saved. It lasts from the recipe panel to the full page and the mixing view, and starts over once another recipe opens. The recipes' files have no control, so they say what the recipe makes instead.
+
+## Mixing view
+
+**Start mixing**, next to a recipe's steps, fills the screen with one step at a time in large text. The amounts are below each step, for the servings and measurements that were chosen, because most steps only say "all of the ingredients". Buttons at the bottom go to the next step and back.
+
+The screen stays on while the view is open, through the browser's Screen Wake Lock. The browser lets go of it whenever people switch to another app, so `src/components/useScreenAwake.ts` asks again when they return. A phone can refuse, for example to save battery, and older browsers can't do it at all. A line in the view then says that the screen may turn off.
+
+The view is a step in the browser's history, so Back closes it. The step and the servings are kept there too, because phones reload pages that were in the background. Nothing is saved to the account or local storage.
 
 ## Hosting
 

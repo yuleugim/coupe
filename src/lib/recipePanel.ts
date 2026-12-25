@@ -9,12 +9,19 @@ export interface PanelState {
   panelRecipe?: string;
 }
 
-const readState = (state: unknown) => state as Partial<PanelState & RecipePageState> | null;
+// The mixing view over a recipe, whether that is in a panel or on its own page.
+export interface MixingState {
+  mixing: { step: number; servings: number };
+}
+
+const readState = (state: unknown) =>
+  state as Partial<PanelState & RecipePageState & MixingState> | null;
 
 export const getPanelRecipeId = (state: unknown) => readState(state)?.panelRecipe;
 export const getPanelIngredient = (state: unknown) => readState(state)?.panelIngredient;
+export const getMixing = (state: unknown) => readState(state)?.mixing;
 export const hasPanel = (state: unknown) =>
-  Boolean(getPanelRecipeId(state) ?? getPanelIngredient(state));
+  Boolean(getPanelRecipeId(state) ?? getPanelIngredient(state) ?? getMixing(state));
 
 // What a recipe page knows about the page and panel it was opened from.
 export interface RecipePageState {

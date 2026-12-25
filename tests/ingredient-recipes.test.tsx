@@ -1,5 +1,6 @@
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import data from "../src/data/ingredient-recipes.json";
 import { RecipeBasics } from "../src/components/RecipeBasics";
@@ -37,7 +38,7 @@ describe("ingredient recipes", () => {
 
 describe("make your own, under an ingredient", () => {
   it("fits a short recipe in the subtitle", () => {
-    render(<RecipeBasics recipe={drinkWith("Honey syrup")} heading="h2" />);
+    render(<RecipeBasics recipe={drinkWith("Honey syrup")} heading="h2" />, { wrapper: MemoryRouter });
     expect(screen.getByText("Make your own:").parentElement).toHaveTextContent(
       "Make your own: Stir honey and water at your desired ratio, such as 1:1 or 2:1, over low heat until smooth. Let it cool.",
     );
@@ -45,7 +46,7 @@ describe("make your own, under an ingredient", () => {
   });
 
   it("opens a longer recipe with amounts, steps, warnings, and credits", async () => {
-    render(<RecipeBasics recipe={drinkWith("Orgeat syrup")} heading="h2" />);
+    render(<RecipeBasics recipe={drinkWith("Orgeat syrup")} heading="h2" />, { wrapper: MemoryRouter });
     const summary = screen.getByText("Full instructions");
     const details = summary.closest("details")!;
     expect(details).not.toHaveAttribute("open");
@@ -57,7 +58,7 @@ describe("make your own, under an ingredient", () => {
   });
 
   it("links to the source of a recipe Coupe didn't write", () => {
-    render(<RecipeBasics recipe={drinkWith("Lime cordial")} heading="h2" />);
+    render(<RecipeBasics recipe={drinkWith("Lime cordial")} heading="h2" />, { wrapper: MemoryRouter });
     expect(screen.getByText("Indexotica (AGPL-3.0)")).toHaveAttribute(
       "href",
       "https://github.com/sboudrias/cocktails/blob/main/packages/data/data/ingredients/syrup/lime-cordial.json",
@@ -65,7 +66,7 @@ describe("make your own, under an ingredient", () => {
   });
 
   it("shows nothing for an ingredient to buy", () => {
-    render(<RecipeBasics recipe={drinkWith("Falernum")} heading="h2" />);
+    render(<RecipeBasics recipe={drinkWith("Falernum")} heading="h2" />, { wrapper: MemoryRouter });
     expect(screen.queryByText("Make your own:")).not.toBeInTheDocument();
   });
 

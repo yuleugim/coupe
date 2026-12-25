@@ -30,6 +30,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Filters:** Ready to make, Favorites, Not tried, and the 14 tasting notes. A cocktail has to pass every filter that is on and have every note that is picked, so each choice narrows the list, and the menu says so above the notes. Notes count whether the source gives them or they are estimated. They are in one menu next to Sort by, which stays open to pick several and closes with Escape, its button, or a click outside. The closed menu counts the filters that are on, and each shows under it with a button to remove it. Cards show up to three notes, picked ones first. Ready to make follows the matching module, and with an empty bar the page asks for ingredients instead.
 - **What to get next:** My bar names the three ingredients that would each make the most new cocktails ready. It uses the matching module's rules, substitutes included, so the number is what people get after adding one. Choosing one adds nothing to the bar: it opens a panel with those cocktails, on the same cards as the suggestions, and a card opens its recipe in the same panel. Each is a step in the browser's history, so Back goes from the recipe to the list and then closes the panel, while the close button closes it at once. Equal ingredients are ordered by how many other cocktails also need them. Homemade ingredients are included, with how to make them. An empty bar gets no suggestions, because almost no cocktail has a single ingredient.
 - **Recipe panel:** Clicking a suggestion opens the recipe over the list, so people keep their place. The panel leaves out attributions, references, and recipe data, and links to the full page for them. Cards still link to the recipe pages, for search engines and for opening in a new tab. The open panel is a step in the browser's history, so Back closes it, and the address stays that of the list.
+- **Mixing view:** Shows one step at a time with the amounts under it, instead of one long page, so that there is little to scroll with wet hands. It opens over the panel or the full page, and its place is kept in the browser's history like that of the panels. See [Mixing view](website.md#mixing-view).
 - **Scroll position:** Pages open at their top, and going back or reloading returns to where the page was left. Coupe does this itself, because the browser scrolls before a page has loaded its content. Positions are kept in session storage, for one tab.
 - **Homemade ingredients:** Coupe suggests making 18 ingredients instead of buying them, as a subtitle under the ingredient. It doesn't affect matching, because few people make an ingredient for a single drink: once made, it goes in the bar like a bought one. See [Ingredients to make at home](recipe-data.md#ingredients-to-make-at-home).
 - **Tasting notes:** Estimated from each drink's ingredients when the data is built, wherever the source gives none. No openly licensed collection of tasting notes was found, and writing them by hand would leave out new recipes. Estimates are marked in the data and on the recipe page. See [Tasting notes](recipe-data.md#tasting-notes).
@@ -65,6 +66,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `ShoppingList.tsx` — the list on My bar, and the buttons that add to it. `useBar.ts` loads and saves it with the bar.
   - `OwnNotes.tsx` — a person's rating and note on a recipe. `useRecipeMarks.ts` loads and saves them with the other marks.
   - `RecipePanel.tsx` — the panel that shows a recipe over the suggestions. `RecipeBasics.tsx` is the part it shares with the full page.
+  - `MixingView.tsx` — the steps in large text while making the drink. `useScreenAwake.ts` keeps the screen on.
   - `TastingNotes.tsx` — the notes on cards and recipes, and which are estimated.
   - `SuggestionFilters.tsx` — the menu of filters, and the ones that are on.
   - `useDropdown.ts` — opens and closes the filter menu and the settings.
@@ -86,7 +88,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `nextIngredients.ts` — which ingredients would make the most new cocktails ready.
 - `ingredientRecipes.ts` — how to make an ingredient at home.
 - `suggestions.ts` — search, filters, and sorting on the suggestions page.
-- `recipePanel.ts` — what the browser's history keeps about an open panel, and which clicks open it.
+- `recipePanel.ts` — what the browser's history keeps about an open panel or mixing view, and which clicks open it.
 - `scrollPositions.ts` — keeps scroll positions for the tab.
 - `savedData.ts` — one interface for a bar, a shopping list, and marks, kept in an account or in the browser.
 - `bar.ts`, `shoppingList.ts`, and `recipeMarks.ts` — an account's ingredients, its shopping list, and its tried and favorite marks, ratings, and notes.

@@ -11,6 +11,7 @@ import {
 } from "../lib/servings";
 import { MakeYourOwn } from "./MakeYourOwn";
 import { glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
+import { Mixing } from "./MixingView";
 import { ServingsControl } from "./ServingsControl";
 import { useMeasures } from "./useMeasures";
 
@@ -67,6 +68,17 @@ function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
     { label: "Makes", value: !inBrowser && recipe.servings && countServings(recipe.servings, "serving") },
   ].filter(({ value }) => value && value !== unspecified);
 
+  function stepsNote(steps: string[]): string | null {
+    if (scaled && stepsGiveAmounts(steps)) {
+      const counted = size.counts === "batch" ? "batches" : "servings";
+      return `Amounts in the steps are as the source wrote them, and don't change with the ${counted}.`;
+    }
+    return stepsUseOtherMeasures(steps, measures)
+      ? "Amounts in the steps are as the source wrote them."
+      : null;
+  }
+  const note = stepsNote(recipe.steps);
+
   return (
     <>
       <div className="recipe-meta">
@@ -76,7 +88,7 @@ function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
       </div>
 
       <section aria-labelledby="ingredients-title">
-        <div className="ingredients-heading">
+        <div className="recipe-section-heading">
           <Heading id="ingredients-title">Ingredients</Heading>
           {inBrowser && <ServingsControl size={size} servings={servings} onChange={setServings} />}
         </div>
@@ -106,19 +118,23 @@ function Basics({ recipe, heading: Heading, missing }: RecipeBasicsProps) {
       </section>
 
       <section aria-labelledby="steps-title">
-        <Heading id="steps-title">Steps</Heading>
+        <div className="recipe-section-heading">
+          <Heading id="steps-title">Steps</Heading>
+          {inBrowser && (
+            <Mixing
+              recipe={recipe}
+              servings={servings}
+              onRestoreServings={setServings}
+              ingredients={ingredients}
+              details={details.filter(({ label }) => label !== "Preparation")}
+              stepNote={(step) => stepsNote([step])}
+            />
+          )}
+        </div>
         <ol className="recipe-steps">
           {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
         </ol>
-        {scaled && stepsGiveAmounts(recipe.steps) ? (
-          <p className="steps-note">
-            Amounts in the steps are as the source wrote them, and don't change with the {
-              size.counts === "batch" ? "batches" : "servings"
-            }.
-          </p>
-        ) : stepsUseOtherMeasures(recipe.steps, measures) && (
-          <p className="steps-note">Amounts in the steps are as the source wrote them.</p>
-        )}
+        {note && <p className="steps-note">{note}</p>}
       </section>
 
       {recipe.description && (
