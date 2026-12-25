@@ -1,0 +1,38 @@
+# Coupe's feedback button opens this form by its file name; see src/lib/feedback.ts.
+name: Feedback
+description: Share an idea, report a problem, or point out a mistake in a recipe.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve Coupe! What you write here is public, so please leave out personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - An idea
+        - Something isn't working
+        - A mistake in a recipe
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: If something isn't working, say what you did and what happened. You can add screenshots here.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Page or cocktail
+      description: Optional. Where in Coupe did you notice this?
+      placeholder: My bar, or Negroni
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: Optional. This helps when something looks wrong or isn't working.
+      placeholder: iPhone with Safari

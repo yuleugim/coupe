@@ -275,7 +275,8 @@ a:hover {
   padding: 0;
 }
 
-.icon-button svg {
+.icon-button svg,
+.feedback-button svg {
   flex: none;
   width: 20px;
   height: 20px;
@@ -493,6 +494,16 @@ a:hover {
 
 .app-footer p + p {
   margin-top: 6px;
+}
+
+/* Below the menus, which open over it. Beside the content where there is room. */
+.button.feedback-button {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 5;
+  gap: 8px;
+  box-shadow: var(--panel-shadow);
 }
 
 .login-notice {
@@ -2136,13 +2147,16 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 
 .recipe-panel-footer {
   bottom: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
   margin-top: auto;
   padding-bottom: max(14px, env(safe-area-inset-bottom));
   border-top: 1px solid var(--line);
 }
 
-.recipe-panel-footer .button {
-  width: 100%;
+.recipe-panel-footer .button:not(.icon-button) {
+  flex: 1;
 }
 
 /* Covers everything, and is read from the counter, so its text is large */
@@ -2247,6 +2261,29 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 
 .mixing-steps li::marker {
   color: var(--accent);
+}
+
+/* The button's words would reach over the content here, so only its icon shows.
+   The page ends lower, so what is under the button can be scrolled clear of it. */
+@media (max-width: 1440px) {
+  html {
+    scroll-padding-bottom: 76px;
+  }
+
+  .button.feedback-button {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+
+  .feedback-button span {
+    display: none;
+  }
+
+  .app-footer,
+  .app-main:last-child {
+    padding-bottom: 80px;
+  }
 }
 
 @media (max-width: 960px) {

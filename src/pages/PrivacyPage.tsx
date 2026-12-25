@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { FeedbackButton } from "../components/FeedbackButton";
 import { usePageTitle } from "../components/usePageTitle";
 import { pages } from "../lib/pages";
 
@@ -95,6 +96,7 @@ export function PrivacyPage() {
           <Link to="/">Go to Coupe</Link>
         </p>
       </article>
+      <FeedbackButton />
     </main>
   );
 }

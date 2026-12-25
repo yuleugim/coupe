@@ -32,6 +32,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - **Recipe panel:** Clicking a suggestion opens the recipe over the list, so people keep their place. The panel leaves out attributions, references, and recipe data, and links to the full page for them. Cards still link to the recipe pages, for search engines and for opening in a new tab. The open panel is a step in the browser's history, so Back closes it, and the address stays that of the list.
 - **Recipe controls:** Everything to press is together above the recipe, in the panel and on the full page: Start mixing, Tried, and Favorite in one row, then the servings, what is missing with its button for the shopping list, and the rating and note. Only the link to the full recipe stays at the bottom of the panel. The tasting notes are beside the name.
 - **Mixing view:** One page with everything needed to make the drink, instead of a screen for each step, so nothing has to be tapped along the way. It opens over the panel or the full page, and is a step in the browser's history like the panels. See [Mixing view](website.md#mixing-view).
+- **Feedback:** A link to an issue form on GitHub, instead of a form in Coupe. It needs no endpoint, access token, or spam protection, and people can be answered there. The cost is that they need a GitHub account and that feedback is public. See [Feedback](website.md#feedback).
 - **Scroll position:** Pages open at their top, and going back or reloading returns to where the page was left. Coupe does this itself, because the browser scrolls before a page has loaded its content. Positions are kept in session storage, for one tab.
 - **Homemade ingredients:** Coupe suggests making 18 ingredients instead of buying them, as a subtitle under the ingredient. It doesn't affect matching, because few people make an ingredient for a single drink: once made, it goes in the bar like a bought one. See [Ingredients to make at home](recipe-data.md#ingredients-to-make-at-home).
 - **Tasting notes:** Estimated from each drink's ingredients when the data is built, wherever the source gives none. No openly licensed collection of tasting notes was found, and writing them by hand would leave out new recipes. Estimates are marked in the data, but not on the site. See [Tasting notes](recipe-data.md#tasting-notes).
@@ -75,6 +76,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `NextIngredients.tsx` — what to get next on My bar, and the panel with what an ingredient unlocks.
   - `RecipeCard.tsx` — a cocktail's card, on the suggestions page and in that panel.
   - `SidePanel.tsx` — the panel itself: opening, closing, and keeping its scroll position.
+  - `FeedbackButton.tsx` — the link to the feedback form, on every page and in the panels.
   - `ScrollPosition.tsx` — opens pages at their top and returns to where they were left.
   - `RecipeIcon.tsx` — an icon for each preparation and glass. A test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `src/styles.css` — all styles, with the themes at the top.
@@ -103,6 +105,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `measures.ts` — converts amounts to metric or imperial, and saves which one is chosen.
 - `servings.ts` — scales amounts to a number of servings.
 - `deviceSettings.ts` — reads and saves settings that stay in this browser.
+- `feedback.ts` — the address of the feedback form on GitHub.
 - `sourceCode.ts` — the link to Coupe's source code.
 
 ### Worker and database

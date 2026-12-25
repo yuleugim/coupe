@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
+import { FeedbackButton } from "./FeedbackButton";
 
 interface SidePanelProps {
   title: string;
@@ -105,7 +106,10 @@ export function SidePanel({
           </button>
         </header>
         <div className="recipe-panel-body">{children}</div>
-        {footer && <footer className="recipe-panel-footer">{footer}</footer>}
+        <footer className="recipe-panel-footer">
+          {footer}
+          <FeedbackButton inPanel />
+        </footer>
       </div>
     </dialog>
   );

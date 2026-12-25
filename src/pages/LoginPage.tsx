@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
+import { FeedbackButton } from "../components/FeedbackButton";
 import { LicenseNotice } from "../components/LicenseNotice";
 import { usePageTitle } from "../components/usePageTitle";
 import { hasGuestData } from "../lib/guestStorage";
@@ -112,6 +113,7 @@ export function LoginPage() {
         <LicenseNotice />
         <p><Link to="/privacy">Privacy policy</Link></p>
       </footer>
+      <FeedbackButton />
     </main>
   );
 }

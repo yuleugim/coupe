@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useAuth } from "../components/AuthProvider";
+import { FeedbackButton } from "../components/FeedbackButton";
 import { usePageTitle } from "../components/usePageTitle";
 import { findAgent, type KnownAgent } from "../lib/agents";
 import { leaveSite } from "../lib/leaveSite";
@@ -163,6 +164,7 @@ export function ConnectPage() {
           </>
         )}
       </section>
+      <FeedbackButton />
     </main>
   );
 }

@@ -1,6 +1,7 @@
 import { Suspense, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "./AuthProvider";
+import { FeedbackButton } from "./FeedbackButton";
 import { HomeIntro } from "./HomeIntro";
 import { LicenseNotice } from "./LicenseNotice";
 import { Settings } from "./Settings";
@@ -61,6 +62,7 @@ export function Layout() {
         >
           <Outlet />
         </Suspense>
+        <FeedbackButton />
       </main>
       <footer className="app-footer">
         <p>Recipe data and attribution are provided by the sources linked on each recipe.</p>

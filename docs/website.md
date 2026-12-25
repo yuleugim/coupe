@@ -60,6 +60,16 @@ The screen stays on while the view is open, through the browser's Screen Wake Lo
 
 The view is a step in the browser's history, so Back closes it. The servings are kept there too, because phones reload pages that were in the background. Nothing is saved to the account or local storage.
 
+## Feedback
+
+The feedback button opens a form on GitHub, in a new tab. People need a GitHub account, and what they send is a public issue in their own name. Coupe fills nothing in for them.
+
+- `.github/ISSUE_TEMPLATE/feedback.yml` is the form. GitHub reads it from `main`, so a change shows once it is pushed there. `src/lib/feedback.ts` holds the address, which has the file's name in it.
+- The button floats in the lower right corner of every page. Up to 1440 pixels wide it is only an icon, because its words would reach over the content, and pages end lower so that everything can be scrolled clear of it. Menus open over it.
+- Panels cover the page, so they have the button in their footer, next to **Full recipe and credits**. The mixing view has none, to keep it clear while making a drink.
+
+A new page outside `src/components/Layout.tsx` needs a `FeedbackButton` inside its `<main>`.
+
 ## Hosting
 
 Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrangler.jsonc` sets how addresses are answered:
