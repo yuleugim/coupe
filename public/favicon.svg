@@ -2,7 +2,7 @@
   <rect width="24" height="24" rx="5" fill="#e5a244" />
   <path
     d="M3.5 5h17c0 4.5-4 7-8.5 7s-8.5-2.5-8.5-7ZM12 12v8.5M8 20.5h8"
-    transform="translate(12 12) scale(0.86) translate(-12 -12.75)"
+    transform="translate(12 13.2) scale(0.86) translate(-12 -12.75)"
     fill="none"
     stroke="#2a160c"
     stroke-width="2"

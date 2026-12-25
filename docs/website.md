@@ -97,7 +97,7 @@ To take the service worker away again, keep serving a `/sw.js` that deletes the 
 
 `npm run dev` has no service worker. To try it, run `npm run build` and `npx wrangler dev`, and install Coupe from `http://localhost:8787`.
 
-The icons in `public/manifest.webmanifest` are drawn from `favicon.svg`. The maskable one has a smaller glass and no rounded corners, because Android cuts it to its own shape.
+The icons in `public/manifest.webmanifest` are drawn from `favicon.svg`. The glass sits a little below the middle, because its wide bowl makes it look too high otherwise. The maskable one has a smaller glass and no rounded corners, because Android cuts it to its own shape.
 
 ## Feedback
 
