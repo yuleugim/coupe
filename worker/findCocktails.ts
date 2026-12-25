@@ -3,12 +3,19 @@ import { rankCocktails, toCanonicalName, type MatchableIngredient } from "../src
 import { recipeUrl } from "./agentRecipe";
 import { readIngredients, type OwnedIngredient } from "./readIngredients";
 import type { IndexedRecipe } from "./recipeIndex";
+import {
+  describeFilters,
+  filterRecipes,
+  rankByTaste,
+  type SearchFilters,
+} from "./searchFilters";
 import { makeSimpleSyrup, type MakeFirst } from "./simpleSyrup";
 
 export interface CocktailSearch {
   ingredients: string[];
   maxMissing: number;
   limit: number;
+  filters?: SearchFilters;
 }
 
 interface SavedName {
@@ -75,13 +82,28 @@ function getNotes(matches: LooseMatch[]): string[] {
   );
 }
 
-function searchBar(bar: ReadonlyMap<string, OwnedIngredient>, maxMissing: number, limit: number) {
-  const matches = rankCocktails({ recipes }, [...bar.keys()]).filter(
+// An estimated note is Coupe's guess from the ingredients.
+const describeTaste = ({ notes = [], estimatedNotes = [] }: IndexedRecipe) => ({
+  tasting_notes: notes,
+  estimated_notes: estimatedNotes,
+});
+
+function searchBar(
+  bar: ReadonlyMap<string, OwnedIngredient>,
+  maxMissing: number,
+  limit: number,
+  filters?: SearchFilters,
+) {
+  const filtered = filters && filterRecipes(recipes, filters);
+  const filterNotes = new Map(filtered?.map(({ recipe, notes }) => [recipe.id, notes]));
+  const searched = filtered?.map(({ recipe }) => recipe) ?? recipes;
+  const matches = rankCocktails({ recipes: searched }, [...bar.keys()]).filter(
     ({ missingRequired }) => missingRequired.length <= maxMissing,
   );
   const ready = matches.filter((match) => match.ready);
 
   return {
+    ...(filters && { filters: describeFilters(filters) }),
     can_make: ready.length,
     can_make_after_making_syrup: ready.filter(({ recipe }) =>
       findLooseMatches(recipe, bar).some(needsSyrup),
@@ -96,20 +118,43 @@ function searchBar(bar: ReadonlyMap<string, OwnedIngredient>, maxMissing: number
         uses: getUses(recipe, bar),
         missing: missingRequired,
         make_first: getMakeFirst(looseMatches),
-        notes: getNotes(looseMatches),
+        notes: [...getNotes(looseMatches), ...(filterNotes.get(recipe.id) ?? [])],
+        ...(filters && describeTaste(recipe)),
       };
     }),
   };
 }
 
-export function findCocktails({ ingredients, maxMissing, limit }: CocktailSearch) {
+export function findCocktails({ ingredients, maxMissing, limit, filters }: CocktailSearch) {
   const { bar, ...reading } = readIngredients(ingredients);
-  return { ...reading, ...searchBar(bar, maxMissing, limit) };
+  return { ...reading, ...searchBar(bar, maxMissing, limit, filters) };
+}
+
+// For someone who says what they feel like, but not what they have.
+export function findCocktailsByTaste(filters: SearchFilters, limit: number) {
+  const found = rankByTaste(filterRecipes(recipes, filters), filters.tastingNotes);
+  return {
+    filters: describeFilters(filters),
+    found: found.length,
+    cocktails: found.slice(0, limit).map(({ recipe, notes }) => ({
+      id: recipe.id,
+      name: recipe.name,
+      url: recipeUrl(recipe.id),
+      ingredients: [...new Set(recipe.ingredients.map(({ normalizedName }) => normalizedName))],
+      notes,
+      ...describeTaste(recipe),
+    })),
+  };
 }
 
 // Saved ingredients are exact, so they match as they do on the site. The one
 // addition is that sugar can become simple syrup.
-export function findCocktailsForBar(saved: SavedName[], maxMissing: number, limit: number) {
+export function findCocktailsForBar(
+  saved: SavedName[],
+  maxMissing: number,
+  limit: number,
+  filters?: SearchFilters,
+) {
   const bar = new Map(
     saved.map(({ name, normalized_name }) => [
       // A bar can hold a brand that has since been merged.
@@ -120,5 +165,5 @@ export function findCocktailsForBar(saved: SavedName[], maxMissing: number, limi
   if (bar.has("sugar") && !bar.has("simple syrup")) {
     bar.set("simple syrup", { said: bar.get("sugar")!.said, exact: false });
   }
-  return searchBar(bar, maxMissing, limit);
+  return searchBar(bar, maxMissing, limit, filters);
 }

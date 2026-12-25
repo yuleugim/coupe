@@ -30,7 +30,7 @@ for (const { normalizedName, aliases } of ingredientCatalog.ingredients) {
   }
 }
 
-function lookUp<T>(entries: Record<string, T>, word: string): T | undefined {
+export function lookUp<T>(entries: Record<string, T>, word: string): T | undefined {
   return Object.hasOwn(entries, word) ? entries[word] : undefined;
 }
 

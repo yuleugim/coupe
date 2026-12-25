@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { cocktails } from "../src/lib/recipes";
+import { cocktails, tastingNoteNames } from "../src/lib/recipes";
 import { toAgentRecipe } from "../worker/agentRecipe";
 import worker from "../worker/index";
 
@@ -74,6 +74,41 @@ describe("endpoint for AI agents", () => {
     });
     expect(data.can_make).toBe(data.cocktails.length);
     expect(data.cocktails.map(({ id }: { id: string }) => id)).toContain("mojito");
+  });
+
+  it("answers \"a smoky sour without egg white\" without a list or a login", async () => {
+    const { data } = await callTool("find_cocktails", {
+      tasting_notes: ["Smoky", "Citrusy"],
+      must_include: ["lemon or lime"],
+      leave_out: ["egg white"],
+      limit: 25,
+    });
+    expect(data.filters.leave_out[0].counted_as).toContain("egg white");
+    expect(data.found).toBeGreaterThan(25);
+    expect(data.cocktails).toHaveLength(25);
+    expect(data.cocktails.map(({ id }: { id: string }) => id)).toContain("penicillin");
+    for (const { ingredients, tasting_notes, estimated_notes } of data.cocktails) {
+      expect(ingredients).not.toContain("egg white");
+      expect(ingredients.some((name: string) => /lemon|lime/.test(name))).toBe(true);
+      expect([...tasting_notes, ...estimated_notes]).toEqual(expect.arrayContaining(["Smoky", "Citrusy"]));
+    }
+  });
+
+  it("lists the tasting notes, and explains how to turn a sentence into filters", async () => {
+    const { result } = await request("tools/list");
+    for (const name of ["find_cocktails", "find_cocktails_for_my_bar"]) {
+      const tool = result.tools.find((item: { name: string }) => item.name === name);
+      expect(tool.inputSchema.properties.tasting_notes.items.enum).toEqual(tastingNoteNames);
+      expect(tool.inputSchema.required ?? []).not.toContain("ingredients");
+      expect(tool.description).toMatch(/estimated by Coupe/);
+    }
+  });
+
+  it("explains a filter it can't use, and a search for nothing", async () => {
+    const unknown = await callTool("find_cocktails", { leave_out: ["motor oil"] });
+    expect(unknown).toMatchObject({ isError: true, text: expect.stringContaining('"motor oil"') });
+    expect((await callTool("find_cocktails", {})).text).toMatch(/Give ingredients, tasting_notes/);
+    expect((await callTool("find_cocktails", { tasting_notes: ["Sour"] })).isError).toBe(true);
   });
 
   it("tells agents to have the person turn sugar into syrup first", async () => {

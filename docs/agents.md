@@ -14,11 +14,11 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 
 | Tool | What it does | Needs an account |
 | --- | --- | --- |
-| `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use something from the list, fewest missing first | No |
+| `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use something from the list, fewest missing first. Can also filter by tasting note and by what a cocktail must or must not include, with or without a list | No |
 | `get_recipe` | Takes a recipe id and returns the full recipe with its credits | No |
 | `suggest_next_ingredients` | Takes a list of ingredients and returns those that would each make the most new cocktails ready | No |
 | `get_my_bar` | Lists the bar saved in the person's account | Yes |
-| `find_cocktails_for_my_bar` | Like `find_cocktails`, with the saved bar | Yes |
+| `find_cocktails_for_my_bar` | Like `find_cocktails`, with the saved bar and the same filters | Yes |
 | `suggest_next_ingredients_for_my_bar` | Like `suggest_next_ingredients`, with the saved bar | Yes |
 | `add_to_my_bar` | Adds up to 10 ingredients | Yes |
 | `remove_from_my_bar` | Removes up to 5 ingredients | Yes |
@@ -32,6 +32,11 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 The tools without an account only read the public recipes. Every answer links to `VITE_SOURCE_CODE_URL`, as the AGPL asks. The tools are in `worker/mcp.ts`.
 
 - **Loose wording:** agents pass on what people say, so `worker/ingredientWords.ts` lets broad words such as "rum" cover the common types. `find_cocktails` says how it read every ingredient. To change what a word covers, edit that file. The site doesn't use it, because people pick exact ingredients there.
+- **Searching by taste:** both searches take `tasting_notes`, `must_include`, and `leave_out`, and a cocktail has to pass them all. The agent turns "a smoky sour without egg white" into those; Coupe doesn't read the sentence. `find_cocktails` also works with only filters. It then searches every cocktail and puts those first whose source gives the tasting notes. The code is in `worker/searchFilters.ts`.
+- **Tasting notes:** the same ones as on the site, and the answer keeps the source's notes apart from [Coupe's estimates](recipe-data.md). There is no note for sour, so the tool tells agents to use Citrusy and "lemon or lime".
+- **Words in filters:** a word covers every ingredient with that word in its name, which is more than in a list of what someone has: "rum" includes overproof rum, and "pineapple" the juice. `filterWords`, `otherThings`, and `madeWith` in `worker/ingredientWords.ts` hold the exceptions, such as groups like "nuts" and "dairy". Leaving out egg white also leaves out whole eggs. A new ingredient that belongs to a group has to be added there by hand.
+- **Leaving out:** a cocktail stays when the ingredient is optional or the recipe allows a substitute, and its `notes` say what to do. Only the listed ingredients are checked, not garnishes, steps, or what a liqueur contains, so the tool tells agents to say that when it is about an allergy.
+- **Unknown words in filters:** the whole search is refused, because ignoring the word would return drinks with something the person doesn't want.
 - **Sugar and simple syrup:** sugar counts as simple syrup, but every affected drink says that the person has to make the syrup first, and how.
 - **What a cocktail uses:** a search lists under `uses` which of the person's ingredients go into each cocktail, in the person's own words or as they are named in their bar.
 - **What to get next:** the suggestions come from `src/lib/nextIngredients.ts`, which My bar also uses, so a saved bar gets the same numbers in both places. Because of that, sugar doesn't count as simple syrup here. When syrup is suggested to someone with sugar, the answer says how to make it. These are tools of their own, so searches don't spend time on them, and there are two because only one needs a login.

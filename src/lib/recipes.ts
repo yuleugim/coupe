@@ -3,6 +3,7 @@ import { isAlwaysAvailable } from "./alwaysAvailable";
 import { ingredientCatalog, normalizeIngredientName } from "./ingredients";
 
 export { ingredientCatalog, normalizeIngredientName };
+export { tastingNoteNames } from "./tastingNotes";
 export type { CanonicalIngredient, IngredientCatalog } from "./ingredients";
 
 // How the data says that a source doesn't give a value.
@@ -54,24 +55,6 @@ export interface RecipeReference {
   detail: string | null;
   url: string | null;
 }
-
-// Every note a recipe can have, in the order people pick from.
-export const tastingNoteNames = [
-  "Citrusy",
-  "Fruity",
-  "Tropical",
-  "Sweet",
-  "Bitter",
-  "Herbal",
-  "Spicy",
-  "Smoky",
-  "Floral",
-  "Nutty",
-  "Creamy",
-  "Coffee",
-  "Savory",
-  "Boozy",
-];
 
 export interface TastingNote {
   name: string;

@@ -176,6 +176,24 @@ describe("reading a saved bar", () => {
     expect(cocktails).toContainEqual(expect.objectContaining({ id: "negroni", notes: [], make_first: [] }));
   });
 
+  it("filters what the bar can make by taste and ingredient", async () => {
+    fillBar("mezcal", "lime juice", "agave syrup", "triple sec", "gin", "campari", "sweet vermouth");
+    const { filters, cocktails } = await call("find_cocktails_for_my_bar", {
+      max_missing: 0,
+      limit: 25,
+      tasting_notes: ["Smoky", "Citrusy"],
+      must_include: ["lemon or lime"],
+      leave_out: ["egg white"],
+    });
+    expect(filters.tasting_notes).toEqual(["Smoky", "Citrusy"]);
+    expect(cocktails.length).toBeGreaterThan(0);
+    for (const { missing, uses } of cocktails) {
+      expect(missing).toEqual([]);
+      expect(uses).toContain("Lime juice");
+    }
+    expect(await call("find_cocktails_for_my_bar", { leave_out: ["motor oil"] })).toEqual({ isError: true });
+  });
+
   it("says what each cocktail uses under its saved name, even a brand that was merged", async () => {
     fillBar("tequila blanco", "cointreau", "lime juice", "gin");
     bar[1].name = "Cointreau";

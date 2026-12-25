@@ -3,6 +3,7 @@ import { z } from "zod";
 import { recipeIds } from "virtual:saveable-items";
 import { siteAddress } from "../src/lib/pages";
 import { sourceCodeUrl } from "../src/lib/sourceCode";
+import { tastingNoteNames } from "../src/lib/tastingNotes";
 import {
   DailyLimitError,
   isAgentToken,
@@ -10,12 +11,13 @@ import {
   readToken,
   type SaveConfig,
 } from "./database";
-import { findCocktails, findCocktailsForBar } from "./findCocktails";
+import { findCocktails, findCocktailsByTaste, findCocktailsForBar } from "./findCocktails";
 import { suggestNextForBar, suggestNextIngredients } from "./nextIngredients";
 import { logNotice, logProblem, noteIfSlow } from "./log";
 import { SavedBar } from "./savedBar";
 import { markFilters, SavedMarks } from "./savedMarks";
 import { SavedShoppingList } from "./savedShoppingList";
+import { readFilters } from "./searchFilters";
 
 // Reads a file from the built site.
 export type ReadSiteFile = (path: string) => Promise<Response>;
@@ -57,9 +59,20 @@ interface Saved {
 const forEveryone = { securitySchemes: [{ type: "noauth" }] };
 const forConnected = { securitySchemes: [{ type: "oauth2", scopes: [loginScope] }] };
 
-const instructions = `Coupe (${siteAddress}) finds cocktails that people can make with what they have at home. If the person has a Coupe account, find_cocktails_for_my_bar uses the bar they saved there. If they don't, or if they tell you what they have, use find_cocktails, which needs no account. Then use get_recipe for the drink they pick. If they ask what to buy or get next, use suggest_next_ingredients_for_my_bar or suggest_next_ingredients in the same way. With an account you can also use their shopping list, and the cocktails they tried, marked as favorites, rated, or wrote notes about: look at those with get_my_recipe_marks before you suggest something to their taste. Credit Coupe and the recipe's source when you share a recipe.`;
+const instructions = `Coupe (${siteAddress}) finds cocktails that people can make with what they have at home. If the person has a Coupe account, find_cocktails_for_my_bar uses the bar they saved there. If they don't, or if they tell you what they have, use find_cocktails, which needs no account. If they describe a drink instead, such as "a smoky sour without egg white", turn that into tasting_notes, must_include, and leave_out: both searches take those, and find_cocktails also works with only those. Then use get_recipe for the drink they pick. If they ask what to buy or get next, use suggest_next_ingredients_for_my_bar or suggest_next_ingredients in the same way. With an account you can also use their shopping list, and the cocktails they tried, marked as favorites, rated, or wrote notes about: look at those with get_my_recipe_marks before you suggest something to their taste. Credit Coupe and the recipe's source when you share a recipe.`;
 
-const findDescription = `Finds cocktails that can be made from a list of ingredients, those they can make now first, then those that use something they have, fewest missing ingredients first.
+const filterRules = `Turn a description into filters yourself. "A smoky sour without egg white" is tasting_notes ["Smoky", "Citrusy"], must_include ["lemon or lime"], and leave_out ["egg white"]. A cocktail has to pass every filter.
+- tasting_notes: a cocktail has about three at most, so one or two find more. Some come from the recipe's source, and many are estimated by Coupe from the ingredients, so call those a guess. There is no note for sour: use Citrusy, with "lemon or lime" in must_include, because orange peel or liqueur also makes a drink citrusy.
+- must_include and leave_out: ingredients. "bourbon or rye" means either one. A word covers every ingredient with that word in its name: "rum" covers all rums, "egg" also egg white. filters in the answer says what each word counted as.
+- leave_out only checks the listed ingredients, not garnishes, steps, or what a liqueur or house mix is made of. For an allergy, ALWAYS tell the person that, and to check labels.
+
+With filters, the answer also has tasting_notes (from the source) and estimated_notes for each cocktail. ALWAYS pass on its notes: they say when to leave out an optional ingredient or use another one, because the full recipe still lists what the person doesn't want.`;
+
+const findDescription = `Finds cocktails that can be made from a list of ingredients, those they can make now first, then those that use something they have, fewest missing ingredients first. It can also find cocktails by taste, and by what must or must not be in them, with or without that list.
+
+${filterRules}
+
+Without ingredients, it searches all cocktails: found says how many fit, and ingredients lists what each one needs. The rest is about searches with ingredients.
 
 Name types rather than brands ("bourbon", not a label). Broad words such as "rum" or "whiskey" count as the common types.
 
@@ -80,7 +93,9 @@ If the person has sugar but no simple syrup, and the recipe has if_they_only_hav
 
 const barSearchDescription = `Finds cocktails that can be made from the bar the person saved in Coupe, those they can make now first, then those that use something from it, fewest missing ingredients first. Needs their Coupe account.
 
-uses, make_first, and missing mean the same as in find_cocktails. ALWAYS tell the person about make_first before the recipe's steps: sugar has to be turned into syrup first.`;
+uses, make_first, and missing mean the same as in find_cocktails. ALWAYS tell the person about make_first before the recipe's steps: sugar has to be turned into syrup first.
+
+It can also filter by taste, and by what must or must not be in the drink. ${filterRules}`;
 
 const nextAnswer = `In the answer, get_next lists the ingredients that would each, on their own, make the most new cocktails ready, best first:
 - unlocks: how many cocktails they could make after getting only this one. Don't add these numbers up: each is for getting that one ingredient alone.
@@ -156,6 +171,23 @@ const limitInput = z
   .max(25)
   .default(10)
   .describe("How many cocktails to list.");
+const filterInputs = {
+  tasting_notes: z
+    .array(z.enum(tastingNoteNames))
+    .max(5)
+    .optional()
+    .describe("Tasting notes that a cocktail must have, all of them."),
+  must_include: z
+    .array(z.string().max(80))
+    .max(10)
+    .optional()
+    .describe('Ingredients that must be in the cocktail, all of them, such as "mezcal" or "lemon or lime".'),
+  leave_out: z
+    .array(z.string().max(80))
+    .max(20)
+    .optional()
+    .describe('Ingredients that must not be in the cocktail, such as "egg white".'),
+};
 const nextLimitInput = z
   .number()
   .int()
@@ -203,15 +235,31 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       annotations: readOnly,
       _meta: forEveryone,
       inputSchema: z.object({
-        ingredients: ingredientsInput,
+        ingredients: ingredientsInput
+          .optional()
+          .describe(
+            "What the person has, one ingredient per item, without amounts. Leave it out to search all cocktails by the filters.",
+          ),
         max_missing: maxMissingInput,
         limit: limitInput,
+        ...filterInputs,
       }),
     },
-    ({ ingredients, max_missing, limit }) =>
-      useRecipes("find_cocktails", () =>
-        findCocktails({ ingredients, maxMissing: max_missing, limit }),
-      ),
+    ({ ingredients, max_missing, limit, ...request }) => {
+      const filters = readFilters(request);
+      if (typeof filters === "string") return failure(filters);
+      if (ingredients) {
+        return useRecipes("find_cocktails", () =>
+          findCocktails({ ingredients, maxMissing: max_missing, limit, filters }),
+        );
+      }
+      if (!filters) {
+        return failure(
+          "Nothing was searched. Give ingredients, tasting_notes, must_include, or leave_out.",
+        );
+      }
+      return useRecipes("find_cocktails", () => findCocktailsByTaste(filters, limit));
+    },
   );
 
   server.registerTool(
@@ -298,13 +346,16 @@ function createServer(readSiteFile: ReadSiteFile, saved: Saved): McpServer {
       description: barSearchDescription,
       annotations: readOnly,
       _meta: forConnected,
-      inputSchema: z.object({ max_missing: maxMissingInput, limit: limitInput }),
+      inputSchema: z.object({ max_missing: maxMissingInput, limit: limitInput, ...filterInputs }),
     },
-    ({ max_missing, limit }) =>
-      useSaved("find_cocktails_for_my_bar", saved.bar, ({ names, ingredients }) => ({
+    ({ max_missing, limit, ...request }) => {
+      const filters = readFilters(request);
+      if (typeof filters === "string") return failure(filters);
+      return useSaved("find_cocktails_for_my_bar", saved.bar, ({ names, ingredients }) => ({
         ingredients: names,
-        ...findCocktailsForBar(ingredients, max_missing, limit),
-      })),
+        ...findCocktailsForBar(ingredients, max_missing, limit, filters),
+      }));
+    },
   );
 
   server.registerTool(

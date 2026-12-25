@@ -90,6 +90,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 
 ### Shared modules in `src/lib`
 
+- `tastingNotes.ts` — the names of the tasting notes, apart from the recipes so the Worker can use them.
 - `recipes.ts` — recipe types, JSON loading, and ingredient search options.
 - `ingredients.ts` — ingredient catalog and name normalization, kept apart so the Worker can use them without the recipes.
 - `alwaysAvailable.ts` — water and ice, which everyone has. The names are in `always-available.json`.
@@ -125,7 +126,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
 - `worker/index.ts` — sends each request to the right endpoint.
 - `worker/handleRequest.ts` — the save endpoint.
 - `worker/mcp.ts` — the endpoint for AI agents and its tools.
-- `worker/findCocktails.ts` — an agent's search. `worker/nextIngredients.ts` suggests what to get next. `readIngredients.ts` and `ingredientWords.ts` read loose wording, and `simpleSyrup.ts` explains how to make syrup.
+- `worker/findCocktails.ts` — an agent's search. `searchFilters.ts` filters it by tasting note and ingredient. `worker/nextIngredients.ts` suggests what to get next. `readIngredients.ts` and `ingredientWords.ts` read loose wording, and `simpleSyrup.ts` explains how to make syrup.
 - `worker/savedBar.ts` — reads and changes a saved bar for a connected agent. `savedShoppingList.ts` and `savedMarks.ts` do the same for the shopping list and the recipe marks.
 - `worker/database.ts` — sends the Worker's requests to Supabase.
 - `worker/log.ts` — what the Worker logs, and the names to filter by; see [Monitoring](monitoring.md#logs).
