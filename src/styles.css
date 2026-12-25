@@ -1214,7 +1214,7 @@ button {
 }
 
 .suggestion-list {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
   gap: 16px;
 }
 
@@ -2627,7 +2627,6 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   }
 
   .suggestion-list {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
     gap: 20px;
   }
 
@@ -2917,10 +2916,6 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   .install-button svg {
     display: none;
   }
-
-  :where([data-theme="cyberpunk"]) .suggestion-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 720px) {
@@ -3005,10 +3000,6 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     border-left: 0;
     border-radius: var(--radius) var(--radius) 0 0;
     animation-name: panel-from-bottom;
-  }
-
-  :where([data-theme="cyberpunk"]) .suggestion-list {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 
