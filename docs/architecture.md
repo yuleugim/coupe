@@ -63,6 +63,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `AuthProvider.tsx` — who is signed in, signing in and out, and moving a guest's data to an account.
   - `SessionGate.tsx` — waits for the session, and sends a failed sign-in to the login page.
   - `Layout.tsx` and `Settings.tsx` — the header, footer, and settings panel.
+  - `HeaderMenu.tsx` — the menu button that replaces the tabs, settings, and account button on phones. Install stays next to it, so people can find it. `styles.css` picks which of the two shows, at 720px.
   - `HomeIntro.tsx` — the home page's introduction, repeated in `index.html`.
   - `useBar.ts` and `BarEditor.tsx` — the ingredient picker and list on the home page and My bar.
   - `RecipeArticle.tsx` — a recipe's text, used by the app and by the recipe pages' files.
@@ -72,7 +73,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `MixingView.tsx` — the recipe in large text while making the drink. `useScreenAwake.ts` keeps the screen on.
   - `TastingNotes.tsx` — the notes on cards and recipes.
   - `SuggestionFilters.tsx` — the menu of filters, and the ones that are on.
-  - `useDropdown.ts` — opens and closes the filter menu and the settings.
+  - `useDropdown.ts` — opens and closes the filter menu, the settings, and the menu on phones.
   - `MakeYourOwn.tsx` — how to make an ingredient, shown under its name.
   - `NextIngredients.tsx` — what to get next on My bar, and the panel with what an ingredient unlocks.
   - `RecipeCard.tsx` — a cocktail's card, on the suggestions page and in that panel.

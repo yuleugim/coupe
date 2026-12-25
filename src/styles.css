@@ -261,7 +261,7 @@ a:hover {
   flex: none;
 }
 
-/* Above the page, so the settings panel covers it */
+/* Above the page, so the settings and the menu cover it */
 .app-header {
   position: relative;
   z-index: 2;
@@ -283,7 +283,7 @@ a:hover {
   text-shadow: var(--brand-glow);
 }
 
-/* The settings panel is placed against this, so it stays on screen on phones */
+/* The settings and the menu are placed against this, so they stay on screen on phones */
 .header-actions {
   position: relative;
   display: flex;
@@ -357,7 +357,13 @@ a:hover {
   font-size: 14px;
 }
 
-.settings-panel {
+/* On phones, instead of the tabs, settings and account button */
+.header-menu {
+  display: none;
+}
+
+.settings-panel,
+.header-menu-panel {
   border-radius: var(--radius);
   position: absolute;
   top: calc(100% + 10px);
@@ -369,6 +375,53 @@ a:hover {
   border: 1px solid var(--line-strong);
   background: var(--surface-raised);
   box-shadow: var(--popup-shadow);
+}
+
+.settings-panel:focus {
+  outline: none;
+}
+
+.header-menu-panel {
+  width: min(260px, calc(100vw - 32px));
+  padding: 8px;
+}
+
+.header-menu-panel nav,
+.header-menu-more {
+  display: grid;
+  gap: 2px;
+}
+
+.header-menu-more {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.header-menu-panel :is(a, button) {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+
+.header-menu-panel :is(a, button):hover {
+  color: var(--accent-bright);
+  text-decoration: none;
+}
+
+.header-menu-panel a[aria-current="page"] {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent-bright);
 }
 
 .settings-panel h2 {
@@ -2373,25 +2426,20 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
 @media (max-width: 720px) {
   .app-header {
-    flex-wrap: wrap;
     justify-content: space-between;
     gap: 12px;
     padding: 14px 16px;
   }
 
-  .page-placeholder .app-header {
-    min-height: 121px;
-    align-content: flex-start;
+  .main-nav,
+  .settings,
+  .header-actions .account-button {
+    display: none;
   }
 
-  .main-nav {
-    order: 3;
-    flex-basis: 100%;
-  }
-
-  .main-nav a {
-    flex: 1;
-    text-align: center;
+  .header-menu,
+  .install-button svg {
+    display: block;
   }
 
   .app-main {
@@ -2441,35 +2489,9 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   }
 }
 
-/* With the install button, the header is full */
 @media (max-width: 480px) {
-  .header-actions .button:not(.icon-button) {
-    padding-inline: 10px;
-    letter-spacing: 0.02em;
-  }
-
-  .main-nav a {
-    padding-inline: 6px;
-    letter-spacing: 0.03em;
-  }
-
   h1 {
     font-size: 26px;
-  }
-}
-
-@media (max-width: 350px) {
-  .header-actions .install-button {
-    width: 42px;
-    padding: 0;
-  }
-
-  .install-button svg {
-    display: block;
-  }
-
-  .install-button span {
-    display: none;
   }
 }
 

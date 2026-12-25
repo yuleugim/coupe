@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-do
 import { AppNotices } from "./AppNotices";
 import { useAuth } from "./AuthProvider";
 import { FeedbackButton } from "./FeedbackButton";
+import { HeaderMenu } from "./HeaderMenu";
 import { HomeIntro } from "./HomeIntro";
 import { InstallButton } from "./InstallButton";
 import { LicenseNotice } from "./LicenseNotice";
@@ -14,6 +15,11 @@ export function Layout() {
   const navigate = useNavigate();
   const [error, setError] = useState<string | null>(null);
   const suggestionsPath = isGuest ? "/" : "/suggestions";
+  const pages = [
+    { to: suggestionsPath, name: "Suggestions" },
+    { to: "/bar", name: "My bar" },
+    { to: "/agents", name: "Agents" },
+  ];
 
   async function handleSignOut() {
     setError(null);
@@ -32,23 +38,27 @@ export function Layout() {
           Coupe
         </NavLink>
         <nav className="main-nav" aria-label="Main navigation">
-          <NavLink to={suggestionsPath}>Suggestions</NavLink>
-          <NavLink to="/bar">My bar</NavLink>
-          <NavLink to="/agents">Agents</NavLink>
+          {pages.map(({ to, name }) => <NavLink key={to} to={to}>{name}</NavLink>)}
         </nav>
         <div className="header-actions">
           <InstallButton signedIn={Boolean(user)} />
           <Settings signedIn={Boolean(user)} />
           {user && (
-            <button className="button button-secondary" type="button" onClick={handleSignOut}>
+            <button className="button button-secondary account-button" type="button" onClick={handleSignOut}>
               Log out
             </button>
           )}
           {isGuest && (
-            <Link className="button button-secondary" to="/login" state={{ from: location }}>
+            <Link className="button button-secondary account-button" to="/login" state={{ from: location }}>
               Sign in
             </Link>
           )}
+          <HeaderMenu
+            pages={pages}
+            signedIn={Boolean(user)}
+            isGuest={isGuest}
+            onSignOut={() => void handleSignOut()}
+          />
         </div>
       </header>
       <div className="app-notices">

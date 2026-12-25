@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { chooseMeasures, type Measures } from "../lib/measures";
 import { chooseTheme, currentThemeChoice, type Theme, type ThemeChoice } from "../lib/theme";
@@ -18,25 +18,16 @@ const measureOptions: { value: Measures; name: string }[] = [
   { value: "imperial", name: "Imperial (oz)" },
 ];
 
-export function Settings({ signedIn = false }: { signedIn?: boolean }) {
+interface SettingsPanelProps {
+  signedIn: boolean;
+  onLeave: () => void;
+  // When the panel takes the place of what was tapped, so the keyboard continues in it.
+  takeFocus?: boolean;
+}
+
+// On phones it opens from HeaderMenu instead of its own button.
+export function Settings({ signedIn }: { signedIn: boolean }) {
   const { open, setOpen, container, button } = useDropdown();
-  const [theme, setTheme] = useState(currentThemeChoice);
-  const measures = useMeasures();
-  const [error, setError] = useState<string | null>(null);
-
-  function save(choose: () => void) {
-    setError(null);
-    try {
-      choose();
-    } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Could not save your settings.");
-    }
-  }
-
-  function handleTheme(choice: ThemeChoice) {
-    setTheme(choice);
-    save(() => chooseTheme(choice));
-  }
 
   return (
     <div className="settings" ref={container}>
@@ -56,56 +47,89 @@ export function Settings({ signedIn = false }: { signedIn?: boolean }) {
           <circle cx="8" cy="17" r="3" />
         </svg>
       </button>
-      {open && (
-        <section id="settings-panel" className="settings-panel" aria-labelledby="settings-title">
-          <h2 id="settings-title">Settings</h2>
-          <fieldset className="setting-choices">
-            <legend>Theme</legend>
-            {themes.map(({ value, name, swatches }) => (
-              <label key={value} className="setting-choice">
-                <input
-                  type="radio"
-                  name="theme"
-                  value={value}
-                  checked={theme === value}
-                  onChange={() => handleTheme(value)}
-                />
-                <span className="setting-choice-name">{name}</span>
-                <span className="theme-swatches" aria-hidden="true">
-                  {swatches.map((swatch) => (
-                    <span key={swatch} className="theme-swatch" data-theme={swatch} />
-                  ))}
-                </span>
-              </label>
-            ))}
-          </fieldset>
-          <fieldset className="setting-choices">
-            <legend>Measurements</legend>
-            {measureOptions.map(({ value, name }) => (
-              <label key={value} className="setting-choice">
-                <input
-                  type="radio"
-                  name="measures"
-                  value={value}
-                  checked={measures === value}
-                  onChange={() => save(() => chooseMeasures(value))}
-                />
-                <span className="setting-choice-name">{name}</span>
-              </label>
-            ))}
-          </fieldset>
-          {error ? (
-            <p className="message message-error" role="alert">{error}</p>
-          ) : (
-            <p className="settings-note">Saved in this browser only.</p>
-          )}
-          {signedIn && (
-            <p className="settings-link">
-              <Link to="/connected-agents" onClick={() => setOpen(false)}>Connected agents</Link>
-            </p>
-          )}
-        </section>
-      )}
+      {open && <SettingsPanel signedIn={signedIn} onLeave={() => setOpen(false)} />}
     </div>
+  );
+}
+
+export function SettingsPanel({ signedIn, onLeave, takeFocus = false }: SettingsPanelProps) {
+  const panel = useRef<HTMLElement>(null);
+  const [theme, setTheme] = useState(currentThemeChoice);
+  const measures = useMeasures();
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (takeFocus) panel.current?.focus({ preventScroll: true });
+  }, [takeFocus]);
+
+  function save(choose: () => void) {
+    setError(null);
+    try {
+      choose();
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Could not save your settings.");
+    }
+  }
+
+  function handleTheme(choice: ThemeChoice) {
+    setTheme(choice);
+    save(() => chooseTheme(choice));
+  }
+
+  return (
+    <section
+      ref={panel}
+      id="settings-panel"
+      className="settings-panel"
+      aria-labelledby="settings-title"
+      tabIndex={-1}
+    >
+      <h2 id="settings-title">Settings</h2>
+      <fieldset className="setting-choices">
+        <legend>Theme</legend>
+        {themes.map(({ value, name, swatches }) => (
+          <label key={value} className="setting-choice">
+            <input
+              type="radio"
+              name="theme"
+              value={value}
+              checked={theme === value}
+              onChange={() => handleTheme(value)}
+            />
+            <span className="setting-choice-name">{name}</span>
+            <span className="theme-swatches" aria-hidden="true">
+              {swatches.map((swatch) => (
+                <span key={swatch} className="theme-swatch" data-theme={swatch} />
+              ))}
+            </span>
+          </label>
+        ))}
+      </fieldset>
+      <fieldset className="setting-choices">
+        <legend>Measurements</legend>
+        {measureOptions.map(({ value, name }) => (
+          <label key={value} className="setting-choice">
+            <input
+              type="radio"
+              name="measures"
+              value={value}
+              checked={measures === value}
+              onChange={() => save(() => chooseMeasures(value))}
+            />
+            <span className="setting-choice-name">{name}</span>
+          </label>
+        ))}
+      </fieldset>
+      {error ? (
+        <p className="message message-error" role="alert">{error}</p>
+      ) : (
+        <p className="settings-note">Saved in this browser only.</p>
+      )}
+      {signedIn && (
+        <p className="settings-link">
+          <Link to="/connected-agents" onClick={onLeave}>Connected agents</Link>
+        </p>
+      )}
+    </section>
   );
 }

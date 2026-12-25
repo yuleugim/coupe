@@ -21,7 +21,7 @@ The `google-site-verification` tag in `index.html` proves to Google Search Conso
 
 ## Themes
 
-The settings button in the header opens a panel with four themes: **Match my device** (the default), **Light**, **Dark**, and **Cyberpunk**. Matching the device shows Light or Dark, and changes along with the device.
+The settings, in the header or in the menu on phones, have four themes: **Match my device** (the default), **Light**, **Dark**, and **Cyberpunk**. Matching the device shows Light or Dark, and changes along with the device.
 
 The choice is kept in the browser's local storage, under the key `coupe-theme`, for guests and accounts alike. Each device can therefore have its own, and it applies before the page first draws. It never reaches the database.
 
