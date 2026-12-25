@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { ErrorMessage } from "../src/components/ErrorMessage";
-import { CardGlass, glassIcons } from "../src/components/RecipeIcon";
+import { angularGlasses, CardGlass, glassIcons } from "../src/components/RecipeIcon";
 import { toShownName } from "../src/lib/ingredientNames";
 import { toCanonicalName } from "../src/lib/matching";
 import { ingredientCatalog } from "../src/lib/ingredients";
@@ -34,9 +34,18 @@ describe("ingredient names as shown", () => {
 describe("drawings", () => {
   it("shows a large glass only when the recipe names one", () => {
     const { container, rerender } = render(<CardGlass glass="Coupe" />);
-    expect(container.querySelector("path")).toHaveAttribute("d", glassIcons.Coupe);
+    expect(container.querySelector(".back-bar-only")).toHaveAttribute("d", glassIcons.Coupe);
+    expect(container.querySelector(".cyberpunk-only")).toHaveAttribute("d", angularGlasses.Coupe);
     rerender(<CardGlass glass="Not specified" />);
     expect(container).toBeEmptyDOMElement();
+  });
+
+  it("draws every glass without curves in Cyberpunk", () => {
+    for (const glass of Object.keys(glassIcons)) {
+      const { container, unmount } = render(<CardGlass glass={glass} />);
+      expect(container.querySelector(".cyberpunk-only")?.getAttribute("d"), glass).not.toMatch(/[acqst]/i);
+      unmount();
+    }
   });
 
   it("puts an icon beside an error", () => {

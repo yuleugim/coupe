@@ -44,6 +44,34 @@ export const glassIcons: Record<string, string> = {
   Wine: "M7.5 3h9c1.2 5.5-.8 10-4.5 10S6.3 8.5 7.5 3ZM7 7.5h10M12 13v7.5M8.5 20.5h7",
 };
 
+// The same glasses without curves, for Cyberpunk's cards. The others have none anyway.
+export const angularGlasses: Record<string, string> = {
+  Absinthe:
+    "M7 3H17L14.5 10.5H9.5ZM9.5 10.5L8.5 13.5L12 15.5L15.5 13.5L14.5 10.5M12 15.5V20.5M8.5 20.5H15.5",
+  Champagne:
+    "M9 2.5H15L14.75 10.25L12 13.5L9.25 10.25L9 2.5ZM9 6.5H15M12 13.5V20.5M8.5 20.5H15.5",
+  "Coconut shell":
+    "M3.5 10H20.5L18 17.5L12 20.5L6 17.5L3.5 10ZM13 10L15.5 3M8 14v.01M11 16.5v.01M15 14v.01",
+  "Copper mug":
+    "M5 6H16V17L15.25 18.75L13.5 19.5H7.5L5.75 18.75L5 17ZM16 8.5H17.5L20 11V12.5L17.5 15H16M5 9.5H16",
+  Coupe: "M3.5 5H20.5L18 10.25L12 12L6 10.25L3.5 5ZM12 12V20.5M8 20.5H16",
+  "Glass mug":
+    "M6 3.5H16V14L15 16.25L13 17H9L7 16.25L6 14ZM16 6.5H19V12.5H16M6 7.5H16M11 17V20.5M7.5 20.5H14.5",
+  Goblet:
+    "M6 4H18V8.5L16.25 12.5L12 14L7.75 12.5L6 8.5ZM12 14V17.5M8 20.5L9.25 18.25L12 17.5L14.75 18.25L16 20.5Z",
+  Hurricane:
+    "M8 3H16L15 6.5L14 9L15.25 11.5L16.5 14.5L15.25 17.25L12 18L8.75 17.25L7.5 14.5L8.75 11.5L10 9L9 6.5L8 3ZM12 18V20.5M8.5 20.5H15.5",
+  Julep:
+    "M6.5 9H17.5L15.75 21H8.25ZM7 12H17M12 9L13.25 4.75L16.5 2.5L15.5 6.5L12 9ZM12 9L10 6L7 5L8.75 8L12 9Z",
+  Margarita:
+    "M3.5 4H20.5L18.75 8L15 9.5L14.25 13L12 14L9.75 13L9 9.5L5.25 8L3.5 4ZM12 14V20.5M8 20.5H16",
+  "Nick and Nora": "M7 3.5H17L16 10.5L12 13L8 10.5L7 3.5ZM12 13V20.5M8.5 20.5H15.5",
+  Punch: "M3 9H21L18.5 15.5L12 18L5.5 15.5L3 9ZM8 20.5H16M14 9L18 2.5",
+  Snifter:
+    "M8.5 3.5H15.5L17.5 10L12 13.5L6.5 10L8.5 3.5ZM6.75 9H17.25M12 13.5V20.5M8 20.5H16",
+  Wine: "M7.5 3H16.5L16 10L12 13L8 10L7.5 3ZM7.75 7.5H16.25M12 13V20.5M8.5 20.5H15.5",
+};
+
 // Where a glass ends below, when that isn't 20.5 as for most.
 const glassBases: Record<string, number> = {
   Collins: 21, "Copper mug": 19.5, Highball: 21, Julep: 21, Lowball: 20, Shot: 20, Tiki: 21,
@@ -55,22 +83,20 @@ export function CardGlass({ glass }: { glass: string }) {
   if (!path) return null;
   return (
     <svg
-      className="card-glass back-bar-only"
+      className="card-glass"
       viewBox={`0 ${(glassBases[glass] ?? 20.5) - 23.5} 24 24`}
       aria-hidden="true"
     >
-      <path d={path} />
+      <path className="back-bar-only" d={path} />
+      <path className="cyberpunk-only" d={angularGlasses[glass] ?? path} />
     </svg>
   );
 }
 
-export function RecipeIcon({ path, className = "" }: {
-  path: string | undefined;
-  className?: string;
-}) {
+export function RecipeIcon({ path }: { path: string | undefined }) {
   if (!path) return null;
   return (
-    <svg className={`recipe-icon ${className}`.trim()} viewBox="0 0 24 24" aria-hidden="true">
+    <svg className="recipe-icon" viewBox="0 0 24 24" aria-hidden="true">
       <path d={path} />
     </svg>
   );

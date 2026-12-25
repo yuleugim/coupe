@@ -2,21 +2,21 @@ import type { MouseEvent, ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { RecipeMatch } from "../lib/matching";
 import { unspecified, type Cocktail } from "../lib/recipes";
-import { CardGlass, glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
+import { CardGlass, preparationIcons, RecipeIcon } from "./RecipeIcon";
 import { CardTastingNotes } from "./TastingNotes";
 
 function CardDetails({ recipe }: { recipe: Cocktail }) {
   const details = [
-    { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method], className: "" },
-    // Light and Dark draw it large instead, in the corner.
-    { label: "Glass", value: recipe.glass, icon: glassIcons[recipe.glass], className: "cyberpunk-only" },
+    { label: "Preparation", value: recipe.method, icon: preparationIcons[recipe.method] },
+    // Drawn large in the corner instead
+    { label: "Glass", value: recipe.glass, icon: undefined },
   ].filter(({ value }) => value !== unspecified);
   if (details.length === 0) return null;
 
   return (
     <ul className="card-details" aria-label="Preparation and glass">
-      {details.map(({ label, value, icon, className }) => (
-        <li key={label}><RecipeIcon path={icon} className={className} />{value}</li>
+      {details.map(({ label, value, icon }) => (
+        <li key={label}><RecipeIcon path={icon} />{value}</li>
       ))}
     </ul>
   );

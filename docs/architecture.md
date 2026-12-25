@@ -85,7 +85,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `RecipeIcon.tsx` — an icon for each preparation and glass. A test fails when the catalog has one without an icon. The icons take their color from `--icon` in `src/styles.css`.
 - `src/serviceWorker.js` — opens the installed app offline. The build turns it into `/sw.js`.
 - `src/styles.css` — all styles, with the themes at the top.
-- `public/` — `manifest.webmanifest` with its `icon-*.png` files for the installed app, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` on its own red background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
+- `public/` — `manifest.webmanifest` with its `icon-*.png` files for the installed app, and the website icon: `favicon.svg`, plus `favicon.ico` and `apple-touch-icon.png` drawn from it. The icon repeats the Coupe glass from `RecipeIcon.tsx` in dark brown on its own amber background, so it shows on light and dark browser tabs in every theme. A test fails when the two glasses differ.
 
 ### Shared modules in `src/lib`
 
