@@ -5,7 +5,7 @@ import userEvent from "@testing-library/user-event";
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import { AppNotices } from "../src/components/AppNotices";
 import { AuthProvider } from "../src/components/AuthProvider";
-import { Settings } from "../src/components/Settings";
+import { InstallButton } from "../src/components/InstallButton";
 import { startInstall } from "../src/lib/install";
 import { hasNewVersion, reloadWhenPartIsGone } from "../src/lib/updates";
 
@@ -17,14 +17,6 @@ afterEach(() => {
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
-
-async function openSettings(signedIn = false) {
-  const { MemoryRouter } = await import("react-router-dom");
-  render(<MemoryRouter><Settings signedIn={signedIn} /></MemoryRouter>);
-  const user = userEvent.setup();
-  await user.click(screen.getByRole("button", { name: "Settings" }));
-  return user;
-}
 
 describe("Manifest", () => {
   const manifest = JSON.parse(readPublic("manifest.webmanifest").toString());
@@ -54,22 +46,39 @@ describe("Installing", () => {
     window.dispatchEvent(offer);
     expect(offer.defaultPrevented).toBe(true);
 
-    const user = await openSettings();
+    const user = userEvent.setup();
+    render(<InstallButton signedIn={false} />);
     await user.click(screen.getByRole("button", { name: "Install Coupe" }));
     expect(prompt).toHaveBeenCalledOnce();
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "Install Coupe" })).not.toBeInTheDocument();
   });
 
-  it("explains it on an iPhone, and that guests start with an empty bar", async () => {
+  it("explains the steps on an iPhone, and that the app has its own bar", async () => {
     vi.spyOn(navigator, "userAgent", "get").mockReturnValue("Mozilla/5.0 (iPhone; CPU iPhone OS 19_0)");
-    await openSettings();
+    const user = userEvent.setup();
+    const { rerender } = render(<InstallButton signedIn={false} />);
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Install Coupe" }));
+    expect(screen.getByRole("dialog", { name: "Install Coupe" })).toBeInTheDocument();
     expect(screen.getByText("Add to Home Screen")).toBeInTheDocument();
-    expect(screen.getByText(/starts with an empty bar/)).toBeInTheDocument();
+    expect(screen.getByText(/starts with an empty bar/)).toHaveTextContent("sign in here first");
+    rerender(<InstallButton signedIn />);
+    expect(screen.getByText(/starts with an empty bar/)).not.toHaveTextContent("sign in here first");
+
+    await user.click(screen.getByRole("button", { name: "Got it" }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 
-  it("says nothing where it isn't possible or already done", async () => {
-    await openSettings();
-    expect(screen.queryByText(/install/i)).not.toBeInTheDocument();
+  it("isn't offered where it isn't possible or inside the installed app", () => {
+    const { container, unmount } = render(<InstallButton signedIn={false} />);
+    expect(container).toBeEmptyDOMElement();
+    unmount();
+
+    vi.spyOn(navigator, "userAgent", "get").mockReturnValue("Mozilla/5.0 (iPhone; CPU iPhone OS 19_0)");
+    vi.stubGlobal("matchMedia", () => ({ matches: true }));
+    expect(render(<InstallButton signedIn={false} />).container).toBeEmptyDOMElement();
   });
 
   it("remembers that Coupe was installed", () => {

@@ -77,6 +77,7 @@ Coupe is a small app for saving a personal ingredient bar and finding cocktails 
   - `NextIngredients.tsx` — what to get next on My bar, and the panel with what an ingredient unlocks.
   - `RecipeCard.tsx` — a cocktail's card, on the suggestions page and in that panel.
   - `SidePanel.tsx` — the panel itself: opening, closing, and keeping its scroll position.
+  - `InstallButton.tsx` — installs Coupe from the header, or explains how on iPhones and iPads.
   - `AppNotices.tsx` — says that the installed app is offline or has a new version. `useReadOnly.ts` keeps an account from being changed offline.
   - `FeedbackButton.tsx` — the link to the feedback form, on every page and in the panels.
   - `ScrollPosition.tsx` — opens pages at their top and returns to where they were left.

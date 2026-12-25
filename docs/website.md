@@ -62,7 +62,7 @@ The view is a step in the browser's history, so Back closes it. The servings are
 
 ## Installed app
 
-People can install Coupe, which adds an icon that opens it in its own window, also without a connection. The settings panel has a button for it in Chrome, Edge, and similar browsers, and explains the Share menu on iPhones and iPads. Other browsers may offer it in their own menu. On an iPhone or iPad the installed app has its own storage, so a guest's bar doesn't come along.
+People can install Coupe, which adds an icon that opens it in its own window, also without a connection. The header has an **Install** button in Chrome, Edge, and similar browsers. On iPhones and iPads, where a page can't start it, the same button opens a box that explains the Share menu. It isn't there inside the installed app or in browsers that don't offer installing to pages, though some of those have it in their own menu. On an iPhone or iPad the installed app has its own storage, so a guest's bar doesn't come along.
 
 Only installed apps keep anything for later. Someone who just visits gets no service worker and no copy of their account, so nothing changes for them.
 

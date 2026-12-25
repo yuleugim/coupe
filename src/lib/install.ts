@@ -28,7 +28,7 @@ async function keepOffline(): Promise<void> {
 export function startInstall(): void {
   if (isInstalledWindow()) void keepOffline();
   window.addEventListener("beforeinstallprompt", (event) => {
-    // Offered in the settings instead of over the page.
+    // Offered in the header instead of over the page.
     event.preventDefault();
     setInstallPrompt(event as InstallPrompt);
   });

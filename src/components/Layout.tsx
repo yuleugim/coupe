@@ -4,6 +4,7 @@ import { AppNotices } from "./AppNotices";
 import { useAuth } from "./AuthProvider";
 import { FeedbackButton } from "./FeedbackButton";
 import { HomeIntro } from "./HomeIntro";
+import { InstallButton } from "./InstallButton";
 import { LicenseNotice } from "./LicenseNotice";
 import { Settings } from "./Settings";
 
@@ -36,6 +37,7 @@ export function Layout() {
           <NavLink to="/agents">Agents</NavLink>
         </nav>
         <div className="header-actions">
+          <InstallButton signedIn={Boolean(user)} />
           <Settings signedIn={Boolean(user)} />
           {user && (
             <button className="button button-secondary" type="button" onClick={handleSignOut}>

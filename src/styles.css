@@ -297,7 +297,9 @@ a:hover {
 }
 
 .icon-button svg,
-.feedback-button svg {
+.feedback-button svg,
+.install-button svg,
+.install-steps svg {
   flex: none;
   width: 20px;
   height: 20px;
@@ -306,6 +308,53 @@ a:hover {
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.install-button {
+  gap: 8px;
+}
+
+.install-steps {
+  width: min(420px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--popup-shadow);
+}
+
+.install-steps::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.install-steps-content {
+  display: grid;
+  gap: 14px;
+  padding: 22px 20px;
+}
+
+.install-steps :is(h2, p) {
+  margin: 0;
+}
+
+.install-steps ol {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 24px;
+}
+
+.install-steps li svg {
+  margin: 0 6px;
+  vertical-align: -4px;
+  color: var(--accent);
+}
+
+.install-steps .install-note {
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .settings-panel {
@@ -426,16 +475,6 @@ a:hover {
 
 .theme-swatch::after {
   background: var(--highlight);
-}
-
-.settings-install {
-  margin-top: 14px;
-  padding-top: 14px;
-  border-top: 1px solid var(--line);
-}
-
-.settings-install .button {
-  width: 100%;
 }
 
 .settings-link {
@@ -2089,7 +2128,7 @@ button {
 }
 
 /* Over the page behind it, which stays in place. The dialog itself scrolls. */
-html:has(.recipe-panel[open], .mixing-view[open]) {
+html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   overflow: hidden;
   scrollbar-gutter: stable;
 }
@@ -2318,6 +2357,15 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 }
 
 @media (max-width: 960px) {
+  .main-nav a {
+    padding-inline: 10px;
+    white-space: nowrap;
+  }
+
+  .install-button svg {
+    display: none;
+  }
+
   .suggestion-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2393,7 +2441,13 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
   }
 }
 
+/* With the install button, the header is full */
 @media (max-width: 480px) {
+  .header-actions .button:not(.icon-button) {
+    padding-inline: 10px;
+    letter-spacing: 0.02em;
+  }
+
   .main-nav a {
     padding-inline: 6px;
     letter-spacing: 0.03em;
@@ -2401,6 +2455,21 @@ html:has(.recipe-panel[open], .mixing-view[open]) {
 
   h1 {
     font-size: 26px;
+  }
+}
+
+@media (max-width: 350px) {
+  .header-actions .install-button {
+    width: 42px;
+    padding: 0;
+  }
+
+  .install-button svg {
+    display: block;
+  }
+
+  .install-button span {
+    display: none;
   }
 }
 
