@@ -12,7 +12,7 @@
   "method": "Shake",
   "steps": [
     "Combine all ingredients in a mixing tin and shake with ice.",
-    "Strain into a Collins glass over crushed ice.",
+    "Strain into a hurricane glass over crushed ice.",
     "Garnish with dehydrated coconut flakes."
   ],
   "glass": "Hurricane",
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/electro-lit/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/electro-lit/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/electro-lit/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

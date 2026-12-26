@@ -1,6 +1,5 @@
 {
   "name": "Bloody Mary",
-  "description": "If requested served with ice, pour into highball glass.",
   "ingredients": [
     { "name": "Vodka", "amount": 45, "unit": "ml" },
     { "name": "Tomato juice", "amount": 90, "unit": "ml" },
@@ -12,7 +11,7 @@
   ],
   "method": "Build",
   "steps": [
-    "Stir gently all the ingredients in a mixing glass with ice, pour into rocks glass."
+    "Stir gently all the ingredients in a mixing glass with ice, pour into highball glass with ice."
   ],
   "glass": "Highball",
   "ice": "cubes",
@@ -22,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/bloody-mary/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloody-mary/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloody-mary/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

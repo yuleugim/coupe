@@ -12,7 +12,7 @@
   "method": "Shake",
   "steps": [
     "Whip shake all ingredients with crushed ice.",
-    "Pour into a Collins glass.",
+    "Pour into a tiki mug.",
     "Garnish with two pineapple wedges and two pineapple leaves, or a paper umbrella."
   ],
   "glass": "Tiki",
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/11/kahunas-atoll.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kahunas-atoll/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kahunas-atoll/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -9,12 +9,12 @@
   ],
   "method": "Shake",
   "steps": [
-    "In a Collins glass, stir together the cassis and grenadine. Fill the glass with crushed ice.",
+    "In a rocks glass, stir together the cassis and grenadine. Fill the glass with crushed ice.",
     "In a shaker, combine the tequila and lemon juice and shake without ice.",
     "Pour over ice into the glass, and garnish with a lemon slice and blackberry."
   ],
   "glass": "Lowball",
-  "ice": "cubes",
+  "ice": "crushed",
   "garnish": "lemon slice and blackberry",
   "tastingNotes": ["Citrusy", "Fruity", "Sweet"],
   "attributions": [
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bobby-heugels-tequila-sunrise/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bobby-heugels-tequila-sunrise/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bobby-heugels-tequila-sunrise/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

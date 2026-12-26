@@ -10,7 +10,7 @@
   "steps": [
     "Dry shake the whole egg in a cocktail shaker",
     "Add Cynar, simple syrup, and ice before shaking again",
-    "Strain into a cocktail glass and drop several dashes of the bitters into the foam"
+    "Strain into a wine glass and drop several dashes of the bitters into the foam"
   ],
   "glass": "Wine",
   "garnish": "Angostura bitters for garnish",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/cynar-flip-cocktail-recipe" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cynar-flip/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cynar-flip/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

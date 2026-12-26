@@ -10,7 +10,7 @@
   "method": "Shake",
   "steps": [
     "Combine all ingredients except for the champagne in a mixer and shake for ten seconds",
-    "Strain into a flute and top with champagne"
+    "Strain into a chilled cocktail glass and top with champagne"
   ],
   "glass": "Cocktail",
   "garnish": "Orange or lime peel",
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Airmail_(cocktail)" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/airmail/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/airmail/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

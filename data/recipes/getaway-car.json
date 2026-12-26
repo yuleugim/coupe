@@ -12,8 +12,8 @@
   "steps": [
     "Fill a shaker tin half-full with pebble ice.",
     "Add all ingredients and shake.",
-    "Fill a Zombie mug half-full with pebble ice.",
-    "Strain into the mug, and garnish with a lime wheel and a sprinkle of ancho powder."
+    "Fill a highball glass half-full with pebble ice.",
+    "Strain into the glass, and garnish with a lime wheel and a sprinkle of ancho powder."
   ],
   "glass": "Highball",
   "ice": "crushed",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/getaway-car/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/getaway-car/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/getaway-car/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
