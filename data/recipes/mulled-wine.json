@@ -13,10 +13,9 @@
   ],
   "method": "Build",
   "steps": [
-    "Put everything except the rum into a pot and heat slowly on low/lowest heat, lid off. The longer this takes, the better, as the spices should infuse into the wine.",
-    "Do not boil!",
-    "Once hot, stir in the sugar until dissolved.",
-    "Add rum.",
+    "Put everything except the sugar and brandy in a pot. Heat it slowly on the lowest heat with the lid off, and never let it boil. The longer it takes, the more flavor the spices give.",
+    "Once it is hot, stir in the sugar until it dissolves.",
+    "Add the brandy, or dark rum instead.",
     "Strain and serve."
   ],
   "glass": "Wine",
@@ -25,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/zhqrbx/gl%C3%BChwein_traditional_german_mulled_wine/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mulled-wine/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mulled-wine/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

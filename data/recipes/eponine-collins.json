@@ -7,11 +7,12 @@
     { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Amaro Montenegro", "amount": 15, "unit": "ml" },
     { "name": "Gentian Liqueur", "variant": "Suze", "amount": 15, "unit": "ml" },
-    { "name": "Gin", "amount": 45, "unit": "ml" }
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
-    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Combine all ingredients except the soda in a mixing tin and shake with ice.",
     "Strain into a collins glass over ice and top with soda.",
     "Garnish with two cucumber slices and two basil leaves."
   ],
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/eponine-collins/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eponine-collins/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eponine-collins/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

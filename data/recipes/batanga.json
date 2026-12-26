@@ -4,12 +4,13 @@
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
     { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Fernet", "variant": "Fernet-Vallet", "amount": 7.5, "unit": "ml" },
     { "name": "Cola", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
-    "Combine all of the ingredients in a highball glass with ice.",
-    "Stir to combine."
+    "Combine the tequila, lime juice, and fernet in a highball glass with ice.",
+    "Top with cola and stir."
   ],
   "glass": "Highball",
   "ice": "cubes",

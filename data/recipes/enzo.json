@@ -4,7 +4,8 @@
   "ingredients": [
     { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.75, "unit": "oz" },
     { "name": "Campari", "amount": 0.75, "unit": "oz" },
-    { "name": "Sweet Vermouth", "amount": 1.5, "unit": "oz", "note": "such as Carpano Antica" }
+    { "name": "Sweet Vermouth", "amount": 1.5, "unit": "oz", "note": "such as Carpano Antica" },
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
@@ -18,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/enzo/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/enzo/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/enzo/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

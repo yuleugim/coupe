@@ -6,7 +6,8 @@
     { "name": "Coconut water", "amount": 1, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Grapefruit soda", "amount": 1, "unit": "oz" }
+    { "name": "Grapefruit soda", "amount": 1, "unit": "oz" },
+    { "name": "Mint", "note": "Fresh, muddled" }
   ],
   "method": "Muddle",
   "steps": [
@@ -27,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/sitting-pretty/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sitting-pretty/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sitting-pretty/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

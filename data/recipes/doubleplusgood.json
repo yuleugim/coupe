@@ -6,11 +6,14 @@
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
     { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
     { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
-    { "name": "Egg White", "amount": 15, "unit": "ml" }
+    { "name": "Egg White", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "note": "Dropped on the foam" }
   ],
   "method": "Shake",
   "steps": [
-    "Dry-shake all ingredients (except the bitters) first without ice, then again with ice added. Double-strain through a fine mesh strainer into a chilled short glass, no ice. Drop the bitters atop the foam in the shape of two plus symbols."
+    "Shake everything except the bitters without ice, then again with ice.",
+    "Double-strain into a chilled rocks glass without ice.",
+    "Drop the bitters on the foam in the shape of two plus signs."
   ],
   "glass": "Lowball",
   "garnish": "two plus signs, drawn in the foam with aromatic bitters",
@@ -18,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2009/06/doubleplusgood.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/doubleplusgood/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/doubleplusgood/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

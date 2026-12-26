@@ -3,14 +3,15 @@
   "description": "Made with Buck and a Whiskey Smash, this ginger-laced bourbon drink is one of Brooklyn bartender Jay Zimmerman's signature cocktail recipe.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
-    { "name": "Ginger syrup", "amount": 30, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 30, "unit": "ml", "note": "Three parts ginger juice to one part sugar" },
     { "name": "Lemon", "amount": 2, "unit": "wedges" },
     { "name": "Mint", "amount": 5, "unit": "leaves" },
-    { "name": "Club soda", "amount": 60, "unit": "ml" }
+    { "name": "Club soda", "amount": 60, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 4, "unit": "dash", "note": "4 to 5" }
   ],
   "method": "Shake",
   "steps": [
-    "Add bourbon, ginger juice, lemon wedges and mint to cocktail shaker.",
+    "Add bourbon, ginger syrup, lemon wedges and mint to cocktail shaker.",
     "Add ice and shake until chilled.",
     "Strain into a highball or Collins glass over fresh ice.",
     "Top with soda water and Angostura bitters (don't be shy about the bitters).",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/poppas-pride/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/poppas-pride/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/poppas-pride/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

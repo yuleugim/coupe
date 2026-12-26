@@ -4,11 +4,12 @@
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Watermelon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
-    { "name": "Gin", "amount": 1, "unit": "oz" }
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all ingredients with ice. Double strain into a chilled flute. Top with Champagne. Garnish with a watermelon wedge."
+    "Shake all ingredients except the Champagne with ice. Double strain into a chilled flute. Top with Champagne. Garnish with a watermelon wedge."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -16,5 +17,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=0Q6wpGnyzoY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/watermelon-slice.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/watermelon-slice.json" },
+  "changedByCoupe": "2026-12-26"
 }

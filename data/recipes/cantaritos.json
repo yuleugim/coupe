@@ -3,24 +3,25 @@
   "description": "Cantaritos are Mexican tequila cocktails served in clay cups! Similar to the Paloma, this drink stars grapefruit soda and citrus.",
   "ingredients": [
     { "name": "Tequila Reposado", "amount": 60, "unit": "ml" },
-    { "name": "Orange juice", "amount": 45, "unit": "ml" },
+    { "name": "Orange juice", "amount": 30, "unit": "ml" },
     { "name": "Lime juice", "amount": 15, "unit": "ml" },
     { "name": "Lemon juice", "amount": 15, "unit": "ml" },
-    { "name": "Grapefruit juice", "amount": 90, "unit": "ml" },
-    { "name": "Salt", "amount": 2, "unit": "pinch", "optional": true }
+    { "name": "Grapefruit soda", "amount": 120, "unit": "ml" },
+    { "name": "Salt", "amount": 1, "unit": "pinch", "optional": true }
   ],
   "method": "Build",
   "steps": [
-    "If using the traditional clay cup for serving, soak it in cold water for 10 minutes before using. Otherwise, use a highball glass.",
-    "Combine the tequila, orange juice, lemon juice and lime juice in the glass with a pinch of salt.",
-    "Fill the glass with ice and top with grapefruit soda."
+    "To serve it in a clay cup, first soak the cup in cold water for 10 minutes. A highball glass works too.",
+    "Stir the tequila, orange juice, lemon juice, lime juice, and salt together in the cup.",
+    "Fill it with ice and top with the grapefruit soda."
   ],
   "glass": "Highball",
   "ice": "cubes",
   "garnish": "Citrus wedges",
   "tastingNotes": ["Citrusy", "Fruity"],
   "references": [
-    { "type": "Source", "title": "Mexico" }
+    { "type": "Website", "title": "A Couple Cooks", "url": "https://www.acouplecooks.com/cantaritos-drink" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cantaritos/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cantaritos/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

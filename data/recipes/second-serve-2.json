@@ -6,7 +6,8 @@
     { "name": "Amaro Montenegro", "amount": 1, "unit": "oz" },
     { "name": "Sherry", "amount": 30, "unit": "ml", "note": "Fino, such as Valdespino Inocente" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
-    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" }
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/second-serve/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-serve-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-serve-2/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

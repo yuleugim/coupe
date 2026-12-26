@@ -6,7 +6,8 @@
     { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Citadelle Gin Original 88" },
     { "name": "Dry Vermouth", "amount": 0.75, "unit": "oz", "note": "such as Dolin" },
     { "name": "Crème de Violette", "amount": 0.25, "unit": "oz", "note": "such as Rothman & Winter" },
-    { "name": "Orange bitters", "amount": 2, "unit": "dash", "note": "such as Angostura" }
+    { "name": "Orange bitters", "amount": 2, "unit": "dash", "note": "such as Angostura" },
+    { "name": "Absinthe", "note": "To rinse the glass" }
   ],
   "method": "Stir",
   "steps": [
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/arsenic-and-old-lace/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/arsenic-and-old-lace/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/arsenic-and-old-lace/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -6,11 +6,12 @@
     { "name": "Brandy", "amount": 60, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 5, "unit": "ml" },
     { "name": "Orange", "amount": 1, "unit": "wedge" },
-    { "name": "Cocktail cherry", "amount": 1, "unit": "whole" }
+    { "name": "Cocktail cherry", "amount": 1, "unit": "whole" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
   ],
   "method": "Muddle",
   "steps": [
-    "In a chilled old fashioned glass, muddle the sugar, bitters, orange wedge and cherry into a thick paste, careful not to overwork the orange peel.",
+    "In a chilled old fashioned glass, muddle the simple syrup, bitters, orange wedge and cherry into a thick paste, careful not to overwork the orange peel.",
     "Add brandy or Cognac and stir.",
     "Fill glass with crushed ice and serve."
   ],
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/brandy-old-fashioned/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wisconsin-old-fashioned/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wisconsin-old-fashioned/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

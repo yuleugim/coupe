@@ -8,7 +8,8 @@
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Cream", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "1:1" },
-    { "name": "Sugar", "amount": 0.5, "unit": "barspoon", "note": "Powdered" }
+    { "name": "Sugar", "amount": 0.5, "unit": "barspoon", "note": "Powdered" },
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/thunderbird/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/thunderbird/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/thunderbird/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

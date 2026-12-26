@@ -4,16 +4,23 @@
     { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
     { "name": "Amaro Averna", "amount": 0.25, "unit": "oz" },
     { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz" },
-    { "name": "Vodka", "amount": 1, "unit": "oz" }
+    { "name": "Vodka", "amount": 1, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "note": "To top" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "For the cream" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash", "note": "For the cream" }
   ],
   "method": "Shake",
   "steps": [
-    "Top Sweetened Heavy Cream"
+    "Mix the cream with the simple syrup and bitters.",
+    "Shake the other ingredients with ice.",
+    "Strain into a rocks glass over ice.",
+    "Top with the sweetened cream."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=nzydMhulR-s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/tipsy-jitters.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/tipsy-jitters.json" },
+  "changedByCoupe": "2026-12-26"
 }

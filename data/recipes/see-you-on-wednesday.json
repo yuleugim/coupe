@@ -6,7 +6,8 @@
     { "name": "Cilantro", "amount": 1, "unit": "sprigs" },
     { "name": "Agave Syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
-    { "name": "Saline solution", "amount": 3, "unit": "drops" }
+    { "name": "Saline solution", "amount": 3, "unit": "drops" },
+    { "name": "Celery juice", "amount": 90, "unit": "ml" }
   ],
   "method": "Shake",
   "steps": [
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/see-you-on-wednesday-cocktail-recipe-7091325" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/see-you-on-wednesday/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/see-you-on-wednesday/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

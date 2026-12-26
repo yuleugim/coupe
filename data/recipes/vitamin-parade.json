@@ -6,7 +6,8 @@
     { "name": "Pineapple juice", "amount": 22.5, "unit": "ml" },
     { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
     { "name": "Cinnamon syrup", "amount": 15, "unit": "ml" },
-    { "name": "Ginger beer", "note": "To top" }
+    { "name": "Ginger beer", "note": "To top" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" }
   ],
   "method": "Shake",
   "steps": [
