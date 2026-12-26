@@ -1,0 +1,26 @@
+{
+  "name": "Four Suns",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "oz", "note": "66 brix" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over crushed ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds and dried lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Matt Pietrek" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 219" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/four-suns.json", "generatedSteps": true }
+}

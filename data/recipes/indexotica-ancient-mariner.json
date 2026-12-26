@@ -1,0 +1,27 @@
+{
+  "name": "Ancient Mariner",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake well and strain into an old fashioned glass with crushed ice.",
+    "Garnish FIXME."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jeff 'Beachbum' Berry" },
+    { "role": "Adapted by", "name": "Andy Boimila" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=-Ly2sG4eCrY" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/ancient-mariner.json" }
+}

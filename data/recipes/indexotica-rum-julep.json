@@ -1,0 +1,30 @@
+{
+  "name": "Rum Julep",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "tsp" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 0.25, "unit": "tsp" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a julep cup."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Bar", "name": "Don the Beachcomber", "location": "Hollywood, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aAK15c5e7iQ" },
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=o59uM8NDUpE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/rum-julep.json", "generatedSteps": true }
+}

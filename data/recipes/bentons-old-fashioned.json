@@ -1,0 +1,25 @@
+{
+  "name": "Benton’s Old-Fashioned",
+  "description": "The Benton’s Old-Fashioned cocktail recipe is the drink that introduced the concept of “fat-washing” spirits to the cocktail world.",
+  "ingredients": [
+    { "name": "Bacon Fat-Infused bourbon", "amount": 2, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz", "note": "Grade B" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass.",
+    "Add ice and stir until chilled.",
+    "Strain into a rocks glass over ice (preferably a large cube).",
+    "Garnish with an orange peel."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange peel",
+  "tastingNotes": ["Smoky", "Savory", "Sweet", "Bitter"],
+  "tags": ["Classic", "Complex"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bentons-old-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bentons-old-fashioned/data.json" }
+}

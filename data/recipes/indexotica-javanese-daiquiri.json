@@ -1,0 +1,24 @@
+{
+  "name": "Javanese Daiquiri",
+  "ingredients": [
+    { "name": "Curry leaves", "amount": 3, "unit": "leaves" },
+    { "name": "Lime cordial", "variant": "Toby's lime cordial", "amount": 1, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 262" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/javanese-daiquiri.json", "generatedSteps": true }
+}

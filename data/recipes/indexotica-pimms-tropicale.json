@@ -1,0 +1,30 @@
+{
+  "name": "Pimm's Tropicale",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Lemon juice", "amount": 0.125, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.125, "unit": "oz" },
+    { "name": "Cucumber juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon punch syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime punch syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Pimm’s #1", "sourceName": "Pimm's No.1", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 212" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/pimms-tropicale.json", "generatedSteps": true }
+}

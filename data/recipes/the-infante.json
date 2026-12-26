@@ -1,0 +1,23 @@
+{
+  "name": "The Infante",
+  "description": "The Infante, a Margarita riff that introduces aromatic orgeat and rose water, shows how far the cantina staple has traveled. Named after Mexican actor Pedro Infante, the recipe was created in New York City by Giuseppe González, a testament to the way that craft cocktail circles have adopted the refreshing classic and made it their own.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Rose water", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into a rocks glass over a large ice cube."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Garnish with freshly ground nutmeg.",
+  "tags": ["Margarita", "Light"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/infante/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-infante/data.json" }
+}

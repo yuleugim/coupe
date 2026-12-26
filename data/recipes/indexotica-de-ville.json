@@ -1,0 +1,27 @@
+{
+  "name": "De Ville",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Barbancourt White", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "variant": "Martini Riserva Speciale Bitter", "amount": 0.75, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Martini Riserva Speciale Ambrato Vermouth di Torino", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Mount Gay Black Barrel", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 144" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/de-ville.json", "generatedSteps": true }
+}

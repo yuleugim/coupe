@@ -1,0 +1,27 @@
+{
+  "name": "Bamboo",
+  "description": "The Bamboo is a light, dry cocktail made with equal parts fino sherry and dry vermouth in this version. An 1886 newspaper report called for three parts sherry to one part vermouth. Louis Eppinger helped popularize the drink, but its inventor remains uncertain.",
+  "ingredients": [
+    { "name": "Fino", "amount": 1.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 1.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the sherry, vermouth, and both bitters with cracked ice until chilled and diluted.",
+    "Strain into a chilled coupe.",
+    "Express the lemon peel over the drink and add it as garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lemon peel",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "tags": ["Light"],
+  "attributions": [
+    { "role": "Created by", "name": "Louis Eppinger" }
+  ],
+  "references": [
+    { "type": "Website", "title": "old.reddit.com", "url": "https://old.reddit.com/r/cocktails/comments/1yf7tof/advent_of_cocktails_2026_december_7_bamboo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bamboo/data.json" }
+}

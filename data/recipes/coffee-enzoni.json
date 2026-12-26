@@ -1,0 +1,27 @@
+{
+  "name": "Coffee Enzoni",
+  "description": "The Enzoni is a personal favorite of mine. I first shared it in 2020 and the video has received almost 700,000 views (other people love it too!). I also featured it more recently in my top 3 cocktails video a few weeks ago before stumbling across Dan Fellows' caffeinated version. I knew I had to try it immediately and it did not disappoint!The Coffee Enzoni is a pretty straight forward variation on the original Enzoni with the use of black grapes (sable grapes if available) instead of green, and the addition of coffee liqueur. Whilst the original Enzoni is bright and bitter, the Coffee Enzoni is dark, rich and brooding. It features rich bitter coffee notes and a juicy, muscat grape flavor.Worth noting... Dan used an extra dry coffee liqueur with 100g of sugar per litre. Mr Black has 250g per litre. For comparison, Kahlua has 400g per litre. As a result, he adds 10 ml of a 2:1 light muscovado syrup to balance the drink. Because I used Mr Black, the additional syrup isn't required.",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 22.5, "unit": "ml", "note": "see notes above" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Grapes", "amount": 8, "unit": "parts", "note": "Black grapes, muddled" },
+    { "name": "Saline solution", "amount": 5, "unit": "drops", "note": "1:4" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, muddle the grapes",
+    "Add the remaining ingredients",
+    "Shake with ice for 10-12 seconds",
+    "Double strain over ice into an old fashioned glass",
+    "Garnish with 3 skewered black grapes"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/coffee-enzoni-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/coffee-enzoni/data.json" }
+}

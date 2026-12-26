@@ -1,0 +1,29 @@
+{
+  "name": "Rugby Punch",
+  "ingredients": [
+    { "name": "Lemon", "amount": 3, "unit": "whole", "note": "Zested; Muddled" },
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 9, "unit": "cube" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "oz" },
+    { "name": "Amaro Nonino", "amount": 1.5, "unit": "oz" },
+    { "name": "Champagne", "amount": 4, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Famous Grouse", "amount": 6, "unit": "oz", "note": "Infused with coconut green tea" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "steps": [
+    "Muddle the Lemon.",
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 lemon wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/rugby-punch.json", "generatedSteps": true }
+}

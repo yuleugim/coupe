@@ -1,0 +1,27 @@
+{
+  "name": "Wing and a Prayer",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineau des Charentes", "variant": "Jean-Luc Pasquet Pineau des Charentes", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 207" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/wing-and-a-prayer.json", "generatedSteps": true }
+}

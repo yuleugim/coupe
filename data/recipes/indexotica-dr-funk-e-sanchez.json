@@ -1,0 +1,29 @@
+{
+  "name": "Dr. Funk E. Sanchez",
+  "ingredients": [
+    { "name": "CBD oil", "amount": 10, "unit": "drop" },
+    { "name": "Absinthe", "amount": 5, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Planteray Xaymaca", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Clément Select Barrel", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, dehydrated lime wheel, and star anise",
+  "attributions": [
+    { "role": "Created by", "name": "Chris Coy" },
+    { "role": "Created by", "name": "Eli Sanchez" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 268" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/dr-funk-e-sanchez.json", "generatedSteps": true }
+}

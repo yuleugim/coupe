@@ -1,0 +1,25 @@
+{
+  "name": "Passion at the Disco",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz" },
+    { "name": "Tonic", "variant": "Fever-Tree Tonic Water", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake lime juice and passion fruit syrup with ice.",
+    "Pour into a small chilled glass.",
+    "Top with tonic water.",
+    "Garnish with a mint leaf."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Mint leaf",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=ZE3G8aUyOn0&t=256s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/passion-at-the-disco.json" }
+}

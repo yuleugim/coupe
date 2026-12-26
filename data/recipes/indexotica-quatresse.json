@@ -1,0 +1,21 @@
+{
+  "name": "Quatresse",
+  "ingredients": [
+    { "name": "Sage", "sourceName": "Sage Leaves", "amount": 4, "unit": "leaves" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 0.5, "unit": "tsp" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Garnish with a Sage Sprig"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Sage Sprig",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=6BD7DCZ0RPo" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/quatresse.json" }
+}

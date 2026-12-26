@@ -1,0 +1,25 @@
+{
+  "name": "Coat of Arms",
+  "ingredients": [
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "variant": "Yellow Chartreuse V.E.P.", "amount": 0.5, "unit": "oz" },
+    { "name": "Birch brandy", "variant": "Clear Creek Douglas Fir Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Paul Beau Hors d'Age", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/coat-of-arms.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Absinthe Old Fashioned",
+  "description": "Doug Petry of Louisville’s Rye restaurant devised this absinthe-based old fashioned. It reads quite sweet but it rounds out nicely into a surprisingly delicious cocktail.",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 45, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Peychauds Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients except bitters to a mixing glass with ice",
+    "Stir 20 seconds and strain into a rocks glass filled with ice",
+    "Dash bitters on top to layer"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Autumn", "Old Fashioned"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/absinthe-old-fashioned" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/absinthe-old-fashioned/data.json" }
+}

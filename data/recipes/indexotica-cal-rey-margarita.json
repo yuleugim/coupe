@@ -1,0 +1,26 @@
+{
+  "name": "Cal Rey Margarita",
+  "ingredients": [
+    { "name": "Spicy tincture", "amount": 5, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Celery serrano juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice",
+    "Shake until well chilled",
+    "Strain into an old fashioned glass over fresh ice",
+    "Garnish with salt rim and lime wheel"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Salt rim and lime wheel",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=LqZFLcmUFow" },
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=xz2_IWcVVVE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cal-rey-margarita.json" }
+}

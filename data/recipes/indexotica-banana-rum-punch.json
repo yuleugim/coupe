@@ -1,0 +1,25 @@
+{
+  "name": "Banana Rum Punch",
+  "ingredients": [
+    { "name": "Black tea syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Vatted Rum", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Use a black tea syrup made with PG Tips or English breakfast tea.",
+    "The description lists rhum agricole and Jamaican rum; the demonstration uses Denizen Vatted Rum and Smith & Cross.",
+    "Whip shake all ingredients with a small amount of pebble ice until the ice is nearly melted.",
+    "Pour unstrained into an old fashioned glass and pack with pebble or crushed ice.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=LTQ81BF_2Us&t=25s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/banana-rum-punch.json" }
+}

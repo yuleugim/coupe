@@ -1,0 +1,28 @@
+{
+  "name": "Suze Greenburg",
+  "description": "Named for a Phish song, this gently savory cocktail uses gentian to bridge the vegetal notes of carrot and mezcal with the sweetness of honey and amaro.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.25, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Carrot juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Double strain into a chilled coupe.",
+    "Garnish with a marigold."
+  ],
+  "glass": "Coupe",
+  "garnish": "Marigold",
+  "tastingNotes": ["Savory", "Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Kira Ellington" },
+    { "role": "Bar", "name": "Kiesling, Detroit" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/elements-gentian-liqueurs/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/suze-greenburg/data.json" }
+}

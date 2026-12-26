@@ -1,0 +1,25 @@
+{
+  "name": "Bourbon Sweet Tea",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Tea", "variant": "black tea", "amount": 4, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Rothman & Winter Orchard Peach Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro Nonino", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad Bonded Bourbon", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice and shake.",
+    "Strain into a highball glass over ice cubes.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=zCDgzuTYKBU&t=65s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=1b4nHX4RjdY&t=242s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/bourbon-sweet-tea.json" }
+}

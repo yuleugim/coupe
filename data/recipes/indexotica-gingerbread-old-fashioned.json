@@ -1,0 +1,20 @@
+{
+  "name": "Gingerbread Old Fashioned",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Gingerbread syrup", "variant": "Educated Barfly Gingerbread Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Bulleit Bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in an old fashioned glass over a big ice cube and stir.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=cjjbyoVIplU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/gingerbread-old-fashioned.json" }
+}

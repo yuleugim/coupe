@@ -1,0 +1,26 @@
+{
+  "name": "Velvet Warhol",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 2, "unit": "oz", "note": "Infused with banana chips" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Cream with ice until cold.",
+    "Strain into a coupe.",
+    "Float the Cream on top."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 180" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/velvet-warhol.json", "generatedSteps": true }
+}

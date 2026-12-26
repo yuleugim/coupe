@@ -1,0 +1,25 @@
+{
+  "name": "Juliet & Romeo",
+  "description": "A gin cocktail recipe that would appeal to gin haters. A mix of gin, lime juice, cucumber, sugar, mint, salt and rose water.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml", "note": "preferably Beefeater" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Cucumber", "amount": 3, "unit": "slice" },
+    { "name": "Mint", "amount": 1, "unit": "sprigs" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine cucumber and salt in a mixing tin and muddle.",
+    "Add all remaining ingredients and shake with ice.",
+    "Strain into a chilled coupe.",
+    "Garnish with mint leaf, 1 dash of rosewater on the mint leaf and 3 dashes of Angostura bitters."
+  ],
+  "glass": "Cocktail",
+  "garnish": "mint leaf, 1 dash of rosewater, 3 dashes of Angostura bitters.",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/juliet-romeo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/juliet-romeo/data.json" }
+}

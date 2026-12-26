@@ -1,0 +1,24 @@
+{
+  "name": "Rabo de Galo",
+  "description": "Rabo de Galo is a classic cocktail made of cachaça, sweet vermouth and Cynar from Brazil. This bittersweet recipe is aperitivo-ready.",
+  "ingredients": [
+    { "name": "Cachaça", "amount": 45, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Cynar", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour the cachaça, vermouth and Cynar into a mixing glass with ice and stir until chilled.",
+    "Strain into a rocks glass with ice.",
+    "Garnish with a lime twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lime twist",
+  "tastingNotes": ["Bitter", "Citrusy"],
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rabo-de-galo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rabo-de-galo/data.json" }
+}

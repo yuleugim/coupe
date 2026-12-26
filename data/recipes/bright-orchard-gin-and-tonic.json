@@ -1,0 +1,30 @@
+{
+  "name": "Bright Orchard Gin and Tonic",
+  "description": "A refreshing winter variation of the classic gin and tonic that combines orchard fruits, citrus, and juniper notes. Designed to be low in sugar and calories, this crisp beverage offers subtle digestive and mood-supporting qualities while delivering a clean, dry finish.",
+  "ingredients": [
+    { "name": "Gin", "amount": 25, "unit": "ml" },
+    { "name": "Apple Juice", "amount": 20, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 10, "unit": "ml" },
+    { "name": "Tonic", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the gin, apple juice, and lemon juice.",
+    "Top with light tonic water.",
+    "Stir once to integrate.",
+    "Garnish with an apple slice and rosemary sprig."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Apple slice and rosemary sprig",
+  "tastingNotes": ["Fruity", "Citrusy", "Herbal"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Hugh Anderson" }
+  ],
+  "references": [
+    { "type": "Website", "title": "downtondistillery.com", "url": "https://downtondistillery.com/blogs/cocktails/bright-orchard-gin-and-tonic-gin-cocktail" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bright-orchard-gin-and-tonic/data.json" }
+}

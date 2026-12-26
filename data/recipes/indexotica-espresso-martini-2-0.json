@@ -1,0 +1,29 @@
+{
+  "name": "Espresso Martini 2.0",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Espresso", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Mr. Black coffee liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Express lemon oil into a shaker.",
+    "Add remaining ingredients and ice.",
+    "Shake hard for 10 to 15 seconds.",
+    "Double strain into a coupe.",
+    "Garnish with expressed lemon oil and three coffee beans."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil and three coffee beans",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=q0ebbWwoI10&t=326s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=v_mEp1Ie-3g&t=419s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/espresso-martini-2-0.json" }
+}

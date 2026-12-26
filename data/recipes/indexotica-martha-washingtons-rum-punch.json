@@ -1,0 +1,23 @@
+{
+  "name": "Martha Washington's Rum Punch",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 4, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 4, "unit": "oz" },
+    { "name": "Orange juice", "amount": 4, "unit": "oz" },
+    { "name": "Water", "variant": "Boiling water", "amount": 12, "unit": "oz" },
+    { "name": "Rum", "amount": 3, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 3, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 3, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=MJynCzH5It4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/martha-washingtons-rum-punch.json", "generatedSteps": true }
+}

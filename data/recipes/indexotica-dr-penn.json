@@ -1,0 +1,26 @@
+{
+  "name": "Dr. Penn",
+  "ingredients": [
+    { "name": "Pomegranate molasses", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro", "variant": "Branca Menta", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Maggie's Farm Queen's Share Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Club soda to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 147" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/dr-penn.json", "generatedSteps": true }
+}

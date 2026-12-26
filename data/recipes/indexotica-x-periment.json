@@ -1,0 +1,21 @@
+{
+  "name": "X-Periment",
+  "ingredients": [
+    { "name": "Mango Boba", "amount": 10, "unit": "whole" },
+    { "name": "Mango Habenero Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Tequila Blanco", "variant": "Tres Agaves Blanco Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BXdM4Cin9io" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/x-periment.json", "generatedSteps": true }
+}

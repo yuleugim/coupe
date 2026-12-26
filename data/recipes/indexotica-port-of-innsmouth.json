@@ -1,0 +1,27 @@
+{
+  "name": "Port of Innsmouth",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Planteray Original Dark", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Jason Alexander" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 168" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/port-of-innsmouth.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mañanita",
+  "ingredients": [
+    { "name": "Mezcal", "variant": "Sombra Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz", "note": "Infused with coffee and chile" },
+    { "name": "Sweet Vermouth", "variant": "Death & Co Sweet Vermouth", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 259" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/mananita.json", "generatedSteps": true }
+}

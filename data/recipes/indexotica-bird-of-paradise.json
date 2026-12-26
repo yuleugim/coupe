@@ -1,0 +1,25 @@
+{
+  "name": "Bird of Paradise",
+  "ingredients": [
+    { "name": "Passion fruit vanilla syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avua Prata", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds, passionfruit vanilla whipped cream, sea salt, li hing mui, orchid, and swizzle stick",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 159" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Basq2yij6Lc&t=127s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bird-of-paradise.json", "generatedSteps": true }
+}

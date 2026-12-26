@@ -1,0 +1,23 @@
+{
+  "name": "Flaneuse",
+  "ingredients": [
+    { "name": "Toasted Coconut Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Papaya Purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Becherovka", "amount": 0.25, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over ice cubes",
+  "garnish": "Edible flower, dehydrated pineapple wedge, and banana leaf",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 58" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/flaneuse.json", "generatedSteps": true }
+}

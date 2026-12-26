@@ -1,0 +1,22 @@
+{
+  "name": "Rocket Power",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Balsamic vinegar", "amount": 3, "unit": "drops" },
+    { "name": "Arugula", "amount": 8, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add arugula into your shaking tin, add ice, and shake for 10 seconds. Add remaining ingredients, shake until chilled. Double strain into chilled glass over fresh ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with fresh arugula.",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "statelinedistillery.com", "url": "https://www.statelinedistillery.com/recipes/2024/3/18/rocket-power" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rocket-power/data.json" }
+}

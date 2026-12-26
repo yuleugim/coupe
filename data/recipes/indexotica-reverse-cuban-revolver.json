@@ -1,0 +1,25 @@
+{
+  "name": "Reverse Cuban Revolver",
+  "ingredients": [
+    { "name": "Coffee bitters", "amount": 3, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Havana Club 3 Year", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 1, "unit": "oz" },
+    { "name": "Coconut espresso cloud", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the rum, syrup and bitters with ice until properly chilled and diluted.",
+    "Strain over a large clear ice cube in a rocks glass.",
+    "Generously top with the coconut espresso cloud."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Jean-Félix Desfosses" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=iB2a23JbOok" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/reverse-cuban-revolver.json" }
+}

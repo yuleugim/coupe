@@ -1,0 +1,21 @@
+{
+  "name": "Cold Brew Irish Coffee",
+  "ingredients": [
+    { "name": "Irish whiskey", "variant": "Powers Gold Label", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Mr. Black coffee liqueur", "amount": 2, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add coffee liqueur and Irish whiskey to a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into an Irish coffee glass.",
+    "Lightly whip heavy cream and float it over the drink."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=sJsY1LokABA&t=389s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/cold-brew-irish-coffee.json" }
+}

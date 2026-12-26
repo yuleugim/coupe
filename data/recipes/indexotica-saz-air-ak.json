@@ -1,0 +1,25 @@
+{
+  "name": "Saz-Air-Ak",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 4, "unit": "dash" },
+    { "name": "Lemon oleosaccharum", "amount": 0.16, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Merlet Crème de Pêche de Vigne", "amount": 0.25, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Michter's US*1 Straight Rye Whiskey", "amount": 1.75, "unit": "oz" },
+    { "name": "Absinthe air", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients except absinthe air with ice",
+    "Strain into an old fashioned glass over fresh ice",
+    "Top with absinthe air"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Origin Bar", "location": "Singapore" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=IdTK-vO8KJg" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/saz-air-ak.json" }
+}

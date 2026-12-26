@@ -1,0 +1,20 @@
+{
+  "name": "Transfusion",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grape juice", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.67, "unit": "oz" },
+    { "name": "Ginger ale", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build vodka and lime juice in a highball glass over ice.",
+    "Add grape juice and top with ginger ale."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=81KLT6v8gNA&t=183s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/transfusion.json" }
+}

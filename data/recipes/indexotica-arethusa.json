@@ -1,0 +1,27 @@
+{
+  "name": "Arethusa",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 7, "unit": "leaves" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de menthe", "variant": "Giffard Menthe-Pastille", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Agave de Cortes Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro", "variant": "Braulio", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Mint leaf",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 273" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/arethusa.json", "generatedSteps": true }
+}

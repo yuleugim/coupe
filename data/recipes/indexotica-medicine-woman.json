@@ -1,0 +1,24 @@
+{
+  "name": "Medicine Woman",
+  "ingredients": [
+    { "name": "Chile liqueur", "variant": "Ancho Reyes Verde Chile Poblano Liqueur", "amount": 2, "unit": "dash" },
+    { "name": "Mango Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Yola 1971 Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 1, "unit": "oz", "note": "Infused with anise" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint, pineapple spears, and dehydrated pineapple wedge",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 90" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/medicine-woman.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Planteur au Vanille",
+  "ingredients": [
+    { "name": "Toasted Coconut Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Guava purée", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Damoiseau Pure Cane 110 Proof", "amount": 2, "unit": "oz", "note": "Infused with vanilla" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated cinnamon and dehydrated pineapple chip",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 123" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/planteur-au-vanille.json", "generatedSteps": true }
+}

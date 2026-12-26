@@ -1,0 +1,23 @@
+{
+  "name": "El Draque",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 5, "unit": "leaves" },
+    { "name": "Demerara Syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Aged cachaça", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 163" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/el-draque.json", "generatedSteps": true }
+}

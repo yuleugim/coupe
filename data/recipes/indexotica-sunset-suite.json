@@ -1,0 +1,28 @@
+{
+  "name": "Sunset Suite",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Emilio Hidalgo \"Morenita\" Cream Sherry", "amount": 0.25, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 0.375, "unit": "oz" },
+    { "name": "Red wine", "variant": "Pinot Noir", "amount": 0.375, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Clément  VSOP Rhum Agricole Vieux", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 63" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/sunset-suite.json", "generatedSteps": true }
+}

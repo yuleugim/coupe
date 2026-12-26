@@ -1,0 +1,27 @@
+{
+  "name": "Grasshopper",
+  "description": "A Grasshopper is a sweet, mint-flavored, after-dinner drink. The name of the drink derives from its green color, which comes from crème de menthe. A bar in the French Quarter of New Orleans, Louisiana, Tujague's, claims the drink was invented in 1918 by its owner, Philip Guichet. The drink gained popularity during the 1950s and 1960s throughout the American South.",
+  "ingredients": [
+    { "name": "Crème de Cacao (White)", "amount": 22.5, "unit": "ml" },
+    { "name": "Crème de menthe", "amount": 22.5, "unit": "ml" },
+    { "name": "Cream", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into shaker filled with ice.",
+    "Shake briskly for few seconds.",
+    "Strain into chilled cocktail glass."
+  ],
+  "glass": "Fizzio",
+  "garnish": "Optional mint leaf",
+  "tastingNotes": ["Herbal", "Creamy", "Sweet"],
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Dessert", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Philip Guichet" },
+    { "role": "Bar", "name": "Tujague's" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/grasshopper/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grasshopper/data.json" }
+}

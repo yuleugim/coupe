@@ -1,0 +1,30 @@
+{
+  "name": "Pearl Diver",
+  "description": "The legendary Donn Beach’s cocktail recipe is a tiki take on the Hot Buttered Rum, featuring the honey and butter-based Gardenia Mix.",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Gardenia Mix", "amount": 0.75, "unit": "oz" },
+    { "name": "Demerara Rum", "amount": 0.75, "unit": "oz", "note": "preferably Hamilton 86-proof or El Dorado 8-year" },
+    { "name": "Brown Rum", "amount": 1.5, "unit": "oz", "note": "gold Puerto Rican rum" },
+    { "name": "Jamaican Rum", "amount": 0.5, "unit": "oz", "note": "gold Jamaican rum" },
+    { "name": "Falernum", "amount": 1, "unit": "barspoon", "note": "preferably Latitude 29 Formula" },
+    { "name": "Crushed ice", "amount": 6, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients in a blender, starting with the Gardenia Mix and finishing with the ice.",
+    "Blend at a high speed for 15 seconds.",
+    "Strain through a medium-mesh wire sieve into a Pearl Diver glass, pressing gently on the solids to express all the liquid.",
+    "Add crushed ice ice to fill the glass.",
+    "Garnish with a geranium leaf."
+  ],
+  "glass": "Tiki",
+  "ice": "crushed",
+  "garnish": "geranium leaf",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pearl-diver/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pearl-diver/data.json" }
+}

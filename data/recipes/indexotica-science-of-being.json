@@ -1,0 +1,25 @@
+{
+  "name": "Science of Being",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lillet Rose", "amount": 1, "unit": "oz", "aliases": ["lillet rosé"] },
+    { "name": "Mezcal", "variant": "Del Maguey Tóbala Mezcal", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jarred Weigand" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 264" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/science-of-being.json", "generatedSteps": true }
+}

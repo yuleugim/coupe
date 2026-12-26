@@ -1,0 +1,25 @@
+{
+  "name": "Squeaky Wheel",
+  "description": "\"The squeaky wheel gets the oil\", my father always used to tell me. This cocktail demands that level of attention, says Nicholas Bennett of Cedric’s at the Shed of this Mezcal Negroni. \"I enjoy the combination of coffee and bitters, and I will occasionally add a touch of Angostura to my coffee in the morning, so the blend of St. George NOLA Coffee Liqueur and Campari was almost a no-brainer when I was developing this Negroni variation. The splash of amaretto really rounds out the cocktail.\"",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 22.5, "unit": "ml" },
+    { "name": "Amaretto", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients together in a mixing tin with ice, then strain into a rocks glass over fresh ice.",
+    "Express the oils of the orange peel over the top of the drink and use as a garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Smoky", "Coffee", "Bitter"],
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/squeaky-wheel-mezcal-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/squeaky-wheel/data.json" }
+}

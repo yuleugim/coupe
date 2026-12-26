@@ -1,0 +1,21 @@
+{
+  "name": "Boozy Shakerato",
+  "description": "Perfect for an after dinner pick-me-up or a morning wake-up call, this boozy shakerato recipe is as versatile as it is delicious. Limoncello not your thing? Sub in 1/2 oz. sambuca or 1/2 oz. amaretto for a different spin.",
+  "ingredients": [
+    { "name": "Espresso", "amount": 36, "unit": "ml", "note": "Double shot espresso" },
+    { "name": "Limoncello", "amount": 1.25, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "1:1" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the simple syrup, espresso and your choice of either limoncello, sambuca, or amaretto in shaker and fill with ice. Shake vigorously to create a fully aerated, fluffy drink. Strain into an after-dinner glass."
+  ],
+  "glass": "Nick and Nora",
+  "attributions": [
+    { "role": "Created by", "name": "Heather Perkins" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/boozy-shakerato/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/boozy-shakerato/data.json" }
+}

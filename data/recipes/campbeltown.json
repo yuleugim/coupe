@@ -1,0 +1,20 @@
+{
+  "name": "Campbeltown",
+  "description": "Three ingredients add up to one perfect sip in this expensive and utterly delicious Scottish cocktail",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the Springbank 10-year-old scotch, Cherry Heering liqueur, and green Chartreuse into a mixing glass with ice and stir until well-chilled.",
+    "Strain into a chilled Nick &amp; Nora glass.",
+    "Express the oil of a lemon peel over the drink and discard."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/campbeltown/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/campbeltown/data.json" }
+}

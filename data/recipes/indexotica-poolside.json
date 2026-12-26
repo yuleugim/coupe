@@ -1,0 +1,23 @@
+{
+  "name": "Poolside",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Banana milk", "amount": 0.5, "unit": "oz" },
+    { "name": "Papaya juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avuá Oak Cachaça", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Shannon Mustipher's Navy Rum Blend", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated lime zest",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 85" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/poolside.json", "generatedSteps": true }
+}

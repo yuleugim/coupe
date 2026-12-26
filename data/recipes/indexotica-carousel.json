@@ -1,0 +1,28 @@
+{
+  "name": "Carousel",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Tempus Fugit Crème de Noyaux", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a goblet over crushed ice."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Tim Miner" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 211" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/carousel.json", "generatedSteps": true }
+}

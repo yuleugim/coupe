@@ -1,0 +1,22 @@
+{
+  "name": "Devil's Day Off",
+  "ingredients": [
+    { "name": "Agave Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 2, "unit": "oz" },
+    { "name": "Cinnamon", "amount": 1, "unit": "pinch" },
+    { "name": "Bitter soda", "variant": "Stappi red bitter soda", "amount": 1, "unit": "bottle" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Stappi red bitter soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Stappi red bitter soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=5wgvpo-xBnA&t=184s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/devils-day-off.json", "generatedSteps": true }
+}

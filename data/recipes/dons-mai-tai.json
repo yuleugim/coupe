@@ -1,0 +1,29 @@
+{
+  "name": "Don’s Mai Tai",
+  "description": "Don’s Mai Tai is a tiki cocktail recipe originally from Don the Beachcomber. The tropical drink combines rum, absinthe, grapefruit and more.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 1, "unit": "oz", "note": "preferably Appleton 8-year" },
+    { "name": "Grapefruit juice", "amount": 20, "unit": "ml", "note": "pink grapefruit" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz", "note": "such as Edmond Briottet" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 10, "unit": "ml", "note": "preferably John D Taylor's Velvet Falernum" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash", "note": "preferably Pernod" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a shaker.",
+    "Add ice and shake until chilled.",
+    "Dump into a double rocks glass and top with crushed ice.",
+    "Garnish with a brandied cherry, lime wedge and mint bouquet."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "brandied cherry, lime wedge, fresh mint",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/dons-mai-tai/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dons-mai-tai/data.json" }
+}

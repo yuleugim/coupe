@@ -1,0 +1,25 @@
+{
+  "name": "Seven Seas Swizzle",
+  "description": "In his recipe, Nick Batavia plays with green tea syrup and lime, for a riff on the Queen Park Swizzle with traditional punch ingredients.",
+  "ingredients": [
+    { "name": "Batavia arrack", "variant": "Arrack", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all the ingredients in the appropriate glass and add half the amount of necessary ice.",
+    "Swizzle until the glass is cool.",
+    "Top with ice and garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Mint bouquet and dusting of nutmeg",
+  "tastingNotes": ["Citrusy", "Savory"],
+  "tags": ["Swizzle"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/seven-seas-swizzle/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/seven-seas-swizzle/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Cynarita",
+  "ingredients": [
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain over a big rock in an old fashioned glass.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=adCd-fbuf5I&t=867s" },
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=jBzAintFqlU&t=118s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cynarita.json" }
+}

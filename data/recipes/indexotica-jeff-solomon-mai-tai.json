@@ -1,0 +1,26 @@
+{
+  "name": "Jeff Solomon Mai Tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 2, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except the float with crushed ice.",
+    "Open pour into a glass with crushed ice.",
+    "Garnish with a mint sprig and float the rum on top."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and float the rum",
+  "attributions": [
+    { "role": "Created by", "name": "Jeff Solomon" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=4n10FubX338&t=204s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jeff-solomon-mai-tai.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mock-Tai",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut water", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients, using non-alcoholic orange bitters, in a shaker with crushed ice.",
+    "Whip shake and open pour into a double old fashioned glass.",
+    "Garnish with a mint sprig and a lime wheel."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and lime wheel",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=30W5tJYEOhQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/mock-tai.json" }
+}

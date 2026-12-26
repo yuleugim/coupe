@@ -1,0 +1,26 @@
+{
+  "name": "Callaloo cooler",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 121" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/callaloo-cooler.json", "generatedSteps": true }
+}

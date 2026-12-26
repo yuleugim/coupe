@@ -1,0 +1,28 @@
+{
+  "name": "Comadre",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Tapatio Reposado", "amount": 1, "unit": "oz" },
+    { "name": "Tamarind liqueur", "variant": "Tamworth Distilling Von Humboldt's Natur Wasser Tamarind Cordial", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 pineapple wedge and 1 orchid flower",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 211" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/comadre.json", "generatedSteps": true }
+}

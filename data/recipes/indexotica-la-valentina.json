@@ -1,0 +1,30 @@
+{
+  "name": "La Valentina",
+  "ingredients": [
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Don Julio Blanco Tequila", "amount": 1.5, "unit": "oz" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" },
+    { "name": "Beer", "variant": "Blanche de Bruxelles", "amount": 1.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Raspberry.",
+    "Shake everything except the Beer with ice.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Top with the Beer."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Raspberries",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 184" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/la-valentina.json", "generatedSteps": true }
+}

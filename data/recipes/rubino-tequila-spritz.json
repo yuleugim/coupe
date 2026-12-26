@@ -1,0 +1,22 @@
+{
+  "name": "Rubino Tequila Spritz",
+  "description": "“The intention behind the Rubino Spritz was to bridge the gap between the palates and desires of our Knoxville audience and our authentic northern Italian brand,” explains Madison Walker, bar manager at Brother Wolf. The ruby-hued spritz complements earthy tequila with the floral and citrus notes of Italian bergamot liqueur Italicus, all amplified by the juicy sweetness of blood orange soda. “The drink is truly a marriage of our identities: Knoxville and Italy.”",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Prosecco", "amount": 3, "unit": "oz" },
+    { "name": "Orange Soda", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the first 3 ingredients in a shaker with ice. Shake and strain into a chilled glass with fresh ice. Top with blood orange soda and Prosecco, then garnish."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Rosemary sprig and orange wheel",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/rubino-tequila-spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rubino-tequila-spritz/data.json" }
+}

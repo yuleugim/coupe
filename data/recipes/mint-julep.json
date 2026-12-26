@@ -1,0 +1,21 @@
+{
+  "name": "Mint Julep",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml", "note": "preferably Bonded" },
+    { "name": "Mint", "amount": 4, "unit": "sprigs" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "In Julep Stainless Steel Cup gently muddle the mint with sugar and water. Fill the glass with cracked ice, add the Bourbon and stir well until the cup frosts."
+  ],
+  "glass": "Julep",
+  "ice": "crushed",
+  "garnish": "Garnish with a mint sprig.",
+  "tastingNotes": ["Sweet"],
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Julep"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mint-julep/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mint-julep/data.json" }
+}

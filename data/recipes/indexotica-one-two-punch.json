@@ -1,0 +1,26 @@
+{
+  "name": "One Two Punch",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 4, "unit": "slice", "note": "4 to 5; Sliced; Muddled" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the strawberries in a shaker, then add the remaining ingredients and shake with ice.",
+    "Double-strain into an old fashioned glass over a large ice cube.",
+    "Garnish with strawberry slices."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Strawberry slices",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=2EzFeUQIEdg&t=95s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/one-two-punch.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Andalusian Buck",
+  "description": "This drink is great because it doesn’t go too far any any direction. It’s not too sweet, there’s only a teaspoon of sugar in the whole thing. It’s not too sour, there’a barely half a lime’s worth of juice. And it’s not too strong, it only calls for an ounce of gin. And between the ginger beer and the Amontillado sherry, it’s absolutely bursting with flavor. In sort, it’s refreshing and crushable, but still interesting, which was exactly the type of drink we specialized in at Clyde Common.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Sherry", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Ginger beer", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine gin, sherry, lime juice, and Demerara syrup in a cocktail shaker with ice.",
+    "Shake until cold.",
+    "I like to add the ginger beer directly to the shaker, then pour slowly over fresh ice in a chilled Collins glass."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lime wheel.",
+  "tastingNotes": ["Savory"],
+  "references": [
+    { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/andalusian-buck/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/andalusian-buck/data.json" }
+}

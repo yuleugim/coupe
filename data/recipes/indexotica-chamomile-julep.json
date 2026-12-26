@@ -1,0 +1,22 @@
+{
+  "name": "Chamomile Julep",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 2, "unit": "oz", "note": "Infused with chamomile" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a julep cup with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 242" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/chamomile-julep.json", "generatedSteps": true }
+}

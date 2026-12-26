@@ -1,0 +1,22 @@
+{
+  "name": "Enzo",
+  "description": "The Enzo is an Americano cocktail made with a Ferrari, the 50/50 shot of fernet amaro and Campari. Here’s the easy aperitivo recipe.",
+  "ingredients": [
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1.5, "unit": "oz", "note": "such as Carpano Antica" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the first three ingredients to a Collins or highball glass over ice.",
+    "Top with soda water and garnish with an orange peel or a half-slice."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "orange peel or half-slice",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/enzo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/enzo/data.json" }
+}

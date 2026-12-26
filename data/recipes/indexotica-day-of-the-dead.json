@@ -1,0 +1,34 @@
+{
+  "name": "Day of the Dead",
+  "ingredients": [
+    { "name": "Pastis", "variant": "Pernod", "amount": 6, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Flor de Caña 5 Year", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple and cherry skewer",
+  "attributions": [
+    { "role": "Created by", "name": "Rod Moore" },
+    { "role": "Bar", "name": "The Shameful Tiki Room", "location": "Vancouver, BC" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 257" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/day-of-the-dead.json", "generatedSteps": true }
+}

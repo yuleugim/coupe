@@ -1,0 +1,26 @@
+{
+  "name": "Trader Vic's Rum Keg",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "rock candy syrup", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit puree", "variant": "Passion fruit nectar", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 4, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 4,
+  "attributions": [
+    { "role": "Book", "name": "Trader Vic's" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=cXw4HR1XWOQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-rum-keg.json", "generatedSteps": true }
+}

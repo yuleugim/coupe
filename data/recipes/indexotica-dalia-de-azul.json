@@ -1,0 +1,24 @@
+{
+  "name": "Dalia De Azul",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 1, "unit": "oz" },
+    { "name": "Blue Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake and strain into a tiki glass with crushed ice.",
+    "Garnish with a mint sprig, a lime wheel, and a flower."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, lime wheel, and flower",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=9CjMe1cRtgU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/dalia-de-azul.json" }
+}

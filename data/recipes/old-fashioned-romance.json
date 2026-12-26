@@ -1,0 +1,22 @@
+{
+  "name": "Old Fashioned Romance",
+  "description": "Deep chocolate and rich pomegranate notes flirt with aged brandy in this delicious after dinner drink.",
+  "ingredients": [
+    { "name": "Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients in a rocks glass",
+    "Add 1-3 large pieces of ice and stir for 20 seconds"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Chocolate shavings",
+  "tags": ["Winter", "Old Fashioned"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/old-fashioned-romance" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-fashioned-romance/data.json" }
+}

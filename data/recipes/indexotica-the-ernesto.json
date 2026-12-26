@@ -1,0 +1,26 @@
+{
+  "name": "The ernesto",
+  "ingredients": [
+    { "name": "Herbstura", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz", "note": "50 brix" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Grapefruit soda", "variant": "Ting grapefruit soda", "amount": 2, "unit": "oz", "aliases": ["ting"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Ting with ice.",
+    "Strain into a lowball glass over ice.",
+    "Top with the Ting."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 137" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-ernesto.json", "generatedSteps": true }
+}

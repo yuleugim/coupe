@@ -1,0 +1,22 @@
+{
+  "name": "Champagne Cocktail",
+  "description": "A recipe for the cocktail appears as early as \"Professor\" Jerry Thomas' Bon Vivant's Companion (1862), which omits the brandy or cognac and is considered to be the \"classic\" American version.",
+  "ingredients": [
+    { "name": "Champagne", "amount": 90, "unit": "ml" },
+    { "name": "Cognac", "amount": 10, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dashes" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "drops", "optional": true },
+    { "name": "Sugar", "amount": 1, "unit": "cube" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Place the sugar cube with 2 dashes of bitters in a large Champagne glass, add the cognac. Pour gently chilled Champagne."
+  ],
+  "glass": "Champagne",
+  "garnish": "Garnish with orange zest and maraschino cherry.",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Wine"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/champagne-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/champagne-cocktail/data.json" }
+}

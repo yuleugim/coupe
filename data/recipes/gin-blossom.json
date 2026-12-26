@@ -1,0 +1,22 @@
+{
+  "name": "Gin Blossom",
+  "description": "The Gin Blossom is Julie Reiner's (of Brooklyn's Clover Club) modern play on the classic Martini cocktail recipe.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml", "note": "preferably Plymouth" },
+    { "name": "Vermouth Bianco", "amount": 45, "unit": "ml", "note": "preferably Martini & Rossi" },
+    { "name": "Apricot Brandy", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass.",
+    "Add ice, and stir to chill.",
+    "Strain into a coupe glass and garnish with an expressed orange peel."
+  ],
+  "glass": "Coupe",
+  "garnish": "orange peel",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gin-blossom/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-blossom/data.json" }
+}

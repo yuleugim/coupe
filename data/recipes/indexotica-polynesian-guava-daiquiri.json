@@ -1,0 +1,21 @@
+{
+  "name": "Polynesian Guava Daiquiri",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Guava juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/polynesian-guava-daiquiri.json", "generatedSteps": true }
+}

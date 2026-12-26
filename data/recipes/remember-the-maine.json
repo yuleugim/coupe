@@ -1,0 +1,24 @@
+{
+  "name": "Remember the Maine",
+  "description": "This rye-based cocktail recipe has an ingredient list that’s part Sazerac, part Manhattan and has a grandiose backstory to boot.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 2, "unit": "barspoon" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a chilled coupe or cocktail glass, add a dash of absinthe. Roll around to coat and discard excess.",
+    "Add all ingredients to a mixing glass.",
+    "Add ice and stir well.",
+    "Strain into prepared coupe or cocktail glass.",
+    "Garnish with a brandied cherry."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "brandied cherry (preferably Luxardo)",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/remember-the-maine/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/remember-the-maine/data.json" }
+}

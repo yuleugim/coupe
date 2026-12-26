@@ -1,0 +1,22 @@
+{
+  "name": "The Last Spritz",
+  "description": "Transforming the classic, equal-parts Last Word into a refreshing spritz, this recipe replaces gin and lengthens the drink with soda water. “It’s light, bright, and herbaceous, with a touch of sweetness from the cherry liqueur,” says Danny Webber, general manager at aperitivo bar Capri Club in LA’s Eagle Rock neighborhood. “It’s a great lighter cocktail for warm afternoons.”",
+  "ingredients": [
+    { "name": "Maraschino", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 30, "unit": "ml", "note": "or other herbal liqueur such as Centum Herbis or Genepy" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the first 3 ingredients to a Collins glass with ice. Top with soda water and garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Cherry",
+  "tags": ["Dessert"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-last-spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-last-spritz/data.json" }
+}

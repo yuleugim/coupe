@@ -1,0 +1,27 @@
+{
+  "name": "Mai-Tai",
+  "description": "The Mai Tai has a mixed up history. Reaching its height of popularity in the 50s and 60s, it is the quintessential tiki drink. Tiki trendsetters Don the Beachcomber and Trader Vic both claim to have invented the cocktail, though their versions are distinctly different. Over time all kinds of fruity concoctions have been whipped up under the name of Mai Tai, no doubt, in all the colors of the rainbow. Although itself slightly modified, due to availability of ingredients, Trader Vic’s ‘Original” Mai Tai reigns supreme.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 30, "unit": "ml" },
+    { "name": "Rhum agricole", "amount": 30, "unit": "ml" },
+    { "name": "Orange Curaçao", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a shaker with ice.",
+    "Shake and pour into a double rocks glass or a highball glass.",
+    "The Martinique molasses rum used by Trader Vic was not an Agricole rum but a type of “rummy” from molasses.*"
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Garnish with pineapple spear, mint leaves, and lime peel.",
+  "tastingNotes": ["Sweet"],
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mai-tai/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mai-tai/data.json" }
+}

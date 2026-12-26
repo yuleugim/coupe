@@ -1,0 +1,29 @@
+{
+  "name": "Jump Up, Jamaica",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit punch syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.5, "unit": "oz", "note": "Infused with serrano pepper" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "amount": 1, "unit": "oz", "note": "Infused with sorrel" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a wine glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 167" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/jump-up-jamaica.json", "generatedSteps": true }
+}

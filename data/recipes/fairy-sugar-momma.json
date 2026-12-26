@@ -1,0 +1,20 @@
+{
+  "name": "Fairy Sugar Momma",
+  "description": "As much as I liked the hint of anise in a corpse reviver I never was one to eat a black jelly bean on its own. But I think this drink works so well because all of the ingredients it’s brought together with are also bold and don't allow the absinthe to dominate the drink. It’s black jelly bean on a tropical vacation and it is tasty.",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 45, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake ingredients"
+  ],
+  "glass": "Nick and Nora",
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/12lv3c5/absinthe_anyone_made_a_fairy_sugar_momma_and_a/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fairy-sugar-momma/data.json" }
+}

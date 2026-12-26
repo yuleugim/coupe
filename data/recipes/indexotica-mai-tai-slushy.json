@@ -1,0 +1,25 @@
+{
+  "name": "Mai Tai Slushy",
+  "ingredients": [
+    { "name": "Sugar", "amount": 25, "unit": "gram" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 78, "unit": "ml" },
+    { "name": "Lime juice", "amount": 104, "unit": "ml" },
+    { "name": "Water", "amount": 493, "unit": "ml" },
+    { "name": "Jamaican Rum", "variant": "Planteray Xaymaca", "amount": 52, "unit": "ml" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 52, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Orange liqueur", "amount": 53, "unit": "ml" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 104, "unit": "ml" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "servings": 4,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=E2RLAUQIjpQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-tai-slushy.json", "generatedSteps": true }
+}

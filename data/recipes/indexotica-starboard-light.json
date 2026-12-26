@@ -1,0 +1,24 @@
+{
+  "name": "Starboard Light",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=kiglpEDJRxg" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/starboard-light.json", "generatedSteps": true }
+}

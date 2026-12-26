@@ -1,0 +1,29 @@
+{
+  "name": "Tropical Twilight Gloom",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 4, "unit": "whole" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.75, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Fords Gin", "amount": 1.25, "unit": "oz" },
+    { "name": "Pineapple drinking vinegar", "variant": "pineapple drinking vinegar (Pok Pok Som)", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Pineapple drinking vinegar to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Pineapple drinking vinegar."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet, pineapple crescent and frond, and orchid, and swizzle stick",
+  "attributions": [
+    { "role": "Created by", "name": "Shelby Allison" },
+    { "role": "Created by", "name": "Erin Hayes" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 202" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-twilight-gloom.json", "generatedSteps": true }
+}

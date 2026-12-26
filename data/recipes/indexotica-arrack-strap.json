@@ -1,0 +1,28 @@
+{
+  "name": "Arrack Strap",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Campari", "amount": 1, "unit": "tsp" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 1, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 175" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/arrack-strap.json", "generatedSteps": true }
+}

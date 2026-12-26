@@ -1,0 +1,25 @@
+{
+  "name": "Hispaniola",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Flor de Caña 4 year", "amount": 2, "unit": "oz", "note": "Infused with Summer Royale tea" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 178" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/hispaniola.json", "generatedSteps": true }
+}

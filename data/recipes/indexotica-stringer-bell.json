@@ -1,0 +1,27 @@
+{
+  "name": "Stringer Bell",
+  "ingredients": [
+    { "name": "Celery juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 0.5, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1.5, "unit": "oz" },
+    { "name": "Salt", "variant": "Kosher salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 celery stick",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 231" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/13_Fortified Wine Cocktails/stringer-bell.json", "generatedSteps": true }
+}

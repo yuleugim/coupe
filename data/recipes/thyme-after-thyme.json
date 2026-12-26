@@ -1,0 +1,23 @@
+{
+  "name": "Thyme After Thyme",
+  "description": "This dead simple gin cocktail from Charleston blends the slightly bitter and herbaceous notes of Cocchi Americano with tart grapefruit.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 30, "unit": "ml", "substitutes": ["dry vermouth"] },
+    { "name": "Grapefruit juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients together in a shaker with ice",
+    "Strain into a rocks glass over fresh ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Grapefruit wedge and thyme sprig",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/gin-cocktail-thyme-after-thyme/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/thyme-after-thyme/data.json" }
+}

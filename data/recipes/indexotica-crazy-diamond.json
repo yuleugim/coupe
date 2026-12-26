@@ -1,0 +1,27 @@
+{
+  "name": "Crazy Diamond",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Strawberry syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Hazelnut brandy", "variant": "Reisetbauer Hazelnut Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Paul Beau VS", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 179" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/crazy-diamond.json", "generatedSteps": true }
+}

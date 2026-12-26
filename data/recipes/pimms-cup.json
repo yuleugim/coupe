@@ -1,0 +1,21 @@
+{
+  "name": "Pimm’s Cup",
+  "description": "The Pimm's cup is a cocktail that is popular in England, in the United Kingdom. It is one of numerous fruit cups, a type of cocktail with gin, a soft drink, and fruit. Its primary spirit is Pimm's No. 1 Cup, a gin-based beverage flavoured with fruits and spices invented around 1823 as a health drink. The Pimm's cup is the official cocktail of many summer events in England, including the Chelsea Flower Show, the Henley Royal Regatta and the Royal Ascot.",
+  "ingredients": [
+    { "name": "Pimm’s #1", "amount": 60, "unit": "ml" },
+    { "name": "Lemon soda", "amount": 6, "unit": "oz" },
+    { "name": "Cucumber", "amount": 4, "unit": "slice" },
+    { "name": "Lemon", "amount": 4, "unit": "slice" },
+    { "name": "Strawberry", "amount": 4, "unit": "slice" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in the order given in a tall ice-filled glass, adding the fruits and cucumber at the end and stirring gently to submerge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with a french sprig of mint, or a handful of borage or other edible flowers.",
+  "tastingNotes": ["Fruity"],
+  "tags": ["Classics", "Summer", "Historical"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pimms-cup/data.json" }
+}

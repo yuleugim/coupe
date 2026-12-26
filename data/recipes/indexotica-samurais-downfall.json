@@ -1,0 +1,27 @@
+{
+  "name": "Samurai's Downfall",
+  "ingredients": [
+    { "name": "Green shiso leaves", "amount": 5, "unit": "leaves" },
+    { "name": "Honey", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.5, "unit": "oz" },
+    { "name": "Shochu", "variant": "Mizu Saga Barley shochu", "amount": 1.5, "unit": "oz", "aliases": ["barley shochu"] }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge and cocktail umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Evans" },
+    { "role": "Bar", "name": "Sunday in Brooklyn", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 122" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/samurais-downfall.json", "generatedSteps": true }
+}

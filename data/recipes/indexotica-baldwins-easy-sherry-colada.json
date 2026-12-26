@@ -1,0 +1,26 @@
+{
+  "name": "Baldwin's (Easy) Sherry Colada",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over crushed ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge, pineapple fronds, and Angostura bitters",
+  "attributions": [
+    { "role": "Created by", "name": "Ran Duan" },
+    { "role": "Bar", "name": "Baldwin Bar", "location": "Boston, MA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 109" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=HNu12SLVALA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/baldwins-easy-sherry-colada.json", "generatedSteps": true }
+}

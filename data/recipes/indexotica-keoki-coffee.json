@@ -1,0 +1,20 @@
+{
+  "name": "Keoki Coffee",
+  "ingredients": [
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Kahlua Original coffee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Coffee", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in an Irish coffee glass, top with hot coffee, and garnish with whipped cream."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Whipped cream",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=3jB86i7seWg" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/keoki-coffee.json" }
+}

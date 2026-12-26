@@ -1,0 +1,25 @@
+{
+  "name": "Wah-Wah",
+  "description": "Created at Range in San Francisco in 2007, this bittersweet pisco cocktail has notes of elderflower and pink grapefruit.",
+  "ingredients": [
+    { "name": "Pisco", "amount": 45, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 30, "unit": "ml" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Chill a coupe glass and prepare an orange zest twist.",
+    "Shake all ingredients with ice.",
+    "Fine-strain into the chilled coupe.",
+    "Express the orange zest twist over the cocktail and use it as the garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Orange zest twist",
+  "tastingNotes": ["Floral", "Citrusy"],
+  "attributions": [
+    { "role": "Bar", "name": "Range, San Francisco" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wah-wah/data.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Opposites Attract",
+  "ingredients": [
+    { "name": "Amaro", "variant": "Elisir Novasalus", "amount": 0.5, "unit": "tsp" },
+    { "name": "Elderflower liqueur", "variant": "Giffard Fleur de Sureau Sauvage", "amount": 1, "unit": "tsp", "aliases": ["st-germain"] },
+    { "name": "Mezcal", "variant": "Nuestra Soledad San Luis del Rio Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 260" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/opposites-attract.json", "generatedSteps": true }
+}

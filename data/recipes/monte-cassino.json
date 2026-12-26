@@ -1,0 +1,23 @@
+{
+  "name": "Monte Cassino",
+  "description": "Benedictine, Yellow Chartreuse, American rye and lemon juice shine in this bright, herbaceous Last Word variation.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 0.75, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.75, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the rye, Benedictine, yellow Chartreuse and lemon juice into a shaker with ice and shake until well-chilled.",
+    "Fine-strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "tags": ["Bright", "Classic"],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/monte-cassino/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/monte-cassino/data.json" }
+}

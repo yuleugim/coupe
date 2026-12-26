@@ -1,0 +1,27 @@
+{
+  "name": "Mononoke",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Génépy", "variant": "Dolin Génépy des Alpes", "amount": 0.25, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Umeshu", "variant": "Choya Kokuto Umeshu", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Lemon.",
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel, apple slice, and mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 237" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/mononoke.json", "generatedSteps": true }
+}

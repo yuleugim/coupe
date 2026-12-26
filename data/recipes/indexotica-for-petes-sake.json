@@ -1,0 +1,26 @@
+{
+  "name": "For pete's sake",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "SC Hibiscus liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Pisco", "variant": "Peruvian pisco", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 145" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=gIIod50BWDo" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/for-petes-sake.json", "generatedSteps": true }
+}

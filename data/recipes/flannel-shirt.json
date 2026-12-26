@@ -1,0 +1,31 @@
+{
+  "name": "Flannel Shirt",
+  "description": "Bartender Jeffrey Morgenthaler of the Clyde Common in Portland, Oregon, created the Flannel Shirt for an autumnal event. Using classic fall flavors—apple, earth, spice and smoke—he whipped up this fleecy, bone-warming drink with the bold backbone of Scotch and a supporting cast of apple cider, St. Elizabeth Allspice Dram and super-bold Averna. Morgenthaler says, “It reminds me of a hot drink that you’d have on Thanksgiving morning—only served cold.”",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 52.5, "unit": "ml" },
+    { "name": "Apple Cider", "amount": 45, "unit": "ml" },
+    { "name": "Amaro Averna", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker.",
+    "Add ice and shake until chilled.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with an orange peel."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "orange peel",
+  "tastingNotes": ["Fruity", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeffrey Morgenthaler" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/flannel-shirt/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/flannel-shirt/data.json" }
+}

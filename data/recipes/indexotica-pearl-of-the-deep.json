@@ -1,0 +1,23 @@
+{
+  "name": "Pearl of the Deep",
+  "ingredients": [
+    { "name": "Blood Orange Purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Damoiseau Pure Cane 110 Proof", "amount": 0.25, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Dehydrated blood orange wheel and scored orange twist",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 96" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/pearl-of-the-deep.json", "generatedSteps": true }
+}

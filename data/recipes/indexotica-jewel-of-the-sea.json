@@ -1,0 +1,25 @@
+{
+  "name": "Jewel of the Sea",
+  "ingredients": [
+    { "name": "Tangerine juice", "variant": "Mandarin orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Gardenia Mix", "variant": "Laki Kane Gardenia Mix", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Pusser's British Navy Rum", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over ice cubes",
+  "garnish": "Large orchid",
+  "attributions": [
+    { "role": "Bar", "name": "Laki Kane", "location": "London, UK" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 236" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=0jg-05YDfRE&t=170s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/jewel-of-the-sea.json", "generatedSteps": true }
+}

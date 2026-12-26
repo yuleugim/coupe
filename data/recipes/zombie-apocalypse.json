@@ -1,0 +1,33 @@
+{
+  "name": "Zombie Apocalypse",
+  "description": "A spooky, autumnal zombie riff that's perfect for a Halloween night! We added activated charcoal, which has hardly any taste, to produce the black color.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 22.5, "unit": "ml" },
+    { "name": "Brown Rum", "amount": 22.5, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 45, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Pineapple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Falernum", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Activated charcoal", "amount": 1, "unit": "capsule" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker",
+    "Add a small amount of ice and shake until chilled",
+    "Strain over crushed ice into a chilled glass"
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "Cherry, grated nutmeg, star anise",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/zombie-apocalypse" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/zombie-apocalypse/data.json" }
+}

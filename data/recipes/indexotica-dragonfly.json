@@ -1,0 +1,26 @@
+{
+  "name": "Dragonfly",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz", "note": "Infused with mosi tea" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 215" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/dragonfly.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Tuxedo No. 3",
+  "description": "A rum variation on the Tuxedo No. 2, created by Darren Marks in 2025, replacing gin and absinthe with rum and Chartreuse Elixir Vegetal and adding pineapple oleo saccharum. It features cherry, pineapple, white wine, herbaceous notes, and a little Jamaican rum funk.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 2, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Elixir Végétal de la Grande-Chartreuse", "amount": 21, "unit": "drop" },
+    { "name": "Saline solution", "amount": 3, "unit": "drop" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Herbal", "Fruity"],
+  "tags": ["Funky"],
+  "attributions": [
+    { "role": "Created by", "name": "Darren Marks" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2025/12/tuxedo-no-3.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tuxedo-no-3/data.json" }
+}

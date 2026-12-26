@@ -1,0 +1,23 @@
+{
+  "name": "Trader Vic's Sour",
+  "description": "Trader Vic created countless variations on the sour. This interpretation calls for Scotch as the choice of spirit and orgeat as the sweetener, bringing it closer to the tiki realm.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, add all ingredients",
+    "Shake with ice for 10-12 seconds",
+    "Strain over fresh ice into an old fashioned glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lemon wheel and an orchid",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/trader-vics-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trader-vics-sour/data.json" }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Ramos Fizz",
+  "description": "Created by New Orleans bar owner Henry C. Ramos, this cocktail was originally known as the New Orleans Fizz, which Ramos served at his Imperial Cabinet Saloon around 1888 or so. Ramos personally dictated that the drink be shaken for anywhere from two to twelve full minutes—depending on whom you ask—to achieve a fluffy, meringue-like texture. His bar, and many others of the day, achieved this yeoman’s task by creating bartender relays, where lines of “shaker men” would pull off the athletic endeavor. By 1915’s Mardi Gras season, the drink was so popular that Ramos needed thirty shaker men behind his bar. This stunningly gorgeous cocktail remains no easy task for modern drink makers, so today’s bartenders have begun utilizing paint shaker–like devices and whipped cream canisters as a sort of cheat. But if you have two strong arms, you can shake up a fine drink.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Cream", "amount": 45, "unit": "ml" },
+    { "name": "Egg White", "amount": 15, "unit": "ml" },
+    { "name": "Orange Flower Water", "amount": 6, "unit": "dashes" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients except soda water in a cocktail shaker with ice.",
+    "Shake for two minutes.",
+    "Double strain in a glass.",
+    "Pour the drink back in the shaker, and hard shake without ice for one minute.",
+    "Strain into a highball glass, top up with soda.",
+    "Or, if using blender:",
+    "In a shaker or blender, combine gin, lemon and lime juices, simple syrup, orange blossom water, and egg white.",
+    "Blend or shake without ice until very frothy, then add cream.",
+    "Shake with ice until cold, then add soda water to the shaker.",
+    "Strain into a tall chilled glass and serve."
+  ],
+  "glass": "Highball",
+  "tags": ["IBA Cocktail", "The Unforgettables", "Fizz"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/ramos-fizz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ramos-fizz/data.json" }
+}

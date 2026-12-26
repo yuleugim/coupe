@@ -1,0 +1,24 @@
+{
+  "name": "Pineapple, Cinnamon, and Spice",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a double old fashioned glass over crushed ice.",
+    "Garnish with a pineapple wedge, mint, an edible flower and a flamed cinnamon stick."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge, mint, edible flower and flamed cinnamon stick",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=12-q71Ei0js&t=161s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pineapple-cinnamon-and-spice.json" }
+}

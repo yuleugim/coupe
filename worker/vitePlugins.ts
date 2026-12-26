@@ -1,5 +1,7 @@
 import { readFileSync } from "node:fs";
 import type { IncomingMessage } from "node:http";
+import { createRequire } from "node:module";
+import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadEnv, runnerImport, type Plugin } from "vite";
 import { isAlwaysAvailable } from "../src/lib/alwaysAvailable.ts";
@@ -14,6 +16,32 @@ const moduleId = "virtual:saveable-items";
 const recipeIndexId = "virtual:recipe-index";
 const readData = (file: string) =>
   JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), "utf8"));
+
+// Builds the recipe data again when a file in data/ is saved during `npm run dev`. The
+// page then reloads, because it uses the built files.
+export function recipeData(): Plugin {
+  return {
+    name: "coupe-recipe-data",
+    apply: "serve",
+    configureServer(server) {
+      const folder = fileURLToPath(new URL("../data/", import.meta.url));
+      const { build } = createRequire(import.meta.url)("../scripts/build-data.cjs");
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      server.watcher.on("all", (_event, file) => {
+        if (!resolve(file).startsWith(folder)) return;
+        // Saving many files at once builds once.
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          try {
+            build({ log: (text: string) => server.config.logger.info(text) });
+          } catch (cause) {
+            server.config.logger.error(cause instanceof Error ? cause.message : String(cause));
+          }
+        }, 200);
+      });
+    },
+  };
+}
 
 // Gives the endpoint only the names and ids from the catalogs. They are taken
 // from the same files the app uses, so there is no second list to keep updated,

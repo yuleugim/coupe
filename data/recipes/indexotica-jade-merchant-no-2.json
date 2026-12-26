@@ -1,0 +1,23 @@
+{
+  "name": "Jade Merchant No. 2",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 2, "unit": "slice", "note": "Sliced" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 10, "unit": "leaves" },
+    { "name": "Aloe Vera Juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Tea Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Shochu", "variant": "Iichiko Mugi Shochu", "amount": 3, "unit": "oz", "note": "Fat-washed with avocado oil", "aliases": ["barley shochu"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Generous bouquet of mint and scored lime shell",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 54" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/jade-merchant-no-2.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Eastside",
+  "description": "The Eastside is a gin-based cocktail recipe that was created by George Delgado at Libation in New York City, New York. This variation was adapted from the book Steve The Bartender's Cocktail Guide by Steve Roennfeldt.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Cucumber", "amount": 4, "unit": "slice" },
+    { "name": "Mint", "amount": 8, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add three cucumbers slices and mint leaves to a shaker.",
+    "Muddle gently for 5-7 seconds.",
+    "Add gin, lime juice, simple syrup, and cubed ice to shaker.",
+    "Shake for 10-20 seconds.",
+    "Fine strain into a cocktail glass."
+  ],
+  "glass": "Coupe",
+  "garnish": "Garnish with remaining cucumber slice and mint sprig.",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "sipsfromscripts.com", "url": "https://sipsfromscripts.com/eastside-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eastside/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Pink Squirrel",
+  "ingredients": [
+    { "name": "Cream", "variant": "Sweet cream", "amount": 1, "unit": "oz" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 1, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Tempus Fugit Crème de Noyaux", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Bryant's Cocktail Lounge", "location": "Milwaukee, WI" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=tazH988uMO4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pink-squirrel.json", "generatedSteps": true }
+}

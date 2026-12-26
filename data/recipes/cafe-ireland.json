@@ -1,0 +1,19 @@
+{
+  "name": "Cafe Ireland",
+  "description": "Likening this cocktail to a dry Irish whiskey Manhattan, Yanni Kehagiaras notes that the drinkshould be stirred very briefly with ice. “It’s about retaining the texture and viscosity,” says Kehagiaras, co-owner of Stoa in San Francisco, one of this year’s Imbibe 75 Places to Watch. “Just a brief chill and it’s good.”",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all of the ingredients with ice and stir very briefly, only for 5 seconds or so. Strain into the glass and serve."
+  ],
+  "glass": "Lowball",
+  "tastingNotes": ["Coffee"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/cafe-ireland-irish-whiskey-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cafe-ireland/data.json" }
+}

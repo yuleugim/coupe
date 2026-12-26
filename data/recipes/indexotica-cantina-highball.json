@@ -1,0 +1,21 @@
+{
+  "name": "Cantina Highball",
+  "ingredients": [
+    { "name": "Clarified Spiced Margarita Cordial", "amount": 1.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Grapefruit soda", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build the cordial and tequila in a highball glass.",
+    "Add ice and top with grapefruit soda.",
+    "Garnish with grapefruit if desired."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grapefruit",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=cWyzf3dQp20&t=493s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cantina-highball.json" }
+}

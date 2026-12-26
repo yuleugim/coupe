@@ -1,0 +1,26 @@
+{
+  "name": "Bellini",
+  "description": "The Bellini was invented sometime between 1934 and 1948 by Giuseppe Cipriani, founder of Harry's Bar in Venice, Italy. He named the drink the Bellini because its unique pink color reminded him of the toga of a saint in a painting by 15th-century Venetian artist Giovanni Bellini.\n\nVariations:\n\nPUCCINI – Fresh Mandarin Orange Juice;\n\nROSSINI – Fresh Strawberry Puree;\n\nTINTORETTO – Fresh Pomegranate Juice.",
+  "ingredients": [
+    { "name": "Prosecco", "amount": 100, "unit": "ml" },
+    { "name": "White Peach Puree", "amount": 50, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour peach puree into the mixing glass with ice",
+    "Add the Prosecco wine.",
+    "Stir gently and pour in a chilled flute glass."
+  ],
+  "glass": "Champagne",
+  "garnish": "N/A",
+  "tastingNotes": ["Fruity"],
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "attributions": [
+    { "role": "Created by", "name": "Giuseppe Cipriani" },
+    { "role": "Bar", "name": "Harry's Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/bellini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bellini/data.json" }
+}

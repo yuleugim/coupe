@@ -1,0 +1,30 @@
+{
+  "name": "Breakfast Mai Tai",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, charred cinnamon stick, and edible flowers",
+  "attributions": [
+    { "role": "Created by", "name": "Fanny Chu" },
+    { "role": "Bar", "name": "Donna", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 135" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=AT-VFGUD_Ds" },
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=H8FytOh2ZJs" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Fzn1nH1W1Ys" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/breakfast-mai-tai.json", "generatedSteps": true }
+}

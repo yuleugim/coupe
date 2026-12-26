@@ -1,0 +1,26 @@
+{
+  "name": "Brose Collins",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Sake", "variant": "Joto Junmai Nigori Sake", "amount": 1, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 275" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/brose-collins.json", "generatedSteps": true }
+}

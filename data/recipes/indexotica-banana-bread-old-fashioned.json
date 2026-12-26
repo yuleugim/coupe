@@ -1,0 +1,23 @@
+{
+  "name": "Banana Bread Old Fashioned",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 2, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Rum", "amount": 0.25, "unit": "oz", "note": "Infused with cacao" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Jamaican overproof rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice and strain over a large ice cube in an old fashioned glass.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=wby5OL55pUE&t=1128s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/banana-bread-old-fashioned.json" }
+}

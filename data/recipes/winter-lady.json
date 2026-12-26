@@ -1,0 +1,30 @@
+{
+  "name": "Winter Lady",
+  "description": "A riff on a traditional flip cocktail recipe, the spicy Winter Lady gets its frothy texture not from egg white, but from a beer foam topper.",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz", "note": "preferably St. Elizabeth" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 0.5, "unit": "oz", "note": "preferably Pierre Ferrand" },
+    { "name": "Cognac", "amount": 1.5, "unit": "oz", "note": "preferably Pierre Ferrand 1840" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients except for the beer in a cocktail shaker.",
+    "Shake and strain into a double Old-Fashioned glass over ice.",
+    "Top with beer foam."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "To make the beer foam, pour out one third of a 12-ounce bottle of Hefeweizen beer and swirl the bottle until there&#039;s a thick head. Use the foam to top the drink, mimicking the frothy texture of a flip.",
+  "tastingNotes": ["Spicy", "Citrusy", "Sweet"],
+  "tags": ["frothy", "Winter"],
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Schrage" },
+    { "role": "Bar", "name": "Highball Lounge" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/winter-lady/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/winter-lady/data.json" }
+}

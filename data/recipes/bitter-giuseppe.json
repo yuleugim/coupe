@@ -1,0 +1,23 @@
+{
+  "name": "Bitter Giuseppe",
+  "description": "First featured on an early menu at the Violet Hour in Chicago, Stephen Cole's Bitter Giuseppe cocktail has become a modern classic over the years, with iterations popping up on menus at places like Cure in New Orleans, Elske and Ludlow Liquors in Chicago.",
+  "ingredients": [
+    { "name": "Cynar", "amount": 60, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 6, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients together in a mixing glass with ice until chilled.",
+    "Strain into a rocks glass over a single large ice cube and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Lemon peel",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/bitter-giuseppe-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bitter-giuseppe/data.json" }
+}

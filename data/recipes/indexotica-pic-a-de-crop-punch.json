@@ -1,0 +1,30 @@
+{
+  "name": "Pic-a-de-Crop Punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "El Dorado 151", "amount": 0.5, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 0.5, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Rothman & Winter Orchard Apricot", "amount": 1, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Plantation Barbados 5 Year", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 2,
+  "garnish": "6 lime wheels and several grates of nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/pic-a-de-crop-punch.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Escape Hatch",
+  "ingredients": [
+    { "name": "Falernum", "variant": "Falernum syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut water", "amount": 3, "unit": "oz" },
+    { "name": "Jägermeister", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Q Añejo", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly ground cinnamon and orchid",
+  "attributions": [
+    { "role": "Bar", "name": "Navy Strength", "location": "Seattle, WA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 244" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/escape-hatch.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Rudolph’s Apple Sling",
+  "description": "Created for Boilermaker’s Christmas pop-up, this cocktail recipe combines apple brandy and maple syrup with St. George’s pine-y Terroir gin.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 0.5, "unit": "oz", "note": "preferably Laird's Straight Apple Brandy" },
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "steps": [
+    "Add all ingredients, except gin for misting, to a mixing tin and mix.",
+    "Mist a Nick and Nora glass with extra gin. Pour contents of mixing tin into glass."
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Fruity", "Herbal", "Sweet", "Spicy"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Sam Gauthier" },
+    { "role": "Bar", "name": "Boilermaker" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rudolphs-apple-sling/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rudolphs-apple-sling/data.json" }
+}

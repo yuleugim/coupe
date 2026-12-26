@@ -1,0 +1,22 @@
+{
+  "name": "Calvados & Tonic",
+  "description": "The Calvados & Tonic is a staple in Normandy. Sarah Morrissey presents hers in a Burgundy glass with heaps of ice and a ton of tonic.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Tonic", "amount": 100, "unit": "ml" }
+  ],
+  "method": "Layer",
+  "steps": [
+    "Pour the Calvados into a Burgundy glass over ice.",
+    "Top with tonic water.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Fruity", "Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/calvados-tonic/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/calvados-tonic/data.json" }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Lava Flow",
+  "ingredients": [
+    { "name": "Banana", "amount": 0.5, "unit": "whole", "note": "Frozen" },
+    { "name": "Cream syrup", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Coconut Rum", "variant": "Kōloa Kauaʻi Coconut Rum", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hamilton White Stache", "amount": 1, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" },
+    { "name": "Strawberry syrup", "amount": 1, "unit": "oz", "note": "Floated on top" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add the strawberry syrup to a hurricane glass.",
+    "Blend the pineapple juice, cream syrup, banana liqueur, coconut rum, light rum, frozen banana, xanthan gum, and 110 grams of nugget or crushed ice.",
+    "Pour the blended drink over the strawberry syrup.",
+    "Float the Hamilton 151 Demerara rum on top."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Adapted by", "name": "Derek Cole" },
+    { "role": "Bar", "name": "Four Seasons Resort Maui at Wailea", "location": "Maui, HI" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ow8wtNvWKNc&t=362s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/lava-flow.json" }
+}

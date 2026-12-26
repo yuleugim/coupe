@@ -1,0 +1,24 @@
+{
+  "name": "Spaceface from Young American",
+  "description": "A touch of crème de menthe and large bouquet of mint make this tequila cocktail from Chicago's Young American extra-refreshing.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Pineapple Syrup", "amount": 15, "unit": "ml", "note": "McKinley uses Small Hand Foods" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Honey", "amount": 7.5, "unit": "ml" },
+    { "name": "Crème de menthe", "amount": 1, "unit": "barspoon" },
+    { "name": "Lime", "amount": 1, "unit": "wedge" },
+    { "name": "Mint", "amount": 6, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle 1 lime wedge with 6 mint leaves. Add the remaining ingredients, plus ice, and shake until cold. Strain into the glass over fresh ice and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Mint",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/spaceface-from-young-american/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spaceface-from-young-american/data.json" }
+}

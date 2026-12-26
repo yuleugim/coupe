@@ -1,0 +1,25 @@
+{
+  "name": "Quarter Century",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 2, "unit": "dash" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 0.5, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Albrecht Crémant d'Alsace Brut", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add Campari, apricot liqueur, and absinthe to a chilled coupe glass.",
+    "Top with sparkling wine.",
+    "Express lemon oil over the drink."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=S7DGgeFsjyE&t=185s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/quarter-century.json" }
+}

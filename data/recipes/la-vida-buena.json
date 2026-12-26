@@ -1,0 +1,28 @@
+{
+  "name": "La Vida Buena",
+  "description": "Steve Olson and his team at aka wine geek developed La Vida Buena for Del Maguey VIDA, turning an early mezcal Negroni idea into a formula that later traveled widely on bar menus. The title means “the good life,” and the drink earns it with a relaxed balance: roasted agave and smoke lead, Aperol keeps the bitterness bright rather than stern, and rich vermouth rounds the edges with vanilla and dark spice. Orange oil ties the aromas together over a large cube. It is bold, yet unusually easygoing for a spirit-forward mezcal drink.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml", "note": "Del Maguey Vida Single Village" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml", "note": "Carpano Antica" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all the ingredients, except the garnish, in a mixing glass filled with ice and stir until well chilled.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with the orange peel."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange peel",
+  "tastingNotes": ["Smoky", "Bitter", "Citrusy"],
+  "tags": ["Negroni"],
+  "attributions": [
+    { "role": "Created by", "name": "Steve Olson" }
+  ],
+  "references": [
+    { "type": "Website", "title": "delmaguey.com", "url": "https://delmaguey.com/recipes/la-vida-buena-2/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-vida-buena/data.json" }
+}

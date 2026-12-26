@@ -1,0 +1,22 @@
+{
+  "name": "20th Century",
+  "description": "The 20th Century is a cocktail created in 1937 by a British bartender named C.A. Tuck, and named in honor of the celebrated 20th Century Limited train which ran between New York City and Chicago from 1902 until 1967.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Crème de Cacao (White)", "amount": 22.5, "unit": "ml" },
+    { "name": "Lillet Blanc", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients with ice and shake",
+    "Strain into a coupe, serve up"
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Lemon twist",
+  "tags": ["Contemporary Classics"],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/20th_Century_(cocktail)" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/20th-century/data.json" }
+}

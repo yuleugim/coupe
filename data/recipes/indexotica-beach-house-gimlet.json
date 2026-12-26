@@ -1,0 +1,26 @@
+{
+  "name": "Beach House Gimlet",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 1, "unit": "tsp" },
+    { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Ponche" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 193" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/beach-house-gimlet.json", "generatedSteps": true }
+}

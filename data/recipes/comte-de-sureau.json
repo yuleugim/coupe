@@ -1,0 +1,25 @@
+{
+  "name": "Comte de Sureau",
+  "description": "The name translates to count of elderflower, which is a nod to the St-Germain that acts as the floral sweetener here.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 25, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice and strain into a chilled rocks glass over ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with orange and lemon twists.",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Negroni"],
+  "attributions": [
+    { "role": "Created by", "name": "Gonçalo de Sousa" }
+  ],
+  "references": [
+    { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/7257/comte-de-sureau" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/comte-de-sureau/data.json" }
+}

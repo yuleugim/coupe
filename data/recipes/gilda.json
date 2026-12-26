@@ -1,0 +1,27 @@
+{
+  "name": "Gilda",
+  "description": "This blanco tequila cocktail combines pineapple, lime, and cinnamon, a trio that became popular at D&C and inspired drinks such as the Tom Bomb and Blown Rose.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "note": "Siembra Azul" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the tequila, pineapple juice, lime juice, and cinnamon bark syrup with ice.",
+    "Strain into a coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "Coupe",
+  "garnish": "1 lime wheel",
+  "tastingNotes": ["Spicy", "Tropical", "Citrusy"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gilda/data.json" }
+}

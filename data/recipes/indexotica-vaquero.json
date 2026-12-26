@@ -1,0 +1,25 @@
+{
+  "name": "Vaquero",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.5, "unit": "tsp" },
+    { "name": "Tequila Reposado", "variant": "Calle 23 Reposado", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Chichicapa Mezcal", "amount": 1.5, "unit": "oz", "note": "Infused with corn husk" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/vaquero.json", "generatedSteps": true }
+}

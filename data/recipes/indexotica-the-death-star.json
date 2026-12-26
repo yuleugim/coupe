@@ -1,0 +1,28 @@
+{
+  "name": "The Death Star",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 7, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Fassionola", "amount": 1.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 1, "unit": "oz" },
+    { "name": "Pisco", "variant": "Peruvian pisco", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple Rum", "amount": 2, "unit": "oz" },
+    { "name": "Rosé wine", "variant": "Dry rosé wine", "amount": 6, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a punch bowl or cups over crushed ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "servings": 2,
+  "garnish": "Orange slices, orchids, pineapple fronds, two long straws, and dry ice",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 266" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/the-death-star.json", "generatedSteps": true }
+}

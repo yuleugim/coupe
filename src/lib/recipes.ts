@@ -40,6 +40,8 @@ export interface RecipeSource {
   url: string;
   attribution: string;
   reuseNote: string;
+  // What Coupe changed since it copied the recipe.
+  changes?: { date: string; what: string }[];
 }
 
 export interface RecipeAttribution {

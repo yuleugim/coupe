@@ -1,0 +1,25 @@
+{
+  "name": "Apples All the Way Down",
+  "description": "A dash of bitters and fresh rosemary balance the sweetness of this bright highball that's brimming with fall fruit flavor.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 30, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Apple Cider", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add syrup, lemon, and brandy to a highball glass filled with ice",
+    "Top with cider and stir",
+    "Slap a sprig of rosemary to release its oils and garnish"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Sprig of rosemary",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/apples-all-the-way-down" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apples-all-the-way-down/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Molokai Mike",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend the orange juice, lemon juice, orgeat, cognac, and light Puerto Rican rum with shaved ice.",
+    "Separately blend the Demerara rum and grenadine with shaved ice, then layer into the drink."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Blended with ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=zuYgmZrObRM&t=120s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/molokai-mike.json" }
+}

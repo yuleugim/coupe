@@ -1,0 +1,28 @@
+{
+  "name": "Hidden World",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 1, "unit": "dash" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Mango puree", "amount": 2, "unit": "tsp", "aliases": ["mango purée"] },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Santo Domingo Albarradas Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 197" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/hidden-world.json", "generatedSteps": true }
+}

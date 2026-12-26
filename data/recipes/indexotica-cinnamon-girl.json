@@ -1,0 +1,29 @@
+{
+  "name": "Cinnamon Girl",
+  "ingredients": [
+    { "name": "Orange", "amount": 2, "unit": "wedge", "note": "Wedged; Muddled" },
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Siete Leguas Reposado Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange crescent",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 182" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/cinnamon-girl.json", "generatedSteps": true }
+}

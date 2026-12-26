@@ -1,0 +1,22 @@
+{
+  "name": "Nuclear Banana Daiquiri",
+  "ingredients": [
+    { "name": "Banana", "amount": 0.5, "unit": "whole" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "amount": 1, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 1, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend with one cup of nugget ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Blended with ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KRpkCOWQZ5U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/nuclear-banana-daiquiri.json" }
+}

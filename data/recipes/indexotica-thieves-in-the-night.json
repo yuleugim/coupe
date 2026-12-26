@@ -1,0 +1,25 @@
+{
+  "name": "Thieves in the Night",
+  "ingredients": [
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro", "variant": "Braulio", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Sombra Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "St. George Terroir Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet; shaved chocolate",
+  "attributions": [
+    { "role": "Created by", "name": "Jarred Weigand" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 243" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/thieves-in-the-night.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "I’m on Fire",
+  "description": "This take on the spicy Margarita cocktail recipe calls on mezcal in place of tequila and Cholula to up the heat.",
+  "ingredients": [
+    { "name": "Hot sauce", "variant": "Tabasco", "amount": 2, "unit": "dash", "note": "Cholula hot sauce" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a chilled rocks glass over a large ice cube.",
+    "Garnish with ancho chili powder and a pineapple leaf."
+  ],
+  "glass": "Highball",
+  "ice": "large",
+  "garnish": "ancho chili powder, pineapple leaf",
+  "tastingNotes": ["Smoky"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/im-on-fire/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/im-on-fire/data.json" }
+}

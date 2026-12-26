@@ -1,0 +1,24 @@
+{
+  "name": "Swizzle français",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 2, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 136" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/swizzle-francais.json", "generatedSteps": true }
+}

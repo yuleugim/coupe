@@ -1,0 +1,32 @@
+{
+  "name": "Second Line Season",
+  "description": "At their forthcoming revival of New Orleans' historic Jewel of the South, industry veterans Nick Detrich and Chris Hannah will serve elegant, understated cocktails like this brandy-based Second Line Season.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 2, "unit": "oz", "note": "preferably Lemorton Calvados Reserve" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro Montenegro", "amount": 2, "unit": "barspoon" },
+    { "name": "Maraschino", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "variant": "Boker's bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Layer",
+  "steps": [
+    "Using a lemon wedge, coat the rim of a wine glass.",
+    "Using the lemon juice, run a fine layer of sugar on half the rim.",
+    "Fill the glass with pebble ice and then arrange 3 to 4 dried apple slices on the inside of the glass.",
+    "Combine the ingredients in a mixing tin and shake with ice.",
+    "Strain into the prepared glass.",
+    "Garnish with microplaned nutmeg."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "apple slices, microplaned nutmeg",
+  "tastingNotes": ["Fruity", "Citrusy", "Spicy", "Herbal"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Bar", "name": "Jewel of the South" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/second-line-season/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-line-season/data.json" }
+}

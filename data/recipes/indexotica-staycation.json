@@ -1,0 +1,27 @@
+{
+  "name": "Staycation",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Devin Kennedy" },
+    { "role": "Bar", "name": "Pouring Ribbons", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "easy-tiki", "detail": "page 115" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=p2xacBfTkTk" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/staycation.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Five Points",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Walnut Liqueur", "variant": "Don Ciccio & Figli Nocino", "amount": 1, "unit": "tsp" },
+    { "name": "Amaro", "variant": "Nardini Amaro", "amount": 0.25, "unit": "oz" },
+    { "name": "Punt e Mes", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Tequila Ocho Reposado", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 253" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/five-points.json", "generatedSteps": true }
+}

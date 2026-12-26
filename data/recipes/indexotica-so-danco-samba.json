@@ -1,0 +1,28 @@
+{
+  "name": "Só Danço Samba",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Winter melon bitters", "variant": "Bittermens Winter Melon Bitters", "amount": 6, "unit": "drop" },
+    { "name": "Pineapple juice", "amount": 0.375, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Lime cordial", "amount": 0.5, "unit": "oz" },
+    { "name": "Makrut lime leaf tincture", "amount": 0.5, "unit": "tsp" },
+    { "name": "Cachaça", "variant": "Novo Fogo Silver", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 226" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/14_Innovation - Cordials/so-danco-samba.json", "generatedSteps": true }
+}

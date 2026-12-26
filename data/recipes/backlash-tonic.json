@@ -1,0 +1,23 @@
+{
+  "name": "Backlash & Tonic",
+  "description": "This simple aperitivo cocktail offers layers of flavor from Melbourne's Pendant Public Bar.",
+  "ingredients": [
+    { "name": "Tonic", "amount": 2, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 1, "unit": "oz" },
+    { "name": "Fino", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Absinthe", "amount": 4, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all of the ingredients in a glass with a large ice cube and briefly stir to combine, and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Grapefruit twist",
+  "tastingNotes": ["Bitter", "Herbal", "Savory"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/backlash-tonic-aperitivo-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/backlash-tonic/data.json" }
+}

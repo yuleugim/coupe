@@ -1,0 +1,30 @@
+{
+  "name": "The Martinique Lighthouse",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 3, "unit": "dash" },
+    { "name": "Calamansi syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.25, "unit": "oz" },
+    { "name": "Fino", "variant": "Tio Pepe Fino", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Trois Rivières Blanc 50%", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tequila Ocho Blanco", "amount": 0.75, "unit": "oz" },
+    { "name": "Pisco", "variant": "El Gobernador Pisco", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, pineapple frond, and skewered orange and cherry flag",
+  "attributions": [
+    { "role": "Created by", "name": "Gergö \"Sergio\" Muráth" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 269" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=7mSk2E_LBlo&t=207s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/the-martinique-lighthouse.json", "generatedSteps": true }
+}

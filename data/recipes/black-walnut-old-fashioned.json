@@ -1,0 +1,21 @@
+{
+  "name": "Black Walnut Old Fashioned",
+  "description": "If you are after an Old Fashioned riff with a warming complexity then a Walnut Old Fashioned should hit the spot. So further spike your Bourbon & Orange Bitters with a little Walnut Liqueur for a drink that glides effortlessly down your throat.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Walnut Liqueur", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 4, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine ingredients in a mixing glass with ice. Stir until chilled. Strain into an Old Fashioned glass with fresh ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange twist",
+  "tags": ["Old Fashioned"],
+  "references": [
+    { "type": "Website", "title": "cocktailsdistilled.com", "url": "https://cocktailsdistilled.com/recipe/walnut-old-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/black-walnut-old-fashioned/data.json" }
+}

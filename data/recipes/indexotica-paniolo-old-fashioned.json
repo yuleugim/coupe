@@ -1,0 +1,22 @@
+{
+  "name": "Paniolo old-fashioned",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Li Hing Mui syrup", "amount": 1, "unit": "tsp", "note": "66 brix" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 203" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/paniolo-old-fashioned.json", "generatedSteps": true }
+}

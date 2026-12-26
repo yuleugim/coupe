@@ -1,0 +1,24 @@
+{
+  "name": "Tutu Rum Punch",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=uVm3fOmGJRQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tutu-rum-punch.json", "generatedSteps": true }
+}

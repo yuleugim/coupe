@@ -1,0 +1,28 @@
+{
+  "name": "Royal Hawaiian Mai Tai",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.625, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "tsp" },
+    { "name": "Orange Curaçao", "variant": "Clément Créole Shrubb", "amount": 1, "unit": "tsp" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 179" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=RUE2Rz07qtc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/royal-hawaiian-mai-tai.json", "generatedSteps": true }
+}

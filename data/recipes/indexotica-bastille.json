@@ -1,0 +1,28 @@
+{
+  "name": "Bastille",
+  "ingredients": [
+    { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineau des Charentes", "variant": "Jean-Luc Pasquet Pineau des Charentes", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Domaine du Manoir de Montreuil Calvados", "amount": 1.5, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 177" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/bastille.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Banana Afterlife",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Tanduay Gold Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Vatted Rum", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Vj_c2Lt6-1U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banana-afterlife.json", "generatedSteps": true }
+}

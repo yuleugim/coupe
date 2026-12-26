@@ -1,0 +1,30 @@
+{
+  "name": "Swamp Fire",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime punch syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Cilantro tincture", "amount": 0.25, "unit": "tsp" },
+    { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 0.25, "unit": "oz", "note": "Infused with jalapeño", "aliases": ["tequila (blanco)"] },
+    { "name": "Tequila Blanco", "variant": "Pueblo Viejo Blanco Tequila", "amount": 0.5, "unit": "oz" },
+    { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 155" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/swamp-fire.json", "generatedSteps": true }
+}

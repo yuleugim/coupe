@@ -1,0 +1,23 @@
+{
+  "name": "Blue Cheese Dirty Martini",
+  "ingredients": [
+    { "name": "MSG solution", "amount": 2, "unit": "dash" },
+    { "name": "Olive bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "Infused with blue cheese" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a chilled martini glass.",
+    "Garnish with olives."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Olives",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=1X_YcpW4tJE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/blue-cheese-dirty-martini.json" }
+}

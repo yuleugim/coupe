@@ -1,0 +1,23 @@
+{
+  "name": "White Mezcal Negroni",
+  "description": "This White Negroni cocktail recipe swaps gin for mezcal and the expected Suze for Domaine La Bohème Gentiane Extra Bitter Aperitif.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Vermouth Bianco", "amount": 22.5, "unit": "ml", "note": "preferably Alessio Vermouth Bianco" },
+    { "name": "Gentian Liqueur", "variant": "Domaine La Bohème Gentiane Extra Bitter Aperitif", "amount": 15, "unit": "ml", "substitutes": ["suze"] }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine in a mixing glass with ice and stir briefly for five seconds.",
+    "Strain into a rocks glass over a large ice cube or whatever ice you have.",
+    "Garnish with a lemon twist expressed over the drink, then discarded."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "expressed lemon twist (discarded)",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/white-mezcal-negroni-2/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/white-mezcal-negroni/data.json" }
+}

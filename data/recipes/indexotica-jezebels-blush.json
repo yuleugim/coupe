@@ -1,0 +1,26 @@
+{
+  "name": "Jezebel's Blush",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Peach liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 1.25, "unit": "oz" },
+    { "name": "Sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a coupe.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Bar", "name": "Trailer Happiness", "location": "London, UK" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 260" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/jezebels-blush.json", "generatedSteps": true }
+}

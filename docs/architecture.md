@@ -8,7 +8,8 @@ Coupe saves a person's home bar and finds cocktails they can make from it. The r
 
 ### Data and saving
 
-- **Static recipe catalog:** The recipes are generated from pinned commits of two open collections and imported by the frontend, so the site needs no recipe endpoint. The pages that use them load on demand, so the login page doesn't wait for them. See [Recipe data](recipe-data.md).
+- **Static recipe catalog:** The recipes are built from the files in `data/` and imported by the frontend, so the site needs no recipe endpoint. The pages that use them load on demand, so the login page doesn't wait for them. See [Recipe data](recipe-data.md).
+- **Coupe's own copy of the recipes:** The recipes were copied from two open collections, and are now edited here, one file for each. When they were converted from the collections on every update, each correction had to be a rule in a script, and an update could undo it. The cost is that corrections made there have to be copied by hand. See [Changes in the sources](recipe-data.md#changes-in-the-sources).
 - **Accounts are optional:** Google, through Supabase, is the only login, and guests can use every page. Their data stays in local storage; IndexedDB would add complexity without a benefit for short lists. Pages use one `SavedData` interface for both places. See [Using Coupe without an account](accounts.md#using-coupe-without-an-account).
 - **No merging of bars:** An account with saved data always wins over the browser's, and only an empty account gets a copy of it.
 - **Changes go through the Worker:** The browser reads its own rows from Supabase but can't write to them. An endpoint checks each change and forwards it with the person's own login and a save key, and the database requires both. With a service-role key instead, a bug or leak in the endpoint could expose everyone's data. Copying the lists of valid ingredients and recipes into the database instead would need an update with every recipe change. See [Saving changes](accounts.md#saving-changes).
@@ -54,23 +55,16 @@ Coupe saves a person's home bar and finds cocktails they can make from it. The r
 
 ### Recipe data
 
-`src/data/` has the generated catalogs and the records of their sources; see [Recipe data](recipe-data.md#files). These files in `scripts/` make them:
+`data/` has the recipes and ingredients that people edit; see [Recipe data](recipe-data.md#files). These files in `scripts/` turn them into `src/data/`, which the app reads:
 
 | File | What it does |
 | --- | --- |
-| `data-sources.cjs` | Lists the recipe sources and what to download from each |
-| `fetch-sources.cjs` | Downloads the pinned commits into `.cache/` |
-| `build-cocktails.cjs` | Generates the catalogs, with the help of the files below |
-| `build-indexotica.cjs` | Converts Indexotica's recipes, leaves out drinks Coupe has, and matches bottles to ingredients. `indexotica-names.json` has the names its categories don't match |
-| `indexotica-garnish.cjs` | Finds the garnish in Indexotica's written instructions |
-| `merge-ingredients.cjs` | Turns brands and other names into one ingredient, from `ingredient-merges.json` and `ingredient-other-names.json` |
-| `glass.cjs` | Finds the glass of a recipe whose source gives none |
-| `ice.cjs` | Works out the ice in the finished drink. `checked-ice.json` has what a person checked |
-| `tasting-notes.cjs` | Gives each recipe its tasting notes |
-| `iba-pages.json` | Corrects links to the International Bartenders Association |
-| `build-ingredient-recipes.cjs` | Generates the recipes for homemade ingredients, from `homemade-ingredients.json` and both sources |
-| `update-sources.cjs` | Moves to the newest commits. `compare-catalogs.cjs` writes its report of what changed |
-| `validate-cocktails.cjs` | Checks the catalogs. It repeats the matching rules in `src/lib/matching.ts`, so change them together |
+| `build-data.cjs` | Builds the app's data. `compare-catalogs.cjs` writes its report of what changed |
+| `recipe-files.cjs` | Reads the files in `data/`, and lists the mistakes in them |
+| `ingredient-names.cjs` | Compares ingredient names, and works out the other names a recipe's ingredient is found by |
+| `tasting-notes.cjs` | Estimates tasting notes |
+| `validate-cocktails.cjs` | Checks the built data. It repeats the matching rules in `src/lib/matching.ts`, so change them together |
+| `check-upstream.cjs` | Lists changes in the two collections, which `fetch-upstream.cjs` downloads into `.cache/` |
 
 `scripts/find-error.mjs` isn't about recipes: it [finds the source code](monitoring.md#errors-in-the-browser) behind an error in the logs.
 

@@ -1,0 +1,32 @@
+{
+  "name": "Three Scots and a Dash",
+  "description": "This cocktail recipe, a spin on Three Dots and a Dash, was launched as part the Sunken Hundred Club and uses Scotch instead of rum.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 1.5, "unit": "oz" },
+    { "name": "Drambuie", "amount": 0.5, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "amount": 0.25, "unit": "oz", "note": "preferably Laphroaig" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "amount": 0.5, "unit": "oz", "note": "1:1, passionfruit puree:simple syrup" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "2:1, honey:water" },
+    { "name": "Allspice dram", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Pour all contents into a tall tiki mug.",
+    "Garnish with three cherries pinned to a pineapple spear."
+  ],
+  "glass": "Tiki",
+  "ice": "cubes",
+  "garnish": "three cherries pinned to a pineapple spear",
+  "tastingNotes": ["Smoky", "Sweet", "Tropical", "Citrusy", "Spicy"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Zac Overman" },
+    { "role": "Bar", "name": "Fort Defiance" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/three-scots-and-a-dash/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/three-scots-and-a-dash/data.json" }
+}

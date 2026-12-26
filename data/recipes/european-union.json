@@ -1,0 +1,28 @@
+{
+  "name": "European Union",
+  "description": "Alex Day’s Martinez variation uses Calvados to soften the Old Tom gin and add fruity depth, while a touch of Strega adds an herbal, bitters-like accent.",
+  "ingredients": [
+    { "name": "Old Tom Gin", "amount": 1.5, "unit": "oz", "note": "Hayman's" },
+    { "name": "Apple Brandy", "amount": 0.5, "unit": "oz", "note": "Busnel VSOP" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz", "note": "Carpano Antica Formula" },
+    { "name": "Strega", "amount": 1, "unit": "tsp" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash", "note": "The Bitter Truth" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the gin, Calvados, vermouth, Strega, and bitters with ice.",
+    "Strain into a chilled coupe.",
+    "Garnish with a brandied cherry."
+  ],
+  "glass": "Coupe",
+  "garnish": "Brandied cherry",
+  "tastingNotes": ["Herbal", "Fruity", "Sweet", "Spicy"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Cocktail Codex" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/european-union/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "SmokeRoni",
+  "description": "Created at The House Of Machines in Cape Town, the SmokeRoni is an Agave Negroni riff that really brings the smoke to the glass. Combining Montelobos Mezcal, Tequila, Sweet Vermouth & Campari this is a drink that captures the depth that you’ve been missing",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Tequila Blanco", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients in an ice-filled mixing glass and strain over large ice"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange peel",
+  "tastingNotes": ["Smoky", "Bitter"],
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "cocktailsdistilled.com", "url": "https://cocktailsdistilled.com/recipe/smokeroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/smokeroni/data.json" }
+}

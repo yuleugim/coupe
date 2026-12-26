@@ -1,0 +1,26 @@
+{
+  "name": "Siboney",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Antonio Martinez" },
+    { "role": "Bar", "name": "Bootlegger Tiki", "location": "Palm Springs, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 84" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/siboney.json", "generatedSteps": true }
+}

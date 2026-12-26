@@ -1,0 +1,30 @@
+{
+  "name": "Rios Del Miel",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 1, "unit": "whole" },
+    { "name": "Lemon", "amount": 12, "unit": "whole" },
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 1, "unit": "whole" },
+    { "name": "Star anise", "amount": 1, "unit": "whole" },
+    { "name": "Clove", "sourceName": "Cloves", "amount": 3, "unit": "whole" },
+    { "name": "Coriander seeds", "amount": 20, "unit": "whole" },
+    { "name": "Water", "amount": 8, "unit": "oz", "note": "Boiling" },
+    { "name": "Green tea", "variant": "Sencha tea", "amount": 8.5, "unit": "oz", "note": "Hot" },
+    { "name": "Sugar", "amount": 2, "unit": "cup" },
+    { "name": "Yuzu liqueur", "variant": "Marie Brizard Yuzu Liqueur", "amount": 4.25, "unit": "oz" },
+    { "name": "Pisco", "variant": "Barsol Pisco", "amount": 8.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 8.5, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Yaguara Cachaça Prata", "amount": 25.33, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "garnish": "Edible flowers and citrus wheels",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 154" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/rios-del-miel.json", "generatedSteps": true }
+}

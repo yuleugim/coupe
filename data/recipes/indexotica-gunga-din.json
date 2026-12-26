@@ -1,0 +1,28 @@
+{
+  "name": "Gunga Din",
+  "ingredients": [
+    { "name": "Tonic", "variant": "Q tonic water" },
+    { "name": "Cardamom pods", "amount": 3, "unit": "whole" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Cadenhead's Old Raj Blue Label Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Tonic with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Top with the Tonic."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds",
+  "attributions": [
+    { "role": "Created by", "name": "St. John Frizell" },
+    { "role": "Bar", "name": "Fort Defiance", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 121" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/gunga-din.json", "generatedSteps": true }
+}

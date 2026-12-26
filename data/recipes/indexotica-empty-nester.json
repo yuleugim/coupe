@@ -1,0 +1,29 @@
+{
+  "name": "Empty Nester",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Lemon", "amount": 1, "unit": "disc", "note": "Disc; Muddled" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Cyril Zangs 00 Apple Cider Eau-de-Vie", "amount": 1, "unit": "tsp" },
+    { "name": "Amaro Nonino", "amount": 0.5, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Bonal Gentiane-Quina", "amount": 1, "unit": "oz" },
+    { "name": "Manzanilla sherry", "variant": "Lustau Papirusa Manzanilla", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange and Lemon.",
+    "Shake all the ingredients with ice.",
+    "Strain into a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Powdered sugar and grated cinnamon",
+  "attributions": [
+    { "role": "Created by", "name": "Dave Anderson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 231" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/empty-nester.json", "generatedSteps": true }
+}

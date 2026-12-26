@@ -1,0 +1,23 @@
+{
+  "name": "Godfather IV",
+  "description": "A riff on the amaretto-sweetened Godfather cocktail recipe, this drink adds on walnut liqueur for extra depth and nutty richness.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml", "note": "preferably Compass Box Glasgow Blend" },
+    { "name": "Amaretto", "amount": 7.5, "unit": "ml" },
+    { "name": "Walnut Liqueur", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "lemon twist",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/godfather-iv/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/godfather-iv/data.json" }
+}

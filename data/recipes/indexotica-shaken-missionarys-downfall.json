@@ -1,0 +1,29 @@
+{
+  "name": "Shaken Missionary's Downfall",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 10, "unit": "leaves" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "G.E. Massenez Crème de Pêche", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprigs",
+  "attributions": [
+    { "role": "Created by", "name": "Jelani Johnson" },
+    { "role": "Bar", "name": "Clover Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 65" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=uwb0r1Db8sg" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Bf8r7Q53_dU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/shaken-missionarys-downfall.json", "generatedSteps": true }
+}

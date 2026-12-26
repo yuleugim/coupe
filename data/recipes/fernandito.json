@@ -1,0 +1,20 @@
+{
+  "name": "Fernandito",
+  "description": "The cocktail first became popular among the youth of the college town of Córdoba, in the 1980s and—impulsed by an advertising campaign led by Fratelli Branca—its consumption grew in popularity during the following decades to become widespread throughout the country, surpassed only by that of beer and wine. It is now considered a cultural icon of Argentina and is especially associated with its home province of Córdoba, where the drink is most consumed. The popularity of fernet con coca is such that Argentina consumes more than 75% of all fernet produced globally. The cocktail can also be found in some of its bordering countries, like Uruguay.\n\nAlthough typically made with Fernet-Branca and Coca-Cola, several amaro brands have appeared in Argentina since its popularization, as well as ready-to-drink versions.",
+  "ingredients": [
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 50, "unit": "ml" },
+    { "name": "Cola", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Pour the Fernet Branca into a double old fashioned glass with ice, fill the glass up with Cola. Gently stir."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Bitter", "Herbal", "Sweet"],
+  "tags": ["IBA Cocktail", "New Era Drinks", "Fizz"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/fernandito/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fernandito/data.json" }
+}

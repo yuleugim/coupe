@@ -1,0 +1,30 @@
+{
+  "name": "Golden Beautiful",
+  "description": "A tiki-style tequila sour in which vanilla and passion fruit balance tangy lime and a bitter orange apéritif. Sparkling water lightens the finish.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 60, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "amount": 7.5, "unit": "ml", "note": "Passion fruit purée may be substituted" },
+    { "name": "Club soda", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the aged tequila, bitter orange apéritif, lime juice, vanilla syrup, and passion fruit syrup or purée with ice.",
+    "Strain into a short glass over ice, preferably a single large cube or sphere.",
+    "Top with sparkling water and garnish with grated lime zest."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Grated lime zest",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailpartyapp.com", "url": "https://cocktailpartyapp.com/drinks/golden-beautiful/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/golden-beautiful/data.json" }
+}

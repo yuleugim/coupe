@@ -1,0 +1,27 @@
+{
+  "name": "Doc's Dram",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Apple butter", "amount": 1, "unit": "tsp" },
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Old Tom Gin", "variant": "Ransom Old Tom", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 apple fan",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 199" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/docs-dram.json", "generatedSteps": true }
+}

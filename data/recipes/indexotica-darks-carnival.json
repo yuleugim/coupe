@@ -1,0 +1,28 @@
+{
+  "name": "Dark's Carnival",
+  "ingredients": [
+    { "name": "Jamaican jerk bitters", "variant": "Bitter End Jamaican Jerk Bitters", "amount": 4, "unit": "drop" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hamilton Jamaican Pot Still Gold", "amount": 0.25, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Emilio Hidalgo \"Morenita\" Cream Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "1 lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 213" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/darks-carnival.json", "generatedSteps": true }
+}

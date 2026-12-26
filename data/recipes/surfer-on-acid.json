@@ -1,0 +1,29 @@
+{
+  "name": "Surfer on Acid",
+  "description": "The Surfer on Acid is an easy shaken cocktail recipe made with rum, Jägermeister, lime, pineapple and saline solution.",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Light Rum", "amount": 1.25, "unit": "oz", "note": "such as Don Q Cristal" },
+    { "name": "Jägermeister", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 0.25, "unit": "oz", "note": "such as Smith & Cross" },
+    { "name": "Coconut Rum", "amount": 0.25, "unit": "oz", "note": "such as Malibu" },
+    { "name": "Saline solution", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and shake with ice.",
+    "Strain into a double rocks glass over a large block of ice.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "freshly grated nutmeg",
+  "tastingNotes": ["Sweet", "Fruity"],
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/surfer-on-acid/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/surfer-on-acid/data.json" }
+}

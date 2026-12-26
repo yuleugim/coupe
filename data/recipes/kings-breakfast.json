@@ -1,0 +1,26 @@
+{
+  "name": "King’s Breakfast",
+  "description": "A sweet and lightly tart cocktail that blends the floral characteristics of Italicus and gin with fresh lemon juice and strawberry jam. The jam provides enough fruit character to define the drink without overpowering its flavor profile, creating an approachable and easy-drinking beverage best served chilled.",
+  "ingredients": [
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Strawberry jam", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the ingredients together.",
+    "Fine strain into a Nick & Nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "half a strawberry",
+  "tastingNotes": ["Floral", "Citrusy", "Sweet", "Fruity"],
+  "tags": ["Refreshing", "Light"],
+  "attributions": [
+    { "role": "Created by", "name": "Steve The Bartender" }
+  ],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/15j9ggj/ranking_youtuber_cocktails_steve_the_bartender" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kings-breakfast/data.json" }
+}

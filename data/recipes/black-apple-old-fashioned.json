@@ -1,0 +1,27 @@
+{
+  "name": "Black Apple Old-Fashioned",
+  "description": "This riff on the Old-Fashioned cocktail recipe pairs Jägermeister with apple brandy and apple bitters for a bitter take on the classic.",
+  "ingredients": [
+    { "name": "Jägermeister", "amount": 1.5, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Apple bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to an ice-filled tumbler.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "orange twist",
+  "tastingNotes": ["Bitter", "Fruity", "Herbal", "Sweet", "Spicy"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Damon Boelte" },
+    { "role": "Bar", "name": "Prime Meats" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/black-apple-old-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/black-apple-old-fashioned/data.json" }
+}

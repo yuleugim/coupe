@@ -1,0 +1,30 @@
+{
+  "name": "Eeyore’s Requiem",
+  "description": "Three bitter amari, including Fernet-Branca, get amped up with aromatic French vermouth and juniper-rich gin in this cocktail recipe.",
+  "ingredients": [
+    { "name": "Campari", "amount": 1.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "amount": 1, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz", "note": "such as Tanqueray" },
+    { "name": "Cynar", "amount": 0.25, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice and stir until chilled.",
+    "Strain into a chilled coupe glass.",
+    "Express three orange twists over the surface of the drink, discarding the first two and saving the third for garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "orange twist",
+  "tastingNotes": ["Bitter", "Herbal"],
+  "tags": ["Negroni"],
+  "attributions": [
+    { "role": "Created by", "name": "Toby Maloney" },
+    { "role": "Bar", "name": "Violet Hour" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/eeyores-requiem/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eeyores-requiem/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Talisman",
+  "ingredients": [
+    { "name": "Moroccan bitters", "variant": "Bitter End Moroccan Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut liqueur", "variant": "Kalani Coconut Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Carrot brandy", "variant": "Reisetbauer Carrot Eau-de-Vie", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Ancestral", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila", "variant": "Siembra Azul Añejo", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 206" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/talisman.json", "generatedSteps": true }
+}

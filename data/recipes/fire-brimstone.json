@@ -1,0 +1,30 @@
+{
+  "name": "Fire & Brimstone",
+  "description": "Adapted from a recipe created by Kyle Damien in 2012 at Palmer & Co. in Sydney, this refreshing riff on a Mezcal Margarita features chili heat and Earl Grey-infused triple sec.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 15, "unit": "ml" },
+    { "name": "Chilli Pepper", "amount": 2, "unit": "slice", "note": "Jalapeño/Fresno, deseeded" },
+    { "name": "Lemon juice", "amount": 20, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Agave Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill an Old-fashioned glass and prepare a lemon zest twist.",
+    "Muddle the chili slices in the base of a shaker.",
+    "Add the remaining ingredients and shake with ice.",
+    "Fine-strain into the glass filled with ice.",
+    "Express the lemon zest twist over the cocktail and use it as garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon zest twist",
+  "tastingNotes": ["Spicy", "Citrusy"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Kyle Damien" },
+    { "role": "Bar", "name": "Palmer & Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fire-brimstone/data.json" }
+}

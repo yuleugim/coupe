@@ -1,0 +1,22 @@
+{
+  "name": "Tiki Bitters & Soda",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 4, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the simple syrup, lime juice, and bitters in a chilled 12 ounce Collins glass with cubed ice.",
+    "Top with soda water and give it a quick stir to mix.",
+    "Garnish with a mint sprig and serve with a straw."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=QXiCoooSPW8&t=193s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/tiki-bitters-and-soda.json" }
+}

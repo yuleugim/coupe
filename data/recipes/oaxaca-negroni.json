@@ -1,0 +1,29 @@
+{
+  "name": "Oaxaca Negroni",
+  "description": "The Oaxaca Negroni is a mezcal-based variation on the Negroni that combines smoky mezcal, sweet vermouth, Cynar, Aperol, optional agave syrup, and mole bitters. It offers grapefruit, smoke, and vegetal aromas, with grape and orange notes on the sip and smoky agave, vegetal, plum, orange, and clove flavors on the swallow.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
+    { "name": "Mole Bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the mezcal, sweet vermouth, Cynar, Aperol, optional agave syrup, and mole bitters in a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into an old fashioned glass filled with ice.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Grapefruit twist",
+  "tastingNotes": ["Smoky", "Fruity", "Citrusy"],
+  "attributions": [
+    { "role": "Bar", "name": "Alma Cocina, Atlanta" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/10/oaxaca-negroni.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oaxaca-negroni/data.json" }
+}

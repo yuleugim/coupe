@@ -1,0 +1,25 @@
+{
+  "name": "The Black Dragon No. 13",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Stout", "variant": "New Holland Brewing Dragon's Milk", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add stout to a chilled glass.",
+    "Shake the remaining ingredients with ice.",
+    "Gently strain the cocktail over the stout."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=u0N9FFJ1i5c&t=291s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-black-dragon-no-13.json" }
+}

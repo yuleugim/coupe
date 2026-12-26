@@ -1,0 +1,29 @@
+{
+  "name": "El Borracho",
+  "description": "A Scotch sour from Dutch Kills' 2017 menu, adapted from The Frozen Scotch El Borracho published in Ted Saucier's 1951 Bottoms Up. Pineapple, lemon, and orange flavors accompany peaty Scotch, with clove notes from the bitters.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the Scotch, pineapple juice, Cointreau, lemon juice, and simple syrup with ice.",
+    "Strain into an old fashioned glass filled with ice.",
+    "Garnish with Angostura bitters."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Angostura bitters",
+  "tastingNotes": ["Citrusy", "Fruity", "Smoky"],
+  "attributions": [
+    { "role": "Bar", "name": "Dutch Kills" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/10/el-borracho.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-borracho/data.json" }
+}

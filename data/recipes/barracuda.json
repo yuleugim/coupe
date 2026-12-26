@@ -1,0 +1,26 @@
+{
+  "name": "Barracuda",
+  "description": "The Barracuda cocktail is a bright yellow Rum cocktail. Its origin lies in Italy, where barkeeper Benito Cuppari created the recipe while working on a cruise ship.",
+  "ingredients": [
+    { "name": "Brown Rum", "amount": 45, "unit": "ml" },
+    { "name": "Galliano", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 1, "unit": "dash" },
+    { "name": "Prosecco", "amount": 1, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into cocktail shaker except the Prosecco",
+    "Shake well with ice",
+    "Strain into chilled highball glass filled with ice",
+    "Top up with Prosecco"
+  ],
+  "glass": "Coupe",
+  "ice": "cubes",
+  "garnish": "Pineapple and Cherry, optional mint sprig for additional aroma.",
+  "tags": ["IBA Cocktail", "New Era Drinks", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "IBA" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barracuda/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Corn and oil",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Blended aged rum (Barbados)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 180" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Y2AMcTB_kbY&t=653s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/corn-and-oil.json", "generatedSteps": true }
+}

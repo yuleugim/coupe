@@ -1,0 +1,29 @@
+{
+  "name": "7 Long Years",
+  "description": "For his take on the spicy margarita, David Muhs, co-owner and head bartender of New York City's Monkey Thief, rounds out the sweet and spicy flavors of pineapple and green chile with the savory depth of sesame. \"The beauty of this cocktail is that it’s familiar enough to appeal to any margarita lover, yet unique enough to stand out,\" he says.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes", "amount": 1, "unit": "oz", "note": "Ancho Reyes Verde" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Sesame oil", "amount": 7, "unit": "drops", "note": "Toasted" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice and shake hard.",
+    "Strain over a large ice cube.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Black sesame seeds",
+  "tastingNotes": ["Spicy", "Citrusy", "Sweet", "Fruity", "Savory", "Nutty"],
+  "attributions": [
+    { "role": "Created by", "name": "David Muhs" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/7-long-years-a-savory-margarita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/7-long-years/data.json" }
+}

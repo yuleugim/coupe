@@ -1,0 +1,26 @@
+{
+  "name": "Privateer",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila", "amount": 1.5, "unit": "oz" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Torched rosemary sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Chris Vanderginst" },
+    { "role": "Bar", "name": "Mutiny Bar", "location": "Detroit, MI" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 110" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/privateer.json", "generatedSteps": true }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Frozen Espresso Martini",
+  "ingredients": [
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Oat milk", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Mr. Black coffee liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Rum", "amount": 1, "unit": "oz", "note": "Infused with cacao nibs" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "The source calls for Copalli Cacao Rum and Coco López cream of coconut.",
+    "Blend all ingredients with 1 cup of nugget or crushed ice until smooth.",
+    "Pour into a highball glass and garnish with toasted coconut."
+  ],
+  "glass": "Highball",
+  "servedOn": "Blended with ice",
+  "garnish": "Toasted coconut",
+  "attributions": [
+    { "role": "Created by", "name": "Will Krepop" },
+    { "role": "Bar", "name": "Wiggle Room", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=IYmNql3--VY&t=80s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-espresso-martini.json" }
+}

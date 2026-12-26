@@ -1,0 +1,23 @@
+{
+  "name": "Trinidad Sour",
+  "description": "Unusually for a cocktail, it uses Angostura bitters as a base spirit rather than as a flavoring, the bitters being the single largest component of the drink in its IBA formulation.",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "amount": 45, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Rye whiskey", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker",
+    "Shake well with ice",
+    "Strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/trinidad-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trinidad-sour/data.json" }
+}

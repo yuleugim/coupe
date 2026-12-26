@@ -1,0 +1,24 @@
+{
+  "name": "After All Imperial",
+  "description": "A fruity spin on a light, bubbly classic",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 45, "unit": "ml" },
+    { "name": "Peach liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Champagne", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients, except sparkling wine, in a shaker and shake.",
+    "Strain into a collins glass or flute and top with sparkling wine.",
+    "Garnish with mint or rosemary"
+  ],
+  "glass": "Highball",
+  "garnish": "Sprig mint or rosemary for garnish",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/after-all-imperial-cocktail-recipe-3dc66829-73c3-4dab-b867-9bfefccaee15" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/after-all-imperial/data.json" }
+}

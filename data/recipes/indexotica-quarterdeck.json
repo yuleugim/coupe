@@ -1,0 +1,21 @@
+{
+  "name": "Quarterdeck",
+  "ingredients": [
+    { "name": "Green Tea Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Yuzu liqueur", "variant": "Marie Brizard Yuzu Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Hayman's Royal Dock Navy Strength Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Freshly grated lime zest or dehydrated lime wheel",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 42" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/quarterdeck.json", "generatedSteps": true }
+}

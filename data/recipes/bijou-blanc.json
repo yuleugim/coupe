@@ -1,0 +1,30 @@
+{
+  "name": "Bijou Blanc",
+  "description": "A modern take on the Bijou, this cocktail recipe puts a fresh spin on the classic Chartreuse cocktail, similar to a White Negroni.",
+  "ingredients": [
+    { "name": "Navy Strength Gin", "amount": 1, "unit": "oz", "note": "such as Four Pillars" },
+    { "name": "Green Chartreuse", "amount": 1, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz", "note": "such as Bordiga" },
+    { "name": "Vermouth Bianco", "amount": 0.5, "unit": "oz", "note": "such as Bordiga" },
+    { "name": "Gentian Liqueur", "variant": "Salers", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with a lemon peel “flag.”"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lemon peel",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Aperitivo", "Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Estelle Bossy" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bijou-blanc/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bijou-blanc/data.json" }
+}

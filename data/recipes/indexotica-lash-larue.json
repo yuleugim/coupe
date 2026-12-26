@@ -1,0 +1,27 @@
+{
+  "name": "Lash Larue",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Kümmel", "amount": 0.5, "unit": "tsp" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 1, "unit": "tsp", "aliases": ["dry curaçao"] },
+    { "name": "Carrot brandy", "variant": "Reisetbauer Carrot Eau-de-Vie", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc 100", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Calle 23 Blanco", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Tim Miner" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 235" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/lash-larue.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Manticore",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 1.5, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Crème de menthe", "variant": "Giffard Menthe-Pastille", "amount": 1, "unit": "tsp" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 237" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/the-manticore.json", "generatedSteps": true }
+}

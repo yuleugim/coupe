@@ -1,0 +1,28 @@
+{
+  "name": "Snake Hips Swizzle",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.25, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Emilio Hidalgo \"Morenita\" Cream Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Hine Rare VSOP Cognac", "amount": 1.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash", "note": "To top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Angostura aromatic bitters to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Angostura aromatic bitters."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 251" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/snake-hips-swizzle.json", "generatedSteps": true }
+}

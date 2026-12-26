@@ -1,0 +1,26 @@
+{
+  "name": "Mezcal & Hibiscus Toddy",
+  "ingredients": [
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 1, "unit": "whole" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Hibiscus tea", "amount": 4.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Tileño Mezcal Espadin Joven", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a warmed Irish coffee glass.",
+    "Stir to combine.",
+    "Garnish with expressed orange oil and a clove-studded orange peel."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed orange oil and clove-studded orange peel",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=DJtBN6yBnsA&t=294s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/mezcal-and-hibiscus-toddy.json" }
+}

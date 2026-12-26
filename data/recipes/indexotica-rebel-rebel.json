@@ -1,0 +1,29 @@
+{
+  "name": "Rebel Rebel",
+  "ingredients": [
+    { "name": "Cherry tomato", "amount": 0.5, "unit": "whole", "note": "Muddled" },
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Verjus", "variant": "Fusion Verjus Blanc", "amount": 0.5, "unit": "tsp" },
+    { "name": "Tequila Blanco", "variant": "Siete Leguas Blanco Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Cocchi Americano Rosa", "amount": 1, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 1.5, "unit": "oz", "note": "Infused with watermelon" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Muddle the Cherry tomato.",
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 193" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/rebel-rebel.json", "generatedSteps": true }
+}

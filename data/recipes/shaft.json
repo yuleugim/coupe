@@ -1,0 +1,25 @@
+{
+  "name": "Shaft",
+  "description": "A coffee-based cocktail combining vodka, Irish cream and coffee liqueur. Named after the film character John Shaft, it is credited to Mark Smith at The Living Room in Calgary around 2000. The original espresso, coffee liqueur and skimmed milk shot evolved into variations such as this shaken cold brew version.",
+  "ingredients": [
+    { "name": "Cold brew coffee", "amount": 60, "unit": "ml" },
+    { "name": "Vodka", "amount": 30, "unit": "ml", "note": "Ketel One" },
+    { "name": "Irish cream", "variant": "Baileys Irish Cream", "amount": 30, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml", "note": "Galliano Espresso" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill an old-fashioned glass.",
+    "Shake all ingredients with ice.",
+    "Fine strain into the glass filled with ice.",
+    "Serve without garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Coffee", "Creamy"],
+  "attributions": [
+    { "role": "Created by", "name": "Mark Smith" },
+    { "role": "Bar", "name": "The Living Room" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shaft/data.json" }
+}

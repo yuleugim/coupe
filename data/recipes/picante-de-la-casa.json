@@ -1,0 +1,27 @@
+{
+  "name": "Picante de la Casa",
+  "description": "Lovers of the margarita, we have a treat for you here! The Picante de la Casa Cocktail, also called the Soho House Picante or Soho House Tonic, is a creation of the Soho House Club. That is a group of private members' clubs with its origin in Soho in the Londoner West End. The cocktail, however, does not have its roots in England but in West Hollywood, USA. -Although, actually, it looks like it could be straight out of Mexico.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 60, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 22.5, "unit": "ml", "substitutes": ["honey syrup"] },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Chilli Pepper", "amount": 0.25, "unit": "inch" },
+    { "name": "Cilantro", "amount": 10, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Cut a small piece of chili (about ¼ inch wide) and press with muddler in the shaker tin.",
+    "Hand clap the cilantro (to release the aroma, place the leaves or sprig in one hand and gently smack it with the other – this warms up the garnish slightly and starts to extract the oils before you use it), and drop in.",
+    "Add the rest of the ingredients, shake and fine strain into an ice-filled rocks glass (a short tumbler used for serving spirits).",
+    "Cut off the top end  the chili pepper and place – stem upwards – on top."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Top end (stem) of the chilli pepper",
+  "tastingNotes": ["Spicy"],
+  "tags": ["Margarita"],
+  "references": [
+    { "type": "Website", "title": "sohohouse.com", "url": "https://www.sohohouse.com/en-us/house-notes/issue-4/house-favourites-how-to-make-a-picante" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/picante-de-la-casa/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Yuletidal wave",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Mathilde poire", "amount": 0.5, "unit": "oz" },
+    { "name": "Licor 43", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 313" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/yuletidal-wave.json", "generatedSteps": true }
+}

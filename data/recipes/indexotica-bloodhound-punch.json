@@ -1,0 +1,26 @@
+{
+  "name": "Bloodhound Punch",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 2, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Blueberry syrup", "amount": 4, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 2, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 8, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 lemon wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Jason Littrell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/bloodhound-punch.json", "generatedSteps": true }
+}

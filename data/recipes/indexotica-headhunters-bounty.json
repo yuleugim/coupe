@@ -1,0 +1,24 @@
+{
+  "name": "Headhunter's Bounty",
+  "ingredients": [
+    { "name": "Fassionola", "variant": "Doc Parks' Gold Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hampden Estate 46", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Curse for your enemies",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 278" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/headhunters-bounty.json", "generatedSteps": true }
+}

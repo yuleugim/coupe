@@ -1,0 +1,26 @@
+{
+  "name": "Rapscallion",
+  "description": "The Rapscallion is a riff on the Manhattan. This cocktail recipe combines single malt Scotch, Pedro Ximénez sherry and pastis.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 1.25, "unit": "oz", "note": "preferably Talisker 10" },
+    { "name": "Pedro Ximénez", "amount": 0.75, "unit": "oz" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 0.5, "unit": "barspoon", "note": "preferably Ricard, to rinse" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the Scotch and sherry in a mixing glass and stir to chill and dilute.",
+    "Pour the pastis into a chilled Nick & Nora glass, then dump the contents out to season it with the liqueur.",
+    "Strain the cocktail into the pastis-rinsed glass, then express a lemon peel over the drink and garnish."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "lemon peel",
+  "tastingNotes": ["Smoky", "Herbal", "Sweet", "Fruity"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Bar", "name": "Ruby, Copenhagen" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rapscallion/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rapscallion/data.json" }
+}

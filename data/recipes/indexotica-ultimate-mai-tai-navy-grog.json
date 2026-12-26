@@ -1,0 +1,28 @@
+{
+  "name": "Ultimate Mai Tai Navy Grog",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "Hamilton Pimento Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "variant": "Ultimate Mai Tai Rum Blend", "amount": 1.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a lowball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Kevin Crossman" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JniZAbdeBo8&t=165s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ultimate-mai-tai-navy-grog.json", "generatedSteps": true }
+}

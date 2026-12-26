@@ -1,0 +1,22 @@
+{
+  "name": "High Tide",
+  "ingredients": [
+    { "name": "Spiced syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad 114 Proof Bourbon", "amount": 2, "unit": "oz", "note": "Infused with toasted banana chips" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple chip, pineapple spear and grated cinnamon",
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 138" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/high-tide.json", "generatedSteps": true }
+}

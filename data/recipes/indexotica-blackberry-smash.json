@@ -1,0 +1,25 @@
+{
+  "name": "Blackberry Smash",
+  "ingredients": [
+    { "name": "Lemon", "amount": 4, "unit": "wedge", "note": "Wedged" },
+    { "name": "Blackberries", "sourceName": "Blackberry", "amount": 4, "unit": "whole" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the lemon wedges, blackberries, and mint leaves in a cocktail shaker",
+    "Add bourbon and simple syrup",
+    "Shake with ice",
+    "Fine strain over ice in an old fashioned glass",
+    "Garnish with a mint sprig and blackberry"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig and blackberry",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=gkVbBVq91Rs" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/blackberry-smash.json" }
+}

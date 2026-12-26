@@ -1,0 +1,25 @@
+{
+  "name": "Brooklyn Burro",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Club soda in a copper mug over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Copper mug",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Ivy Mix" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ngH2nWh2t-M&t=130s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/brooklyn-burro.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Carrot Colada",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Marjoram and pink peppercorn syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Carrot juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Montenegro", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over crushed ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Carrot ribbons and edible flowers",
+  "attributions": [
+    { "role": "Created by", "name": "Christine Wiseman" },
+    { "role": "Bar", "name": "Broken Shaker", "location": "Los Angeles, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 124" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/carrot-colada.json", "generatedSteps": true }
+}

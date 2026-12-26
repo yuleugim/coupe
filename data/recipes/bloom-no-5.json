@@ -1,0 +1,27 @@
+{
+  "name": "Bloom No. 5",
+  "description": "\"The goal behind the Bloom No. 5 was to weave floral, springtime flavors into a classic Margarita template,\" says Shelby Abell, bartender at Nashville's Martha My Dear. To do this she combines Suze and elderflower liqueur, which balance one another and create a complex, bittersweet profile. Meanwhile, ginger and lemon brighten up the drink \"to nail the 'springtime in a glass' vibe,\" Abell adds.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.25, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients in a shaker with ice and shake vigorously.",
+    "Strain into a chilled coupe.",
+    "Express a lemon peel and use as a garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lemon peel",
+  "tastingNotes": ["Citrusy", "Sweet", "Floral", "Bitter"],
+  "attributions": [
+    { "role": "Created by", "name": "Shelby Abell" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/bloom-no-5-spring-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloom-no-5/data.json" }
+}

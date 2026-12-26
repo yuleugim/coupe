@@ -1,0 +1,27 @@
+{
+  "name": "The Outlander",
+  "description": "Credited to Mikki Kristola, this Scotch-based Old Fashioned variation uses maraschino liqueur for sweetness, absinthe and Peychaud's bitters for herbal notes, and expressed lemon peel for citrus aroma.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 2, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.5, "unit": "oz" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the Scotch whisky, maraschino liqueur, absinthe, and Peychaud's bitters to a rocks glass.",
+    "Add ice and stir until well chilled and diluted.",
+    "Express the lemon peel over the drink, then garnish with the peel and a cocktail cherry."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon peel and a cocktail cherry",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Mikki Kristola" }
+  ],
+  "references": [
+    { "type": "Website", "title": "theeducatedbarfly.com", "url": "https://theeducatedbarfly.com/blogs/recipes/outlander" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-outlander/data.json" }
+}

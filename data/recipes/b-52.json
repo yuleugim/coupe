@@ -1,0 +1,19 @@
+{
+  "name": "B-52",
+  "description": "The origins of the B-52 are not well documented, but one claim is that the B-52 was invented by Peter Fich, a head bartender at the Banff Springs Hotel in Alberta, Canada. Fich named all of his new drinks after favorite bands, albums, and songs, and he supposedly named the drink after the band of the same name, not directly after the US B-52 Stratofortress bomber after which the band was named.",
+  "ingredients": [
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Irish cream", "variant": "Baileys Irish Cream", "amount": 15, "unit": "ml" },
+    { "name": "Grand Marnier", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Layer",
+  "steps": [
+    "Refrigerate ingredients then layer in chilled glass by carefully pouring in the ingredient order."
+  ],
+  "glass": "Shot",
+  "tastingNotes": ["Sweet"],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/B-52_(cocktail)" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/b-52/data.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Amaretto Sour (Jeffrey Morgenthaler)",
+  "description": "There are two things that impede all other Amaretto Sours from challenging mine. First off, the obvious: they’re too sweet. One does not simply use an everyday sour recipe to make a world-class Amaretto Sour, it must be adjusted for this particular liqueur.\n\nSecond, and this is a big one: amaretto isn’t strong enough on its own to stand up to a bunch of other ingredients. It’s weak. It needs help. And for this, I enlist the assistance of an old friend. One that knows amaretto’s strengths and weaknesses. Or, mainly, its weaknesses. One that works with amaretto, to complete it like Jerry Maguire completes Rene Zellwiger’s character, whatever her name was. And that, my friends, is cask-proof bourbon.",
+  "ingredients": [
+    { "name": "Amaretto", "amount": 45, "unit": "ml" },
+    { "name": "Bourbon Whiskey", "variant": "Cask-Proof Whiskey", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Egg White", "amount": 15, "unit": "ml", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine ingredients in a cocktail shaker and shake without ice or (even better) use an immersion blender to combine and froth.",
+    "Shake well with cracked ice.",
+    "Strain over fresh ice in an old fashioned glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with lemon peel and brandied cherries.",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeffrey Morgenthaler" }
+  ],
+  "references": [
+    { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/i-make-the-best-amaretto-sour-in-the-world/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amaretto-sour-jeffrey-morgenthaler/data.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Improved Bajan Rum Punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Mount Gay Black Barrel", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Freshly grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Austin Hartman" },
+    { "role": "Bar", "name": "Paradise Lounge", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "easy-tiki", "detail": "page 92" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rCAnw7qUz7U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/improved-bajan-rum-punch.json", "generatedSteps": true }
+}

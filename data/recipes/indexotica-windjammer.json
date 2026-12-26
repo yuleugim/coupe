@@ -1,0 +1,28 @@
+{
+  "name": "Windjammer",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hamilton Jamaican Pot Still Gold", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Weller Special Reserve", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Chamomile",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 225" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/windjammer.json", "generatedSteps": true }
+}

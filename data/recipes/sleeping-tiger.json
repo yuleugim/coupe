@@ -1,0 +1,28 @@
+{
+  "name": "Sleeping Tiger",
+  "description": "Louis 649's most popular cocktail combines smoky mezcal with pineapple, lime, honey, and ginger. Its fruity, vegetal aroma leads into honeyed citrus flavors and a smoky finish with ginger and pepper spice.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rim an old fashioned glass with a mixture of cayenne pepper and Demerara sugar in a 1:4 ratio.",
+    "Shake the mezcal, lime juice, ginger syrup, honey syrup, and pineapple juice with ice.",
+    "Strain into the prepared glass.",
+    "Garnish with a lime wheel and a light dusting of cayenne pepper; omit the lime wheel if following the source's adaptation."
+  ],
+  "glass": "Lowball",
+  "garnish": "Cayenne pepper–Demerara sugar rim, lime wheel (omitted in the adaptation), and a light dusting of cayenne pepper",
+  "tastingNotes": ["Smoky", "Citrusy", "Fruity", "Spicy"],
+  "attributions": [
+    { "role": "Bar", "name": "Louis 649" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/04/sleeping-tiger.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sleeping-tiger/data.json" }
+}

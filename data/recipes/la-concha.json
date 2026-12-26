@@ -1,0 +1,30 @@
+{
+  "name": "La Concha",
+  "description": "What we wanted most [from this cocktail] was a classic Piña Colada flavor profile, but modeled after the fino sherries we couldn’t stop drinking,\" says Kalimotxo lead bartender Kate Houser. \"Swapping in coconut water for coconut cream and adding in Lustau fino sherry made it light, dry, and completely crushable on a patio. The added perk is that you can have more than one in this Texas heat!",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 37.5, "unit": "ml" },
+    { "name": "Coconut water", "amount": 30, "unit": "ml" },
+    { "name": "Sherry", "amount": 7.5, "unit": "ml", "note": "Fino" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients in shaker with ice, then shake to chill.",
+    "Strain over crushed ice in a Collins glass."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "2 pineapple leaves",
+  "tastingNotes": ["Tropical", "Fruity", "Citrusy"],
+  "tags": ["Dry", "Refreshing", "Light"],
+  "attributions": [
+    { "role": "Created by", "name": "Kate Houser" },
+    { "role": "Bar", "name": "Kalimotxo" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/la-concha-tropical-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-concha/data.json" }
+}

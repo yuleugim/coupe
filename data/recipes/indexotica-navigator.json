@@ -1,0 +1,25 @@
+{
+  "name": "Navigator",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Madeira wine", "variant": "Blandy's 5 Year Malmsey Madeira", "amount": 0.75, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Famous Grouse", "amount": 1.5, "unit": "oz", "note": "Infused with dried apricot" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 268" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/23_Manhattan Variations/navigator.json", "generatedSteps": true }
+}

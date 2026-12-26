@@ -1,0 +1,20 @@
+{
+  "name": "Basil Smash",
+  "ingredients": [
+    { "name": "Basil", "sourceName": "Basil leaves", "amount": 6, "unit": "leaves", "note": "6 to 8" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ltyoPbtkRVA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/basil-smash.json", "generatedSteps": true }
+}

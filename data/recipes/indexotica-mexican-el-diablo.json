@@ -1,0 +1,25 @@
+{
+  "name": "Mexican el diablo",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "wedge", "note": "Wedged" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de cassis", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Ginger ale", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Ginger ale to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Ginger ale."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 43" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/mexican-el-diablo.json", "generatedSteps": true }
+}

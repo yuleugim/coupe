@@ -1,0 +1,31 @@
+{
+  "name": "Monk’s Respite",
+  "description": "Some drink coconut water to stay hydrated—others because it mixes great with booze. Our 2017 Bartender of the Year, Steven Liles from Smuggler's Cove, is among the latter with this original recipe.",
+  "ingredients": [
+    { "name": "Coconut water", "amount": 3, "unit": "oz" },
+    { "name": "Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Club soda", "amount": 1, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine the ingredients in a blender and add 10 oz. of crushed ice.",
+    "Blend for 10 seconds, then pour into a coconut shell or double Old Fashioned glass; garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "blended",
+  "garnish": "Orchid and mint sprig",
+  "tastingNotes": ["Tropical", "Herbal", "Citrusy"],
+  "tags": ["Light", "Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Steven Liles" },
+    { "role": "Bar", "name": "Smuggler’s Cove" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/monks-respite-from-smugglers-cove/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/monks-respite-2/data.json" }
+}

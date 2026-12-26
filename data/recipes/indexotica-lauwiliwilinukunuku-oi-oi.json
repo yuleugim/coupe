@@ -1,0 +1,24 @@
+{
+  "name": "Lauwiliwilinukunuku'oi'oi",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 144" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/lauwiliwilinukunuku-oi-oi.json", "generatedSteps": true }
+}

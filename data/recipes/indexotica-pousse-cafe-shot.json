@@ -1,0 +1,19 @@
+{
+  "name": "Pousse Café Shot",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Layer each ingredient in order using the back of a bar spoon.",
+    "Start with Bénédictine, then Chartreuse, then bitters on top."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=4OJd_phsa5w&t=450s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pousse-cafe-shot.json" }
+}

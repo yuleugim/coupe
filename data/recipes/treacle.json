@@ -1,0 +1,22 @@
+{
+  "name": "Treacle",
+  "description": "One of the simplest of Bradsell’s inventions to have found lasting popularity, this is an Old-Fashioned variation. An inventive use of rum for the time. Bradsell preferred rum in this drink is Myers, and he advocated for cheap, store brand apple juice, such at Mott’s, not the fresh-pressed apple juice young mixologists sometimes opted for, thinking they were improving the drink. More popular in the UK than in the U.S., where it is rarely seen. The drink’s exact place and year of birth are unknown.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 60, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Apple Juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in a double rocks glass filled with ice.",
+    "Float cloudy apple juice on top."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Fruity", "Sweet", "Bitter"],
+  "references": [
+    { "type": "Source", "title": "Dick Bradsell, 1990s" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/treacle/data.json" }
+}

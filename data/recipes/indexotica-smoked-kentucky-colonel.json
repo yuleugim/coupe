@@ -1,0 +1,22 @@
+{
+  "name": "Smoked Kentucky Colonel",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Smoke-rinse an old fashioned glass.",
+    "Stir with ice.",
+    "Strain over a big rock in the smoke-rinsed glass.",
+    "Express flamed lemon oil over the drink."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Expressed flamed lemon oil",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=gZdT2GBf91I&t=104s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/smoked-kentucky-colonel.json" }
+}

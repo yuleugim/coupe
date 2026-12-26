@@ -1,0 +1,25 @@
+{
+  "name": "The Sexpert",
+  "ingredients": [
+    { "name": "Bittermens' Burlesque Bitters", "amount": 6, "unit": "drop" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "Peruvian pisco", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 137" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-sexpert.json", "generatedSteps": true }
+}

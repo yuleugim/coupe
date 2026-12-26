@@ -1,0 +1,26 @@
+{
+  "name": "Snow White",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry shake all ingredients, then shake again with ice.",
+    "Strain into a chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Book", "name": "The Fine Art of Mixing Drinks" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=oclJA6ffXhs&t=490s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/snow-white.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Crime Dog",
+  "ingredients": [
+    { "name": "Grapefruit Cordial", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Olmeca Altos Blanco Tequila", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 194" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/crime-dog.json", "generatedSteps": true }
+}

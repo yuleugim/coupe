@@ -1,0 +1,26 @@
+{
+  "name": "The Commandant",
+  "ingredients": [
+    { "name": "Makrut lime leaf", "amount": 1, "unit": "whole" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Swedish punsch", "variant": "Kronan Swedish Punsch", "amount": 0.5, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 155" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/the-commandant.json", "generatedSteps": true }
+}

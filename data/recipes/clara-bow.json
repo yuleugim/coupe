@@ -1,0 +1,28 @@
+{
+  "name": "Clara Bow",
+  "description": "Inspired by the New York Sour and Prohibition-era speakeasies, this modern bourbon cocktail pairs tart lemon and pomegranate grenadine with floral elderflower liqueur and fresh mint.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 1.5, "unit": "oz", "substitutes": ["rye whiskey"] },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grenadine Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
+    { "name": "Mint", "amount": 5, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the bourbon, lemon juice, grenadine, elderflower liqueur, and mint leaves to a shaker with ice.",
+    "Shake hard until cold.",
+    "Double-strain through a cocktail strainer and a fine-mesh strainer into a chilled coupe.",
+    "Garnish with a fresh mint sprig."
+  ],
+  "glass": "Coupe",
+  "garnish": "Fresh mint sprig",
+  "tastingNotes": ["Floral", "Citrusy", "Herbal"],
+  "attributions": [
+    { "role": "Created by", "name": "Lynnette Marrero" }
+  ],
+  "references": [
+    { "type": "Website", "title": "masterclass.com", "url": "https://www.masterclass.com/articles/lynnette-marreros-clara-bow-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/clara-bow/data.json" }
+}

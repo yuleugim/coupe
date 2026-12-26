@@ -1,0 +1,28 @@
+{
+  "name": "Paddington",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 1, "unit": "dash", "note": "To rinse the glass" },
+    { "name": "Marmalade", "variant": "Orange marmalade", "amount": 1, "unit": "tsp" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lillet Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rinse a coupe with the Absinthe.",
+    "Shake everything except the Absinthe with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "David Slape" },
+    { "role": "Bar", "name": "PDT", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Website", "title": "Punch", "url": "https://punchdrink.com/recipes/paddington/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/paddington.json", "generatedSteps": true }
+}

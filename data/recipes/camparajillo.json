@@ -1,0 +1,31 @@
+{
+  "name": "Camparajillo",
+  "description": "Red Fox in Boston's North End combines two beloved classics—the Negroni and the Carajillo—to create the Camparajillo. Still-strength blanco tequila and mezcal give the coffee cocktail a boozy agave backbone.",
+  "ingredients": [
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Licor 43", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice, then stir until chilled, about 20 seconds.",
+    "Pour into a glass over a large ice cube.",
+    "Express then orange twist over the cocktail and discard. Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Single espresso bean",
+  "tastingNotes": ["Coffee", "Bitter"],
+  "tags": ["Negroni"],
+  "attributions": [
+    { "role": "Created by", "name": "Emilio Avila" },
+    { "role": "Bar", "name": "Red Fox" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/camparajillo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/camparajillo/data.json" }
+}

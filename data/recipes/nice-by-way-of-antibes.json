@@ -1,0 +1,21 @@
+{
+  "name": "Nice (by Way of Antibes)",
+  "description": "The Antibes cocktail was one of the first of Jason Wilson's favorites, published in this column six years ago.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 30, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 60, "unit": "ml" },
+    { "name": "Club soda", "amount": 60, "unit": "ml", "note": "preferably Apollonaris brand" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Fill a cocktail shaker halfway with ice. Add the gin, Benedictine and grapefruit juice. Shake well, then double-strain into a highball glass filled with ice cubes.",
+    "Top with sparkling water and stir gently. Garnish with the twist of lime peel."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "references": [
+    { "type": "Website", "title": "washingtonpost.com", "url": "https://www.washingtonpost.com/recipes/nice-by-way-of-antibes/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/nice-by-way-of-antibes/data.json" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Dead Man's Handle",
+  "description": "This summery tequila cocktail from Tiffany Kirk at Miss Carousel in Houston gets punched up with Aperol and perfectly sweetened with orgeat.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine, Shake with Ice. Top with a sprinkle of Tajín seasoning."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Tajín seasoning",
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dead-mans-handle/data.json" }
+}

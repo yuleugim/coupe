@@ -1,0 +1,24 @@
+{
+  "name": "Southern Grog",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Cream Soda Grog Concentrate", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Peach liqueur", "variant": "Rothman & Winter Orchard Peach Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Worthy Park Select", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt White", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=tuk84IrRYX4&t=177s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/southern-grog.json", "generatedSteps": true }
+}

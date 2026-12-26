@@ -1,0 +1,25 @@
+{
+  "name": "Havana Conference",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Whiskey", "variant": "Jack Daniel's Tennessee Whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Cola", "variant": "Coca-Cola", "amount": 12, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Cola with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Cola."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=zV5kKb1yZbo&t=364s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/havana-conference.json", "generatedSteps": true }
+}

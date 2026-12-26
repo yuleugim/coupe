@@ -1,0 +1,27 @@
+{
+  "name": "Creole Gimlet",
+  "description": "Falernum adds hints of Caribbean Island flavors for a tasty twist on the classic Gimlet. The touch of Caribbean spice makes you want to dance to island music.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime cordial", "amount": 0.25, "unit": "oz" },
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and shake.",
+    "Double strain into a chilled Coupe glass.",
+    "Garnish with lime wheel."
+  ],
+  "glass": "Coupe",
+  "garnish": "lime wheel",
+  "tastingNotes": ["Herbal", "Citrusy", "Sweet"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Gonçalo de Sousa" }
+  ],
+  "references": [
+    { "type": "Website", "title": "freisescornerbar.com", "url": "https://freisescornerbar.com/2021/10/21/creole-gimlet/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/creole-gimlet/data.json" }
+}

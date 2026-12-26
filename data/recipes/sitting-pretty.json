@@ -1,0 +1,31 @@
+{
+  "name": "Sitting Pretty",
+  "description": "Demi Natoli’s cocktail recipe is a tropical highball, bursting with bright citrus flavor from grapefruit soda along with fresh lime, mint and coconut.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 2, "unit": "oz" },
+    { "name": "Coconut water", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit soda", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "In the bottom half of a mixing tin, add the mint and simple syrup and muddle to combine.",
+    "Add rum, coconut water and lime. Fill with ice and shake until chilled.",
+    "Add the grapefruit soda to a Collins glass and fill the glass with fresh ice.",
+    "Strain the contents of the shaker into the glass and give it a quick stir.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "lime wedge",
+  "tastingNotes": ["Citrusy", "Herbal", "Sweet", "Tropical"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Demi Natoli" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/sitting-pretty/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sitting-pretty/data.json" }
+}

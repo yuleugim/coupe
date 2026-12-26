@@ -1,0 +1,27 @@
+{
+  "name": "Lost Voyage",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Clément Select Barrel", "amount": 1.5, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange slice and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Michael Kotke" },
+    { "role": "Bar", "name": "Foundation Tiki Bar", "location": "Milwaukee, WI" }
+  ],
+  "references": [
+    { "type": "Book", "title": "easy-tiki", "detail": "page 91" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/lost-voyage.json", "generatedSteps": true }
+}

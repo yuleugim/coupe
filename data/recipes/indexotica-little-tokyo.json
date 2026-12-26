@@ -1,0 +1,27 @@
+{
+  "name": "Little Tokyo",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 4, "unit": "drop" },
+    { "name": "Yuzu bitters", "amount": 4, "unit": "dash" },
+    { "name": "Yuzu sake", "amount": 0.25, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Mancino Sakura Vermouth", "amount": 0.75, "unit": "oz", "note": "Infused with cucumber" },
+    { "name": "Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with cracked ice.",
+    "Strain into a chilled Nick & Nora glass.",
+    "Garnish with a cucumber ribbon."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Cucumber ribbon",
+  "attributions": [
+    { "role": "Created by", "name": "Adam George Fournier" },
+    { "role": "Bar", "name": "Accomplice Bar", "location": "Mar Vista, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=lAuYfFQxniQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/little-tokyo.json" }
+}

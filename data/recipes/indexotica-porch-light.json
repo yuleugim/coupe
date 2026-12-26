@@ -1,0 +1,30 @@
+{
+  "name": "Porch Light",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a goblet over crushed ice."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and flower",
+  "attributions": [
+    { "role": "Created by", "name": "Chris Coy" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/porch-light.json", "generatedSteps": true }
+}

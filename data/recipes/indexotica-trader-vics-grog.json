@@ -1,0 +1,26 @@
+{
+  "name": "Trader Vic's Grog",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Maraschino cherries",
+  "attributions": [
+    { "role": "Created by", "name": "Martin Cate" },
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 74" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-grog.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Riptide",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 1, "unit": "oz" },
+    { "name": "Coconut Rum", "variant": "Kōloa Kauaʻi Coconut Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Dusting of Chinese five-spice powder, lime wheel, and sprig of mint",
+  "attributions": [
+    { "role": "Created by", "name": "Justin Wojslaw" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 179" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/riptide.json", "generatedSteps": true }
+}

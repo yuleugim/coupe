@@ -1,0 +1,25 @@
+{
+  "name": "Atlantic Pacific",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Yuzu liqueur", "variant": "Umenoyado Yuzu Shu", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 0.5, "unit": "oz", "note": "Infused with nori" },
+    { "name": "Light Rum", "variant": "Diplomatico Planas", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 193" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/atlantic-pacific.json", "generatedSteps": true }
+}

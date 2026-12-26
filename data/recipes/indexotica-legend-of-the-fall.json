@@ -1,0 +1,23 @@
+{
+  "name": "Legend of the Fall",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Apple pie syrup", "variant": "Educated Barfly Apple Pie Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over cracked ice.",
+    "Garnish with an expressed orange twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Expressed orange twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=B9q1Vz_yTUw" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/legend-of-the-fall.json" }
+}

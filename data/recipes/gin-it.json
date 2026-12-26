@@ -1,0 +1,23 @@
+{
+  "name": "Gin & It",
+  "description": "The Gin & It is a classic cocktail recipe made with London dry gin, sweet vermouth, Angostura bitters. Here's how to make it.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz", "note": "preferably Carpano Antica" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass and stir with ice.",
+    "Strain into a glass on the rocks.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lemon twist",
+  "tags": ["Wine"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gin-it/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-it/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Sea Eagle",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Sour apple liqueur", "variant": "Leopold Bros. New York Sour Apple", "amount": 0.75, "unit": "tsp" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.75, "unit": "tsp" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Javelle Taft" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 223" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/sea-eagle.json", "generatedSteps": true }
+}

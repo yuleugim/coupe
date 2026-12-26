@@ -1,0 +1,17 @@
+{
+  "name": "Mint Frappe (7 Up)",
+  "ingredients": [
+    { "name": "Crème de menthe", "amount": 0.375, "unit": "oz" },
+    { "name": "Vodka", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build over 7 Up ice cubes."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mint-frappe-7-up.json" }
+}

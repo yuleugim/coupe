@@ -1,0 +1,25 @@
+{
+  "name": "Notes of Adventure",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Trader Sam's Enchanted Tiki Bar", "location": "Anaheim, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=fmi1_13KjmI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/notes-of-adventure.json", "generatedSteps": true }
+}

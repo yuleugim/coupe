@@ -1,0 +1,30 @@
+{
+  "name": "Tiger’s Claw",
+  "description": "Tiger’s Claw is an easy tropical cocktail recipe made with reposado tequila, pineapple, lime, coffee liqueur and orange bitters.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 2, "unit": "oz", "note": "such as Astral" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz", "note": "such as Kahlua" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and shake with ice cubes.",
+    "Pour into a Collins glass.",
+    "Garnish with an orange half slice and mint sprig."
+  ],
+  "glass": "Collins",
+  "ice": "cubes",
+  "garnish": "orange half slice, mint sprig",
+  "tastingNotes": ["Tropical", "Sweet", "Citrusy", "Fruity", "Bitter"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Erick Castro" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/tigers-claw/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tigers-claw/data.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Amaro di Cocco",
+  "ingredients": [
+    { "name": "Cream of Coconut", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Sweet Vermouth de Chambéry", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Ryan Lotz" },
+    { "role": "Bar", "name": "Shore Leave", "location": "Boston, MA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 117" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jczq-fE4foM&t=410s" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=6ZKh6FYMHlo&t=154s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/amaro-di-cocco.json", "generatedSteps": true }
+}

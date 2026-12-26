@@ -1,0 +1,24 @@
+{
+  "name": "Clyde Commons Eggnog (Rum)",
+  "ingredients": [
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 2, "unit": "whole" },
+    { "name": "Sugar", "amount": 3, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 4, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 6, "unit": "oz" },
+    { "name": "Rum", "amount": 4, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups."
+  ],
+  "glass": "Punch",
+  "servedOn": "Up, without ice",
+  "servings": 4,
+  "attributions": [
+    { "role": "Bar", "name": "Clyde Common", "location": "Portland, OR" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=mwxaJQhld80&t=238s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clyde-commons-eggnog-rum.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Bebbo",
+  "description": "The Bebbo is a cocktail recipe that riffs on the classic Bee’s Knees. The gin drink is made with lemon and orange juices plus honey syrup.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "preferably Four Pillars Rare Dry" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker.",
+    "Add ice and shake until well-chilled.",
+    "Strain into a chilled coupe and garnish with a stripe of Angostura bitters."
+  ],
+  "glass": "Coupe",
+  "garnish": "Angostura bitters",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bebbo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bebbo/data.json" }
+}

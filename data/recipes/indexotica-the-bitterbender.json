@@ -1,0 +1,30 @@
+{
+  "name": "The Bitterbender",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled; Muddled" },
+    { "name": "Orange", "amount": 1, "unit": "peel", "note": "Peeled; Muddled" },
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 4, "unit": "whole", "note": "Muddled" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz", "note": "Infused with cacao nibs" },
+    { "name": "Bourbon Whiskey", "variant": "Russell's Reserve Bourbon", "amount": 2, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Lemon, Orange and Raspberry.",
+    "Shake everything except the Champagne with ice.",
+    "Strain into a snifter over one large ice cube.",
+    "Top with the Champagne."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 220" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/the-bitterbender.json", "generatedSteps": true }
+}

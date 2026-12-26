@@ -1,0 +1,26 @@
+{
+  "name": "Kahala Cooler",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "0.66 brix" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Amaro", "variant": "Amer Picon", "amount": 0.75, "unit": "oz" },
+    { "name": "Brandy", "sourceName": "Brandy (grapes)", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=6giAwoHxGVY" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/kahala-cooler.json", "generatedSteps": true }
+}

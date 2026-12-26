@@ -1,0 +1,26 @@
+{
+  "name": "Seersucker",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 1, "unit": "whole", "note": "Muddled" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Flor de Caña 4 year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Strawberry.",
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Strawberry",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 174" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/seersucker.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Keoke Coffee",
+  "description": "An updated take on the Keoke Coffee cocktail recipe, which adds brandy to the mix and gets served in an Irish Coffee glass.",
+  "ingredients": [
+    { "name": "Coffee", "amount": 60, "unit": "ml" },
+    { "name": "Crème de Cacao (Dark)", "amount": 22.5, "unit": "ml" },
+    { "name": "Brandy", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Cream", "amount": 1, "unit": "float" }
+  ],
+  "method": "Build",
+  "steps": [
+    "In a preheated Irish Coffee glass, add crème de cacao, brandy and brown sugar syrup.",
+    "Top up with hot coffee, leaving room for cream.",
+    "Finish with a generous float of whipped cream."
+  ],
+  "glass": "Glass mug",
+  "garnish": "Garnish with ground cinnamon.",
+  "tastingNotes": ["Coffee"],
+  "tags": ["Hot"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/keoke-coffee/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/keoke-coffee/data.json" }
+}

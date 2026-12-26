@@ -1,0 +1,29 @@
+{
+  "name": "Bon Soirée",
+  "description": "This cocktail from Hailey Knight and Casey Knight (no relation) of Charleston's Félix Cocktails et Cuisine takes the spicy Margarita for an extra-savory spin. Saline lends a saltiness, while Lillet Blanc rounds out the edges of the fresh lime juice. Meanwhile, Knight recommends using your favorite hot sauce to spice it up. \"The key is to use a vinegar-based hot sauce to complement the cocktail’s flavors rather than compete with them,\" she says. \"I’m partial to Slap Ya Mama hot sauce.\"",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz" },
+    { "name": "Lillet Blanc", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Saline solution", "amount": 0.25, "unit": "oz" },
+    { "name": "Hot sauce", "variant": "Tabasco", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rim a chilled glass with tajin.",
+    "Combine the ingredients in a shaker with ice.",
+    "Shake to chill, then strain into the prepared glass."
+  ],
+  "glass": "Coupe",
+  "garnish": "Tajín rim",
+  "tastingNotes": ["Savory", "Spicy"],
+  "tags": ["Refreshing", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Hailey Knight" },
+    { "role": "Bar", "name": "Charleston's Félix Cocktails et Cuisine" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/bon-soiree-spicy-margarita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bon-soiree/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Birdman",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Papaya Purée", "amount": 1, "unit": "oz" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes Ancho Chile Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro di Angostura", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 1.5, "unit": "oz", "note": "Fat-washed with avocado oil" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "2 pineapple leaves",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 126" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/birdman.json", "generatedSteps": true }
+}

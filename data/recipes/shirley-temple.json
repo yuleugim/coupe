@@ -1,0 +1,23 @@
+{
+  "name": "Shirley Temple",
+  "description": "The cocktail may have been invented by a bartender at Chasen's, a restaurant in West Hollywood, California, to serve then-child actress Shirley Temple.",
+  "ingredients": [
+    { "name": "Ginger beer", "amount": 150, "unit": "ml" },
+    { "name": "Lime juice", "amount": 10, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 5, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a Collins glass with cubed ice.",
+    "Add the grenadine and lime juice.",
+    "Top with the ginger ale and gently stir to combine."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with two skewered Luxardo maraschino cherries.",
+  "tags": ["Virgin"],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Shirley_Temple_(drink)" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shirley-temple/data.json" }
+}

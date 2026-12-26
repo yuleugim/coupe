@@ -1,0 +1,20 @@
+{
+  "name": "Chocolate Martica",
+  "description": "This simple variation on a Death & Co modern classic from 2007 was one of the first to tap chocolate bitters’ flavor potential.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 30, "unit": "ml" },
+    { "name": "Cognac", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Maraschino", "amount": 7.5, "unit": "ml" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dashes", "note": "Bittermens Xocolatl Mole recommended" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients with ice, then strain into a chilled glass."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/elements-chocolate-bitters/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/chocolate-martica/data.json" }
+}

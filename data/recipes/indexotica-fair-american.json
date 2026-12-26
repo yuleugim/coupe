@@ -1,0 +1,27 @@
+{
+  "name": "Fair American",
+  "ingredients": [
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Kola syrup", "variant": "Liber & Co. Kola Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 1, "unit": "tsp" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Worthy Park Estate 109 Dark Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass filled with crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=1GLOG4Rfa6U&t=116s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/fair-american.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Rumor Mill",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Celery juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jarred Weigand" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 204" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/rumor-mill.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Spanish Monk",
+  "description": "First published in 1951 in Charles H. Baker Jr.’s The South American Gentleman’s Companion, the Spanish Monk combines gin, lemon, green Chartreuse, simple syrup and an egg white. Nick Flower learned the recipe at New York’s Little Branch, and he now serves the classic at his bar Too Soon in Portland, Oregon.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and dry-shake.",
+    "Add ice, then shake again.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Classic"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/spanish-monk/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spanish-monk/data.json" }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Art of Scratching",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Strawberry Basil Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 1, "unit": "tsp" },
+    { "name": "Orange Curaçao", "variant": "Clément Créole Shrubb", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Al Sotack" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 193" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/art-of-scratching.json", "generatedSteps": true }
+}

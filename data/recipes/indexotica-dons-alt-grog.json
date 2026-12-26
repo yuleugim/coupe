@@ -1,0 +1,25 @@
+{
+  "name": "Don's Alt Grog",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.125, "unit": "tsp" },
+    { "name": "Blackberry syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 0.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 5 year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Use homemade blackberry syrup at 50 Brix; the video also tries Liber & Co blackberry syrup.",
+    "Shake with ice and pour into an old fashioned glass with crushed ice.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=yML1_7_0Htg&t=311s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/dons-alt-grog.json" }
+}

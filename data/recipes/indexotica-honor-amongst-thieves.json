@@ -1,0 +1,26 @@
+{
+  "name": "Honor Amongst Thieves",
+  "ingredients": [
+    { "name": "Birch extract", "variant": "Terra Spice Birch Extract", "amount": 3, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro", "variant": "Amaro Sfumato", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.5, "unit": "oz" },
+    { "name": "Red wine", "variant": "Saint Cosme Crozes-Hermitage", "amount": 3, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a glass mug."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded); grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/honor-amongst-thieves.json", "generatedSteps": true }
+}

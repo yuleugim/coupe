@@ -1,0 +1,21 @@
+{
+  "name": "The Monte Carlo",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a large rock.",
+    "Express lemon oil over the drink."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Expressed lemon oil",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=u1PQ-L6zvb8&t=317s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-monte-carlo.json" }
+}

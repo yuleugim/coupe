@@ -1,0 +1,26 @@
+{
+  "name": "San Patricia's Battalion",
+  "ingredients": [
+    { "name": "Bittermens Citron Sauvage", "amount": 1, "unit": "tsp" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Chichicapa Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 264" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/san-patricias-battalion.json", "generatedSteps": true }
+}

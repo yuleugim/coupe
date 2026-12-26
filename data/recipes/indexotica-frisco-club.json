@@ -1,0 +1,27 @@
+{
+  "name": "Frisco Club",
+  "ingredients": [
+    { "name": "Grapefruit", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.25, "unit": "oz", "aliases": ["fernet-branca"] },
+    { "name": "Triple Sec", "variant": "Orange liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 155" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/frisco-club.json", "generatedSteps": true }
+}

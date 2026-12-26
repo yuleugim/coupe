@@ -1,0 +1,24 @@
+{
+  "name": "Frozoni",
+  "ingredients": [
+    { "name": "Grapes", "amount": 5, "unit": "whole", "note": "Frozen" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "The Botanist Islay Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients until smooth.",
+    "Pour into an old fashioned glass.",
+    "Garnish with a grape."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "garnish": "Grape",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=ipHnOhkGWug&t=657s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/frozoni.json" }
+}

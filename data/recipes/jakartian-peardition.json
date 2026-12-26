@@ -1,0 +1,28 @@
+{
+  "name": "Jakartian Peardition",
+  "description": "This cocktail recipe supplies a funky foundation for pear brandy and sherry, whose warmth is complemented by cinnamon syrup and citrus.",
+  "ingredients": [
+    { "name": "Batavia arrack", "variant": "Arrack", "amount": 1, "unit": "oz" },
+    { "name": "Sherry", "amount": 0.75, "unit": "oz", "note": "preferably Lustau oloroso sherry" },
+    { "name": "Pear Brandy", "amount": 0.5, "unit": "oz", "note": "preferably Clear Creek Williams" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine ingredients into shaker over ice.",
+    "Shake and strain into coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Nutty", "Citrusy", "Fruity", "Sweet", "Spicy"],
+  "attributions": [
+    { "role": "Created by", "name": "Guillermo Bravo" },
+    { "role": "Bar", "name": "The NoMad Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/jakartian-peardition/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jakartian-peardition/data.json" }
+}

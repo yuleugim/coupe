@@ -1,0 +1,28 @@
+{
+  "name": "Penicillin",
+  "description": "The drink was created in 2005 by Australian bartender Sam Ross living in New York at the time. Its name derives from the drug penicillin, discovered by Scottish scientist Alexander Fleming, hinting to the medicinal properties of some of its ingredients, with suggested effects similar to that of a hot toddy which is said to relieve the symptoms of cold and flu.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 7.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 22.5, "unit": "ml", "substitutes": ["ginger syrup"] },
+    { "name": "Ginger", "amount": 2, "unit": "slices" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle ginger in a shaker.",
+    "Add the remaining ingredients, except for the Islay single malt whiskey.",
+    "Fill the shaker with ice and shake.",
+    "Double-strain into a chilled old fashioned glass with ice.",
+    "Float the single malt whiskey on top."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with candied ginger.",
+  "tastingNotes": ["Smoky"],
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/penicillin/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/penicillin/data.json" }
+}

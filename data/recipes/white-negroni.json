@@ -1,0 +1,21 @@
+{
+  "name": "White Negroni",
+  "description": "The White Negroni is a fabulous use of the gentian&#039;s powers, and a downright brilliant twist on a bonafide classic. All of the flavor components of a classic Negroni are present, but only the gin remains verbatim.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 30, "unit": "ml" },
+    { "name": "Lillet Blanc", "amount": 30, "unit": "ml", "substitutes": ["vermouth bianco", "cocchi aperitivo americano"] }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients with ice and stir",
+    "Strain into a lowball glass"
+  ],
+  "glass": "Lowball",
+  "garnish": "Lemon peel",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/white-negroni-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/white-negroni/data.json" }
+}

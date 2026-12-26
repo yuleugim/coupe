@@ -1,0 +1,19 @@
+{
+  "name": "Bolero",
+  "ingredients": [
+    { "name": "Apricot liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "sourceName": "Brandy (grapes)", "amount": 1, "unit": "oz" },
+    { "name": "Cola", "variant": "Coca-Cola", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Cola in a highball glass over ice.",
+    "Top with the Cola."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8YKuli3Ab7E&t=333s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bolero.json", "generatedSteps": true }
+}

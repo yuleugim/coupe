@@ -1,0 +1,23 @@
+{
+  "name": "Turf Club",
+  "description": "This Martini variation is a complex rendition of the classic made with absinthe and maraschino liqueur.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the gin, dry vermouth, maraschino, absinthe, and bitters into a mixing glass with ice and stir until well-chilled.",
+    "Strain into a chilled coupe glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "lemon twist",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/turf-club/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/turf-club/data.json" }
+}

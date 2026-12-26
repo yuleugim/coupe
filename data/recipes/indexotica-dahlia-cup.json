@@ -1,0 +1,25 @@
+{
+  "name": "Dahlia Cup",
+  "ingredients": [
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 1, "unit": "spray", "note": "To rinse the glass" },
+    { "name": "Drambuie", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 2, "unit": "oz", "note": "Infused with dried chamomile flowers" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the chamomile-infused Cocchi Americano and Drambuie with ice.",
+    "Rinse a chilled Nick & Nora glass with mezcal.",
+    "Strain into the prepared glass.",
+    "Express lemon zest over the drink and garnish with a chamomile flower and lemon peel."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon zest; chamomile flower and lemon peel",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=sRFQgUq6Xoc&t=331s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/dahlia-cup.json" }
+}

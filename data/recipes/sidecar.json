@@ -1,0 +1,20 @@
+{
+  "name": "Sidecar",
+  "description": "The exact origin of the sidecar is unclear, but it is thought to have been invented around the end of World War I in either London or Paris. The drink was directly named for the motorcycle attachment, which was very commonly used back then.\n\nLike the daiquiri, the sidecar evolved from the original sour formula, but sidecars are often drier than sours, combining liqueurs like curaçao with citrus. Sidecars are considered more of a challenge for bartenders because the proportion of ingredients is more difficult to balance for liqueurs of variable sweetness.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 50, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 20, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 20, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker, shake well with ice, strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/sidecar/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sidecar/data.json" }
+}

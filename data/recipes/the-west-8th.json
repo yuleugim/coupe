@@ -1,0 +1,26 @@
+{
+  "name": "The West 8th",
+  "description": "One of the bestsellers at Analogue in New York City, the West 8th is a Southside cocktail riff with cucumber and vodka.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 45, "unit": "ml" },
+    { "name": "Cucumber", "amount": 3, "unit": "slice" },
+    { "name": "Mint", "amount": 2, "unit": "sprigs" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the mint and cucumber in a mixing tin. Add ice, vodka, lemon juice and simple syrup and shake to chill. Strain into a chilled coupe and top with the soda."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy", "Herbal", "Sweet"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Zack Berger" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/southside-cocktail-riff-the-west-8th/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-west-8th/data.json" }
+}

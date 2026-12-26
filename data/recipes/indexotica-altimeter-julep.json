@@ -1,0 +1,25 @@
+{
+  "name": "Altimeter Julep",
+  "ingredients": [
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Birch brandy", "variant": "Clear Creek Douglas Fir Eau-de-Vie", "amount": 0.25, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "El Tesoro Reposado", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet and dried apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Jarred Weigand" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 229" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/altimeter-julep.json", "generatedSteps": true }
+}

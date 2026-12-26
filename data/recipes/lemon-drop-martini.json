@@ -1,0 +1,20 @@
+{
+  "name": "Lemon drop Martini",
+  "description": "The drink was invented sometime in the 1970s by Norman Jay Hobday, the founder and proprietor of Henry Africa's bar in San Francisco, California. Some variations of the drink exist, such as blueberry and raspberry lemon drops. It is served at some bars and restaurants in the United States, and in such establishments in other areas of the world.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 30, "unit": "ml", "substitutes": ["vodka citron"] },
+    { "name": "Triple Sec", "amount": 20, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with sugar rim around the glass.",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/lemon-drop-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lemon-drop-martini/data.json" }
+}

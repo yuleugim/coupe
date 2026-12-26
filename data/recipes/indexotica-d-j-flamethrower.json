@@ -1,0 +1,28 @@
+{
+  "name": "D.J. Flamethrower",
+  "ingredients": [
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Siete Leguas Reposado Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Rouge Vermouth", "amount": 1, "unit": "oz", "note": "Infused with ancho chile" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "note": "To top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Angostura aromatic bitters to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Angostura aromatic bitters."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Cinnamon stick; grated cinnamon",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/d-j-flamethrower.json", "generatedSteps": true }
+}

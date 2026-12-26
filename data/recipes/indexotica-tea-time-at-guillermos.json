@@ -1,0 +1,27 @@
+{
+  "name": "Tea Time at Guillermo's",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "variant": "Fee Brothers Whiskey Barrel-Aged Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Maple syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Tequila Reposado", "variant": "Siembra Azul Reposado", "amount": 0.5, "unit": "oz", "note": "Infused with Queen of Earl tea" },
+    { "name": "Drambuie", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Fortaleza Reposado Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 273" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/24_Old-Fashioned Variations/tea-time-at-guillermos.json", "generatedSteps": true }
+}

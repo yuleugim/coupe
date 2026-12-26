@@ -1,0 +1,22 @@
+{
+  "name": "French 95",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Buffalo Trace Bourbon", "amount": 2, "unit": "oz" },
+    { "name": "Champagne", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Champagne with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Champagne."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "None",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 143" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/french-95.json", "generatedSteps": true }
+}

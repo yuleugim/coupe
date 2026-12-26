@@ -1,0 +1,21 @@
+{
+  "name": "Assunta",
+  "description": "Since every cocktail at Saint Theo's is a nod to an Italian name, ingredient, or garnish, beverage director Simon Sebbah transformed the Moscow Mule into an Italian Mule by sweetening it with amaretto.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Amaretto", "amount": 15, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 1, "unit": "topup", "note": "Saint Theo's uses Fever-Tree" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the ingredients, except the ginger beer, to a shaker with ice and shake vigorously. Pour into a highball filled with crushed ice and top with ginger beer, then garnish."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "Lime wedge",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/assunta-an-italian-mule/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/assunta/data.json" }
+}

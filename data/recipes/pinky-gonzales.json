@@ -1,0 +1,29 @@
+{
+  "name": "Pinky Gonzales",
+  "description": "This deep-cut drink is like a Mai Tai made with tequila.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 2, "unit": "oz", "note": "such as Cazadores" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 0.5, "unit": "oz", "note": "such as Pierre Ferrand" },
+    { "name": "Orgeat Syrup", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all in a shaker tin and add pebble ice.",
+    "Flash blend.",
+    "Dump into a large rocks glass (Culebra uses a 17-ounce one) and top with more pebble ice.",
+    "Garnish with a mint bouquet."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "mint bouquet",
+  "tastingNotes": ["Nutty", "Citrusy", "Sweet"],
+  "tags": ["Refreshing", "Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pinky-gonzales/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pinky-gonzales/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Backroads",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Maple syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Islay Scotch Whiskey", "variant": "Amrut Peated Cask Strength", "amount": 0.5, "unit": "tsp" },
+    { "name": "Apple liqueur", "variant": "Dupont Pommeau de Normandie", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "variant": "Delord 25 Year Bas Armagnac", "amount": 0.75, "unit": "oz" },
+    { "name": "Whiskey", "variant": "Westward American Single Malt", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Michael Buonocore" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 229" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/backroads.json", "generatedSteps": true }
+}

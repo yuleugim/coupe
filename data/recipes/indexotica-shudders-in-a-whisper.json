@@ -1,0 +1,28 @@
+{
+  "name": "Shudders in a whisper",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Drambuie", "amount": 0.25, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Mathilde poire", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a snifter.",
+    "Top with the Club soda."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 118" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/shudders-in-a-whisper.json", "generatedSteps": true }
+}

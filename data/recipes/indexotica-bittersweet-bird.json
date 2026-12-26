@@ -1,0 +1,25 @@
+{
+  "name": "Bittersweet Bird",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Wilderton Bittersweet", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake for about 5 seconds.",
+    "Open pour into a glass filled with crushed ice.",
+    "Garnish with three pineapple fronds."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Three pineapple fronds",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=2Mws2FiWKJM&t=316s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/bittersweet-bird.json" }
+}

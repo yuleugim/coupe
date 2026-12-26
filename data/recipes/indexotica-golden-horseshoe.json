@@ -1,0 +1,27 @@
+{
+  "name": "Golden Horseshoe",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 3, "unit": "drop" },
+    { "name": "Bittermens Boston Bittahs", "amount": 0.5, "unit": "tsp" },
+    { "name": "Thyme liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Mahón Xoriguer Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Fortaleza Blanco Tequila", "amount": 0.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Contratto Bianco", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 139" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/08_Expansion - Stirred - Martini and Manhattan/golden-horseshoe.json", "generatedSteps": true }
+}

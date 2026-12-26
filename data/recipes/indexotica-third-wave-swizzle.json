@@ -1,0 +1,26 @@
+{
+  "name": "Third Wave Swizzle",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon twist and grated coffee bean",
+  "attributions": [
+    { "role": "Created by", "name": "Ryan Lotz" },
+    { "role": "Bar", "name": "Shore Leave", "location": "Boston, MA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 111" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/third-wave-swizzle.json", "generatedSteps": true }
+}

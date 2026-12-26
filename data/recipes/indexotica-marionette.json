@@ -1,0 +1,28 @@
+{
+  "name": "Marionette",
+  "ingredients": [
+    { "name": "Eucalyptus extract", "variant": "Terra Spice Eucalyptus Extract", "amount": 1, "unit": "drop" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.25, "unit": "oz" },
+    { "name": "Hazelnut brandy", "variant": "Reisetbauer Hazelnut Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "variant": "Château du Tariquet 15 Year Armagnac", "amount": 0.75, "unit": "oz" },
+    { "name": "Dry apple cider", "variant": "Eric Bordelet Poire Authentique Pear Cider", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Dry apple cider with ice.",
+    "Strain into a flute.",
+    "Top with the Dry apple cider."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 201" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/marionette.json", "generatedSteps": true }
+}

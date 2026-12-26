@@ -1,0 +1,27 @@
+{
+  "name": "Cicada",
+  "ingredients": [
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Soursop Juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Papaya Purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 0.5, "unit": "oz", "note": "Infused with anise" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Absinthe", "variant": "Tempus Fugit Vieux Pontarlier Absinthe", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "Barsol Pisco", "amount": 1.5, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "oz", "note": "Floated on top", "aliases": ["fernet-branca"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Fernet Branca with ice.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Float the Fernet Branca on top."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Generous sprig of mint",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 60" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/cicada.json", "generatedSteps": true }
+}

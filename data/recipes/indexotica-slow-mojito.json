@@ -1,0 +1,30 @@
+{
+  "name": "Slow Mojito",
+  "ingredients": [
+    { "name": "Lime", "amount": 0.5, "unit": "wedge", "note": "Wedged" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 12, "unit": "leaves" },
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 1, "unit": "tbsp" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Clap the mint leaves and add them to a collins glass with Demerara sugar.",
+    "Stir gently until the sugar is coated with mint oils without mashing the mint.",
+    "Add the lime wedges and press with a muddler three or four times to release juice and oils.",
+    "Add rum and stir.",
+    "Add ice cubes and top with seltzer.",
+    "Stir to incorporate the mint and lime.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=KMypSCazyRw&t=327s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/slow-mojito.json" }
+}

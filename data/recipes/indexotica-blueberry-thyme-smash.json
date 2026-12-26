@@ -1,0 +1,25 @@
+{
+  "name": "Blueberry Thyme Smash",
+  "ingredients": [
+    { "name": "Lemon", "amount": 0.5, "unit": "slice", "note": "Sliced" },
+    { "name": "Blueberries", "amount": 12, "unit": "whole" },
+    { "name": "Thyme", "amount": 5, "unit": "whole" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "60 brix" },
+    { "name": "Gin", "variant": "The Botanist Islay Dry Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle blueberries, lemon slices, and thyme in a shaker.",
+    "Add gin and syrup.",
+    "Shake with ice.",
+    "Double strain into an old fashioned glass over crushed ice.",
+    "Garnish with blueberries and a bundle of thyme."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Blueberries and bundle of thyme",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=3i4QnRLlPFc&t=263s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blueberry-thyme-smash.json" }
+}

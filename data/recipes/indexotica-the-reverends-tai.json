@@ -1,0 +1,25 @@
+{
+  "name": "The Reverend's Tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.25, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Matt Pietrek" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 215" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/the-reverends-tai.json", "generatedSteps": true }
+}

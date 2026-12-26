@@ -1,0 +1,33 @@
+{
+  "name": "Zombie Spritz",
+  "description": "At Dante's, this low-ABV spritz tangles with the Zombie's famously layered build for a cocktail recipe that feels firmly rooted to both.",
+  "ingredients": [
+    { "name": "Lillet Rose", "amount": 45, "unit": "ml" },
+    { "name": "Aperol", "amount": 15, "unit": "ml" },
+    { "name": "Dark Rum", "amount": 7.5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "barspoon" },
+    { "name": "Crème de banane", "amount": 1, "unit": "barspoon" },
+    { "name": "Vodka", "amount": 1, "unit": "barspoon" },
+    { "name": "Grapefruit juice", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Saline solution", "amount": 1, "unit": "dash" },
+    { "name": "Rosé wine", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients, except the Cava rosé, in a mixing tin and shake with ice.",
+    "Strain into a goblet or tiki mug over crushed ice",
+    "Top with cava rosé."
+  ],
+  "glass": "Tiki",
+  "ice": "crushed",
+  "garnish": "dehydrated grapefruit slice, fresh mint, cocktail umbrella (optional) ",
+  "tastingNotes": ["Fruity", "Citrusy"],
+  "tags": ["Spritz", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/zombie-spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/zombie-spritz/data.json" }
+}

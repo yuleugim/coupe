@@ -1,0 +1,24 @@
+{
+  "name": "Augie March",
+  "description": "Created by Phil Ward at Death & Co in 2008, Augie March pairs reposado tequila with sweet vermouth and Cynar in a Manhattan-style drink. It is named after Saul Bellow's novel The Adventures of Augie March.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 2, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the tequila, sweet vermouth, and Cynar in a mixing glass with ice.",
+    "Stir until well chilled and diluted.",
+    "Strain into a chilled coupe.",
+    "Garnish with a brandied cherry."
+  ],
+  "glass": "Coupe",
+  "garnish": "Brandied cherry",
+  "tastingNotes": ["Bitter", "Herbal", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" },
+    { "role": "Bar", "name": "Death & Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/augie-march/data.json" }
+}

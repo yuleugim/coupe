@@ -1,0 +1,26 @@
+{
+  "name": "Strip Solitaire",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Pineapple liqueur", "variant": "Giffard Caribbean Pineapple", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Evan Williams Bottled-in-Bond", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Dehydrated pineapple wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/strip-solitaire.json", "generatedSteps": true }
+}

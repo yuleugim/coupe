@@ -1,0 +1,24 @@
+{
+  "name": "Screaming Orgasm",
+  "description": "A well-known cocktail from the 1980s, the Screaming Orgasm is a creamy dessert-style drink combining vodka, coffee liqueur, amaretto, Irish cream, whipping cream, and milk.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 37.5, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 37.5, "unit": "ml" },
+    { "name": "Amaretto", "amount": 37.5, "unit": "ml" },
+    { "name": "Irish cream", "variant": "Baileys Irish Cream", "amount": 37.5, "unit": "ml" },
+    { "name": "Cream", "amount": 37.5, "unit": "ml" },
+    { "name": "Milk", "amount": 37.5, "unit": "ml", "note": "Full-fat, 3–4% fat" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a Hurricane glass.",
+    "Shake all ingredients with ice.",
+    "Fill the glass with crushed ice and strain the mixture into it.",
+    "Dust with cocoa powder."
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "Cocoa powder dusting",
+  "tastingNotes": ["Creamy", "Coffee"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/screaming-orgasm/data.json" }
+}

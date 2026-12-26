@@ -1,0 +1,24 @@
+{
+  "name": "Donn day afternoon",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 2, "unit": "oz" },
+    { "name": "Grapefruit radler", "variant": "Stiegl-Radler grapefruit beer", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Stiegl-Radler grapefruit beer with ice until cold.",
+    "Strain into a lowball glass over ice.",
+    "Top with the Stiegl-Radler grapefruit beer."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 206" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/donn-day-afternoon.json", "generatedSteps": true }
+}

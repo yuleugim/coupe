@@ -1,0 +1,22 @@
+{
+  "name": "Rainy Day Fund",
+  "description": "While working on her own White Negroni riff, Courtney McKamey—Weather Up's beverage director—ran into a road block. None of the white bitter liqueurs or aperitifs she had on hand were doing the trick. But then she reached for Italicus. \"The soft floral notes with the citrus bergamot flavors was exactly what I was looking for; it paired beautifully with mezcal,\" she says. \"Italicus saved the cocktail right when I was about to give up.\"",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a glass, add ice, and stir to chill. Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange twist",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/rainy-day-fund-white-negroni-riff/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rainy-day-fund/data.json" }
+}

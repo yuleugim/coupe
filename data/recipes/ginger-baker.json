@@ -1,0 +1,36 @@
+{
+  "name": "Ginger Baker",
+  "description": "\"[Bartender Emre Sisman] set out with the goal of making a cocktail that tastes tantamount to a gingersnap cookie,\" says Tim Sweeney, bar manager and partner of Pebble Bar. \"And he more than succeeded.\" What seems to have roots in classics—such as the Amaretto Sour, Penicillin, and Dark & Stormy—is wholly unique and evocative of the holidays. He adds that using Cruzan blackstrap rum with its particular licorice and molasses notes are \"imperative for the drink to have its desired effect.\"",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1, "unit": "oz", "note": "Blackstrap rum" },
+    { "name": "Rye whiskey", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaretto", "amount": 0.75, "unit": "oz" },
+    { "name": "Cold brew coffee", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Saline solution", "amount": 1, "unit": "dash" },
+    { "name": "Egg White", "amount": 1, "unit": "whole", "note": "pasteurized if you like" }
+  ],
+  "method": "Layer",
+  "steps": [
+    "Add all of the ingredients to a shaker.",
+    "Dry shake to incorporate the egg white with the liquid.",
+    "Add ice and shake.",
+    "Fine strain over a large 2&#215;2 block ice if you have it. Regular ice can work but the slower dilution of the large ice plus the straight layer for the grated gingersnap to sit is ideal.",
+    "Let the drink settle after 10 seconds.",
+    "Grate the Gingersnap over the egg foam."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Grated gingersnap cookie or grated nutmeg",
+  "tastingNotes": ["Coffee", "Nutty", "Spicy", "Sweet", "Creamy"],
+  "attributions": [
+    { "role": "Created by", "name": "Emre Sisman" },
+    { "role": "Bar", "name": "Pebble Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/ginger-baker-gingersnap-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ginger-baker/data.json" }
+}

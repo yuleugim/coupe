@@ -1,0 +1,26 @@
+{
+  "name": "Grand Mai Tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Bacardi 8", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Myers's Original Dark Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients except Myers's Original Dark Rum to a shaker with ice",
+    "Shake vigorously until well-chilled",
+    "Strain into a collins glass filled with crushed ice",
+    "Float Myers's Original Dark Rum on top"
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Disneyland Resort", "location": "Anaheim, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=HPaOkuu1KXg" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/grand-mai-tai.json" }
+}

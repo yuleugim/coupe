@@ -1,0 +1,27 @@
+{
+  "name": "Winter in L.A.",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Tangerine juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "gum syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Spiced cranberry bitters", "variant": "Bittermens New England Spiced Cranberry bitters", "amount": 0.5, "unit": "tsp" },
+    { "name": "Mezcal", "variant": "Alipús San Luis Del Rio Mezcal", "amount": 2, "unit": "oz" },
+    { "name": "Egg White", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a goblet."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 49" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/winter-in-l-a.json", "generatedSteps": true }
+}

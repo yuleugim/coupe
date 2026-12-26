@@ -1,0 +1,27 @@
+{
+  "name": "Blue Mountain",
+  "ingredients": [
+    { "name": "Eucalyptus extract", "variant": "Terra Spice Eucalyptus Extract", "amount": 1, "unit": "drop" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "oz", "aliases": ["fernet-branca"] },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/blue-mountain.json", "generatedSteps": true }
+}

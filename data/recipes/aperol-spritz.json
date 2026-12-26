@@ -1,0 +1,21 @@
+{
+  "name": "Aperol Spritz",
+  "description": "A Spritz is a Venetian wine-based cocktail, commonly served as an aperitif in Northeast Italy. It consists of prosecco, digestive bitters and soda water. The Spritz became widely popular outside of Italy around 2018 and Aperol Spritz was ranked as the world's ninth bestselling cocktail in 2019 by the website Drinks International.",
+  "ingredients": [
+    { "name": "Prosecco", "amount": 90, "unit": "ml" },
+    { "name": "Aperol", "amount": 60, "unit": "ml" },
+    { "name": "Club soda", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients into a wine glass filled with ice. Stir gently."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Garnish with a slice of orange.",
+  "tags": ["IBA Cocktail", "New Era Drinks", "Spritz"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/aperol-spritz/data.json" }
+}

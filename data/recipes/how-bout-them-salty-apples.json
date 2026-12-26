@@ -1,0 +1,24 @@
+{
+  "name": "How Bout Them Salty Apples",
+  "description": "This drink was made by our friend @anushu802 on Instagram. This is the perfect Fall drink- bitter, sweet, complex, and incorporates apples and Bonal.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 45, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Cynar", "amount": 15, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Allspice dram", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir ingredients with ice for 30 seconds",
+    "Serve over large rock"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "apple fan",
+  "tags": ["Autumn"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/how-bout-them-salty-apples" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/how-bout-them-salty-apples/data.json" }
+}

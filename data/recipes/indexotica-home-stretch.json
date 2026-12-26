@@ -1,0 +1,27 @@
+{
+  "name": "Home Stretch",
+  "ingredients": [
+    { "name": "Root beer extract", "variant": "Terra Spice Root Beer Extract", "amount": 1, "unit": "drop" },
+    { "name": "Pecan bitters", "variant": "Miracle Mile Pecan Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila", "variant": "Tapatío Añejo", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Domaine du Manoir de Montreuil Calvados", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 257" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/home-stretch.json", "generatedSteps": true }
+}

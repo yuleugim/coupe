@@ -1,0 +1,21 @@
+{
+  "name": "Pousse Café",
+  "description": "A pousse-café is now a term for any multi-layered cocktail. The term originally seems to have been a general term for a mixture of liqueurs and/or spirits served after dinner, and most probably originated in France.",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Crème de Cacao (Dark)", "amount": 7.5, "unit": "ml" },
+    { "name": "Crème de menthe", "amount": 7.5, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 7.5, "unit": "ml" },
+    { "name": "Cognac", "amount": 7.5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "In a small decorative flute or Pousse Café glass, build the first five ingredients in order. (The ingredients will naturally layer themselves on top of or right under the previous one, depending on density.)"
+  ],
+  "glass": "Shot",
+  "garnish": "Express a lemon twist over the drink and discard.",
+  "tastingNotes": ["Sweet"],
+  "tags": ["Classic"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pousse-cafe/data.json" }
+}

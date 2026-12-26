@@ -1,0 +1,28 @@
+{
+  "name": "Lipstick Vogue",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Bowmore 12 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de cassis", "variant": "Lejay Crème de Cassis de Dijon", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Lemorton Pommeau de Normandie", "amount": 1.5, "unit": "oz" },
+    { "name": "Dry apple cider", "variant": "Etienne Dupont Cidre", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Dry apple cider with ice.",
+    "Strain into a wine glass over ice.",
+    "Top with the Dry apple cider."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "1 dehydrated apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 185" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/lipstick-vogue.json", "generatedSteps": true }
+}

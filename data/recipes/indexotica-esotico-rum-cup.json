@@ -1,0 +1,25 @@
+{
+  "name": "Esotico Rum Cup",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "#9 syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Spiced rum", "variant": "Alamea spiced rum", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Bacardi 4", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Daniele Dalla Pola" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 162" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/esotico-rum-cup.json", "generatedSteps": true }
+}

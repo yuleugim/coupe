@@ -1,0 +1,26 @@
+{
+  "name": "Vampire Blues",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Pumpkin butter", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Weller Antique 107 Bourbon", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Few grates of the cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 203" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/vampire-blues.json", "generatedSteps": true }
+}

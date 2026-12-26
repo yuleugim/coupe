@@ -1,0 +1,24 @@
+{
+  "name": "Central Park to Lumphini",
+  "description": "Tantai Khantachavana of BKK New York, a restaurant that blends Bangkok street food and New York cuisine, deliciously encapsulates the experience of an autumn stroll in his fig cocktail. Mezcal serves as an earthy foundation that's then layered with the baking spice notes of seasonal fruit.",
+  "ingredients": [
+    { "name": "Fig-infused mezcal", "amount": 1.5, "unit": "oz" },
+    { "name": "Apple Cider", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "1:1" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Fig jam", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice. Shake to chill and dump into a glass over a large ice cube. Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Torched bay leaf",
+  "tastingNotes": ["Spicy"],
+  "tags": ["Refreshing"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/central-park-to-lumphini-fig-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/central-park-to-lumphini/data.json" }
+}

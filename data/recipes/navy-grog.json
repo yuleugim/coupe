@@ -1,0 +1,27 @@
+{
+  "name": "Navy Grog",
+  "description": "In the March/April 2024 issue, Jeff \"Beachbum\" Berry shares the cocktail that \"upended and uprooted [his life], giving it an unexpected—but entirely welcome—second act\": the Navy Grog. While his recipe for his New Orleans bar Latitude 29 is top secret, he shared a \"general public\" version for home bartenders to shake up.",
+  "ingredients": [
+    { "name": "Brown Rum", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Rum", "amount": 1, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 3, "unit": "dash" },
+    { "name": "Crushed ice", "amount": 3, "unit": "oz", "note": "one small handful" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Put all the ingredients in a blender. Flash-blend for 3 to 5 seconds. Pour into a glass. Serve with an ice cone around straw.",
+    "Ice Cone&#8220;This was the signature Navy Grog garnish throughout Tiki’s midcentury golden age. Prep the cone in advance with a Beachbum Berry Navy Grog Ice Cone Kit. (Or you can just pack a pilsner glass with finely shaved ice, run a chopstick through the middle to make a hole for the straw, then remove the cone from the glass and freeze the cone overnight. I won’t take it personally. Well, maybe just a little bit.)&#8221;—Jeff &#8220;Beachbum&#8221; Berry"
+  ],
+  "glass": "Lowball",
+  "ice": "blended",
+  "garnish": "Ice cone around straw",
+  "tags": ["Dessert"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/navy-grog/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/navy-grog/data.json" }
+}

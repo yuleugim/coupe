@@ -1,0 +1,29 @@
+{
+  "name": "Keystone Highball",
+  "description": "Like any thoughtful pairing, this dinner cocktail recipe by Julia Momose can be adjusted to suit the meal at hand.",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 1.5, "unit": "oz", "note": "preferably Rieger's Kansas City" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
+    { "name": "Tea", "amount": 0.5, "unit": "oz", "note": "Mint tea" },
+    { "name": "Club soda", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Fill a highball or Collins glass two-thirds full with ice.",
+    "Stir to chill the glass, then drain off any water.",
+    "Pour the tea, St-Germain and whiskey into the glass and stir gently to combine.",
+    "Pour soda water down the side of the glass so as to retain carbonation.",
+    "Add ice and top with a final splash of soda water.",
+    "Express the lemon peel, then discard.",
+    "Garnish with fresh bay leaf."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "lemon peel, fresh bay leaf (or another fresh herb to complement the meal)",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "tags": ["Refreshing", "Light", "Complex", "Classic"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/keystone-highball/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/keystone-highball/data.json" }
+}

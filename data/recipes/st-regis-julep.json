@@ -1,0 +1,23 @@
+{
+  "name": "St. Regis Julep",
+  "description": "\"The St. Regis Julep was created by the famous John Swago of the old St. Regis in New Orleans. It is one of the first drinks I ever made from Famous New Orleans Drinks and How to Mix 'Em by Stanley Clisby Arthur,\" says Cure bartender Ryan Gannon. \"It is a funky, awesome riff on a julep that I try to make anytime I get a request for a julep.\"",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 0.5, "unit": "oz", "note": "Gannon uses Hamilton Pot Still" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "2:1" },
+    { "name": "Grenadine Syrup", "amount": 0.5, "unit": "barspoon" },
+    { "name": "Mint", "amount": 6, "unit": "leaves" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Add all the ingredients to the julep tin and muddle the mint gently with barspoon. Add 2 cubes of cracked ice, stirring to chill. Add crushed ice to fill halfway; let chill. Add more to fill. Garnish."
+  ],
+  "glass": "Julep",
+  "ice": "crushed",
+  "garnish": "Fresh mint bouquet",
+  "tags": ["Julep"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/st-regis-julep/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/st-regis-julep/data.json" }
+}

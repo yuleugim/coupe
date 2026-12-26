@@ -1,0 +1,26 @@
+{
+  "name": "Chartreuse Alexander",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 0.75, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Armstrong" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 275" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/chartreuse-alexander.json", "generatedSteps": true }
+}

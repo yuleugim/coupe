@@ -1,0 +1,26 @@
+{
+  "name": "Big Bamboo",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Mariano Licudine" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/big-bamboo.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Vieille Place",
+  "description": "A twist on the classic Vieux Carré,  the Vieille Place is a balanced, yet spirit-forward, bittersweet aperitif. Created by Robbie Neskens at Bruut in Hassselt , Belgium, this drink incorporates Bourbon, Suze, Cognac, Dry Vermouth, Simple Syrup, a dash of Amaretto, aswell as both a dash of Peychard & Angostura Bitters.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Brandy", "amount": 30, "unit": "ml" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 20, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Amaretto", "amount": 5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 10, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice and strain into an ice-filled glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Bitter", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "cocktailsdistilled.com", "url": "https://cocktailsdistilled.com/recipe/vieille-place/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/vieille-place/data.json" }
+}

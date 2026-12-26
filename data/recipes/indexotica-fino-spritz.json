@@ -1,0 +1,26 @@
+{
+  "name": "Fino Spritz",
+  "ingredients": [
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Fino", "variant": "Alvear Fino Sherry", "amount": 2, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a wine glass with ice cubes.",
+    "Add fino sherry, maraschino liqueur, prosecco, and seltzer.",
+    "Stir gently.",
+    "Garnish with lemon wheels."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=BUb54paVf0s&t=452s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/fino-spritz.json" }
+}

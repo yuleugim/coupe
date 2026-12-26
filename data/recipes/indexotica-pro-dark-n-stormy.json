@@ -1,0 +1,26 @@
+{
+  "name": "Pro Dark 'n Stormy",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime cordial", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Water", "amount": 2, "unit": "oz", "note": "Chilled" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the rums in a highball glass with ice cubes and stir to combine.",
+    "Float the rums on top.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime wedge",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=oft49DCdR6k&t=352s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/pro-dark-n-stormy.json" }
+}

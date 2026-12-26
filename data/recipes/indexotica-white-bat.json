@@ -1,0 +1,22 @@
+{
+  "name": "White Bat",
+  "ingredients": [
+    { "name": "Milk", "variant": "Whole milk", "amount": 1.5, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Kahlua Original coffee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Cola", "variant": "Coca-Cola", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Simon Ford" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=NaSi7SuwXFM" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/white-bat.json", "generatedSteps": true }
+}

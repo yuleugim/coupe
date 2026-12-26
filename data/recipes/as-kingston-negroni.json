@@ -1,0 +1,27 @@
+{
+  "name": "A.S. Kingston Negroni",
+  "description": "A Kingston Negroni cocktail recipe that stirs the classic mix of rum, Campari and sweet vermouth with oloroso sherry and coffee beans.",
+  "ingredients": [
+    { "name": "Overproof Rum", "amount": 30, "unit": "ml", "note": "preferably Smith & Cross" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml", "note": "preferably Carpano Antica" },
+    { "name": "Sherry", "amount": 7.5, "unit": "ml", "note": "preferably Lustau" },
+    { "name": "Coffee", "amount": 5, "unit": "beans" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice and stir until chilled.",
+    "Taste occasionally to ensure the coffee bean flavor has infused the drink.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Garnish with a half orange wheel and lime twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "half orange wheel, lime twist",
+  "tastingNotes": ["Bitter", "Citrusy"],
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/anthony-schmidts-kingston-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/as-kingston-negroni/data.json" }
+}

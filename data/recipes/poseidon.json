@@ -1,0 +1,26 @@
+{
+  "name": "Poseidon",
+  "description": "The Poseidon served at Crevette in New York is quite different from the sweet blue ’tinis and fizzes floating around the internet with the same name. Strong, stirred and bitter, the riff on the mezcal Negroni mixes the agave spirit with rum, Cynar and Punt e Mes, while saline solution rounds the entire cocktail out.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1, "unit": "oz", "note": "such as 400 Conejos Mezcal" },
+    { "name": "Cynar", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "amount": 0.5, "unit": "oz", "note": "such as Probitas" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Punt e Mes", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash", "note": "such as Regan's" },
+    { "name": "Saline solution", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass and stir with ice.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with a lemon peel and olive on a pick."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lemon peel, olive",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/poseidon/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/poseidon/data.json" }
+}

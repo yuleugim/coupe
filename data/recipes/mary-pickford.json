@@ -1,0 +1,24 @@
+{
+  "name": "Mary Pickford",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "name": "Maraschino", "amount": 7.5, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker, shake well with ice, strain into a chilled cocktail glass."
+  ],
+  "glass": "Fizzio",
+  "garnish": "Persian dried rose bud",
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "attributions": [
+    { "role": "Created by", "name": "Fred Kaufman" },
+    { "role": "Bar", "name": "Hotel Nacional de Cuba" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mary-pickford/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mary-pickford/data.json" }
+}

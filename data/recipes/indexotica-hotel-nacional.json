@@ -1,0 +1,23 @@
+{
+  "name": "Hotel Nacional",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "60 brix" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Rothman & Winter Orchard Apricot", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a coupe glass.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=aK-xI2Th2YE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/hotel-nacional.json" }
+}

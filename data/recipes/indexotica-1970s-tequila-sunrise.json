@@ -1,0 +1,27 @@
+{
+  "name": "1970s Tequila Sunrise",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 4, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siete Leguas Blanco Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build tequila and orange juice in a highball glass over ice.",
+    "Stir to combine.",
+    "Pour grenadine down the side of the glass so it sinks.",
+    "Garnish with an orange slice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Orange slice",
+  "attributions": [
+    { "role": "Created by", "name": "Bobby Lozoff" },
+    { "role": "Created by", "name": "Billy Rice" },
+    { "role": "Bar", "name": "Trident", "location": "Sausalito, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VNaSpZ3YOoM&t=293s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/1970s-tequila-sunrise.json" }
+}

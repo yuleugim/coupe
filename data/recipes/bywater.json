@@ -1,0 +1,24 @@
+{
+  "name": "Bywater",
+  "description": "The Bywater is a rum and Chartreuse cocktail recipe from New Orleans that riffs on the Brooklyn, itself a Manhattan riff.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 52.5, "unit": "ml" },
+    { "name": "Amaro Averna", "amount": 22.5, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 15, "unit": "ml" },
+    { "name": "Falernum", "amount": 7.5, "unit": "ml" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients until chilled in a mixing glass filled with ice.",
+    "Strain into a coupe or a Nick & Nora glass.",
+    "Express an orange twist over the surface, then discard. Garnish with a cherry."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "orange twist (expressed and discarded), cherry",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bywater/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bywater/data.json" }
+}

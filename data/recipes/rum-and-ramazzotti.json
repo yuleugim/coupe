@@ -1,0 +1,28 @@
+{
+  "name": "Rum and Ramazzotti",
+  "description": "This cocktail is an interesting take on the classic Jungle Bird, drawing inspiration from this well-known tiki drink with a couple of key substitutions. It uses a dark rum base with pronounced molasses, caramel, coffee, chocolate, and oak notes, paired with Amaro Ramazzotti which replaces Campari. The amaro adds bitter-sweet flavors of liquorice, cola, oranges, and cinnamon. Generous pineapple juice maintains the tropical theme with sweet and tart fruitiness, while fresh lime juice provides a sharp, tart kick. The result is a slightly deeper, bolder, but nonetheless flavourful and intriguing variation.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 45, "unit": "ml" },
+    { "name": "Amaro Ramazzotti", "amount": 22.5, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 52.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients in a cocktail shaker.",
+    "Add ice and shake until chilled.",
+    "Strain into a cocktail glass over fresh pebble ice.",
+    "Garnish with a few lime wheels, skewered cherry and pineapple spears."
+  ],
+  "glass": "Cocktail",
+  "ice": "crushed",
+  "garnish": "Lime wheel, cherry, pineapple spears",
+  "tastingNotes": ["Tropical", "Bitter", "Citrusy", "Fruity"],
+  "attributions": [
+    { "role": "Created by", "name": "Kimberly Salem" }
+  ],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/rum-and-ramazzotti" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rum-and-ramazzotti/data.json" }
+}

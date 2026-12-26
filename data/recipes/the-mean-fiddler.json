@@ -1,0 +1,26 @@
+{
+  "name": "The Mean Fiddler",
+  "description": "The Mean Fiddler is a bold and complex whisky cocktail created by the team at Dead Rabbit in New York. This drink stands out with its layered flavors, combining the smoky depth of Islay whisky with the smoothness of Irish whiskey. The addition of Green Chartreuse and sweet vermouth introduces rich botanical notes, while Campari brings a touch of bittersweet orange complexity. A hint of cinnamon syrup and Angostura bitters adds aromatic warmth, tying everything together into a harmonious, spirit-forward experience perfect for those seeking a robust and warming drink.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 22.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 15, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice and stir for 30-45 seconds or approximately 60 revolutions.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a dehydrated orange wheel and a skewered cherry."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Dehydrated orange wheel, skewered cherry",
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/mean-fiddler" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-mean-fiddler/data.json" }
+}

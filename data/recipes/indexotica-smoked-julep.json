@@ -1,0 +1,23 @@
+{
+  "name": "Smoked Julep",
+  "ingredients": [
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 12-Year Scotch", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a julep cup with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 apple fan and 1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 244" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/smoked-julep.json", "generatedSteps": true }
+}

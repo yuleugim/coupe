@@ -1,0 +1,26 @@
+{
+  "name": "Dhalgren",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Tawny Port", "variant": "Otima 10-Year Tawny Port", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 182" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/dhalgren.json", "generatedSteps": true }
+}

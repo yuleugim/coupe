@@ -1,0 +1,22 @@
+{
+  "name": "Hustler Hollywood",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Lychee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila", "variant": "Tequila cristalino", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Garnish with a lychee and an orchid"
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Lychee and orchid",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=0KvsskL1qJI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/hustler-hollywood.json" }
+}

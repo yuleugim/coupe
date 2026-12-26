@@ -1,0 +1,23 @@
+{
+  "name": "Don Lockwood",
+  "description": "A chocolate, smoky riff on the old fashioned that proves simple variations on classic cocktails can have impressive results. This is one of my favourite modern classic cocktails featured in New York Cocktails published by Cider Mill Press.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Maple syrup", "amount": 10, "unit": "ml" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a mixing glass combine all ingredients",
+    "Stir with ice for 20-30 seconds",
+    "Strain over ice into an old fashioned glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/don-lockwood-cocktail-recipe/?utm_source=convertkit&utm_medium=email&utm_campaign=%F0%9F%8D%AB%20Cocktails%20with%20Chocolate%20Bitters!%20-%2017325570" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/don-lockwood/data.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Boo-Ya Cachaça",
+  "ingredients": [
+    { "name": "Club soda", "variant": "Seltzer" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Violette", "variant": "Crème Yvette", "amount": 0.25, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 170" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/boo-ya-cachaca.json", "generatedSteps": true }
+}

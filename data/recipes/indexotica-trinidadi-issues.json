@@ -1,0 +1,26 @@
+{
+  "name": "Trinidadi Issues",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Blended aged rum (Barbados)", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg and mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Chad Austin" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 152" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/trinidadi-issues.json", "generatedSteps": true }
+}

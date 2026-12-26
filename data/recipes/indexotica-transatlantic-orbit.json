@@ -1,0 +1,28 @@
+{
+  "name": "Transatlantic Orbit",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Tropical bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 1, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Plymouth Navy Strength gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Flaming lime shell and sprig of mint",
+  "attributions": [
+    { "role": "Created by", "name": "Justin Wojslaw" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 180" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/transatlantic-orbit.json", "generatedSteps": true }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "The Barbados",
+  "ingredients": [
+    { "name": "Falernum", "variant": "Falernum syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "The Real McCoy 12 year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain in a coupe and serve up.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=CGkWnYhu4ag&t=95s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-barbados.json" }
+}

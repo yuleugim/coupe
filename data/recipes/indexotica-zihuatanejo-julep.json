@@ -1,0 +1,25 @@
+{
+  "name": "Zihuatanejo Julep",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 1, "unit": "leaves" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Tequila Reposado", "variant": "El Tesoro Reposado", "amount": 2, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Chichicapa Mezcal", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Mezcal to a julep cup with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Float the Mezcal on top."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated cinnamon stick and mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 244" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/zihuatanejo-julep.json", "generatedSteps": true }
+}

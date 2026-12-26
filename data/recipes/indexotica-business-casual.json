@@ -1,0 +1,25 @@
+{
+  "name": "Business Casual",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Tea", "variant": "black tea", "amount": 0.75, "unit": "oz" },
+    { "name": "Red verjus syrup", "amount": 1, "unit": "oz" },
+    { "name": "Giffard Apéritif Syrup", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange half wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Mattaer" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/business-casual.json", "generatedSteps": true }
+}

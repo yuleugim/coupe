@@ -1,0 +1,27 @@
+{
+  "name": "Austral Summer",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut liqueur", "variant": "Kalani Coconut Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "variant": "Monteru brandy", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Banana leaf",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" },
+    { "role": "Bar", "name": "Banzarbar", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 148" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/austral-summer.json", "generatedSteps": true }
+}

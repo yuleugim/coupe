@@ -1,0 +1,27 @@
+{
+  "name": "Pan American Clipper",
+  "description": "First published in Charles H. Baker's The Gentleman's Companion in 1939, this vintage cocktail resembles a Jack Rose accented with absinthe. St. John Frizell helped popularize it in modern times at Fort Defiance in Brooklyn.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a coupe glass and prepare a lime wheel.",
+    "Add all ingredients to a shaker, omitting the chilled water if using wet ice.",
+    "Shake with ice.",
+    "Fine strain into the chilled glass.",
+    "Garnish with the lime wheel on the rim."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lime wheel on the rim",
+  "tastingNotes": ["Fruity", "Citrusy", "Sweet", "Herbal"],
+  "tags": ["Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "St. John Frizell" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pan-american-clipper/data.json" }
+}

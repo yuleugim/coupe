@@ -1,0 +1,31 @@
+{
+  "name": "Neptune's Wrath",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.33, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Sergio's hot honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Tangerine juice", "amount": 0.66, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 5 year", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Wood's Old Navy rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Rum-Bar Gold", "amount": 1, "unit": "oz" },
+    { "name": "Mango soda", "variant": "Thomas Henry Mystic Mango soda", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Mango soda with ice.",
+    "Strain into a collins glass over crushed ice.",
+    "Top with the Mango soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Charred star anise pod and tangerine slice",
+  "attributions": [
+    { "role": "Created by", "name": "Gergö \"Sergio\" Muráth" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 273" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=TsfaahrA1HU&t=297s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/neptunes-wrath.json", "generatedSteps": true }
+}

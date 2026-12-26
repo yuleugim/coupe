@@ -1,0 +1,23 @@
+{
+  "name": "Batida de Maracuja e coco",
+  "ingredients": [
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.75, "unit": "oz" },
+    { "name": "Sweetened condensed milk", "amount": 1, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 2, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Aged cachaça", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 175" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/batida-de-maracuja-e-coco.json", "generatedSteps": true }
+}

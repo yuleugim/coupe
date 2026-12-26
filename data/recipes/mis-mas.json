@@ -1,0 +1,16 @@
+{
+  "name": "Miš Maš",
+  "description": "Popular drink in Croatian coast towns. Pronounced \"Mish Mash\"",
+  "ingredients": [
+    { "name": "Orange Soda", "amount": 200, "unit": "ml" },
+    { "name": "Red wine", "amount": 100, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Pour fanta into a glass",
+    "Float red wine on top"
+  ],
+  "glass": "Wine",
+  "tags": ["Spritz", "Wine"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mis-mas/data.json" }
+}

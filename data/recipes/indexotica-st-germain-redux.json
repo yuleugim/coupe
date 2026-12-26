@@ -1,0 +1,23 @@
+{
+  "name": "St-Germain Redux",
+  "ingredients": [
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a wine glass over ice."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 253" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/18_Multiple Choice/st-germain-redux.json", "generatedSteps": true }
+}

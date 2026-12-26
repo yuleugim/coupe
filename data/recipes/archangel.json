@@ -1,0 +1,23 @@
+{
+  "name": "Archangel",
+  "description": "A play on a Pink Gin, the Archangel cocktail recipe combines the aromatic subtlety of cucumbers, the orange of Aperol and the strength of gin.",
+  "ingredients": [
+    { "name": "Gin", "amount": 67.5, "unit": "ml" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Cucumber", "amount": 2, "unit": "slice" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a mixing glass, bruise cucumber slices with a muddler.",
+    "Add gin, Aperol, ice and stir until chilled.",
+    "Strain into a chilled coupe or cocktail glass.",
+    "Garnish with a lemon peel."
+  ],
+  "glass": "Wine",
+  "garnish": "lemon peel",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/archangel/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/archangel/data.json" }
+}

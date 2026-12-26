@@ -1,0 +1,25 @@
+{
+  "name": "Shores of Indaal",
+  "ingredients": [
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig Select", "amount": 1, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Cutty Sark Prohibition", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Smoldering cinnamon stick and orange slice",
+  "attributions": [
+    { "role": "Created by", "name": "Matt Pietrek" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 219" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/shores-of-indaal.json", "generatedSteps": true }
+}

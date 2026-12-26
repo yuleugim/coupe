@@ -1,0 +1,29 @@
+{
+  "name": "Zouzou",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Rothman & Winter Orchard Apricot", "amount": 1, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.75, "unit": "oz" },
+    { "name": "Cognac", "variant": "Guillon-Painturaud VSOP", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Orange half wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 191" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/zouzou.json", "generatedSteps": true }
+}

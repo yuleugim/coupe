@@ -1,0 +1,27 @@
+{
+  "name": "Mezchine Head",
+  "description": "This mezcal cocktail \"tastes smoky, gingery, and tropical with a nice little bite from Cynar,\" says Local Republic bartender Jeffrey Talbert.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Cynar", "amount": 15, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 30, "unit": "ml" },
+    { "name": "Honey ginger syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice.",
+    "Shake and strain into the glass over fresh ice, then garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Pineapple frond",
+  "tastingNotes": ["Smoky", "Tropical", "Spicy", "Bitter", "Sweet", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeffrey Talbert" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/mezchine-head-tropical-mezcal-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mezchine-head/data.json" }
+}

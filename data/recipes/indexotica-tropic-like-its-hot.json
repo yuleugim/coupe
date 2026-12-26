@@ -1,0 +1,27 @@
+{
+  "name": "Tropic Like It's Hot",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 1, "unit": "oz", "note": "Infused with pineapple sage leaves" },
+    { "name": "Yellow Chartreuse", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hamilton White Stache", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "For the infusion, muddle 1/8 to 1/4 cup of pineapple sage leaves per 100 ml Aperol, add the Aperol, cover and steep for 3 hours, then strain.",
+    "Shake all cocktail ingredients with ice.",
+    "Strain into a footed pilsner glass over nugget or crushed ice.",
+    "Garnish with a pineapple sage sprig."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple sage sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Cynthia Tran" },
+    { "role": "Bar", "name": "Tratto", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=P95wzmiKQvs&t=92s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tropic-like-its-hot.json" }
+}

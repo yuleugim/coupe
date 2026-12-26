@@ -1,0 +1,25 @@
+{
+  "name": "Macadamia Nut Chi-Chi",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Macadamia nut liqueur", "variant": "Trader Vic's Macadamia Nut Liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Planteray Original Dark", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Justin Wojslaw" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 48" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/macadamia-nut-chi-chi.json", "generatedSteps": true }
+}

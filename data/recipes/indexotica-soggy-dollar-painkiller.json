@@ -1,0 +1,23 @@
+{
+  "name": "Soggy Dollar Painkiller",
+  "ingredients": [
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 2, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over crushed ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Soggy Dollar Bar", "location": "Jost Van Dyke, British Virgin Islands" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=xJklcAZZHZc&t=476s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/soggy-dollar-painkiller.json", "generatedSteps": true }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Frozen Slushie Daiquiri",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 3.7, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 4.7, "unit": "oz", "note": "66 brix" },
+    { "name": "Water", "amount": 16, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Flor de Caña 4 year", "amount": 3.7, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Probitas Rum", "amount": 3.7, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=9mKjp1-t3Xo&t=171s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-slushie-daiquiri.json", "generatedSteps": true }
+}

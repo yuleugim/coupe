@@ -1,0 +1,26 @@
+{
+  "name": "Non-Alc Hurricane",
+  "description": "The Hurricane is a classic New Orleans cocktail that features passionfruit and plenty of rum. It was made famous at Pat O’Briens, a popular New Orleans spot that still attracts visitors to this day. In our non-alcoholic hurricane recipe, we’ll be using passionfruit syrup, as well as grenadine to achieve a fruity, tropical flavor.",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients, except club soda, to a shaker",
+    "Add ice and shake for 10 seconds",
+    "Pour into hurricane glass and top with club soda",
+    "Garnish with maraschino cherry or orange wheel"
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "maraschino cherry or lemon wheel",
+  "tags": ["Virgin", "Summer"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/na-hurricane" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/non-alc-hurricane/data.json" }
+}

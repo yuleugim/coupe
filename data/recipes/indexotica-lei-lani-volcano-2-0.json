@@ -1,0 +1,26 @@
+{
+  "name": "Lei Lani volcano 2.0",
+  "ingredients": [
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Guava soda", "variant": "Bundaberg guava soda", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Bundaberg guava soda with ice.",
+    "Strain into a collins glass over crushed ice.",
+    "Top with the Bundaberg guava soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 94" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=V48-T0Hw45g" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/lei-lani-volcano-2-0.json", "generatedSteps": true }
+}

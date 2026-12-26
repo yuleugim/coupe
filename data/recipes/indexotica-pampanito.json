@@ -1,0 +1,26 @@
+{
+  "name": "Pampanito",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Molasses syrup", "amount": 1, "unit": "oz", "note": "66 brix" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 115" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/pampanito.json", "generatedSteps": true }
+}

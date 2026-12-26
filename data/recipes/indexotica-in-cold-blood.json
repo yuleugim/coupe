@@ -1,0 +1,22 @@
+{
+  "name": "In Cold Blood",
+  "ingredients": [
+    { "name": "Cynar", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice",
+    "Stir until well-chilled",
+    "Strain into a chilled old fashioned glass over a big rock",
+    "Garnish with a lemon twist"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=GZITiAIYars" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/in-cold-blood.json" }
+}

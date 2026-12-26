@@ -1,0 +1,28 @@
+{
+  "name": "The Cumulonimbus",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Orange Flower Water", "sourceName": "Orange blossom water", "amount": 3, "unit": "drop" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Espresso", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry shake espresso, cinnamon syrup, orange blossom water, and egg white without ice.",
+    "Add ice and shake again until chilled.",
+    "Double strain into a chilled coupe.",
+    "Top with seltzer.",
+    "Garnish with expressed orange oil."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed orange oil",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=s0nUq0Q9yUk&t=250s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-cumulonimbus.json" }
+}

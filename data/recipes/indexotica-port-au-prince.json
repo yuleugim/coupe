@@ -1,0 +1,27 @@
+{
+  "name": "Port au prince",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "dash", "note": "50 brix" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Cane coffey still aged rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a pilsner glass."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 40" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=kJPO1zCgwdo" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/port-au-prince.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Sakura Martini",
+  "description": "Bar Goto's Martini cocktail recipe combines salted cherry blossom with maraschino and the dry, vinous quality of sake.",
+  "ingredients": [
+    { "name": "Sake", "amount": 2.5, "unit": "oz", "note": "Ginjo" },
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "barspoon", "note": "such as Luxardo" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Add ice and stir until chilled.",
+    "Strain into a glass and garnish with a salted cherry blossom."
+  ],
+  "glass": "Coupe",
+  "garnish": "salted cherry blossom",
+  "tastingNotes": ["Fruity", "Floral", "Herbal", "Savory"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Kenta Goto" },
+    { "role": "Bar", "name": "Goto" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/sakura-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sakura-martini/data.json" }
+}

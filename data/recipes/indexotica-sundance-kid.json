@@ -1,0 +1,27 @@
+{
+  "name": "Sundance Kid",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 0.25, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet and toasted coconut",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 279" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/sundance-kid.json", "generatedSteps": true }
+}

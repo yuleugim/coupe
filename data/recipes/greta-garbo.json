@@ -1,0 +1,20 @@
+{
+  "name": "Greta Garbo",
+  "description": "A Daiquiri cocktail riff adding a few dashes of absinthe to the classic mix of white rum, lime juice and sugar.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Absinthe", "amount": 5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice for 15 seconds. Strain into a 5 1/2-ounce coupe glass."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/greta-garbo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/greta-garbo/data.json" }
+}

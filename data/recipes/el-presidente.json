@@ -1,0 +1,19 @@
+{
+  "name": "El Presidente",
+  "description": "The El Presidente earned its acclaim in Havana during the 1920s through the 1940s during the American Prohibition. It quickly became the preferred drink of the Cuban upper class.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 22.5, "unit": "ml", "substitutes": ["lillet blanc"] },
+    { "name": "Orange Curaçao", "amount": 7.5, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 1, "unit": "teaspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice and stir until well-chilled."
+  ],
+  "glass": "Cocktail",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/el-presidente/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-presidente/data.json" }
+}

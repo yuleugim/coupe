@@ -1,0 +1,24 @@
+{
+  "name": "Crush Rosy O’Grady",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.75, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Orange Soda", "variant": "Orange Crush", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in a glass with ice.",
+    "Garnish with a maraschino cherry.",
+    "The published recipe uses 0.75 oz grenadine and vodka; the video demonstration uses 0.5 oz grenadine and gin."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Maraschino cherry",
+  "attributions": [
+    { "role": "Book", "name": "Fiesta Orange Crush" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=md99yqTm8mo&t=289s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/crush-rosy-o-grady.json" }
+}

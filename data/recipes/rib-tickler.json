@@ -1,0 +1,25 @@
+{
+  "name": "Rib Tickler",
+  "description": "Created by Alex Day, Nitecap, NYC.This drink was born out of the idea to create a more sippable, bubbly White Negroni (which is Suze, gin, and Lillet Blanc or blanc vermouth).",
+  "ingredients": [
+    { "name": "Dry Vermouth", "amount": 60, "unit": "ml", "note": "preferably Dolin" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 22.5, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, combine all ingredients",
+    "Shake briefly with ice to combine",
+    "Strain over ice into a wine glass",
+    "Top with soda water"
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Garnish with a grapefruit wedge",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/st-germain-white-negroni-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rib-tickler/data.json" }
+}

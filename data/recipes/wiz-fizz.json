@@ -1,0 +1,29 @@
+{
+  "name": "Wiz Fizz",
+  "description": "In this fizzy cocktail recipe, gin, Cynar, lemon, and vanilla syrup act as a base, while egg white and heavy cream combine for a rich body.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Cynar", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "1" },
+    { "name": "Cream", "amount": 30, "unit": "ml" },
+    { "name": "Root beer", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Fill a highball glass 1/5 full with root beer and set aside.",
+    "Combine the remaining ingredients, except the cream, in a mixing tin and dry shake without ice.",
+    "Add the cream and dry shake again.",
+    "Add ice and shake again for 30 to 40 seconds.",
+    "Strain the ice out of the shaker and dry shake once more for 1 minute.",
+    "Pour the contents of the shaker into the highball glass and allow to settle before adding a final topper."
+  ],
+  "glass": "Highball",
+  "garnish": "Garnish with grated nutmeg and a straw.",
+  "tags": ["Fizz"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/wiz-fizz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wiz-fizz/data.json" }
+}

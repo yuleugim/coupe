@@ -1,0 +1,24 @@
+{
+  "name": "Cou-Cou-Comber",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 1, "unit": "tsp" },
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Joe Scialom" },
+    { "role": "Bar", "name": "Caribe Hilton Hotel", "location": "San Juan, Puerto Rico" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/cou-cou-comber.json", "generatedSteps": true }
+}

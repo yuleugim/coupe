@@ -1,0 +1,27 @@
+{
+  "name": "Countermand",
+  "description": "The Countermand is a mini reverse Martini cocktail recipe served at the NYC restaurant Somssi. It's made with gin, maraschino and absinthe.",
+  "ingredients": [
+    { "name": "Vermouth Bianco", "amount": 1.25, "unit": "oz", "note": "Somssi uses a 50/50 blend of Noilly Prat Extra Dry and Cocchi Americano Bianco" },
+    { "name": "Gin", "amount": 0.25, "unit": "oz", "note": "such as Isolation Proof" },
+    { "name": "Maraschino", "amount": 1, "unit": "dash", "note": "such as Luxardo" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash", "note": "such as Pernod" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a chilled, petite glass with one large ice cube.",
+    "Stir briefly, then express a lemon coin over the drink and discard."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "expressed and discarded lemon peel",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "tags": ["Dry", "Classic", "Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Christian Gray" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/countermand/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/countermand/data.json" }
+}

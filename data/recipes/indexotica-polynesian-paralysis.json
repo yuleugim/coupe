@@ -1,0 +1,27 @@
+{
+  "name": "Polynesian Paralysis",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients into a shaking tin with pebble ice.",
+    "Whip shake for 5-8 seconds.",
+    "Open pour into a collins glass and top with more pebble ice.",
+    "Garnish with a mint sprig and an orange wheel."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and orange wheel",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=wj1pY3mcxk0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/polynesian-paralysis.json" }
+}

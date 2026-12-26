@@ -1,0 +1,21 @@
+{
+  "name": "Nuclear Daiquiri",
+  "description": "The Nuclear Daiquiri combines green Chartreuse, overproof rum, lime juice and falernum. This cocktail recipe is a cult favorite online.",
+  "ingredients": [
+    { "name": "Overproof Rum", "amount": 1, "unit": "oz", "note": "preferably Wray & Nephew" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into a coupe or cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/nuclear-daiquiri/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/nuclear-daiquiri/data.json" }
+}

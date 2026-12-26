@@ -1,0 +1,27 @@
+{
+  "name": "Miss Behavin'",
+  "description": "A sweet-tart sour made with pear and apple brandies and topped with dry Champagne. It is about 15% ABV.",
+  "ingredients": [
+    { "name": "Pear Brandy", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 60, "unit": "g", "note": "Dry, for topping" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the pear brandy, apple brandy, lemon juice, and simple syrup with ice.",
+    "Strain into a flute and top with dry Champagne.",
+    "Garnish with an Anjou pear slice."
+  ],
+  "glass": "Champagne",
+  "garnish": "Anjou pear slice",
+  "tastingNotes": ["Fruity", "Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/miss-behavin/data.json" }
+}

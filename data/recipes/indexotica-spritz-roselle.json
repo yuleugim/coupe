@@ -1,0 +1,29 @@
+{
+  "name": "Spritz Roselle",
+  "ingredients": [
+    { "name": "Citric Acid Solution", "amount": 0.25, "unit": "tsp" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 0.25, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.25, "unit": "oz" },
+    { "name": "Pisco", "variant": "Capurro Acholado", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro", "variant": "Lo-Fi Gentian Amaro", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Sparkling wine with ice until cold.",
+    "Strain into a wine glass over ice.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "1 edible flower",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 189" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/spritz-roselle.json", "generatedSteps": true }
+}

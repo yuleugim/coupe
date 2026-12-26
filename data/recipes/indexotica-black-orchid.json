@@ -1,0 +1,28 @@
+{
+  "name": "Black Orchid",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz" },
+    { "name": "Molasses syrup", "amount": 1, "unit": "oz", "note": "50 brix" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Sprig of mint and cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Justin Wojslaw" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 179" },
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=hbhJl04USpM" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=yDaw3DiRrdM" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/black-orchid.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ritz Cocktail",
+  "description": "Dale DeGroff raised the cocktail flag over New York during his tenure at the Rainbow Room in the 1980s and '90s. His Ritz Cocktail, created while working at Aurora in 1985, bears the DNA of traditional classics, and it helped usher in a new wave of talented bartenders.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 0.75, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz" },
+    { "name": "Champagne", "amount": 2, "unit": "oz", "note": "or other sparkling wine" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the first 4 ingredients in a shaker and fill with ice. Shake well to chill, then strain into a chilled glass. Top with Champagne and garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Orange zest",
+  "attributions": [
+    { "role": "Created by", "name": "Dale DeGroff" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/ritz-cocktail/?utm_source=Tasting+Notes&utm_campaign=0195568f8d-2024-11-27-ROTW-Clausmopolitan_COPY_01&utm_medium=email&utm_term=0_34951449a6-0195568f8d-114967543&mc_cid=0195568f8d&mc_eid=5c8172abd7" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ritz-cocktail/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "The Lost Safari",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Gorilla Grog", "amount": 3, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Myers's Original Dark Rum", "amount": 1, "unit": "oz" },
+    { "name": "Spiced rum", "variant": "Sailor Jerry Spiced Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Trader Sam's Enchanted Tiki Bar", "location": "Anaheim, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=C-dTFBiLwqo" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/the-lost-safari.json", "generatedSteps": true }
+}

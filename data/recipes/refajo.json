@@ -1,0 +1,23 @@
+{
+  "name": "Refajo",
+  "description": "Refajo is a classic Colombian cocktail recipe. It combines pale lager, Colombiana or Inca Kola soda, and fresh fruit.",
+  "ingredients": [
+    { "name": "Beer", "amount": 8, "unit": "oz", "note": "Pale lager" },
+    { "name": "Cola", "amount": 8, "unit": "oz", "note": "Colombiana or Inca Kola" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add beer and soda to an ice-filled Collins glass and stir gently.",
+    "Garnish with an orange slice.",
+    "If you can't find Colombiana, try swapping it for Inca Kola, a Peruvian soda that tends to be easier to find outside of South America with a similar taste."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "orange slice (optional)",
+  "tastingNotes": ["Fruity", "Sweet", "Citrusy"],
+  "tags": ["Refreshing"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/refajo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/refajo/data.json" }
+}

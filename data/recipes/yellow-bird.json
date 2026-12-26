@@ -1,0 +1,19 @@
+{
+  "name": "Yellow Bird",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Galliano", "amount": 15, "unit": "ml", "substitutes": ["drambuie"] },
+    { "name": "Triple Sec", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker, shake well with ice, strain into chilled cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/yellow-bird/data.json" }
+}

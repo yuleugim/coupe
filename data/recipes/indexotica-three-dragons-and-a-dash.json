@@ -1,0 +1,29 @@
+{
+  "name": "Three Dragons and a Dash",
+  "ingredients": [
+    { "name": "Thai basil tincture", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pandan Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Soursop Juice", "amount": 1.25, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Pusser's Gunpowder Proof British Navy Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Elements Eight Vendôme", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Thai basil sprig, pineapple chunk, and pandan leaf bow",
+  "attributions": [
+    { "role": "Created by", "name": "Gergö \"Sergio\" Muráth" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 279" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/three-dragons-and-a-dash.json", "generatedSteps": true }
+}

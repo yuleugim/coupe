@@ -1,0 +1,26 @@
+{
+  "name": "Slap 'N' Pickle",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 3, "unit": "wheel", "note": "Wheeled" },
+    { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cucumber spear",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 254" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/19_Aquavit/slap-n-pickle.json", "generatedSteps": true }
+}

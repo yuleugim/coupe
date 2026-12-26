@@ -1,0 +1,29 @@
+{
+  "name": "Spaghetti Western",
+  "description": "The Spaghetti Western is a tequila-based cocktail recipe that was created in 2011 by Jessica Gonzalez at Death & Company in New York City, New York. This variation was adapted from the book Mezcal + Tequila Cocktails: Mixed Drinks for the Golden Age of Agave by Robert Simonson.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 30, "unit": "ml" },
+    { "name": "Amaro Nonino", "amount": 22.5, "unit": "ml" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add ingredients and cubed ice to a mixing glass.",
+    "Stir for 30-45 seconds.",
+    "Strain into a lowball glass over a clear ice cube.",
+    "Garnish with grapefruit twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Grapefruit Twist",
+  "tastingNotes": ["Smoky", "Bitter", "Herbal", "Sweet"],
+  "tags": ["Dry", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Website", "title": "sipsfromscripts.com", "url": "https://sipsfromscripts.com/spaghetti-western-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spaghetti-western/data.json" }
+}

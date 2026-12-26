@@ -1,0 +1,25 @@
+{
+  "name": "Alabama Slammer",
+  "description": "A sweet, fruity drink supposedly first mixed at the University of Alabama in the early 1970s and later reworked by Dale DeGroff. This version combines vodka, sloe gin, bourbon liqueur, and orange juice, served as shots or over ice in a tall glass.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 1, "unit": "part" },
+    { "name": "Sloe Gin", "amount": 0.75, "unit": "part" },
+    { "name": "Southern Comfort", "amount": 1, "unit": "part" },
+    { "name": "Orange juice", "amount": 4, "unit": "part" },
+    { "name": "Grenadine Syrup", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the vodka, sloe gin, bourbon liqueur, and orange juice to a shaker with ice.",
+    "Shake and strain into several shot glasses, or pour into an ice-filled tall glass.",
+    "Top each serving with a dash of grenadine or a little more sloe gin."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Dash of grenadine or sloe gin",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Dale DeGroff" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/alabama-slammer/data.json" }
+}

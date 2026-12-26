@@ -1,0 +1,26 @@
+{
+  "name": "Shoganai",
+  "ingredients": [
+    { "name": "Champagne Acid Solution", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Apple Brandy", "variant": "Cyril Zangs 00 Apple Cider Eau-de-Vie", "amount": 1, "unit": "tsp" },
+    { "name": "Japanese Whiskey", "variant": "Hibiki Japanese Harmony", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 1.5, "unit": "oz" },
+    { "name": "Dry apple cider", "variant": "Aval Cider", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Apple fan",
+  "attributions": [
+    { "role": "Created by", "name": "Dave Anderson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 187" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/shoganai.json", "generatedSteps": true }
+}

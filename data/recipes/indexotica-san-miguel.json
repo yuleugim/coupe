@@ -1,0 +1,23 @@
+{
+  "name": "San Miguel",
+  "ingredients": [
+    { "name": "Celery bitters", "variant": "Scrappy's Celery Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir tequila, agave syrup, and celery bitters over a large ice cube in a rocks glass.",
+    "Express grapefruit zest over the drink and discard."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grapefruit zest (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Jim Meehan" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=gHoaJS5ybOM" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/san-miguel.json" }
+}

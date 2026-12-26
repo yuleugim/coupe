@@ -1,0 +1,27 @@
+{
+  "name": "Autoretrato",
+  "description": "Autoretrato is a tropical riff on the modern classic Amaretto Sour, reinvented for a different audience. The spirit base is pisco, which offers distinct grape notes, subtle floral and fruity flavors that pair well with the sweet, nutty amaretto. Passion fruit pulp gives the drink a tiki-like direction with a balanced sweet-tart fruitiness, while agave nectar and lemon juice add a floral tartness. Egg whites provide a foamy, decadent texture. It is a deliciously complex and fruity cocktail, suitable for garden parties and summer gatherings.",
+  "ingredients": [
+    { "name": "Pisco", "amount": 30, "unit": "ml" },
+    { "name": "Amaretto", "amount": 30, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 30, "unit": "ml", "note": "Scant" },
+    { "name": "Agave Syrup", "amount": 30, "unit": "ml", "note": "Scant" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Egg White", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients in a cocktail shaker.",
+    "Dry shake to emulsify the egg whites.",
+    "Add ice and shake until chilled.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with a half of passion fruit, mint leaf and a dried clover blossom."
+  ],
+  "glass": "Coupe",
+  "garnish": "Mint leaf, dried clover blossom, half of passion fruit",
+  "tastingNotes": ["Sweet", "Tropical", "Citrusy", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/autoretrato" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/autoretrato/data.json" }
+}

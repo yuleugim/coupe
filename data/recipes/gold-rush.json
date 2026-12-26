@@ -1,0 +1,26 @@
+{
+  "name": "Gold Rush",
+  "description": "Created at famed New York City bar Milk & Honey in the early 2000s, this drink&#039;s combination of bourbon, lemon and honey became worldwide modern classic.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the bourbon, honey syrup, and lemon juice into a shaker with ice and shake until well-chilled.",
+    "Strain into a chilled rocks glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Garnish with a lemon twist.",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "tags": ["Classic"],
+  "attributions": [
+    { "role": "Bar", "name": "Milk & Honey" }
+  ],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/gold-rush/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gold-rush/data.json" }
+}

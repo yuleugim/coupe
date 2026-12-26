@@ -1,0 +1,23 @@
+{
+  "name": "Eel Bar’s Marianito",
+  "description": "This Marianito cocktail recipe swaps the typical gin for rum, specifically an agricole rhum. It's a low-proof, Negroni-like drink.",
+  "ingredients": [
+    { "name": "Sweet Vermouth", "amount": 2, "unit": "oz", "note": "preferably Atxa Rojo" },
+    { "name": "Rhum agricole", "amount": 0.5, "unit": "oz", "note": "preferably Holmes Cay Reunion Island" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz", "note": "preferably Pierre Ferrand" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all the ingredients in a mixing glass with ice and stir until chilled.",
+    "Strain into a rocks glass over fresh ice, then garnish with an olive on a pick and an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "green olive, orange twist",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/eel-bars-marianito/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eel-bars-marianito/data.json" }
+}

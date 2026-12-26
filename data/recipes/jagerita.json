@@ -1,0 +1,21 @@
+{
+  "name": "Jägerita",
+  "description": "I know it’s a frat boy drink, but unless you’ve had it coming out of your nose at 4 in the morning and can’t physically drink the stuff, there’s no way you can look me in the eye and tell me that you don’t like Jägermeister because you’re a liar and I won’t believe you. Shoot it, sip it, I’ll take it any way I can get it. I even had my eyes opened one late night at Simon Difford’s house (hi, Simon!) when David Cordoba mixed up one of his famous Jägeritas and I practically begged him for the recipe.",
+  "ingredients": [
+    { "name": "Jägermeister", "amount": 60, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake ingredients over cracked ice and strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "pineapple wedge",
+  "tags": ["Margarita"],
+  "references": [
+    { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/my-five-favorite-guilty-pleasure-drinks/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jagerita/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Rye Revival",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "Scant" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de mûre", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass over fresh ice.",
+    "Garnish with a lemon slice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon slice",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=5I6CsA9IY1M&t=304s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/rye-revival.json" }
+}

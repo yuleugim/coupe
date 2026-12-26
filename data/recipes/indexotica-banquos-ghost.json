@@ -1,0 +1,26 @@
+{
+  "name": "Banquo's Ghost",
+  "ingredients": [
+    { "name": "Moroccan bitters", "variant": "Bitter End Moroccan Bitters", "amount": 0.5, "unit": "dash" },
+    { "name": "Lactart", "amount": 0.5, "unit": "tsp" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Coconut water", "amount": 4, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Compass Box Great King Street Glasgow Blend", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Mezcal Vago Elote", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 177" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/banquos-ghost.json", "generatedSteps": true }
+}

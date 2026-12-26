@@ -1,0 +1,23 @@
+{
+  "name": "Carajillo Affogato",
+  "ingredients": [
+    { "name": "Mango lemon sorbet", "amount": 300, "unit": "gram" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Licor 43", "amount": 1, "unit": "oz" },
+    { "name": "Coffee cream", "note": "To top" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend the gin, Licor 43, and mango lemon sorbet until smooth.",
+    "Spoon into a chilled Nick & Nora glass.",
+    "Top with coffee cream.",
+    "Garnish with a freeze-dried lemon wheel."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Blended with ice",
+  "garnish": "Freeze-dried lemon wheel",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=tdsixH5I2Vw" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/carajillo-affogato.json" }
+}

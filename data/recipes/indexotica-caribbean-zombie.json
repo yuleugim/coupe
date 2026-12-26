@@ -1,0 +1,30 @@
+{
+  "name": "Caribbean Zombie",
+  "ingredients": [
+    { "name": "Herbstura", "amount": 2, "unit": "dash" },
+    { "name": "Molasses", "amount": 1, "unit": "tsp" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit syrup", "variant": "passion fruit syrup (Reàl)", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Q Añejo", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 280" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/caribbean-zombie.json", "generatedSteps": true }
+}

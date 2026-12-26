@@ -1,0 +1,28 @@
+{
+  "name": "Witchdoctor",
+  "ingredients": [
+    { "name": "Blueberries", "amount": 10, "unit": "whole", "note": "Muddled" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orgeat Syrup", "variant": "Orgeat Works Ltd macadamia nut syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Poppy Seed Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Blueberries.",
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 207" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/witchdoctor.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Duffy Corpse Reviver No. 3",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pastis", "variant": "Ricard Pastis de Marseille", "amount": 1, "unit": "oz", "aliases": ["pernod"] },
+    { "name": "Sparkling wine", "variant": "Cava", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake pastis and lemon juice with ice.",
+    "Strain into a flute glass.",
+    "Top with cava.",
+    "Garnish with expressed lemon oil."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil",
+  "attributions": [
+    { "role": "Book", "name": "The Official Mixer's Manual" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=kBHi_atZsbM&t=565s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/duffy-corpse-reviver-no-3.json" }
+}

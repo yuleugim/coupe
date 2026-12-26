@@ -1,0 +1,27 @@
+{
+  "name": "C.R.E.A.M.",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut cream", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Lychee liqueur", "variant": "Giffard Lichi Li", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Denizen Merchants Reserve", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple sun and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Jen Akin" },
+    { "role": "Bar", "name": "Rumba", "location": "Seattle, WA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 252" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/c-r-e-a-m.json", "generatedSteps": true }
+}

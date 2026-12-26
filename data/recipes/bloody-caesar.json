@@ -1,0 +1,25 @@
+{
+  "name": "Bloody Caesar",
+  "description": "The Bloody Caesar is a clam-juice-spiked riff on the Bloody Mary. And it’s the national cocktail of Canada.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Clamato juice", "amount": 4, "unit": "oz" },
+    { "name": "Worcestershire Sauce", "amount": 2, "unit": "dash" },
+    { "name": "Hot sauce", "variant": "Tabasco", "amount": 2, "unit": "dash" },
+    { "name": "Horseradish", "amount": 1, "unit": "barspoon", "note": "to taste" }
+  ],
+  "steps": [
+    "Coat the rim of a tall glass with celery salt, fill with ice and set aside.",
+    "Add the vodka, Clamato juice, Worcestershire sauce, Tabasco and horseradish into a mixing glass with ice.",
+    "Pour back and forth into another mixing glass a few times to combine.",
+    "Strain into the prepared glass.",
+    "Garnish with a celery stalk, cucumber spear and lime wedge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Savory"],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/bloody-caesar/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloody-caesar/data.json" }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Prickelchen",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Raspberry Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Cola", "variant": "Coca-Cola", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Cola in a highball glass over ice.",
+    "Top with the Cola."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8YKuli3Ab7E&t=187s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/prickelchen.json", "generatedSteps": true }
+}

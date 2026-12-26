@@ -1,0 +1,31 @@
+{
+  "name": "Ray's Mystique",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "drop" },
+    { "name": "Vanilla-sandalwood syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Fords Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda and Dark Rum with crushed ice for a few seconds.",
+    "Pour into a collins glass.",
+    "Top with the Club soda.",
+    "Float the Dark Rum on top."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/16_Restoration - Ray Buhen and the Tiki-Ti/rays-mystique.json", "generatedSteps": true }
+}

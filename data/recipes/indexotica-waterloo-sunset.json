@@ -1,0 +1,28 @@
+{
+  "name": "Waterloo Sunset",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 7, "unit": "leaves", "note": "Muddled" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Watermelon juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1, "unit": "oz", "note": "Infused with Szechuan peppercorn" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Mint.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 161" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/waterloo-sunset.json", "generatedSteps": true }
+}

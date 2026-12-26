@@ -1,0 +1,25 @@
+{
+  "name": "Richard sealebach",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 7, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 7, "unit": "oz", "aliases": ["peychaud's bitters"] },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Barbados Rum", "variant": "R.L. Seale 10 year rum", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Champagne with ice until cold.",
+    "Strain into a flute.",
+    "Top with the Champagne."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 209" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/richard-sealebach.json", "generatedSteps": true }
+}

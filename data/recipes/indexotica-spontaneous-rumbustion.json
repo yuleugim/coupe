@@ -1,0 +1,24 @@
+{
+  "name": "Spontaneous Rumbustion",
+  "ingredients": [
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Water", "variant": "Boiling water", "amount": 4, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Pot still lightly aged overproof rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a glass mug."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 210" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/spontaneous-rumbustion.json", "generatedSteps": true }
+}

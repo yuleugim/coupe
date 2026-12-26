@@ -1,0 +1,28 @@
+{
+  "name": "City of Gold Sling",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Donn's Mix", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 12 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Old Tom Gin", "variant": "Hayman's Old Tom Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Pineapple wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 155" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/city-of-gold-sling.json", "generatedSteps": true }
+}

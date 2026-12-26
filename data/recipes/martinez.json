@@ -1,0 +1,21 @@
+{
+  "name": "Martinez",
+  "description": "The Martinez is a classic cocktail that is widely regarded as the direct precursor to the Martini.\nIt serves as the basis for many modern cocktails, and several different versions of the original exist.\nThese are generally distinguished by the accompaniment of either Maraschino or Curacao, as well as differences in gin or bitters.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 45, "unit": "ml" },
+    { "name": "Maraschino", "amount": 1, "unit": "teaspoon" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Lemon zest.",
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/martinez/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/martinez/data.json" }
+}

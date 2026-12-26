@@ -1,0 +1,27 @@
+{
+  "name": "Moon River",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lactic Acid Solution", "amount": 0.25, "unit": "oz" },
+    { "name": "Water", "amount": 1, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard Crème de Cacao Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avua Prata", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1, "unit": "oz", "note": "Infused with strawberry" },
+    { "name": "Lillet Blanc", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a flute."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 186" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/moon-river.json", "generatedSteps": true }
+}

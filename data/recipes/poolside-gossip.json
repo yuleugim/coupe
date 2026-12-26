@@ -1,0 +1,32 @@
+{
+  "name": "Poolside Gossip",
+  "description": "Inspired by summertime memories and photographer Slim Aaron's iconic midcentury \"Poolside Gossip\" photo, Alicia Perry, beverage director of San Diego hospitality group CH Projects created this sessionable spritz.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 1, "unit": "oz", "note": "Lemongrass-infused" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Peach liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Strawberry", "amount": 1, "unit": "whole" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Prosecco", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add 1 strawberry to a shaker and muddle.",
+    "Add the remaining ingredients, except the sparkling wine, to the shaker.",
+    "Shake with ice, strain into an ice-filled glass.",
+    "Top with sparkling wine.",
+    "Garnish.",
+    "Lemongrass Vodka:",
+    "Add 7 1/2 grams of loose-leaf lemongrass tea to 750ml of vodka or 3 3/4 grams of tea to 375ml of vodka.",
+    "Allow the mixture to steep for 2 hours.",
+    "Afterward, strain out the tea."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Lemon wheel and edible flower",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/poolside-gossip-a-summer-spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/poolside-gossip/data.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Cane & Table’s Royal Hawaiian",
+  "description": "A tropical gin cocktail recipe, the Royal Hawaiian is reimagined at Cane & Table, where the pineapple drink is served on crushed ice.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml", "note": "preferably Bombay Dry" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a shaker.",
+    "Add a handful of pebble ice and whip-shake.",
+    "Pour into a chilled double rocks glass, and top with more pebble ice.",
+    "Garnish with a mint bouquet and serve with a straw."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "mint bouquet",
+  "tastingNotes": ["Citrusy", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/cane-tables-royal-hawaiian/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cane-tables-royal-hawaiian/data.json" }
+}

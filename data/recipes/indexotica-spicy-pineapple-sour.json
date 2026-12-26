@@ -1,0 +1,23 @@
+{
+  "name": "Spicy Pineapple Sour",
+  "ingredients": [
+    { "name": "Spicy tincture", "amount": 5, "unit": "dash", "note": "5 to 6" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Navy Strength Gin", "sourceName": "Gin (navy strength)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a chilled coupe.",
+    "Serve without garnish."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=zC6RvHEmslo&t=298s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/spicy-pineapple-sour.json" }
+}

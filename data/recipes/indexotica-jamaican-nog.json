@@ -1,0 +1,22 @@
+{
+  "name": "Jamaican Nog",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 1, "unit": "whole" },
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 2, "unit": "whole" },
+    { "name": "Sugar", "variant": "Powdered sugar", "amount": 0.5, "unit": "cup" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 1, "unit": "cup" },
+    { "name": "Jamaican Rum", "amount": 2, "unit": "tbsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Core the pineapple and save the pineapple pieces for blending.",
+    "Blend the eggs, milk, pineapple pieces, powdered sugar, and rum.",
+    "Serve in the cored pineapple."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=h1QSy1vrraE&t=130s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jamaican-nog.json" }
+}

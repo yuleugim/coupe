@@ -1,0 +1,29 @@
+{
+  "name": "Elusive Dreams",
+  "description": "Demi Natoli’s spin on Cuba’s Hotel Nacional cocktail recipe takes a tropical turn as she swaps out the apricot in favor of banana liqueur.",
+  "ingredients": [
+    { "name": "Pineapple Rum", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "amount": 1, "unit": "oz", "note": "preferably Plantation 3 Stars" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a cocktail shaker. Add 1 large ice cube and shake until chilled, about 30 seconds.",
+    "Strain through a fine-mesh strainer into a coupe.",
+    "Garnish with a pineapple crescent and an edible orchid."
+  ],
+  "glass": "Coupe",
+  "garnish": "pineapple crescent, edible orchid",
+  "tastingNotes": ["Tropical", "Spicy", "Citrusy", "Fruity", "Sweet"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Demi Natoli" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/elusive-dreams/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/elusive-dreams/data.json" }
+}

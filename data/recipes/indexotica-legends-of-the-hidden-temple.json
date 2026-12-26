@@ -1,0 +1,28 @@
+{
+  "name": "Legends of the Hidden Temple",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 2.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 3, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Don Q Cristal Rum", "amount": 3, "unit": "oz", "note": "Infused with hibiscus" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 1.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Dark Rum with ice.",
+    "Strain into a punch bowl or cups over crushed ice.",
+    "Float the Dark Rum on top."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "servings": 4,
+  "garnish": "Full pineapple top and orchids",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 147" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/legends-of-the-hidden-temple.json", "generatedSteps": true }
+}

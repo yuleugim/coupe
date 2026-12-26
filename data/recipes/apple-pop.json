@@ -1,0 +1,29 @@
+{
+  "name": "Apple Pop",
+  "description": "Inspired by the simplicity of a gin and tonic, this refreshing highball pairs unaged French apple brandy and a touch of pear brandy with herbal blanc vermouth and homemade apple celery soda.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 1, "unit": "oz", "note": "Drouin Blanche de Normandie, unaged" },
+    { "name": "Pear Brandy", "amount": 0.5, "unit": "oz", "note": "Clear Creek" },
+    { "name": "Vermouth Bianco", "amount": 1, "unit": "oz", "note": "Dolin" },
+    { "name": "Apple celery soda", "amount": 5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the apple brandy, pear brandy, and blanc vermouth in a highball glass.",
+    "Add ice cubes and stir for 3 seconds.",
+    "Add the apple celery soda and stir once.",
+    "Garnish with a mint sprig and a celery leaf."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Mint sprig and celery leaf",
+  "tastingNotes": ["Fruity", "Herbal"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Devon Tarby" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Cocktail Codex" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apple-pop/data.json" }
+}

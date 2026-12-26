@@ -1,0 +1,25 @@
+{
+  "name": "Tradewinds",
+  "ingredients": [
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Kōloa Kauaʻi Dark Rum", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Q Gold Rum", "amount": 1, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all ingredients to a tiki glass.",
+    "Fill with crushed ice and swizzle until chilled and incorporated.",
+    "Top with more crushed ice and garnish with grated nutmeg, pineapple fronds, and a cocktail umbrella."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg, pineapple fronds, and cocktail umbrella",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=RThEGH0sbgM&t=290s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=lWDA__gwSow&t=173s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=PSY8XSXnzR0&t=583s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/tradewinds.json" }
+}

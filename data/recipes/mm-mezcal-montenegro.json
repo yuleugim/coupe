@@ -1,0 +1,21 @@
+{
+  "name": "M&M Mezcal Montenegro",
+  "description": "The M & M is a sophisticated cocktail that skillfully combines the deep, herbal flavors of Amaro with the smoky complexity of Mezcal. Served in a cocktail glass, this concoction is a testament to the art of blending contrasting spirits to create a harmony of flavors.\n\nIdeal for those who appreciate a drink with depth and character, the M & M offers a unique tasting experience that seamlessly melds the bitter nuances of Amaro with the rich, smoky notes of Mezcal. This cocktail is perfectly suited for sipping slowly on a relaxed evening, allowing the palate to explore the intricate dance between its bold ingredients.",
+  "ingredients": [
+    { "name": "Amaro Montenegro", "amount": 30, "unit": "ml" },
+    { "name": "Mezcal", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Start by stirring all your ingredients together with ice in a mixing glass, ensuring they're well combined",
+    "Aim to stir for about 10-15 seconds; this integrates everything smoothly without diluting the drink too much",
+    "Carefully pour this mixture through a strainer into a glass filled with ice, ideally a single large ice block, to keep your drink cold longer with less dilution"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "makemeacocktail.com", "url": "https://makemeacocktail.com/cocktail/9631/m-m" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mm-mezcal-montenegro/data.json" }
+}

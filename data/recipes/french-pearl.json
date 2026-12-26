@@ -1,0 +1,22 @@
+{
+  "name": "French Pearl",
+  "description": "This cocktail recipe puts gin and pastis in the same shaken drink—along with lime juice, simple syrup and mint leaves.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 6, "unit": "sprigs" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a shaker tin, add the lime juice, simple syrup and mint then muddle.",
+    "Add the gin, pastis and ice and shake until chilled.",
+    "Fine strain into a coupe."
+  ],
+  "glass": "Nick and Nora",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/french-pearl/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-pearl/data.json" }
+}

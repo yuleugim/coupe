@@ -1,0 +1,29 @@
+{
+  "name": "Salty in All the Right Places",
+  "ingredients": [
+    { "name": "Coconut oil", "amount": 4, "unit": "dash" },
+    { "name": "Absinthe", "variant": "Letherbee Barrel-Aged Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 0.5, "unit": "tsp" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Papaya Purée", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Dried papaya and other tropical accoutrement",
+  "attributions": [
+    { "role": "Created by", "name": "Shelby Allison" },
+    { "role": "Created by", "name": "Erin Hayes" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 202" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/salty-in-all-the-right-places.json", "generatedSteps": true }
+}

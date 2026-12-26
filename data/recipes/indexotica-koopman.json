@@ -1,0 +1,23 @@
+{
+  "name": "Koopman",
+  "ingredients": [
+    { "name": "Lemongrass Syrup", "amount": 8.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 8.5, "unit": "oz" },
+    { "name": "Tea", "variant": "Earl Grey tea", "amount": 8.5, "unit": "oz" },
+    { "name": "Tangerine juice", "amount": 17, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 8.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Captive Spirits Bourbon Barreled Big Gin", "amount": 17, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "garnish": "Citrus wedges, citrus wheels, and freshly grated nutmeg",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 148" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/koopman.json", "generatedSteps": true }
+}

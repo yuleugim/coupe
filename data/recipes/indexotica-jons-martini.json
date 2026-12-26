@@ -1,0 +1,24 @@
+{
+  "name": "Jon's Martini",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 0.5, "unit": "dash" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Leopold's Navy Strength American Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Olive; grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 254" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/jons-martini.json", "generatedSteps": true }
+}

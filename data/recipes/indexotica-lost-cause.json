@@ -1,0 +1,24 @@
+{
+  "name": "Lost Cause",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 1, "unit": "tsp" },
+    { "name": "Pear liqueur", "variant": "St. George Spiced Pear", "amount": 0.5, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" },
+    { "name": "Dry apple cider", "variant": "Aval Cider", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a flute."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Armstrong" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 185" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/lost-cause.json", "generatedSteps": true }
+}

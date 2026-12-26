@@ -1,0 +1,26 @@
+{
+  "name": "Getaway Car",
+  "description": "Meaghan Dorman's take on the Jungle Bird cocktail recipe swaps in Ancho Reyes for Campari—alongside a kick of ancho chili powder.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 30, "unit": "ml", "note": "preferably Appleton Reserve" },
+    { "name": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Fill a shaker tin half-full with pebble ice.",
+    "Add all ingredients and shake.",
+    "Fill a Zombie mug half-full with pebble ice.",
+    "Strain into the mug, and garnish with a lime wheel and a sprinkle of ancho powder."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "lime wheel and a sprinkle of ancho powder",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/getaway-car/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/getaway-car/data.json" }
+}

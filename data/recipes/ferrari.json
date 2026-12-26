@@ -1,0 +1,18 @@
+{
+  "name": "Ferrari",
+  "description": "The Ferrari cocktail recipe, a potent 50/50 split of Fernet-Branca and Campari, can be taken as a shot or sipped slowly.",
+  "ingredients": [
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine and drink as a shot."
+  ],
+  "glass": "Shot",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ferrari/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ferrari/data.json" }
+}

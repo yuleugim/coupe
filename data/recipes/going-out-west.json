@@ -1,0 +1,25 @@
+{
+  "name": "Going Out West",
+  "description": "This smoky sipper is the perfect Wild West-ish twist on the Old Fashioned, featuring rye whiskey, mezcal for a touch of smoke, and Averna amaro for depth.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Amaro Averna", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add rye whiskey, mezcal, amaro, and simple syrup to a mixing glass.",
+    "Add a good amount of ice and string for 20-30 seconds.",
+    "Strain into an old fashioned glass with a large cube.",
+    "Get an orange peel, squeeze it to express oils, and throw the garnish into the glass."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange peel for garnish",
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/1c6ddka/going_out_west/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/going-out-west/data.json" }
+}

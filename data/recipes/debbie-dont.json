@@ -1,0 +1,20 @@
+{
+  "name": "Debbie, Don't",
+  "description": "An adventurous modern cocktail for those with a limited bar",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 30, "unit": "ml" },
+    { "name": "Amaro Averna", "amount": 30, "unit": "ml", "substitutes": ["pelinkovac"] },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Maple syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients over ice and shake",
+    "Strain into a chilled cocktail glass, serve up"
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/debbie-don-t-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/debbie-dont/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Sweet Potato & Pecan Julep",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves", "note": "8 to 10" },
+    { "name": "Cinnamon tincture", "amount": 3, "unit": "drop" },
+    { "name": "Truffles On The Rocks Sweet Potato & Pecan Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in a julep cup: gently bruise the mint leaves with the syrup.",
+    "Add the rye and pack with crushed ice.",
+    "Finish with a few drops of cinnamon tincture."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Few drops of cinnamon tincture",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=H6K4zeBN-HU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/sweet-potato-and-pecan-julep.json" }
+}

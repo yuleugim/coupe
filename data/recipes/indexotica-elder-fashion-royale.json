@@ -1,0 +1,25 @@
+{
+  "name": "Elder Fashion Royale",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Champagne with ice until cold.",
+    "Strain into a flute.",
+    "Top with the Champagne."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "1 grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 222" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/elder-fashion-royale.json", "generatedSteps": true }
+}

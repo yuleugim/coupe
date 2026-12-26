@@ -1,0 +1,28 @@
+{
+  "name": "Bourbon and Birch",
+  "ingredients": [
+    { "name": "Birch extract", "variant": "Terra Spice Birch Extract", "amount": 2, "unit": "drop" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad 114 Proof Bourbon", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Armstrong" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 178" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/bourbon-and-birch.json", "generatedSteps": true }
+}

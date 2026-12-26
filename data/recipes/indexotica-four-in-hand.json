@@ -1,0 +1,26 @@
+{
+  "name": "Four in Hand",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad 114 Proof Bourbon", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "1 orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 206" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/four-in-hand.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Monastery Grounds",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Passion fruit honey syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro", "variant": "Branca Menta", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with a few pieces of crushed ice.",
+    "Whip shake, shaking just until the ingredients are incorporated.",
+    "Pour into a double old fashioned glass and fill with crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Bf8r7Q53_dU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/monastery-grounds.json" }
+}

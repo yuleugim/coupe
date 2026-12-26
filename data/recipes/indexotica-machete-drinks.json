@@ -1,0 +1,31 @@
+{
+  "name": "Machete Drinks",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Melon liqueur", "variant": "Midori melon liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Neisson Rhum Agricole Blanc", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over crushed ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fan, mint sprig, and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Eric Bogan" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 265" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/machete-drinks.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Rummy Jamaican Guinness Punch",
+  "ingredients": [
+    { "name": "Vanilla Extract", "amount": 0.5, "unit": "tsp" },
+    { "name": "Sweetened condensed milk", "amount": 5, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 12, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 3, "unit": "oz" },
+    { "name": "Stout", "variant": "Guinness", "amount": 15, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend everything except the Stout with ice until smooth.",
+    "Pour into a lowball glass.",
+    "Top with the Stout."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "servings": 4,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=7X90Lx5eZXY" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/rummy-jamaican-guinness-punch.json", "generatedSteps": true }
+}

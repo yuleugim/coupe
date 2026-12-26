@@ -1,0 +1,25 @@
+{
+  "name": "Jungle Doctor",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple liqueur", "variant": "Giffard Caribbean Pineapple", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Fresh pineapple wedge or dried lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Matt Pietrek" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 216" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/jungle-doctor.json", "generatedSteps": true }
+}

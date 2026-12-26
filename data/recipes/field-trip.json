@@ -1,0 +1,28 @@
+{
+  "name": "Field Trip",
+  "description": "The Field Trip is a modern tequila-and-mezcal sour from Old Pal in Athens, Georgia, featured on their Fall 2023 menu. It combines reposado tequila, mezcal, blanc vermouth, Suze, lime, and agave syrup, yielding lime, vanilla, and herbal aromas with vegetal agave, bitter herbal notes, and a smoky lime finish.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Vermouth Bianco", "amount": 0.5, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass.",
+    "Garnish with a salted lime wedge (or unsalted lime wheel)."
+  ],
+  "glass": "Lowball",
+  "garnish": "Salted lime wedge (or unsalted lime wheel)",
+  "tastingNotes": ["Citrusy", "Bitter", "Herbal"],
+  "attributions": [
+    { "role": "Bar", "name": "Old Pal, Athens" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/09/field-trip.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/field-trip/data.json" }
+}

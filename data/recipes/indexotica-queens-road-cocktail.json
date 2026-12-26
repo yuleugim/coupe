@@ -1,0 +1,22 @@
+{
+  "name": "Queen's Road Cocktail",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/queens-road-cocktail.json", "generatedSteps": true }
+}

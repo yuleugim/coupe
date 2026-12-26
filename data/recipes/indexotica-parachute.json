@@ -1,0 +1,28 @@
+{
+  "name": "Parachute",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Salers Gentian Apéritif", "amount": 1, "unit": "oz", "aliases": ["salers"] },
+    { "name": "White port", "variant": "Quinta do Infantado White Porto", "amount": 1, "unit": "oz" },
+    { "name": "Tonic", "sourceName": "Tonic water", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Tonic with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Tonic."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grapefruit half wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 203" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/parachute.json", "generatedSteps": true }
+}

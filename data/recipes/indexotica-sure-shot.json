@@ -1,0 +1,26 @@
+{
+  "name": "Sure Shot",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 1, "unit": "tsp" },
+    { "name": "Genever", "variant": "Bols Genever", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Sweet Vermouth de Chambéry", "amount": 0.75, "unit": "oz", "note": "Infused with ancho chile" },
+    { "name": "Old Tom Gin", "variant": "Hayman's Old Tom Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 169" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/03_Gin Stirred/sure-shot.json", "generatedSteps": true }
+}

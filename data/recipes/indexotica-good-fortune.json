@@ -1,0 +1,24 @@
+{
+  "name": "Good Fortune",
+  "ingredients": [
+    { "name": "Pastis", "variant": "Pastis 51", "amount": 0.5, "unit": "oz", "note": "To rinse the glass", "aliases": ["pernod"] },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Mango Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lychee Juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Four Roses Bourbon", "amount": 2, "unit": "oz", "note": "Fat-washed with szechuan oil" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rinse a lowball glass with the Pernod.",
+    "Shake everything except the Pernod with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and dusting of freshly grated nutmeg",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 64" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/good-fortune.json", "generatedSteps": true }
+}

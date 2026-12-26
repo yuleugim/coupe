@@ -1,0 +1,29 @@
+{
+  "name": "Koffie Van Brunt",
+  "description": "This hot, rum-based cocktail recipe reads like an unorthodox twist on an Irish Coffee. The drink is topped with a cream float.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1, "unit": "oz", "note": "preferably Bacardi 8" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Water", "amount": 5, "unit": "oz", "note": "Hot" },
+    { "name": "Espresso", "amount": 1, "unit": "oz" },
+    { "name": "Cream", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a 12-ounce heat-proof mug halfway with boiling water.",
+    "Drop a small mixing tin directly into the water to create a double boiler effect.",
+    "Add the rum, Cherry Heering and simple syrup into the tin and let sit while preparing a shot of espresso.",
+    "Once the espresso is ready, pour the hot water out of the mug and pour the contents of the tin directly into the mug.",
+    "Add five ounces of hot water and top with the espresso shot.",
+    "Shake two ounces of cream in a cocktail shaker until thick but pourable and carefully pour on top of the drink.",
+    "Garnish with grated orange zest and cinnamon."
+  ],
+  "glass": "Glass mug",
+  "garnish": "orange zest, cinnamon",
+  "tastingNotes": ["Coffee"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/koffie-van-brunt/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/koffie-van-brunt/data.json" }
+}

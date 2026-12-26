@@ -1,0 +1,22 @@
+{
+  "name": "Puritan",
+  "description": "The Puritan is a Martini that's similar to an Alaska. The easy cocktail combines gin, vermouth, yellow Chartreuse and bitters.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Hayman's" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash", "note": "such as Angostura" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Add ice and stir until well-chilled.",
+    "Strain into a Martini glass and garnish with a lemon twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "lemon twist",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/puritan/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/puritan/data.json" }
+}

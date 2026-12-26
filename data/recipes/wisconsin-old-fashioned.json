@@ -1,0 +1,24 @@
+{
+  "name": "Wisconsin Old Fashioned",
+  "description": "The Wisconsin Old Fashioned is the state’s variation on the classic Old Fashioned cocktail, with brandy and lemon lime soda. The typical Old Fashioned recipe uses bourbon mixed with a muddled sugar cube and bitters. So where did the brandy Old Fashioned come from?\n\n\nHere’s the theory! (Per Jerry Minnich, at least.) A company of brothers debuted their Korbel brandy at the World’s Fair in 1893 in Chicago, which lots of Wisconsinites attended. A large percentage of Wisconsin at the time was German, and Germans preferred brandy over bourbon. Korbel brandy become a hit, and birthed this state’s funky variation on the classic cocktail. To this day, the drink is often served with Korbel brandy!\n\n\n- Sweet: Lemon lime soda (like 7 Up or Sprite). This is the default option at bars.\n- Sour: Sour mix or grapefruit soda (like Squirt).\n- Press: 50/50 lemon lime soda and soda water (club soda)\n- Soda: Soda water",
+  "ingredients": [
+    { "name": "Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 5, "unit": "ml" },
+    { "name": "Orange", "amount": 1, "unit": "wedge" },
+    { "name": "Cocktail cherry", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "In a chilled old fashioned glass, muddle the sugar, bitters, orange wedge and cherry into a thick paste, careful not to overwork the orange peel.",
+    "Add brandy or Cognac and stir.",
+    "Fill glass with crushed ice and serve."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Orange half and 1 cherry",
+  "tags": ["Brandy"],
+  "references": [
+    { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/brandy-old-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wisconsin-old-fashioned/data.json" }
+}

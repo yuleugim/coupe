@@ -1,0 +1,28 @@
+{
+  "name": "Ultimate Fog Cutter",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.5, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients into a shaking tin with pebble ice.",
+    "Shake for 5-8 seconds.",
+    "Open pour into a collins glass and top with more pebble ice.",
+    "Garnish with a mint sprig, lemon wheel, and orchid."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, lemon wheel, and orchid",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=gNO_CRBfvRk" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/ultimate-fog-cutter.json" }
+}

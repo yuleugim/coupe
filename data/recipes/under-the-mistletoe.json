@@ -1,0 +1,28 @@
+{
+  "name": "Under The Mistletoe",
+  "description": "Under the Mistletoe is a Vieux Carre cocktail recipe made with mezcal, pear brandy, St. George Spiced Pear, blanc vermouth and lemon peel.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1, "unit": "oz", "note": "such as Del Maguey Vida" },
+    { "name": "Pear liqueur", "amount": 1, "unit": "oz", "note": "such as St. George Spiced Pear" },
+    { "name": "Vermouth Bianco", "amount": 1, "unit": "oz", "note": "such as Mariol Alta Blanco Vermut" },
+    { "name": "Pear Brandy", "amount": 0.5, "unit": "oz", "note": "such as Clear Creek" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients (including the lemon peels) to a mixing glass with ice.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with a rosemary sprig."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "rosemary sprig",
+  "tastingNotes": ["Smoky", "Fruity", "Herbal", "Spicy", "Sweet"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Demi Natoli" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/under-mistletoe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/under-the-mistletoe/data.json" }
+}

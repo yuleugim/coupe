@@ -1,0 +1,26 @@
+{
+  "name": "E Tonico",
+  "description": "E Tonico is a Gin & Tonic with an Italian twist courtesy of an aperitivo liqueur, vermouth and saline solution.",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml", "note": "New York Distilling Co.’ Dorothy Parker" },
+    { "name": "Navy Strength Gin", "amount": 15, "unit": "ml", "note": "New York Distilling Co. Perry’s Tot" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml", "note": "Cocchi di Torino Extra Dry" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml", "note": "Mulassano Bitter" },
+    { "name": "Tonic", "amount": 1, "unit": "topup", "note": "Fever-Tree Mediterranean Tonic" },
+    { "name": "Saline solution", "amount": 1, "unit": "drop" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the first five ingredients in a Collins glass and fill with ice.",
+    "Top with tonic water.",
+    "Garnish with a bay leaf."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "bay leaf",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/e-tonico/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/e-tonico/data.json" }
+}

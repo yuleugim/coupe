@@ -1,0 +1,21 @@
+{
+  "name": "Champagne Cocktail No. III",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
+    { "name": "Orange bitters", "amount": 4, "unit": "dash" },
+    { "name": "Triple Sec", "variant": "Cointreau", "note": "Floated on top" },
+    { "name": "Champagne", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Cointreau and Champagne in a flute.",
+    "Top with the Champagne.",
+    "Float the Cointreau on top."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZWfeOUh4_RM&t=163s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/champagne-cocktail-no-iii.json", "generatedSteps": true }
+}

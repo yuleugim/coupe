@@ -1,0 +1,28 @@
+{
+  "name": "Bay of Pigs",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 3, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Tonic Syrup", "variant": "Tomr's Tonic syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Lime cordial", "amount": 0.25, "unit": "oz" },
+    { "name": "Grog concentrate syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Don Q Cristal Rum", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 133" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aYGdqtDhRiA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/bay-of-pigs.json", "generatedSteps": true }
+}

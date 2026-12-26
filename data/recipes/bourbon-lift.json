@@ -1,0 +1,25 @@
+{
+  "name": "Bourbon Lift",
+  "description": "The cocktail equivalent of a New York egg cream, this rich and fizzy bourbon drink is absolutely delicious.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Club soda", "note": "chilled, to top; Source amount was 0 topup; treated as unspecified." }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the bourbon, coffee liqueur, heavy cream and orgeat into a shaker and vigorously dry-shake (without ice) for 10 seconds. Add ice and shake again until well-chilled.",
+    "Strain into a Collins glass.",
+    "Fill with the club soda, pouring from about 6 inches above the glass.",
+    "Wait a few seconds and then add another splash of soda. This will lift the foam above the top of the glass.",
+    "Serve with a straw."
+  ],
+  "glass": "Highball",
+  "tastingNotes": ["Coffee", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/bourbon-lift/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bourbon-lift/data.json" }
+}

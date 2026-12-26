@@ -1,0 +1,26 @@
+{
+  "name": "Eggless Eggnog",
+  "ingredients": [
+    { "name": "Custard powder", "variant": "Bird's Original Custard Powder", "amount": 10, "unit": "gram" },
+    { "name": "Sugar", "amount": 110, "unit": "gram" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 8.5, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 14, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 3, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 4, "unit": "oz" },
+    { "name": "Cognac", "amount": 4, "unit": "oz" }
+  ],
+  "steps": [
+    "Whisk the custard powder into 4 oz of the cold milk.",
+    "Heat over medium-low, whisking constantly, until it bubbles and thickens. Continue cooking for 60 seconds, then remove from the heat.",
+    "Gradually whisk in the remainder of the cold milk.",
+    "Transfer to a blender along with the heavy cream, sugar, and spirits, and blend to incorporate.",
+    "Refrigerate overnight before serving. Serve with freshly grated nutmeg."
+  ],
+  "glass": "Punch",
+  "servedOn": "Up, without ice",
+  "servings": 8,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=luJOFkyQG14&t=243s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/eggless-eggnog.json" }
+}

@@ -1,2 +1,2 @@
-# The data scripts write these files with LF line endings on every system.
-src/data/*.json text eol=lf
+# The same line endings on every system.
+data/** text eol=lf

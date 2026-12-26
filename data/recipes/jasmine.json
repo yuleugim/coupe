@@ -1,0 +1,25 @@
+{
+  "name": "Jasmine",
+  "description": "This cocktail recipe by Paul Harrington, was named after his best friend Matt Jasmin. It features gin, Campari, Cointreau and lemon juice.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 7.5, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients except the lemon twist in a cocktail shaker three-quarters filled with ice.",
+    "Shake until chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with the lemon twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "lemon twist",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Dry"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/jasmine/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jasmine/data.json" }
+}

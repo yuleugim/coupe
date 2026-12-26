@@ -1,0 +1,29 @@
+{
+  "name": "London Sour",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "wedge", "note": "Wedged; Muddled" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Manzanilla sherry", "variant": "Barbadillo Manzanilla Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Thin spiral of lemon peel",
+  "attributions": [
+    { "role": "Created by", "name": "Jane Danger" },
+    { "role": "Created by", "name": "Austin Hartman" },
+    { "role": "Bar", "name": "Paradise Lounge", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 87" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/london-sour.json", "generatedSteps": true }
+}

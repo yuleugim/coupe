@@ -1,0 +1,24 @@
+{
+  "name": "21st and 1/4 Century",
+  "description": "This twist on the 20th Century cocktail uses coconut rum as a stand-in for gin, a sub that works seamlessly with the drink's lemon and crème de cacao. \"I dig the coconut-chocolate-citrus combo,\" says the recipe's creator, Erik Tennyson.",
+  "ingredients": [
+    { "name": "Coconut Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gentian Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to the shaker with ice and shake to chill.",
+    "Strain into a glass, then garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Dehydrated lemon wheel",
+  "tastingNotes": ["Tropical", "Bitter", "Citrusy", "Sweet", "Herbal"],
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/21st-and-1-4-century-a-20th-century-cocktail-riff/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/21st-and-14-century/data.json" }
+}

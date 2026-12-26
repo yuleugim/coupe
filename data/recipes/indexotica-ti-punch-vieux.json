@@ -1,0 +1,22 @@
+{
+  "name": "Ti' punch vieux",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "disc", "note": "Disc" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp", "note": "66 brix" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a lowball glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 179" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/ti-punch-vieux.json", "generatedSteps": true }
+}

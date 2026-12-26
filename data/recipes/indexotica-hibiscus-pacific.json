@@ -1,0 +1,26 @@
+{
+  "name": "Hibiscus Pacific",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Sugar mix", "amount": 1.5, "unit": "tbsp" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Crema de Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Pueblo Viejo Reposado Tequila", "amount": 1.5, "unit": "oz", "note": "Infused with hibiscus" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 101" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/hibiscus-pacific.json", "generatedSteps": true }
+}

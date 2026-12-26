@@ -1,0 +1,25 @@
+{
+  "name": "Bella Cohen",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 1, "unit": "tsp" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Knappogue Castle 12 Year Irish Whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "1 lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 204" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/bella-cohen.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Botany of Desire",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Verjus", "variant": "Fusion Verjus Blanc", "amount": 1.5, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Elixir Combier", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "The Botanist Islay Dry Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Apple fan",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 162" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/03_Gin Stirred/botany-of-desire.json", "generatedSteps": true }
+}

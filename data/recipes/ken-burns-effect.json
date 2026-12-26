@@ -1,0 +1,22 @@
+{
+  "name": "Ken Burns Effect",
+  "description": "This cocktail recipe is a riff on the Manhattan that swaps vermouth for Dry Sack sherry, a blend of Oloroso and PX and maraschino liqueur.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Sherry", "amount": 15, "unit": "ml" },
+    { "name": "Maraschino", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass and stir.",
+    "Strain and pour into a coupe glass.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Coupe",
+  "garnish": "orange twist",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ken-burns-effect/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ken-burns-effect/data.json" }
+}

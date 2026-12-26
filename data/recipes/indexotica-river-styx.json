@@ -1,0 +1,28 @@
+{
+  "name": "River Styx",
+  "ingredients": [
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.75, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Cimarron Blanco Tequila", "amount": 1, "unit": "oz", "note": "Infused with habanero" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly crushed pink peppercorns",
+  "attributions": [
+    { "role": "Created by", "name": "Karen Fu" },
+    { "role": "Bar", "name": "The Studio at the Freehand New York", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 118" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/river-styx.json", "generatedSteps": true }
+}

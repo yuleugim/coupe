@@ -1,0 +1,22 @@
+{
+  "name": "One Love",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Tempus Fugit Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Sobieski Estate Vodka", "amount": 2, "unit": "oz", "note": "Fat-washed with coconut oil" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge and spear",
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 114" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/one-love.json", "generatedSteps": true }
+}

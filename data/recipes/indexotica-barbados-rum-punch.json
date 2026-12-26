@@ -1,0 +1,23 @@
+{
+  "name": "Barbados rum punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "oz", "note": "66 brix" },
+    { "name": "Barbados Rum", "variant": "Blended aged rum (Barbados)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 179" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/barbados-rum-punch.json", "generatedSteps": true }
+}

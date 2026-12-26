@@ -1,0 +1,30 @@
+{
+  "name": "Pineapple Paralysis",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 3, "unit": "drop" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Bourbon Whiskey", "variant": "Evan Williams Bottled-in-Bond", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Eric Bogan" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 275" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ve0A397FfA0" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=rjDO5k2yT14" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/pineapple-paralysis.json", "generatedSteps": true }
+}

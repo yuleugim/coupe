@@ -1,0 +1,24 @@
+{
+  "name": "Planter’s Punch",
+  "description": "The cocktail has been said to have originated at the Planters Hotel in Charleston, South Carolina, but actually originated in Jamaica.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Pour all ingredients directly in a small tumbler or a typical terracotta glass.",
+    "NOTE:",
+    "Add dilution up to taste, it can be given by water, ice or juices."
+  ],
+  "glass": "Hurricane",
+  "ice": "cubes",
+  "garnish": "Garnish with orange zest.",
+  "tags": ["IBA Cocktail", "The Unforgettables", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/planters-punch/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/planters-punch/data.json" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Chinola Saturn",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Chinola Passion Fruit Liqueur", "amount": 1, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Gin", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=2KV63sBHC3M&t=209s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/chinola-saturn.json", "generatedSteps": true }
+}

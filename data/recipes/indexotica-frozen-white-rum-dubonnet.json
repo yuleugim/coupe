@@ -1,0 +1,25 @@
+{
+  "name": "Frozen White Rum Dubonnet",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "tsp" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 2, "unit": "tsp" },
+    { "name": "Quinquina", "variant": "Dubonnet Rouge", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Bacardi Superior", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all the ingredients to a blender with crushed ice.",
+    "Blend until smooth.",
+    "Pour into a glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Created by", "name": "Charles H. Baker Jr." }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jdysbgNL3DE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-white-rum-dubonnet.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Kiwito",
+  "description": "This extra-fruity riff on the classic Mojito recipe swaps out the traditional white rum for a split base of Brazilian cachaça and rhum agricole.",
+  "ingredients": [
+    { "name": "Cachaça", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "amount": 1, "unit": "oz" },
+    { "name": "Kiwi", "amount": 0.5, "unit": "part" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Mint", "amount": 3, "unit": "leaves" },
+    { "name": "Sugar", "amount": 2, "unit": "barspoon" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Add all of the ingredients to a shaker and gently muddle the kiwi. Add ice and shake vigorously for 10 seconds. Fine strain into a glass filled with fresh ice. Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Fresh kiwi, mint leaves",
+  "tastingNotes": ["Citrusy", "Fruity", "Herbal"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/kiwito-kiwi-mojito/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kiwito/data.json" }
+}

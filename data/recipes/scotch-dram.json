@@ -1,0 +1,25 @@
+{
+  "name": "Scotch Dram",
+  "description": "A spirit-forward Scotch cocktail with sweet vermouth, honeyed Drambuie, and a dash of Peychaud’s bitters.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 2, "unit": "oz", "note": "Compass Box Asyla" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz", "note": "Carpano Antica Formula" },
+    { "name": "Drambuie", "amount": 0.25, "unit": "oz" },
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a coupe and serve without a garnish."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Herbal", "Sweet", "Spicy"],
+  "tags": ["Honey"],
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scotch-dram/data.json" }
+}

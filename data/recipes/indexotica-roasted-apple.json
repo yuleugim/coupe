@@ -1,0 +1,28 @@
+{
+  "name": "Roasted Apple",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Caramel syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pedro Ximénez", "variant": "Lustau Pedro Ximénez Sherry", "amount": 0.75, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Calvados", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Torch a cinnamon stick and cover it with an old fashioned glass to smoke the glass.",
+    "Stir all ingredients with ice.",
+    "Add a large ice cube to the smoked glass.",
+    "Strain the cocktail into the prepared glass.",
+    "Garnish with an apple slice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Dalevoll" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=gABCX2zJ3T8&t=671s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/roasted-apple.json" }
+}

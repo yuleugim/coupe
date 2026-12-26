@@ -1,0 +1,25 @@
+{
+  "name": "Spoon Cocktail",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Place sugar cube in an old fashioned glass.",
+    "Add bitters and a splash of soda water.",
+    "Muddle until sugar dissolves.",
+    "Add whiskey and ice, then stir.",
+    "Garnish with a lemon peel.",
+    "Serve with a small spoon."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon peel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=0rnil0_xFnM&t=86s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/spoon-cocktail.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Art of Choke",
+  "description": "A drink that broke all the rules when Kyle Davidson first conjured it in 2008. Now it's a modern classic. What's interesting is opting for a split base where one half is an overproof amaro instead of a spirit. Also wild - this is a stirred cocktail!",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Cynar", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 1, "unit": "barspoon" },
+    { "name": "Demerara Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 1, "unit": "barspoon" },
+    { "name": "Mint", "amount": 1, "unit": "sprig" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Muddle mint and syrup in a mixing glass",
+    "Add remaining with ice and stir for 20 seconds",
+    "Strain into a chilled rocks glass with fresh ice"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Mint sprig",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/art-of-choke" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/art-of-choke/data.json" }
+}

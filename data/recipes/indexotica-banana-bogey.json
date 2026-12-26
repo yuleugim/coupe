@@ -1,0 +1,23 @@
+{
+  "name": "Banana Bogey",
+  "ingredients": [
+    { "name": "Banana", "amount": 0.5, "unit": "whole" },
+    { "name": "Simple Syrup", "variant": "rock candy syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend with 8 oz nugget ice until smooth."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Bar", "name": "Garden Gallery", "location": "Disney Inn, Walt Disney World, Orlando, FL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=WO_w8pWGIQk&t=165s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banana-bogey.json" }
+}

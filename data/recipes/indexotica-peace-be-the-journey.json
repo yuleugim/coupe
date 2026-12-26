@@ -1,0 +1,26 @@
+{
+  "name": "Peace Be the Journey",
+  "ingredients": [
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "tsp", "aliases": ["fernet-branca"] },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla liqueur", "variant": "Giffard Vanille de Madagascar", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 1, "unit": "oz" },
+    { "name": "Vermouth Bianco", "sourceName": "Blanc vermouth", "amount": 1.5, "unit": "oz" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed orange peel and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 148" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/peace-be-the-journey.json", "generatedSteps": true }
+}

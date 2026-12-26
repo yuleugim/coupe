@@ -1,0 +1,24 @@
+{
+  "name": "Chauncey",
+  "description": "Equal-parts gin, Cognac and rye whiskey with sweet vermouth and orange bitters make up this historic cocktail recipe.",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml" },
+    { "name": "Cognac", "amount": 22.5, "unit": "ml" },
+    { "name": "Rye whiskey", "amount": 22.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Garnish with a lemon or orange twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "lemon or orange twist",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/chauncey/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/chauncey/data.json" }
+}

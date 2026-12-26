@@ -1,0 +1,29 @@
+{
+  "name": "The Forgotten Headhunter",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Pumpkin spiced syrup", "variant": "Pumpkin spiced syrup (Reàl)", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 2, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Trois Rivières VSOP", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Myers's Original Dark Rum", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Overproof Rum with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Float the Overproof Rum on top."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Spent half lime shell",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 197" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-forgotten-headhunter.json", "generatedSteps": true }
+}

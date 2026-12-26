@@ -1,0 +1,25 @@
+{
+  "name": "Mai Sha Roa Na",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "variant": "Orgeat Works Ltd macadamia nut syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Jamaican overproof rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime hull, mint sprig, and some banana chips",
+  "attributions": [
+    { "role": "Created by", "name": "Anthony Schmidt" },
+    { "role": "Bar", "name": "False Idol", "location": "San Diego, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 132" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/mai-sha-roa-na.json", "generatedSteps": true }
+}

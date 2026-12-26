@@ -1,0 +1,23 @@
+{
+  "name": "Cocchinut Ape",
+  "ingredients": [
+    { "name": "Water", "amount": 3, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 3.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 5.75, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Unaged cachaça", "amount": 5.75, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 7, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all ingredients and stir to integrate",
+    "Fat wash the whole cocktail with 3.5 oz (100 ml) of coconut oil",
+    "Bottle and refrigerate until ready to serve"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=6HlK0Sq_smw" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cocchinut-ape.json" }
+}

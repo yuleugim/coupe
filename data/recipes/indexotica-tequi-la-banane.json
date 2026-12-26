@@ -1,0 +1,26 @@
+{
+  "name": "Tequi La Banane",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.25, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 0.25, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Tequila Reposado", "variant": "La Gritona reposado tequila", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Shaved almonds",
+  "attributions": [
+    { "role": "Created by", "name": "Orlando Franklin McCray" },
+    { "role": "Bar", "name": "Nightmoves", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 127" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/tequi-la-banane.json", "generatedSteps": true }
+}

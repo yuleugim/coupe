@@ -1,0 +1,21 @@
+{
+  "name": "Shade Thrower",
+  "description": "For a less bitter and smoother Boulevardier riff, Freddy Schwenk of Geist in Nashville swapped out the Campari with Averna and Aperol.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Amaro Averna", "amount": 15, "unit": "ml", "substitutes": ["pelinkovac"] },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Aperol", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients with ice, then strain into a glass filled with a large ice cube, and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/shade-thrower-boulevardier/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shade-thrower/data.json" }
+}

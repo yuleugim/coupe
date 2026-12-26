@@ -1,0 +1,20 @@
+{
+  "name": "Dreamy Dorini Smoking Martini",
+  "description": "This Vodka Martini riff from Audrey Saunders is anything but ordinary, with peaty single malt scotch and Pernod taking the place of dry vermouth and orange bitters.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 15, "unit": "ml" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients into a mixing glass with ice and stir until well-chilled.",
+    "Strain into a cocktail glass.",
+    "Express the oils from the lemon twist over the drink, then garnish with the twist."
+  ],
+  "glass": "Cocktail",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/dreamy-dorini-smoking-martini-cocktail-recipe-5203959" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dreamy-dorini-smoking-martini/data.json" }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Strictly Business",
+  "description": "The Gold Rush, a modern classic created by Milk & Honey's T.J. Siegal and the late Sasha Petraske, serves as the foundation for this rye whiskey cocktail at Polite Provisions. \"When developing this menu, we specifically pulled inspiration from those who had the greatest influence on our cocktail program to date, and many of the teachings of Sasha Petraske hold strong,\" says Alicia Perry, beverage director for CH Projects. In this twist, rye steps in for bourbon, and oloroso sherry, sweet vermouth, and herbed bitters follow, creating a \"fresh qualities, pleasantly herbed, rich and impactful, with a clean, nuanced honeysuckle finish,\" Perry adds.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz", "note": "2 1/2:1 honey to water" },
+    { "name": "Sherry", "amount": 0.25, "unit": "oz", "note": "Oloroso" },
+    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz" },
+    { "name": "Bouquet bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice.",
+    "Shake to chill and strain over fresh ice in a glass.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Star anise",
+  "tastingNotes": ["Citrusy", "Sweet", "Herbal", "Spicy", "Nutty"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Alicia Perry" },
+    { "role": "Bar", "name": "Polite Provision" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/strictly-business-from-polite-provisions/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/strictly-business/data.json" }
+}

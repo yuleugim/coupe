@@ -1,0 +1,22 @@
+{
+  "name": "Telekinesis",
+  "description": "Our in-house version of a tequila Negroni",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients with ice and stir",
+    "Strain into a cocktail glass, serve up",
+    "Garnish with one big basil leaf"
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "basil leaf or orange peel for garnish",
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/telekinesis-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/telekinesis/data.json" }
+}

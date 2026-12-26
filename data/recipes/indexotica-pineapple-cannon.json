@@ -1,0 +1,28 @@
+{
+  "name": "Pineapple Cannon",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaking tin with ice.",
+    "Give it a nice hard whip shake.",
+    "Open pour into a 12 ounce tiki glass filled with pebble ice.",
+    "Garnish with three pineapple fronds."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Three pineapple fronds",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=XmqihFYdMAA&t=441s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/pineapple-cannon.json" }
+}

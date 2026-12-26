@@ -1,0 +1,24 @@
+{
+  "name": "Breakfast Martini",
+  "description": "This cocktail recipe is one of the earliest—and still the most famous—examples of jam as an ingredient in a cocktail revival era.",
+  "ingredients": [
+    { "name": "Gin", "amount": 50, "unit": "ml" },
+    { "name": "Marmalade", "amount": 1, "unit": "barspoon" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Stir the marmalade with the lemon juice at the bottom of a cocktail shaker until it dissolves.",
+    "Add the gin and Curaçao. Shake with ice. Fine strain into a chilled cocktail coupe.",
+    "Shred some orange peel on the top of the drink as a garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "orange peel",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Light"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/breakfast-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/breakfast-martini/data.json" }
+}

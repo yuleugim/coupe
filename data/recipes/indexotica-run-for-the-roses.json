@@ -1,0 +1,26 @@
+{
+  "name": "Run for the Roses",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Irish whiskey", "variant": "Knappogue Castle 12 Year Irish Whiskey", "amount": 0.5, "unit": "oz" },
+    { "name": "Kirsch", "variant": "Massenez Kirsch Vieux", "amount": 0.5, "unit": "oz" },
+    { "name": "Lillet Rose", "amount": 2, "unit": "oz", "note": "Infused with rose", "aliases": ["lillet rosé"] },
+    { "name": "Champagne", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Champagne with ice until cold.",
+    "Strain into a coupe.",
+    "Top with the Champagne."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 227" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/run-for-the-roses.json", "generatedSteps": true }
+}

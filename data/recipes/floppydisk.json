@@ -1,0 +1,22 @@
+{
+  "name": "Floppydisk",
+  "description": "The tricky thing when it comes to low ABV drinks is that the end result doesn’t always give that same feeling of a proper mixed drink. They can easily lack complexity and fall flat. On imbibes website they state this drink is “half the booze and double the flavor” which describes this drink perfectly.",
+  "ingredients": [
+    { "name": "Grapefruit juice", "amount": 60, "unit": "ml" },
+    { "name": "Cynar", "amount": 15, "unit": "ml" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 15, "unit": "ml" },
+    { "name": "Mezcal", "amount": 7.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake without soda"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Dried grapefruit",
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/131qe97/made_a_low_abv_cocktail_floppy_disc_and_a_mix_of/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/floppydisk/data.json" }
+}

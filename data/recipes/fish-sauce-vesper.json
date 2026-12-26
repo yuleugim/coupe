@@ -1,0 +1,28 @@
+{
+  "name": "Fish Sauce Vesper",
+  "description": "This Vesper cocktail recipe from NYC restaurant Smithereens combines vodka, gin, Cocchi Americano, blanc vermouth and fish sauce.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 1.25, "unit": "oz" },
+    { "name": "Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 0.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "amount": 0.25, "unit": "oz" },
+    { "name": "Fish sauce", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and shake with ice.",
+    "Strain into a chilled Martini glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "lemon twist",
+  "tastingNotes": ["Savory", "Herbal", "Bitter"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Jacob Dorman" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/fish-sauce-vesper/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fish-sauce-vesper/data.json" }
+}

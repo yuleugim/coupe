@@ -1,0 +1,22 @@
+{
+  "name": "Tom Macy’s Gimlet",
+  "description": "Tom Macy's Gimlet cocktail recipe is simple: two ounces of gin, three-quarters of an ounce of simple syrup and half an ounce of lime juice.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml", "note": "preferably Tanqueray" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Cut a lime in half, then cut one half into quarters.",
+    "Muddle the limes in simple syrup.",
+    "Add lime juice and gin.",
+    "Shake and fine strain into a coupe."
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/tom-macys-gimlet/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tom-macys-gimlet/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Long Island Iced Tea",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "variant": "Union Horse Distilling Co. Rider Vodka", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siete Leguas Blanco Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Luxardo Triplum Triple Sec", "amount": 1, "unit": "oz" },
+    { "name": "Cola", "variant": "Coca-Cola", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except Coca-Cola with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with Coca-Cola.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=jLTLBQqWzq8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/long-island-iced-tea.json" }
+}

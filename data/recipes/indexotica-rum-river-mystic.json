@@ -1,0 +1,25 @@
+{
+  "name": "Rum River Mystic",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Byrrh Grand Quinquina", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Panamá-Pacific 9 Year Rum", "amount": 1, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Expressed orange peel and three drops of Bittermens' elemakule tiki bitters",
+  "attributions": [
+    { "role": "Bar", "name": "Lost Lake", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/rum-river-mystic.json", "generatedSteps": true }
+}

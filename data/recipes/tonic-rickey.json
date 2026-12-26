@@ -1,0 +1,25 @@
+{
+  "name": "Tonic Rickey",
+  "description": "This simple non-alcoholic Tonic Rickey from cocktail blogger Camille Wilson combines lime juice, simple syrup, tonic water, seltzer water, and Angostura bitters.",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Tonic", "amount": 45, "unit": "ml" },
+    { "name": "Club soda", "amount": 45, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a lowball glass filled with ice, add the lime juice and simple syrup. Stir to combine.",
+    "Slowly stir in the tonic water and seltzer water.",
+    "Top with the bitters and serve."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Bitters",
+  "tags": ["Virgin"],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/tonic-rickey-cocktail-recipe-7091318" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tonic-rickey/data.json" }
+}

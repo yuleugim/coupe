@@ -1,0 +1,29 @@
+{
+  "name": "Mantini",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 2, "unit": "dash", "optional": true },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Martin Miller's Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "The absinthe is optional.",
+    "Stir all ingredients with ice until chilled and diluted.",
+    "Strain into a chilled martini glass.",
+    "Express lemon oil over the drink and garnish with a lemon peel and cherry."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil; lemon peel and cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=4sQvWZTQInA&t=714s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/mantini.json" }
+}

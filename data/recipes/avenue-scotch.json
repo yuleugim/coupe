@@ -1,0 +1,23 @@
+{
+  "name": "Avenue Scotch",
+  "description": "From frigid Iceland comes this tropical sour. Created by Jónmundur Þorsteinsson.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker",
+    "Add ice and shake hard for 10 seconds",
+    "Strain into a chilled Nick & Nora glass"
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Thyme",
+  "tastingNotes": ["Tropical", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/avenue-scotch" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/avenue-scotch/data.json" }
+}

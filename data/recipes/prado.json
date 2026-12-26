@@ -1,0 +1,29 @@
+{
+  "name": "Prado",
+  "description": "The Prado is a sophisticated tequila sour that redefines the classic egg white cocktail. With its base of smooth tequila blanco, vibrant lime juice, and a touch of maraschino liqueur, this drink balances sharp acidity with rich, nutty sweetness. The crowning touch is a velvety foam of egg whites, adding a luxurious texture that makes every sip feel indulgent. Perfect for tequila enthusiasts seeking a refreshing yet complex twist on a timeless classic.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker.",
+    "Dry shake to emulsify the egg whites.",
+    "Add ice and shake until chilled.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with a lime wheel, skewered cherry, and a small sprig of mint."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lime wheel, skewered cherry, small sprig of mint",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Jesús Gomez" }
+  ],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/prado" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/prado/data.json" }
+}

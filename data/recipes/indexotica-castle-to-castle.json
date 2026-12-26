@@ -1,0 +1,24 @@
+{
+  "name": "Castle to Castle",
+  "ingredients": [
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Juice", "variant": "Fuji apple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Knappogue Castle 12 Year Irish Whiskey", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 basil sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 198" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/castle-to-castle.json", "generatedSteps": true }
+}

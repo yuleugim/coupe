@@ -1,0 +1,28 @@
+{
+  "name": "Jet Pilot",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 6, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Ron del Barrilito 3 Star", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "2 maraschino cherries",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 33" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-CPSno2ibnw&t=621s" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=37e5XuqCHwc&t=169s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/jet-pilot.json", "generatedSteps": true }
+}

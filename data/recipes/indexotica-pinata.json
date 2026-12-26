@@ -1,0 +1,26 @@
+{
+  "name": "Piñata",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 252" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/pinata.json", "generatedSteps": true }
+}

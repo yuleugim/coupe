@@ -1,0 +1,22 @@
+{
+  "name": "Mezcal Sour",
+  "description": "Chocolate bitters balance lime’s tartness in this silky mezcal cocktail.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients with ice until chilled and the drink is foamy, then strain into a chilled glass and garnish with several drops of bitters atop the drink’s foam."
+  ],
+  "glass": "Lowball",
+  "garnish": "several drops of chocolate bitters",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/elements-chocolate-bitters/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mezcal-sour/data.json" }
+}

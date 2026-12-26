@@ -1,0 +1,29 @@
+{
+  "name": "Canary Nest",
+  "description": "Claire Sprouse recommends using an off dry riesling in her friesling cocktail.recipe, which skews richer and spicier.",
+  "ingredients": [
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz", "note": "preferably Lo-Fi" },
+    { "name": "Pear Brandy", "amount": 1, "unit": "oz", "note": "preferably St. George" },
+    { "name": "White wine", "amount": 2, "unit": "oz", "note": "off-dry riesling" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all ingredients in a mixing tin and whip with pebble ice or crushed ice.",
+    "Pour into a glass of your choosing.",
+    "Garnish with grated cinnamon and an orange slice."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "grated cinnamon and an orange slice.",
+  "tastingNotes": ["Fruity", "Citrusy", "Spicy", "Sweet"],
+  "tags": ["Wine", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Claire Sprouse" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/canary-nest/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/canary-nest/data.json" }
+}

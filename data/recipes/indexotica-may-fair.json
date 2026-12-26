@@ -1,0 +1,27 @@
+{
+  "name": "May Fair",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 0.5, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Linie Aquavit", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Death & Co Sweet Vermouth", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 166" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/03_Gin Stirred/may-fair.json", "generatedSteps": true }
+}

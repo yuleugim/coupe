@@ -1,0 +1,23 @@
+{
+  "name": "Garden Angel",
+  "ingredients": [
+    { "name": "Celery bitters", "amount": 1, "unit": "dash" },
+    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "Infused with cucumber" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients over ice, then strain over a large clear ice cube.",
+    "Garnish with a cucumber slice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cucumber slice",
+  "attributions": [
+    { "role": "Created by", "name": "Jean-Félix Desfosses" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=AUj7iyccPT4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/garden-angel.json" }
+}

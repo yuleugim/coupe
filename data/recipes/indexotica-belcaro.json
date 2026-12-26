@@ -1,0 +1,28 @@
+{
+  "name": "Belcaro",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Bénédictine", "amount": 1, "unit": "tsp" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 1, "unit": "tsp" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Jameson Black Barrel", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Dupont Fine Reserve Calvados", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 248" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/belcaro.json", "generatedSteps": true }
+}

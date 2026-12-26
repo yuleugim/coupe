@@ -1,0 +1,29 @@
+{
+  "name": "Aztec Warrior",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 0.5, "unit": "oz" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes Ancho Chile Liqueur", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Jamaican Rum with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Float the Jamaican Rum on top."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grapefruit twist and cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Brady Sprouse" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 215" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/aztec-warrior.json", "generatedSteps": true }
+}

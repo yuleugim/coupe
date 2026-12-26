@@ -1,0 +1,28 @@
+{
+  "name": "Mammoth Tusk",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 3, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and paper umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Chad Austin" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 152" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/mammoth-tusk.json", "generatedSteps": true }
+}

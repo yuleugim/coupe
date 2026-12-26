@@ -1,0 +1,25 @@
+{
+  "name": "Sunset at Gowanus",
+  "ingredients": [
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.25, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 263" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/sunset-at-gowanus.json", "generatedSteps": true }
+}

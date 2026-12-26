@@ -1,0 +1,25 @@
+{
+  "name": "Insanely Good Gin & Tonic",
+  "description": "A Gin & Tonic cocktail recipe adds a measure of Suze, the herbal liqueur, for added bitterness in the effervescent classic.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Tonic", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add gin, Suze, lime cordial and bitters to a chilled Collins glass.",
+    "Top with ice and tonic.",
+    "Garnish with a lime wheel"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "lime wheel",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/insanely-good-gin-tonic/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/insanely-good-gin-tonic/data.json" }
+}

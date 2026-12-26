@@ -1,0 +1,24 @@
+{
+  "name": "Cafe Racer",
+  "description": "A cold weather appropriate digestif, inspired by the delicious pairing of cacao, coffee, and raw cane sugar.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Coffee", "amount": 30, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Crème de Cacao (Dark)", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add ingredients to a mixing glass with ice",
+    "Stir 20 seconds and strain into a chilled glass",
+    "Express an orange peel and garnish"
+  ],
+  "glass": "Lowball",
+  "garnish": "orange peel",
+  "tastingNotes": ["Coffee"],
+  "tags": ["Winter"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/cafe-racer" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cafe-racer/data.json" }
+}

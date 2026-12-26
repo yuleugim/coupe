@@ -1,0 +1,22 @@
+{
+  "name": "Early Thaw",
+  "ingredients": [
+    { "name": "Vodka", "variant": "St. George All Purpose Vodka", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.75, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.75, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in a wine glass over ice.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=2gYbnb705YQ&t=604s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/early-thaw.json" }
+}

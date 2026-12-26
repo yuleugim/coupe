@@ -1,0 +1,23 @@
+{
+  "name": "Pineapple Mai Tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass with crushed ice.",
+    "Garnish with a spent lime husk and mint sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Spent lime husk and mint sprig",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=6G49Rfg0U9c&t=787s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/pineapple-mai-tai.json" }
+}

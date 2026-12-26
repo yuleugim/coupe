@@ -1,0 +1,27 @@
+{
+  "name": "Whole Lotta Love",
+  "ingredients": [
+    { "name": "Salt", "amount": 1, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Watermelon syrup", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Chichicapa Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Lillet Rose", "amount": 1, "unit": "oz", "aliases": ["lillet rosé"] },
+    { "name": "Rye whiskey", "variant": "Wild Turkey 101 Rye", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 207" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/whole-lotta-love.json", "generatedSteps": true }
+}

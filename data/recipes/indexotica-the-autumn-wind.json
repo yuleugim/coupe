@@ -1,0 +1,27 @@
+{
+  "name": "The Autumn Wind",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 0.5, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 1.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the lime juice, falernum, and tequila with crushed ice.",
+    "Pour unstrained into an old fashioned glass and add more crushed ice.",
+    "Float the Cruzan Black Strap rum over the top.",
+    "Garnish with a lime wheel and mint sprigs, and serve with a straw."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel and mint sprigs",
+  "attributions": [
+    { "role": "Created by", "name": "Martin Delgado" },
+    { "role": "Bar", "name": "Prizefighter", "location": "Emeryville, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rNX3oDw53gQ&t=107s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-autumn-wind.json" }
+}

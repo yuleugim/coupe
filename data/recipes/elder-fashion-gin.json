@@ -1,0 +1,17 @@
+{
+  "name": "Elder Fashion (Gin)",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything with ice, strain to glass."
+  ],
+  "glass": "Lowball",
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/10p34wp/elder_fashion/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/elder-fashion-gin/data.json" }
+}

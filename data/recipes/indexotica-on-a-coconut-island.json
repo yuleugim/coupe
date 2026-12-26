@@ -1,0 +1,25 @@
+{
+  "name": "On a Coconut Island",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.75, "unit": "oz" },
+    { "name": "Hazelnut liqueur", "variant": "Frangelico", "amount": 0.33, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Clairin Sajous", "amount": 1, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 267" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/on-a-coconut-island.json", "generatedSteps": true }
+}

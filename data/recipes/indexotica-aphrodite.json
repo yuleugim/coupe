@@ -1,0 +1,26 @@
+{
+  "name": "Aphrodite",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Dupont Aigre-Doux", "amount": 0.5, "unit": "tsp" },
+    { "name": "Apricot Brandy", "variant": "Blume Marillen Apricot Eau-de-Vie", "amount": 0.25, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1.5, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Byrrh Grand Quinquina", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Adam Griggs" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 248" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/aphrodite.json", "generatedSteps": true }
+}

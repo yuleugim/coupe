@@ -1,0 +1,25 @@
+{
+  "name": "Sin Cyn",
+  "description": "The simple Sin Cyn cocktail combines scotch with Cynar and sweet vermouth. It’s part Rob Roy, part Boulevardier and wholly delicious.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Cynar", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all the ingredients into a mixing glass with ice and stir until well-chilled.",
+    "Strain into a rocks glass over fresh ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Bitter", "Herbal", "Sweet"],
+  "tags": ["Negroni", "rich", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Paul Dellevigne" }
+  ],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/sin-cyn/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sin-cyn/data.json" }
+}

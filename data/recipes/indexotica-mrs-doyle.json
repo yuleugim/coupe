@@ -1,0 +1,24 @@
+{
+  "name": "Mrs. Doyle",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Swedish punsch", "variant": "Kronan Swedish Punsch", "amount": 0.25, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 201" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/mrs-doyle.json", "generatedSteps": true }
+}

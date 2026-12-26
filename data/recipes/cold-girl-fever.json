@@ -1,0 +1,29 @@
+{
+  "name": "Cold Girl Fever",
+  "description": "Inspired by the Golden Boy, this Scotch cocktail balances the peat smoke of Laphroaig with raisin-infused honey syrup. Orange and lemon twists add a citrus aroma.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 1.75, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the Scotches, raisin honey syrup, and bitters with ice.",
+    "Strain into an Old-Fashioned glass over a large ice cube.",
+    "Express the orange twist over the drink, gently rub it around the rim, and drop it into the glass.",
+    "Express the lemon twist over the drink and drop it into the glass."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist and lemon twist",
+  "tastingNotes": ["Smoky", "Citrusy"],
+  "tags": ["Honey"],
+  "attributions": [
+    { "role": "Created by", "name": "Devon Tarby" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Cocktail Codex" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cold-girl-fever/data.json" }
+}

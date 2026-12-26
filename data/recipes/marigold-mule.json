@@ -1,0 +1,22 @@
+{
+  "name": "Marigold Mule",
+  "description": "The Mexican marigold flower, known as cempasuchil, is traditionally used to decorate Día de Muertos altars, and, in the case of the Marigold Mule, it makes its appearance in the form of a garnish alongside, Patrón Silver, St. Germain, fresh lime juice, and ginger beer.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a highball glass with ice,then add first three ingredients before topping the drink with ginger beer."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lime zest & Marigold flower",
+  "tags": ["Mule"],
+  "references": [
+    { "type": "Website", "title": "patrontequila.com", "url": "https://www.patrontequila.com/global-en/cocktails/patron-silver/marigold-mule.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/marigold-mule/data.json" }
+}

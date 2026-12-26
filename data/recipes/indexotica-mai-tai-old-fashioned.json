@@ -1,0 +1,24 @@
+{
+  "name": "Mai Tai Old Fashioned",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Acid phosphate", "amount": 1, "unit": "dash" },
+    { "name": "Almond bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 3, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Denizen Merchants Reserve", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all the ingredients in a mixing glass with ice.",
+    "Stir to chill and strain over a big rock in an old fashioned glass.",
+    "Garnish FIXME."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=vCoeBR9X0BE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/mai-tai-old-fashioned.json" }
+}

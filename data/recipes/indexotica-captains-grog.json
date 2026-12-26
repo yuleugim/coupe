@@ -1,0 +1,32 @@
+{
+  "name": "Captain's grog",
+  "ingredients": [
+    { "name": "Vanilla Extract", "amount": 3, "unit": "drop" },
+    { "name": "Almond extract", "amount": 3, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a lowball glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 65" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dUajt7tLq1s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/captains-grog.json", "generatedSteps": true }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "The See No Evil",
+  "ingredients": [
+    { "name": "Hot sauce", "variant": "Tabasco sauce", "amount": 3, "unit": "dash", "aliases": ["tabasco"] },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4.5, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake mezcal, orgeat, lime juice, and Tabasco sauce briefly with crushed ice.",
+    "Open pour into an old fashioned glass.",
+    "Top with more crushed ice.",
+    "Float Angostura bitters on top.",
+    "Garnish with grated nutmeg and a mint sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=xRJ9uAzTcaE&t=197s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-see-no-evil.json" }
+}

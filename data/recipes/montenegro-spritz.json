@@ -1,0 +1,24 @@
+{
+  "name": "Montenegro Spritz",
+  "description": "The Montenegro Spritz is a refreshing twist on the classic Italian spritz, blending bold bitterness with effervescent brightness. This cocktail features Amaro Montenegro, a rich, cherry-and-spice-infused amaro, balanced by crisp Prosecco and a touch of soda water. The deep, complex flavors of the amaro—highlighting notes of orange, coriander, and clove—are softened by the light, fruity bubbles of the wine, creating a sophisticated yet easy-to-make drink. A sprig of sage adds an earthy aroma, elevating the experience beyond a simple spritz. Perfect for summer sipping, it’s a deeper, more nuanced alternative to the traditional Aperol Spritz, offering layers of flavor that unfold with each sip.",
+  "ingredients": [
+    { "name": "Amaro Montenegro", "amount": 60, "unit": "ml" },
+    { "name": "Prosecco", "amount": 90, "unit": "ml" },
+    { "name": "Club soda", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add the remaining ingredients.",
+    "Stir to combine."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Sprig of sage, half of an orange wheel, dehydrated grapefruit wheel",
+  "tastingNotes": ["Bitter", "Herbal", "Floral"],
+  "tags": ["Refreshing"],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/colletti-royale" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/montenegro-spritz/data.json" }
+}

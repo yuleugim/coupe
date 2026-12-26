@@ -1,0 +1,25 @@
+{
+  "name": "Touch of Evil",
+  "ingredients": [
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 1, "unit": "oz" },
+    { "name": "Cynar", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Armstrong" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 268" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/touch-of-evil.json", "generatedSteps": true }
+}

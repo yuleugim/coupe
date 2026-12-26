@@ -1,0 +1,25 @@
+{
+  "name": "Old Flame",
+  "description": "Created in 2001 by Dale DeGroff in New York and also known as the Fancy Nancy, the Old Flame is a Negroni variation softened with fresh orange juice and triple sec.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Orange juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a Martini glass and prepare an orange zest twist.",
+    "Shake all ingredients with ice.",
+    "Fine strain into the chilled glass.",
+    "Express the flamed orange zest twist over the cocktail, then use it as the garnish."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Flamed orange zest twist",
+  "tastingNotes": ["Citrusy", "Bitter", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Dale DeGroff" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-flame/data.json" }
+}

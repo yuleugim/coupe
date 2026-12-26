@@ -1,0 +1,22 @@
+{
+  "name": "Archipelago",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 3.33, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 4.25, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Rothman & Winter Orchard Pear Liqueur", "amount": 1.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Lemorton Pommeau de Normandie", "amount": 3.33, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 8.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "Citrus wheels and edible flowers",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 147" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/archipelago.json", "generatedSteps": true }
+}

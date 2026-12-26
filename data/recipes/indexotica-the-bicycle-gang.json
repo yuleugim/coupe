@@ -1,0 +1,24 @@
+{
+  "name": "The Bicycle Gang",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry shake all ingredients except seltzer for a good long while to build a creamy head.",
+    "Shake again with a large ice cube and a small cube.",
+    "Double strain into a footed pilsner glass.",
+    "Top with seltzer.",
+    "Garnish with an orange twist resting on the cream."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=iWKlsh7Bf94&t=419s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/the-bicycle-gang.json" }
+}

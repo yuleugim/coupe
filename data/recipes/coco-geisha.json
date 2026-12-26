@@ -1,0 +1,26 @@
+{
+  "name": "Coco Geisha",
+  "description": "Created by Simon Difford at the Clocktower in Rye in February 2021, this stirred cocktail combines Japanese single malt whisky, sake, and coconut water, with rich sugar syrup and a touch of orange bitters.",
+  "ingredients": [
+    { "name": "Japanese Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Sake", "amount": 22.5, "unit": "ml" },
+    { "name": "Coconut water", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pre-chill a coupe glass and prepare a slice of fresh coconut flesh.",
+    "Stir all the ingredients with ice.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with the coconut slice on the rim."
+  ],
+  "glass": "Coupe",
+  "garnish": "Fresh coconut slice on the rim",
+  "tastingNotes": ["Tropical", "Sweet", "Nutty", "Floral"],
+  "attributions": [
+    { "role": "Created by", "name": "Simon Difford" },
+    { "role": "Bar", "name": "Clocktower, Rye" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/coco-geisha/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Leandro's Cadillac Margarita",
+  "ingredients": [
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila", "variant": "Tequila añejo", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice and strain over a big rock or ice cubes.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=LqZFLcmUFow" },
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=IQLUsv2FztU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/leandros-cadillac-margarita.json" }
+}

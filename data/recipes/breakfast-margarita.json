@@ -1,0 +1,25 @@
+{
+  "name": "Breakfast Margarita",
+  "description": "There are several takes on the Breakfast Margarita, a Marg inspired by Salvatore Calabrese's Breakfast Martini. But at Superbueno, Nacho Jimenez mixes the modern classic with the Cadillac Margarita, using Grand Marnier instead of Cointreau. The bar makes its own mole orange marmalade, but Jimenez says a \"good orange marmalade like Bonne Maman\" seasoned with mole spices can be swapped in its place. \"The Grand Marnier adds some complexity to this drink, and the mole orange marmalade adds more depth and flavor from the spices and chiles,\" he says.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.5, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Marmalade", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice and shake to chill.",
+    "Fine strain into a glass over fresh ice.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Ancho salt rim, orange zest",
+  "tastingNotes": ["Citrusy", "Spicy"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/breakfast-margarita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/breakfast-margarita/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Trader Vic's Wine Cup",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 1, "unit": "whole" },
+    { "name": "Orange", "amount": 2, "unit": "whole" },
+    { "name": "Lemon", "amount": 2, "unit": "whole" },
+    { "name": "Strawberry", "amount": 6, "unit": "whole" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 1, "unit": "leaves" },
+    { "name": "Passionfruit puree", "variant": "Passion fruit nectar", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "oz" },
+    { "name": "Peach liqueur", "amount": 1, "unit": "oz" },
+    { "name": "White wine", "variant": "Dry white wine", "amount": 1, "unit": "bottle" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Book", "name": "Trader Vic's" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=nk3V6NX3slI&t=110s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-wine-cup.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "The Psycho Killer",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz", "note": "Infused with cocoa nibs" },
+    { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a Nick & Nora glass.",
+    "No garnish."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "The Dead Rabbit", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=u0N9FFJ1i5c&t=98s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-psycho-killer.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Washington's Mule",
+  "description": "An autumnal and all-American version of the Moscow Mule.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine syrup, brandy, lime juice, and bitters with ice in a cocktail shaker for a short shake.",
+    "Strain over ice into a highball glass.",
+    "Top with soda water and stir."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Lime wedge",
+  "tags": ["Mule"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/washingtons-mule" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/washingtons-mule/data.json" }
+}

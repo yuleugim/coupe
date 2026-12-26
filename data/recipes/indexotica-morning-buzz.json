@@ -1,0 +1,27 @@
+{
+  "name": "Morning Buzz",
+  "ingredients": [
+    { "name": "Egg yolk", "amount": 1, "unit": "whole" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.75, "unit": "oz", "note": "Infused with Honey Nut Cheerios" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Zacapa 23", "amount": 0.75, "unit": "oz" },
+    { "name": "Cognac", "variant": "Hine Rare VSOP Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 213" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/morning-buzz.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Liquid Courage",
+  "ingredients": [
+    { "name": "Licor 43", "amount": 0.75, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Reposado", "amount": 1.5, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Lightly sweeten heavy cream by mixing 6 oz cream with 0.5 oz simple syrup",
+    "Stir tequila, Licor 43, and coffee liqueur with ice",
+    "Strain over fresh ice in rocks glass",
+    "Float the sweetened cream on top",
+    "Garnish with grated cinnamon"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grated cinnamon",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=B0bZyraafA0&t=220s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/liquid-courage.json" }
+}

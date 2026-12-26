@@ -1,0 +1,28 @@
+{
+  "name": "Caribeño",
+  "description": "The Caribeño is often attributed to Martin Cate, though his book presents it as an older Caribbean recipe. Light rum and gin are both traditional choices, paired with mildly sweet coconut water and tart lime juice.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 2, "unit": "part" },
+    { "name": "Coconut water", "amount": 4, "unit": "part" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "part" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "part" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the rum or gin, coconut water, lime juice, and syrup with ice.",
+    "Strain into a tall glass filled with ice.",
+    "Squeeze a lime wedge over the drink and drop it into the glass."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Lime wedge, squeezed over the drink and dropped into the glass",
+  "tastingNotes": ["Tropical", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Martin Cate" },
+    { "role": "Bar", "name": "Smuggler’s Cove" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailpartyapp.com", "url": "https://cocktailpartyapp.com/drinks/caribeno/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/caribeno/data.json" }
+}

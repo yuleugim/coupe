@@ -1,0 +1,22 @@
+{
+  "name": "Mamie Taylor",
+  "description": "Named for singer and actress, Mayme Taylor, this (inexplicably) misspelled cocktail recipe, is a combination of Scotch and ginger beer.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger beer", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add Scotch and lime juice to a highball glass and fill the glass with ice.",
+    "Top with ginger beer."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Refreshing", "Light"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mamie-taylor/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mamie-taylor/data.json" }
+}

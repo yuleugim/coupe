@@ -1,0 +1,24 @@
+{
+  "name": "Cienfuegos Shake",
+  "description": "This rum cocktail from the new Cuban Cocktails book is a sturdy drink fit for whiskey sour lovers.",
+  "ingredients": [
+    { "name": "Mint", "amount": 6, "unit": "leaves" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "amount": 2, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a shaker, muddle the mint with the simple syrup.",
+    "Add the remaining ingredients, shake with ice to chill and double strain into a chilled coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy", "Herbal"],
+  "tags": ["Refreshing", "Complex"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/cienfuegos-shake/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cienfuegos-shake/data.json" }
+}

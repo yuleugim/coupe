@@ -1,0 +1,23 @@
+{
+  "name": "Cockpit Cooler",
+  "ingredients": [
+    { "name": "Toasted Coconut Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Carrot juice", "amount": 1, "unit": "oz" },
+    { "name": "Soursop Juice", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "Hamilton Pimento Dram", "amount": 1, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and paper umbrella",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 73" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/cockpit-cooler.json", "generatedSteps": true }
+}

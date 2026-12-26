@@ -1,0 +1,21 @@
+{
+  "name": "Ancho Problem",
+  "description": "In response to the request for \"something spicy, with tequila,\" Ezra Star whips up this chile- and blanco tequila-spiked cocktail recipe.",
+  "ingredients": [
+    { "name": "Chile liqueur", "variant": "Ancho Reyes", "amount": 30, "unit": "ml" },
+    { "name": "Tequila Blanco", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into chilled cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Spicy", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ancho-problem/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ancho-problem/data.json" }
+}

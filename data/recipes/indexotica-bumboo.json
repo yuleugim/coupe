@@ -1,0 +1,27 @@
+{
+  "name": "Bumboo",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "variant": "Abbott's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Bitter Truth Jerry Thomas' Own Decanter Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Few grates of nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 176" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/bumboo.json", "generatedSteps": true }
+}

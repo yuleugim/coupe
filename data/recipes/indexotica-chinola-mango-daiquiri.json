@@ -1,0 +1,20 @@
+{
+  "name": "Chinola Mango Daiquiri",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mango liqueur", "variant": "Chinola Manguo Liqueur", "amount": 1, "unit": "oz", "aliases": ["manguo liqueur"] },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=bENWOZh09XA&t=93s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/chinola-mango-daiquiri.json", "generatedSteps": true }
+}

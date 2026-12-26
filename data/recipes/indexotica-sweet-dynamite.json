@@ -1,0 +1,26 @@
+{
+  "name": "Sweet Dynamite",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.25, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 0.25, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 0.75, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet; shaved chocolate",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 243" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/sweet-dynamite.json", "generatedSteps": true }
+}

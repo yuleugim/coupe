@@ -1,0 +1,25 @@
+{
+  "name": "Coco No Coco",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 12 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg, grated cinnamon, and tonka bean",
+  "attributions": [
+    { "role": "Created by", "name": "Ezra Star" },
+    { "role": "Bar", "name": "Drink", "location": "Boston, MA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 118" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/coco-no-coco.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Original Orange Julius",
+  "ingredients": [
+    { "name": "Sugar", "amount": 70, "unit": "gram" },
+    { "name": "Vanilla Extract", "amount": 1, "unit": "tsp" },
+    { "name": "Milk", "variant": "2% milk", "amount": 3.4, "unit": "oz" },
+    { "name": "Orange juice", "amount": 10.5, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.5, "unit": "tsp" },
+    { "name": "Egg White", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend with 200 grams of ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Blended with ice",
+  "servings": 2,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=wp6NFgJAWX8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/original-orange-julius.json" }
+}

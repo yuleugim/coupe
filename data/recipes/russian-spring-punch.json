@@ -1,0 +1,23 @@
+{
+  "name": "Russian Spring Punch",
+  "description": "The Russian Spring Punch was created in London, England by Dick Bradsell in the 1980s. He claims not to remember which bar he was working at at the time, but tells the story of how he created the recipe for personal friends wishing to hold a cocktail party while minimizing the amount of money they had to spend on alcohol. Participants were provided with the vodka, cassis, sugar syrup and lemon juice, and were asked to bring their own sparkling wine. It is named for the russian vodka, and the Tom Collins, which is a spring drink.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 25, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 25, "unit": "ml" },
+    { "name": "Crème de cassis", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 10, "unit": "ml" },
+    { "name": "Champagne", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker except the sparkling wine, shake well with ice, strain into a chilled tall tumbler glass filled with ice, and top up with sparkling wine."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with blackberries and optionally a lemon slice as well.",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/russian-spring-punch/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/russian-spring-punch/data.json" }
+}

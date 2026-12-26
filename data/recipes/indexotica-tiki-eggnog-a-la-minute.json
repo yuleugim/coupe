@@ -1,0 +1,26 @@
+{
+  "name": "Tiki Eggnog à la Minute",
+  "ingredients": [
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 0.5, "unit": "whole" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 1, "unit": "tsp" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry shake all ingredients, then shake again with ice.",
+    "Strain into a glass over fresh ice.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=pedplt7H6S8&t=147s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tiki-eggnog-a-la-minute.json" }
+}

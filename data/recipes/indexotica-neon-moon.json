@@ -1,0 +1,28 @@
+{
+  "name": "Neon Moon",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Kefir whey", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime Leaf, Lemongrass & Shiso Syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Seedlip Spice 94", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Star anise",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 202" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/neon-moon.json", "generatedSteps": true }
+}

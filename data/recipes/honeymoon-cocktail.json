@@ -1,0 +1,24 @@
+{
+  "name": "Honeymoon Cocktail",
+  "description": "An apple brandy variation on a brandy sour, sweetened with Benedictine and Curacao and balanced with fresh lemon juice. It first appeared in Hugo Ensslin’s 1917 book Recipes for Mixed Drinks and later became a signature drink at the Brown Derby restaurants in Los Angeles.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 2, "unit": "oz", "note": "Calvados or other apple brandy" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the apple brandy, fresh lemon juice, Curacao or Cointreau, and Benedictine to a shaker.",
+    "Add ice and shake until frosty cold.",
+    "Strain into a pre-chilled coupe glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "drunkardsalmanac.com", "url": "https://drunkardsalmanac.com/the-honeymoon-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/honeymoon-cocktail/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ingénue",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Rouge Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 267" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/23_Manhattan Variations/ingenue.json", "generatedSteps": true }
+}

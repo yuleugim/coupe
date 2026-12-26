@@ -1,0 +1,33 @@
+{
+  "name": "The Nutty Oaxacan",
+  "description": "A batched, spirit-forward riff on a tequila Old Fashioned by Steve the Bartender, balancing agave smoke with the dark, earthy spice of green walnut liqueur and citrus bitters. Served freezer-cold over a large cube so the flavors unfold slowly.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 520, "unit": "ml" },
+    { "name": "Mezcal", "amount": 175, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 55, "unit": "ml" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 6, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 6, "unit": "dash" },
+    { "name": "Water", "amount": 135, "unit": "ml" },
+    { "name": "Walnut Liqueur", "amount": 1, "unit": "rinse", "note": "to rinse glass" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Measure all ingredients except the Nocino and stir to combine.",
+    "Transfer the mixture to a bottle.",
+    "Store in the freezer before serving.",
+    "Rinse a glass with the Nocino, then pour the chilled cocktail over a large cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Smoky", "Citrusy"],
+  "tags": ["Chocolatey", "Batch"],
+  "attributions": [
+    { "role": "Created by", "name": "Steve The Bartender" }
+  ],
+  "references": [
+    { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/the-nutty-oaxacan" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-nutty-oaxacan/data.json" }
+}

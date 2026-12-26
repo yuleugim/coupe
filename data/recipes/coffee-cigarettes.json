@@ -1,0 +1,21 @@
+{
+  "name": "Coffee & Cigarettes",
+  "description": "The Coffee & Cigarettes cocktail was created by Thomas Waugh and featured in the Death & Co. cocktail book. This riff on a Manhattan / Rob Roy features an Islay Whisky which provides a rich smokiness that compliments the coffee & cacao notes.I highly recommend trying this one!",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 60, "unit": "ml", "note": "Caol Ila 12 yr" },
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "barspoon", "note": "Carpano Antica Formula" },
+    { "name": "Mole Bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the ingredients into your mixing glass",
+    "Stir with ice for 30-40 seconds",
+    "Strain into a chilled stemmed cocktail glass"
+  ],
+  "glass": "Nick and Nora",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/coffee-cigarettes-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/coffee-cigarettes/data.json" }
+}

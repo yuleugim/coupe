@@ -1,0 +1,26 @@
+{
+  "name": "Silver Seas",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 3, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a pilsner glass."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Book", "name": "Mr. Lemon Hart's Tropical Treat booklet" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=bIYy6RP76CQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/silver-seas.json", "generatedSteps": true }
+}

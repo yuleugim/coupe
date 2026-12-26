@@ -1,0 +1,26 @@
+{
+  "name": "Irish Seelbach",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Clontarf 1014 Irish Whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Champagne with ice until cold.",
+    "Strain into a flute.",
+    "Top with the Champagne."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "1 orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 223" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/irish-seelbach.json", "generatedSteps": true }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Space Age Cooler",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Fassionola", "variant": "Trailer Happiness Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bergamot liqueur", "variant": "Italicus", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Plymouth Navy Strength gin", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Rum-Bar Gold", "amount": 1, "unit": "oz" },
+    { "name": "Blue Curaçao", "amount": 0.33, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Blue Curaçao with crushed ice for a few seconds.",
+    "Pour into a hurricane glass.",
+    "Float the Blue Curaçao on top."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchid and three cherries",
+  "attributions": [
+    { "role": "Created by", "name": "Gergö \"Sergio\" Muráth" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 278" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/space-age-cooler.json", "generatedSteps": true }
+}

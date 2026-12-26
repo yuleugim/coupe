@@ -1,0 +1,20 @@
+{
+  "name": "Sentimental Gentleman",
+  "description": "Two Sundays ago, Andrea and I ate dinner at Veggie Galaxy and headed over to Brick and Mortar where bartenders Kenny Belanger and Misty Kalkofen were making drinks. For my first cocktail, I asked Kenny for the Sentimental Gentleman which offered up a peaty smoke aroma from the Scotch that later gained walnut notes as it warmed up. The malt from the Scotch filled the sip, and the swallow was an interplay of the herbal Benedictine and the walnut. Rather poetically, the Sentimental Gentleman got a bit more bitter and sharp over time as it acclimated to room temperature.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 15, "unit": "ml" },
+    { "name": "Walnut Liqueur", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients.",
+    "Strain into a rocks glass over a large ice cube."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2012/02/sentimental-gentleman.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sentimental-gentleman/data.json" }
+}

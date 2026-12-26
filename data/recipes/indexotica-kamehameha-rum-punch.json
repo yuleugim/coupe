@@ -1,0 +1,28 @@
+{
+  "name": "Kamehameha Rum Punch",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Crème de mûre", "amount": 1, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 1, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Dark Rum with ice.",
+    "Strain into a collins glass over crushed ice.",
+    "Float the Dark Rum on top."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple chunk speared to a cherry",
+  "attributions": [
+    { "role": "Bar", "name": "King Kamehameha Hotel", "location": "Kona, HI" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ChDhu45kE5U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/kamehameha-rum-punch.json", "generatedSteps": true }
+}

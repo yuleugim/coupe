@@ -1,0 +1,21 @@
+{
+  "name": "Parisian Dispatch",
+  "description": "Blanc vermouth lends an herbaceous base to this elegant mix from Sother Teague. “Make it a Royale by substituting Champagne” for the soda water, Teague suggests.",
+  "ingredients": [
+    { "name": "Vermouth Bianco", "amount": 90, "unit": "ml" },
+    { "name": "Absinthe", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the first 3 ingredients to a chilled glass with ice. Stir to combine. Add more ice to fill, and top with chilled soda water. Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Fresh mint",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/parisian-dispatch-a-blanc-vermouth-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/parisian-dispatch/data.json" }
+}

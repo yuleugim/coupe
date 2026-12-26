@@ -1,0 +1,28 @@
+{
+  "name": "Second Serve",
+  "description": "As a lower-alcohol, softer-hitting cocktail recipe, this combination of Amaro Montenegro and fino sherry is a Spain vs. Italy matchup.",
+  "ingredients": [
+    { "name": "Amaro Montenegro", "amount": 1, "unit": "oz" },
+    { "name": "Fino", "amount": 1, "unit": "oz", "note": "such as Valdespino Inocente" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients except soda water to a cocktail shaker.",
+    "Shake and strain into an ice-filled Collins glass.",
+    "Top with soda and garnish with a half orange wheel."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "half orange wheel",
+  "tastingNotes": ["Citrusy", "Bitter", "Savory", "Herbal", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Dan Greenbaum" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/second-serve/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-serve/data.json" }
+}

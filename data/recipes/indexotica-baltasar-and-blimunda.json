@@ -1,0 +1,24 @@
+{
+  "name": "Baltasar and Blimunda",
+  "ingredients": [
+    { "name": "Punt e Mes", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Tawny Port", "variant": "Otima 10-Year Tawny Port", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange coin",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 258" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/baltasar-and-blimunda.json", "generatedSteps": true }
+}

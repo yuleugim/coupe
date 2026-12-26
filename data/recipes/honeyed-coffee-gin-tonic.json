@@ -1,0 +1,25 @@
+{
+  "name": "Honeyed Coffee Gin & Tonic",
+  "description": "In the Honeyed Coffee Gin & Tonic from Julia Momose, flavor fireworks happen when cold-brew coffee and the classic gin and tonic collide.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Coffee", "amount": 45, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Tonic", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Fill a glass with ice. Stir to chill the glass, then strain out the melted water.",
+    "Combine the coffee, honey syrup and gin in the glass.",
+    "Stir to chill, then top with tonic water",
+    "Add more ice as needed and twist a lemon peel over the top of the drink and use as a garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Lemon peel",
+  "tastingNotes": ["Coffee"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/honeyed-coffee-gin-tonic/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/honeyed-coffee-gin-tonic/data.json" }
+}

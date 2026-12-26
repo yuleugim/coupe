@@ -1,0 +1,22 @@
+{
+  "name": "Eric Alperin’s Tuxedo No. 2",
+  "description": "This variation on the Tuxedo cocktail recipe—a sherry-spiked Martini—dates to the turn of the 20th century and swaps sherry for dry vermouth.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 7.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients, except absinthe, in a mixing glass over cracked ice and stir until chilled.",
+    "Strain into a chilled coupe rinsed or atomized with absinthe.",
+    "Express lemon twist, then use as garnish. Finish off with a brandied cherry."
+  ],
+  "glass": "Coupe",
+  "garnish": "lemon twist and brandied cherry",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/eric-alperins-tuxedo-no-2/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eric-alperins-tuxedo-no-2/data.json" }
+}

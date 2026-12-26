@@ -1,0 +1,29 @@
+{
+  "name": "Fence Hopper",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Juice", "variant": "unfiltered apple juice", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 1, "unit": "oz" },
+    { "name": "Beer", "variant": "Temperance Gatecrasher IPA", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add bourbon, apple cider, maple syrup, lemon juice, and bitters to a shaker with ice.",
+    "Shake until well chilled.",
+    "Strain into a collins glass with ice.",
+    "Top with IPA.",
+    "Garnish with a cinnamon stick."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Eg7DLBgwJqM&t=167s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/fence-hopper.json" }
+}

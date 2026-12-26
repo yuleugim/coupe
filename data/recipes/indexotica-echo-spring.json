@@ -1,0 +1,28 @@
+{
+  "name": "Echo Spring",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Gardenia Mix", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Cyril Zangs 00 Apple Cider Eau-de-Vie", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum JM VO", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Domaine du Manoir de Montreuil Calvados", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Apple fan and cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Sam Johnson" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 277" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/echo-spring.json", "generatedSteps": true }
+}

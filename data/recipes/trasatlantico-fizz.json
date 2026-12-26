@@ -1,0 +1,31 @@
+{
+  "name": "Trasatlántico Fizz",
+  "description": "World-renowned bar and Imbibe 75 Place to Watch, Florería Atlántico in Buenos Aires, combines winter citrus in a bright and easy-drinking gin fizz. The cocktail, created in 2013 for the bar's opening menu, \"is a tribute to the immigration that came crossing the Atlantic by boat to the port of Buenos Aires,\" says drink creator Renato Giovannoni.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.25, "unit": "oz" },
+    { "name": "Manzanilla sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Tangerine juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Egg White", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.35, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.35, "unit": "oz" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients, except the club soda, in a shaker and shake hard for 10 seconds without ice.",
+    "Add ice and shake again for another 10 seconds.",
+    "Strain into a glass over ice and top with club soda.",
+    "Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Orange wedge and spritz of peated scotch",
+  "tastingNotes": ["Citrusy", "Tropical"],
+  "tags": ["Bright", "Refreshing"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/trasatlantico-fizz-from-floreria-atlantico/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trasatlantico-fizz/data.json" }
+}

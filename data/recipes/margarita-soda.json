@@ -1,0 +1,26 @@
+{
+  "name": "Margarita Soda",
+  "description": "The Margarita Soda from Hellbender Nighttime Café combines tequila, agave syrup, lime juice and club soda for a refreshing drink.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml", "note": "preferably Pueblo Viejo Blanco" },
+    { "name": "Agave Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rim a Collins glass with sea salt.",
+    "Add the first three ingredients to a shaker with ice and shake until chilled.",
+    "Pour into the prepared Collins glass, top with club soda and stir.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "sea salt, lime wedge",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Light"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/margarita-soda/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/margarita-soda/data.json" }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Hotel Valentine",
+  "description": "According to 5 and Dime general manager and drink creator Cara Mahon, this highball was inspired by two cocktails that went viral: the Negroni Sbagliato and the Spaghett, a mix of Aperol, Miller High Life, and lemon. \"It tastes like a more complex Sbagliato,\" Mahon says. Pasubio stands in for sweet vermouth, while the Cappelletti rounds out the bitterness of the Campari. \"You get a balanced, slightly trashy (in the best way) riff on a riff,\" she adds.",
+  "ingredients": [
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Amaro", "variant": "Pasubio", "amount": 1, "unit": "oz" },
+    { "name": "Aperitivo Cappelletti", "amount": 0.25, "unit": "oz" },
+    { "name": "Club soda", "amount": 1, "unit": "splash" },
+    { "name": "Beer", "amount": 6, "unit": "oz", "note": "Miller High Life" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the first 3 ingredients to an ice-filled glass, then stir to combine.",
+    "Splash with soda water and top with Miller High Life.",
+    "Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Dehydrated orange wheel or orange peel/wheel",
+  "tastingNotes": ["Bitter", "Citrusy"],
+  "tags": ["Aperitivo"],
+  "attributions": [
+    { "role": "Created by", "name": "Cara Mahon" },
+    { "role": "Bar", "name": "5 and Dime" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/hotel-valentine-negroni-sbagliato-riff/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hotel-valentine/data.json" }
+}

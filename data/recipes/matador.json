@@ -1,0 +1,20 @@
+{
+  "name": "Matador",
+  "description": "One of two historic Matador cocktail recipe that have inspired a number of modern riffs, this is Café Royal's equal parts concoction.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 22.5, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/cafe-royals-matador/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/matador/data.json" }
+}

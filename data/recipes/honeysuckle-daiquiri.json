@@ -1,0 +1,25 @@
+{
+  "name": "Honeysuckle Daiquiri",
+  "description": "Adapted from a recipe in David A. Embury’s 1948 book The Fine Art of Mixing Drinks, this Daiquiri uses honey syrup in place of sugar and pairs light gold rum with fresh lemon and orange juices.",
+  "ingredients": [
+    { "name": "Brown Rum", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 20, "unit": "ml" },
+    { "name": "Orange juice", "amount": 15, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 20, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Chill a coupe glass and prepare a mint leaf or an in-season honeysuckle flower.",
+    "Shake the rum, lemon juice, orange juice, and honey syrup with ice.",
+    "Fine-strain into the chilled coupe.",
+    "Float the mint leaf on the drink or clip the honeysuckle flower to the rim."
+  ],
+  "glass": "Coupe",
+  "garnish": "Mint leaf floated on the drink, or an in-season honeysuckle flower clipped to the rim",
+  "tastingNotes": ["Citrusy", "Sweet", "Floral"],
+  "tags": ["Refreshing", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "David A. Embury" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/honeysuckle-daiquiri/data.json" }
+}

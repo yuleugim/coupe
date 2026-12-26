@@ -1,0 +1,28 @@
+{
+  "name": "Killer Cocktail",
+  "description": "Adapted from a recipe by Tess Posthumus that won the 2013 international Disaronno Mixing Star finals, this Jaws-inspired cocktail combines amaretto, gin, red bitter liqueur, passion fruit syrup and fresh lemon juice, served over crushed ice.",
+  "ingredients": [
+    { "name": "Amaretto", "amount": 45, "unit": "ml" },
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 10, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 10, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill an Old-fashioned glass.",
+    "Cut a lemon zest twist into a shark-fin shape.",
+    "Shake all ingredients with ice.",
+    "Strain into the glass filled with crushed ice.",
+    "Express the lemon zest over the cocktail and place it as garnish.",
+    "Add drops of cranberry bitters or grenadine to the lemon twist for a bloody shark-attack effect."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Shark-fin-shaped lemon zest twist with drops of cranberry bitters or grenadine",
+  "tastingNotes": ["Citrusy", "Sweet", "Bitter", "Fruity"],
+  "attributions": [
+    { "role": "Created by", "name": "Tess Posthumus" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/killer-cocktail/data.json" }
+}

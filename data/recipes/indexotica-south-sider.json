@@ -1,0 +1,26 @@
+{
+  "name": "South Sider",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 12 Year", "amount": 2, "unit": "oz" },
+    { "name": "Champagne", "amount": 0.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Champagne with ice until cold.",
+    "Strain into a coupe.",
+    "Top with the Champagne."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "1 orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 227" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/south-sider.json", "generatedSteps": true }
+}

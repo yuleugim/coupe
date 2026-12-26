@@ -1,0 +1,27 @@
+{
+  "name": "Don's Beach Planter",
+  "ingredients": [
+    { "name": "Pastis", "variant": "Pernod", "amount": 6, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 0.25, "unit": "oz" },
+    { "name": "Brandy", "variant": "Christian Brothers Brandy", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a pilsner glass."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Don the Beachcomber", "location": "Hollywood, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dons-beach-planter.json", "generatedSteps": true }
+}

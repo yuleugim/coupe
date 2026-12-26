@@ -82,6 +82,9 @@ export function RecipeArticle({
         <p>{source.attribution}</p>
         {/* Bar Assistant's only says how Coupe got the data, which its license doesn't ask for. */}
         {source.id !== "bar-assistant-data" && <p>{source.reuseNote}</p>}
+        {source.changes?.map(({ date, what }, index) => (
+          <p key={index}>Changed by Coupe on {date}: {what}</p>
+        ))}
       </section>
     </article>
   );

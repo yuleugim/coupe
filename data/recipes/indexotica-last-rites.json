@@ -1,0 +1,24 @@
+{
+  "name": "Last Rites",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a highball glass."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Mariano Licudine" },
+    { "role": "Bar", "name": "Mai-Kai", "location": "Fort Lauderdale, FL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=2XDFzrL9epQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/last-rites.json", "generatedSteps": true }
+}

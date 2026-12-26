@@ -1,0 +1,26 @@
+{
+  "name": "Ramos Gin Fizz",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Orange Flower Water", "amount": 6, "unit": "drop" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 150" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/ramos-gin-fizz.json", "generatedSteps": true }
+}

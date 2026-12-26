@@ -1,0 +1,24 @@
+{
+  "name": "Tribute to Palm Trees Attack",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine everything except the seltzer in a shaker with ice.",
+    "Shake and strain into a collins glass with ice cubes.",
+    "Top with the seltzer.",
+    "Garnish with pineapple fronds."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Pineapple fronds",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=30W5tJYEOhQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/tribute-to-palm-trees-attack.json" }
+}

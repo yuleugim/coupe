@@ -1,0 +1,22 @@
+{
+  "name": "Drunk Uncle",
+  "description": "Drunk Uncle is a cocktail inspired by a negroni, specifically a scotch negroni, with bold, strong bitter-sweet and boozy taste profile. Although in my mind it has left the true negroni specs in order to explore a more inventive and just as delicious direction.\n\nAs you probably guessed base spirit of this cocktail is a scotch, in this particular case smoky and funky Islay scotch takes the centre stage. It is then paired with Cynar, a bitter-sweet artichoke liqueur with deep flavours balanced by the subtle vegetal and herbal notes. For me it plays incredibly well with Islay scotch, probably even better than Campari would. Addition of bianco vermouth brings a touch more sweetness and delicate herbaceousness to the mix binding the cocktail into a delicious whole. Last, but not least, grapefruit peel serves not only as an eye-catching garnish, but also expands the aromatic dimension of the cocktail, giving it a light, fresh citrusy touch.\n\nAll in all, Drunk Uncle is my kind of negroni, dark, bold and full of amazing flavour. I might be partial here, since I love Cynar, but for me there is no better negroni variation for these cold and dark winter evenings.",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Cynar", "amount": 22.5, "unit": "ml" },
+    { "name": "Vermouth Bianco", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all of the ingredients in a mixing glass.",
+    "Add ice and stir for 30-45 sec. or approx. 60 revolutions.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a twist of grapefruit.",
+  "tastingNotes": ["Smoky", "Bitter", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/drunk-uncle" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/drunk-uncle/data.json" }
+}

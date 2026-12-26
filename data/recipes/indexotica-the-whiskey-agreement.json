@@ -1,0 +1,28 @@
+{
+  "name": "The Whiskey Agreement",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "tsp" },
+    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad 114 Proof Bourbon", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Tyrconnell Single Malt", "amount": 0.5, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Highland Park 12 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Japanese Whiskey", "variant": "Hibiki Japanese Harmony", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist; lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/the-whiskey-agreement.json", "generatedSteps": true }
+}

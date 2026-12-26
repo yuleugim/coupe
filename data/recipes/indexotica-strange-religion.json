@@ -1,0 +1,27 @@
+{
+  "name": "Strange Religion",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Mango brandy", "variant": "Rhine Hall Mango Brandy", "amount": 1, "unit": "tsp" },
+    { "name": "Lychee liqueur", "variant": "Giffard Lichi Li", "amount": 0.25, "unit": "oz" },
+    { "name": "Umeshu", "variant": "Tozai Blossom of Peace", "amount": 1.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Monkey 47 Schwarzwald Dry Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Umeboshi plum",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 267" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/strange-religion.json", "generatedSteps": true }
+}

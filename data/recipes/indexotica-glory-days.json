@@ -1,0 +1,28 @@
+{
+  "name": "Glory Days",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves" },
+    { "name": "Birch extract", "variant": "Terra Spice Birch Extract", "amount": 2, "unit": "drop" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Oloroso", "variant": "Lustau Oloroso Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet and Tempus Fugit crème de banane",
+  "attributions": [
+    { "role": "Created by", "name": "Jarred Weigand" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 217" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/glory-days.json", "generatedSteps": true }
+}

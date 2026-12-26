@@ -1,0 +1,26 @@
+{
+  "name": "Mr. Hoy's Manhattan",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 3, "unit": "spray" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 3, "unit": "drop" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "tsp" },
+    { "name": "Amaro Lucano", "amount": 0.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2.25, "unit": "oz", "note": "Infused with pineapple" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 141" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/08_Expansion - Stirred - Martini and Manhattan/mr-hoys-manhattan.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Blinker",
+  "description": "Calling on a full ounce of grenadine to complement the grapefruit juice and rye base, this cocktail recipe is potent but refreshing.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 3, "unit": "oz" },
+    { "name": "Grenadine Syrup", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients except the grapefruit twist in a cocktail shaker filled with ice and shake until chilled, about 15 seconds.",
+    "Strain into a chilled coupe.",
+    "Twist a piece of grapefruit zest over the drink and drop into the glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "grapefruit twist",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/blinker/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blinker/data.json" }
+}

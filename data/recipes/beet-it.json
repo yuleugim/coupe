@@ -1,0 +1,29 @@
+{
+  "name": "Beet It",
+  "description": "According to Chris D'Apice, beverage director of San Diego's Books &amp; Records, this mezcal beet cocktail drinks like an earthy, vegetal Margarita. Garnishing the cocktail with drops of olive oil enhances its savory character while also giving it a velvety mouthfeel.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 60, "unit": "ml" },
+    { "name": "Beet juice", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all of the ingredients into a shaker.",
+    "Add ice, give it a good shake and strain.",
+    "Serve up, into a coupe or martini glass.",
+    "Top with drops of olive oil.",
+    "*Note:** No prebottled beet juice will live up to freshly juiced beets. If you don't have your own juicer at home, the best option is to swing by your local fresh juice shop and have them make you a fresh batch. A 16-oz. to-go cup will make 16 cocktails. Natural grocery stores carry decent bottled beet juice, but they generally add acid in the form of lemon juice and citric acid as a preservative, in which case you can pull back on the amount of lime juice to keep the cocktail balanced."
+  ],
+  "glass": "Coupe",
+  "garnish": "Drops of olive oil",
+  "tastingNotes": ["Smoky", "Savory", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Chris D'Apice" },
+    { "role": "Bar", "name": "Books & Records" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/beet-it-a-mezcal-beet-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/beet-it/data.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Giving Basil",
+  "description": "Gabe Fountain, lead bartender of Oklahoma City's The Jones Assembly, took the classic Gimlet, added an herbaceous complexity with Italicus liqueur and basil, then rounded out the flavors and texture with pistachio orgeat for an irresistibly smooth sipper.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Basil", "amount": 4, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice.",
+    "Shake, then double strain into a chilled glass.",
+    "Spritz with the vanilla tincture, then garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Small basil leaf or dried basil blossom",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/giving-basil-from-the-jones-assembly/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/giving-basil/data.json" }
+}

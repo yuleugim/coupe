@@ -1,0 +1,25 @@
+{
+  "name": "Caribbean Shrub",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Strawberry-Balsamic Gastrique", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over crushed ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Half a strawberry",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 170" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/caribbean-shrub.json", "generatedSteps": true }
+}

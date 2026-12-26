@@ -1,0 +1,26 @@
+{
+  "name": "Strawberry Roan",
+  "description": "“Strawberries and herbs are a classic flavor pair, shown here in a slightly different way,” says Brian Downing, the owner, operator, and lead bartender of Louisville whiskey bar The Silver Dollar. The sweet, juicy notes of strawberry soda balance well with the spice of rye whiskey in this playful highball named for a Marty Robbins song. “I wanted something crushable to enjoy out on our patio, and this hits the spot.\"",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz", "note": "The Silver Dollar suggests Brucato Chaparral or green Chartreuse" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "1:1" },
+    { "name": "Strawberry soda", "amount": 4, "unit": "oz", "note": "The Silver Dollar uses Jarritos" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the first 4 ingredients to a shaker and shake with ice.",
+    "Strain into an ice-filled glass and top with strawberry soda.",
+    "Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Strawberry and mint sprig",
+  "tastingNotes": ["Fruity", "Citrusy", "Herbal"],
+  "tags": ["Refreshing"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/strawberry-roan-whiskey-highball/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/strawberry-roan/data.json" }
+}

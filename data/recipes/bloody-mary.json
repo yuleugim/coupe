@@ -1,0 +1,26 @@
+{
+  "name": "Bloody Mary",
+  "description": "If requested served with ice, pour into highball glass.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 45, "unit": "ml" },
+    { "name": "Tomato juice", "amount": 90, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Worcestershire Sauce", "amount": 2, "unit": "dashes" },
+    { "name": "Hot sauce", "variant": "Tabasco", "amount": 1, "unit": "dash" },
+    { "name": "Pepper", "amount": 1, "unit": "pinch" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Stir gently all the ingredients in a mixing glass with ice, pour into rocks glass."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Celery, Lemon Wedge (Optional)",
+  "tastingNotes": ["Savory"],
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/bloody-mary/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloody-mary/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Coffee Negroni",
+  "description": "It’s commonly been said that the only thing better than a Negroni is a Coffee Negroni. And considering the drink is an equal part mix of Coffee Liqueur, Campari & Gin, we’ve got to agree.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients in an ice-filled mixing glass, then strain into an ice-filled rocks glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Coffee"],
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "cocktailsdistilled.com", "url": "https://cocktailsdistilled.com/recipe/coffee-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/coffee-negroni/data.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Elder Fashioned",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "tsp", "note": "60 brix" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients over ice.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Garnish with an expressed orange oil and orange peel."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Expressed orange oil and orange peel",
+  "attributions": [
+    { "role": "Created by", "name": "Simon Difford" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=yqrQJO1brcM&t=432s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/elder-fashioned.json" }
+}

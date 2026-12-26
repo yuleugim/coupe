@@ -1,0 +1,26 @@
+{
+  "name": "100 Year Old Cigar",
+  "description": "A stirred, spirit-forward rum cocktail with herbal liqueurs, peated whisky and an absinthe rinse, described as cigar-like and suited to late-night sipping. Created by Maks Pazuniak, it was first published in Brooklyn Bartender in 2016.",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 2.5, "unit": "ml" },
+    { "name": "Brown Rum", "amount": 50, "unit": "ml", "note": "Aged 6–10 years" },
+    { "name": "Bénédictine", "amount": 15, "unit": "ml" },
+    { "name": "Cynar", "amount": 15, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Select and pre-chill a coupe glass.",
+    "Rinse the chilled glass with absinthe, swirling to coat, and discard the excess.",
+    "Stir the remaining ingredients with ice.",
+    "Strain into the absinthe-rinsed glass and serve without garnish."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Herbal", "Bitter", "Smoky"],
+  "attributions": [
+    { "role": "Created by", "name": "Maksym Pazuniak" },
+    { "role": "Bar", "name": "Counting Room" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/100-year-old-cigar/data.json" }
+}

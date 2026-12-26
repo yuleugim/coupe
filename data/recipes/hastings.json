@@ -1,0 +1,27 @@
+{
+  "name": "Hastings",
+  "description": "Created by Adam Manning for an apple-themed Mixology Monday event in 2014, the Hastings is a Scotch variation of the Norman Conquest. It combines orange, apple, and Scotch aromas with grape, honey, and herbal flavors and a lightly smoky finish.",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Drambuie", "amount": 1, "unit": "tsp" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Smoky", "Fruity", "Herbal"],
+  "attributions": [
+    { "role": "Created by", "name": "Adam Manning" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2024/03/hastings.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hastings/data.json" }
+}

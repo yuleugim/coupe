@@ -1,0 +1,28 @@
+{
+  "name": "Low Tide Shredder",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 60, "unit": "ml" },
+    { "name": "Cream of Coconut", "amount": 100, "unit": "ml" },
+    { "name": "Coconut milk", "amount": 100, "unit": "ml" },
+    { "name": "Orange juice", "amount": 300, "unit": "ml" },
+    { "name": "Allspice dram", "amount": 50, "unit": "ml" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 100, "unit": "ml" },
+    { "name": "Fino", "sourceName": "Sherry (Fino)", "amount": 100, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Preparation: Add all ingredients to a large container and stir well to fully combine.",
+    "Strain through a double layer of cheesecloth to remove pulp and excess solids, then bottle and store in the fridge",
+    "To serve: Pour 4 oz into a highball glass filled with ice",
+    "Top with 2 oz sparkling water",
+    "Garnish with a lime wheel"
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "servings": 4,
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=w0btcRZuQ4k" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/low-tide-shredder.json" }
+}

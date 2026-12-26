@@ -1,0 +1,26 @@
+{
+  "name": "Ron Coco",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Citric Acid Solution", "amount": 0.3, "unit": "gram" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Coconut water", "amount": 4, "unit": "oz" },
+    { "name": "Oloroso", "sourceName": "Sherry (Oloroso)", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wedge",
+  "attributions": [
+    { "role": "Created by", "name": "George Nunez" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 187" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/ron-coco.json", "generatedSteps": true }
+}

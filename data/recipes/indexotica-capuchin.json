@@ -1,0 +1,26 @@
+{
+  "name": "Capuchin",
+  "ingredients": [
+    { "name": "Kümmel", "amount": 0.5, "unit": "tsp" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 1, "unit": "tsp" },
+    { "name": "Aquavit", "variant": "Linie Aquavit", "amount": 0.5, "unit": "oz" },
+    { "name": "Punt e Mes", "amount": 0.75, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Monkey Shoulder Blended Scotch", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/capuchin.json", "generatedSteps": true }
+}

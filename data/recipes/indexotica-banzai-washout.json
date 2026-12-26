@@ -1,0 +1,27 @@
+{
+  "name": "Banzai Washout",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Caffo Amaretto", "amount": 0.25, "unit": "oz" },
+    { "name": "Blue Curaçao", "variant": "Giffard Blue Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Spring44", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a goblet over crushed ice."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Campari-infused toasted coconut flakes",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 273" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/banzai-washout.json", "generatedSteps": true }
+}

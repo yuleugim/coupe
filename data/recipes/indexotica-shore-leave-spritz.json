@@ -1,0 +1,24 @@
+{
+  "name": "Shore Leave Spritz",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "tsp" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Club soda in a wine glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=McWQfePozW0&t=104s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/shore-leave-spritz.json", "generatedSteps": true }
+}

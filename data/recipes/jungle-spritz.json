@@ -1,0 +1,23 @@
+{
+  "name": "Jungle Spritz",
+  "description": "A refreshing apertivo inspired by the classic tiki drink, the Jungle Bird.",
+  "ingredients": [
+    { "name": "Prosecco", "amount": 90, "unit": "ml" },
+    { "name": "Campari", "amount": 45, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" },
+    { "name": "Pineapple juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add all ingredients except soda to a glass filled with ice",
+    "Stir to combine and top with soda"
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Lime wedge and pineapple leaves",
+  "tags": ["Spritz"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/jungle-spritz" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jungle-spritz/data.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "French Pearl",
+  "description": "This refreshing, elegant libation is a tribute to the Beaux-Arts Neoclassical architectural movement of the late 1800s in France, an era in which sipping pastis was quite fashionable. The “pearl” refers to the visual opacity of the drink, an effect referred to as “louching,” which naturally occurs when any anise-flavored liqueur or spirit meets water.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 1, "unit": "sprig" },
+    { "name": "Absinthe", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the lime juice, cane syrup, and mint sprig in a cocktail shaker.",
+    "Muddle the ingredients.",
+    "Next, add the Pernod and gin.",
+    "Fill the shaker to the top with ice and shake well.",
+    "Double strain into a chilled cocktail glass."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lime and mint for garnish",
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-pearl-2/data.json" }
+}

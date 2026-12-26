@@ -1,0 +1,28 @@
+{
+  "name": "Minoan",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp", "note": "66 brix" },
+    { "name": "Olive brine", "amount": 1, "unit": "tsp" },
+    { "name": "Olive oil", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime punch syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 0.25, "unit": "oz" },
+    { "name": "Manzanilla sherry", "variant": "Hidalgo \"La Gitana\" Manzanilla Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Egg White", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 159" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/minoan.json", "generatedSteps": true }
+}

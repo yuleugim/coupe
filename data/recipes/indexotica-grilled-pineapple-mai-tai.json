@@ -1,0 +1,28 @@
+{
+  "name": "Grilled Pineapple Mai Tai",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Grill the pineapple before juicing, then acid adjust the pineapple juice.",
+    "Smoke the pineapple rum before use.",
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake and strain into an old fashioned glass with crushed ice.",
+    "Garnish with a pineapple wedge, pineapple fronds, and a charred cinnamon stick."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge, pineapple fronds, and charred cinnamon stick",
+  "attributions": [
+    { "role": "Adapted by", "name": "Andy Boimila" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=WLpRb1kGGQ8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/grilled-pineapple-mai-tai.json" }
+}

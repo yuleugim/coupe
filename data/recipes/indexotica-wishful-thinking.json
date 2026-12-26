@@ -1,0 +1,26 @@
+{
+  "name": "Wishful Thinking",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Absinthe", "amount": 3, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 1, "unit": "oz" },
+    { "name": "Sloe Gin", "variant": "Hayman's sloe gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Julia McKinley" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 101" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/wishful-thinking.json", "generatedSteps": true }
+}

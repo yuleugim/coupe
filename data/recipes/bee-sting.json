@@ -1,0 +1,28 @@
+{
+  "name": "Bee Sting",
+  "description": "Scotch, honey and herbal liqueurs come together in this unconventional drink from bartender Jonathan Pogash.",
+  "ingredients": [
+    { "name": "Honey liqueur", "amount": 30, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 7.5, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "ml" },
+    { "name": "Peychauds Bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the Bärenjäger, Laphroaig, Fernet-Branca, egg white and tangerine juice into a shaker and vigorously dry-shake (without ice).",
+    "Fill with ice and shake again until well-chilled.",
+    "Double-strain into an Old Fashioned glass filled with fresh ice.",
+    "Top with the bitters."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Smoky", "Sweet", "Bitter", "Herbal"],
+  "attributions": [
+    { "role": "Created by", "name": "Jonathan Pogash" }
+  ],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/the-bee-sting/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bee-sting/data.json" }
+}

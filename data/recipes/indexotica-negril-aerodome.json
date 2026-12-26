@@ -1,0 +1,23 @@
+{
+  "name": "Negril Aerodome",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Grapefruit bitters", "variant": "Bittermens Hopped Grapefruit Bitters", "amount": 3, "unit": "dash" },
+    { "name": "Amaro di Angostura", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve The Forgotten Cask", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=0ZHwVXyY2b4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/negril-aerodome.json", "generatedSteps": true }
+}

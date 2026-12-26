@@ -1,0 +1,27 @@
+{
+  "name": "Widow’s Kiss",
+  "description": "Apple brandy, Cognac, Bénédictine, yellow Chartreuse and Angostura bitters come together in this reimagined classic cocktail recipe.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 1, "unit": "oz", "note": "preferably Republic Restoratives Chapman's Apple Brandy" },
+    { "name": "Cognac", "amount": 0.75, "unit": "oz", "note": "preferably Remy Martin" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Add ice and stir to chill.",
+    "Strain into a chilled Nick & Nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Fruity", "Herbal", "Sweet", "Spicy"],
+  "tags": ["Complex", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Deke Dunne" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/deke-dunnes-widows-kiss/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/widows-kiss/data.json" }
+}

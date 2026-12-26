@@ -1,0 +1,24 @@
+{
+  "name": "Grand Army’s Amaretto Sour",
+  "description": "This Amaretto Sour cocktail recipe from New York bar Grand Army combines Campari, amaretto, lemon juice and an egg white.",
+  "ingredients": [
+    { "name": "Amaretto", "amount": 2, "unit": "oz", "note": "preferably Lazzaroni" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 0.25, "unit": "oz" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine ingredients in a cocktail shaker and dry-shake without ice.",
+    "Add ice and shake again until chilled.",
+    "Strain into a rocks glass.",
+    "Express an orange twist over the drink, then discard."
+  ],
+  "glass": "Lowball",
+  "garnish": "orange twist (expressed and discarded)",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/grand-armys-amaretto-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grand-armys-amaretto-sour/data.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Maria Mole",
+  "description": "The Maria Mole is a cocktail recipe from Brazil that combines Cognac or other brandies and bianco vermouth in a stirred drink.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 1.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "amount": 1.25, "unit": "oz", "note": "preferably Martini Bianco" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a mixing glass with ice, stir both ingredients to chill and dilute the mixture.",
+    "Strain into your desired glass. If using a cocktail glass, chill it beforehand; if serving in a lowball glass, add one large ice cube.",
+    "Finish with an orange twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "orange twist",
+  "tastingNotes": ["Herbal", "Sweet", "Fruity", "Floral"],
+  "attributions": [
+    { "role": "Created by", "name": "Diogo Sevilio" },
+    { "role": "Bar", "name": "Pindura Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/maria-mole/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/maria-mole/data.json" }
+}

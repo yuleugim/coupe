@@ -1,0 +1,25 @@
+{
+  "name": "Upstate Manhattan",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 1, "unit": "dash" },
+    { "name": "Apple cider syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice and strain into a chilled Nick & Nora glass.",
+    "Garnish with apple slices."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Apple slices",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=AJg4Lva1yK8&t=472s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/upstate-manhattan.json" }
+}

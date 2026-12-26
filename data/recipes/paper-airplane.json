@@ -1,0 +1,20 @@
+{
+  "name": "Paper Airplane",
+  "description": "Mezcal riff on the classic Paper Airplane cocktail",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 22.5, "unit": "ml" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Build all ingredients in cocktail shaker. Shake vigorously with ice. Strain up into coupe or Nick and Nora glass and finish with lime zest."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "lime zest",
+  "references": [
+    { "type": "Website", "title": "ilegalmezcal.com", "url": "https://www.ilegalmezcal.com/paper-airplane/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/paper-airplane/data.json" }
+}

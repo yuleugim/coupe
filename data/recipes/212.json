@@ -1,0 +1,25 @@
+{
+  "name": "212",
+  "description": "The 212 is a delectable cocktail in a big, beautiful, reddish-pink package. It’s a simple summer diddy that wins hearts with a kiss of bitterness and a big splash of earthy fruit. The recipe was originally conceived by Aisha Sharpe and Willy Shine of the cocktail consultancy Contemporary Cocktails, who created menus and drinks for NYC hot spots. It later found its way into the fabulous PDT Cocktail Book, and a wider distribution of eyes and tongues. The name is both a reference to Manhattan’s most popular area code as well as the ratios in the drink, which if you ask us, is pretty freaking clever.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 60, "unit": "ml" },
+    { "name": "Aperol", "amount": 30, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 60, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a shaker and shake",
+    "Double strain into large, chilled glass filled with ice.",
+    "Optionally top with soda."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "grapefruit peel or orange peel for garnish",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/212-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/212/data.json" }
+}

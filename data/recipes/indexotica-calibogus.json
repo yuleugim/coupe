@@ -1,0 +1,26 @@
+{
+  "name": "Calibogus",
+  "ingredients": [
+    { "name": "Spruce beer soda extract", "amount": 1, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Molasses syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Stone pine liqueur", "variant": "Zirbenz Stone Pine Liqueur of the Alps", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1.25, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 167" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/calibogus.json", "generatedSteps": true }
+}

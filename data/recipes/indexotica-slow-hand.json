@@ -1,0 +1,28 @@
+{
+  "name": "Slow Hand",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Caffo Amaretto", "amount": 0.5, "unit": "tsp" },
+    { "name": "Oloroso", "variant": "El Maestro Sierra 15 Year Oloroso Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Brugal 1888", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Paul Beau Hors d'Age", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Piece of peanut brittle",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 279" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/slow-hand.json", "generatedSteps": true }
+}

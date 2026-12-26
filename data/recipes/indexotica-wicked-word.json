@@ -1,0 +1,21 @@
+{
+  "name": "Wicked Word",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 1, "unit": "oz" },
+    { "name": "Sambuca", "variant": "Romana Black Sambuca", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake ingredients excluding the Sambuca",
+    "Set Sambuca aflame, then drop into glass"
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=i67-17-CZCQ&t=125s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=6Ic0zmBpUQw&t=248s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/wicked-word.json" }
+}

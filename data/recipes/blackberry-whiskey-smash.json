@@ -1,0 +1,27 @@
+{
+  "name": "Blackberry Whiskey Smash",
+  "description": "Fruit-forward without being too sweet. A perfect spring and early summer drink.",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Blackberries", "amount": 4, "unit": "whole" },
+    { "name": "Mint", "amount": 1, "unit": "sprig" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle berries, mint, and syrup in a mixing tin",
+    "Add lemon juice, whiskey and ice",
+    "Shake until chilled",
+    "Double strain over crushed ice into a rocks glass"
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Mint Blackberries",
+  "tastingNotes": ["Fruity", "Sweet"],
+  "tags": ["Smash"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/blackberry-whiskey-smash" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blackberry-whiskey-smash/data.json" }
+}

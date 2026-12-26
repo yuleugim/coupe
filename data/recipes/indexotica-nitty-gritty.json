@@ -1,0 +1,28 @@
+{
+  "name": "Nitty-Gritty",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Apple bitters", "variant": "Bar Code Baked Apple Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Pear liqueur", "variant": "Rothman & Winter Orchard Pear Liqueur", "amount": 0.5, "unit": "tsp" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Espadin Especial Mezcal", "amount": 1.5, "unit": "oz" },
+    { "name": "Manzanilla sherry", "variant": "La Cigarrera Manzanilla Sherry", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 192" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/nitty-gritty.json", "generatedSteps": true }
+}

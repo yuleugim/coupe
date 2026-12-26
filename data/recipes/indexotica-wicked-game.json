@@ -1,0 +1,28 @@
+{
+  "name": "Wicked Game",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 3, "unit": "slice", "note": "Sliced; Muddled" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Williams Pear Brandy", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Absinthe", "variant": "Absentroux", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Cucumber.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cucumber slice",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 207" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/wicked-game.json", "generatedSteps": true }
+}

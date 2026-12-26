@@ -1,24 +1,20 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const { iceKinds } = require("./ice.cjs");
+const { iceKinds } = require("./recipe-files.cjs");
 const { noteNames } = require("./tasting-notes.cjs");
 
 const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) =>
   JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
 
-// An update is checked in its own folder before it replaces src/data.
-const dataDirIndex = process.argv.indexOf("--data-dir");
-const dataDir = dataDirIndex === -1 ? "src/data" : process.argv[dataDirIndex + 1];
-const readGenerated = (name) =>
-  JSON.parse(fs.readFileSync(path.resolve(root, dataDir, name), "utf8"));
+const readGenerated = (name) => readJson(path.join("src/data", name));
 
 const catalog = readGenerated("cocktails.json");
 const ingredientCatalog = readGenerated("ingredients.json");
 const ingredientRecipes = readGenerated("ingredient-recipes.json").recipes;
 const fixtures = readJson("tests/cocktail-validation-fixtures.json");
-const audit = readJson("src/data/cocktail-source-audit.json");
+const audit = readJson("data/source-review.json");
 // Water and ice, which never count as missing (see src/lib/alwaysAvailable.ts).
 const alwaysAvailable = new Set(readJson("src/lib/always-available.json"));
 const errors = [];
@@ -119,7 +115,7 @@ for (const recipe of catalog.recipes) {
   check(source && typeof source.reuseNote === "string" && source.reuseNote.length > 0, `recipe reuse note missing: ${recipe.id}`);
 }
 
-const licenseNoticePath = path.join(root, "src/data/bar-assistant-LICENSE.txt");
+const licenseNoticePath = path.join(root, "data/bar-assistant-LICENSE.txt");
 const licenseNotice = fs.readFileSync(licenseNoticePath, "utf8");
 check(licenseNotice.includes("Copyright (c) 2026 Bar Assistant"), "Bar Assistant copyright notice missing");
 check(licenseNotice.includes("Permission is hereby granted"), "Bar Assistant permission notice missing");
@@ -129,11 +125,6 @@ check(
   fs.readFileSync(path.join(root, "LICENSE"), "utf8").includes("GNU AFFERO GENERAL PUBLIC LICENSE"),
   "LICENSE must hold the GNU Affero General Public License that Indexotica requires"
 );
-
-for (const file of ["bar-assistant-source.json", "indexotica-source.json"]) {
-  const pin = readJson(`src/data/${file}`);
-  check(/^[0-9a-f]{40}$/.test(pin.commit), `${file}: commit must be a full 40-character hash`);
-}
 
 const isStringArray = (value) =>
   Array.isArray(value) && value.every((entry) => typeof entry === "string" && entry.length > 0);

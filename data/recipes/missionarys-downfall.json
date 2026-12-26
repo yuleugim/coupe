@@ -1,0 +1,26 @@
+{
+  "name": "Missionary’s Downfall",
+  "description": "Adapted from a recipe created in the late 1930s by Donn Beach at his Don The Beachcomber restaurant in Hollywood, California, USA.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 15, "unit": "leaves" },
+    { "name": "Peach liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients in a blender.",
+    "Blend for 10 seconds and serve in a snifter glass.",
+    "Garnish with a pineapple wedge, mint, powdered sugar and an orchid."
+  ],
+  "glass": "Hurricane",
+  "ice": "blended",
+  "garnish": "pineapple wedge, bouquet of fresh mint, powdered sugar and an orchid",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/scotty-schuders-missionarys-downfall/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/missionarys-downfall/data.json" }
+}

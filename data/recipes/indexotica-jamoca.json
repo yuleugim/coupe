@@ -1,0 +1,24 @@
+{
+  "name": "Jamoca",
+  "ingredients": [
+    { "name": "Coffee syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a pilsner glass."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Mariano Licudine" }
+  ],
+  "references": [
+    { "type": "Book", "title": "sippin-safari", "detail": "page 144" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/jamoca.json", "generatedSteps": true }
+}

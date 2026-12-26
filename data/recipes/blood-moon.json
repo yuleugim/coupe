@@ -1,0 +1,22 @@
+{
+  "name": "Blood Moon",
+  "description": "The Blood Moon cocktail recipe is just one example of Joe Campanale's ode to aperitivo, on the menu at Alta Linea.",
+  "ingredients": [
+    { "name": "Amaro", "amount": 2, "unit": "oz" },
+    { "name": "Tonic", "amount": 3, "unit": "oz", "note": "preferably Fever Tree" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 2, "unit": "drops" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in a wine glass over ice and garnish with a orange half-moon"
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "orange half moon.",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/blood-moon/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blood-moon/data.json" }
+}

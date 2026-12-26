@@ -1,0 +1,28 @@
+{
+  "name": "Bourbon Renewal",
+  "description": "This one was named after a band that my business partner, Tony Figoli was in a long time ago. I thought the name was absolutely brilliant, so I decided to do up a drink to commemorate the band – and my favorite spirit at the time.\n\nI think the creme de cassis really works well with the sour component of this drink, and who can beat American whiskey on a warm spring evening?",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Crème de cassis", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake ingredients with ice until cold.",
+    "Strain over fresh ice into an old-fashioned glass.",
+    "Garnish with a lemon wedge, or if in season, fresh currants."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lemon wedge, or if in season, fresh currants",
+  "tastingNotes": ["Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeffrey Morgenthaler" }
+  ],
+  "references": [
+    { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/bourbon-renewal/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bourbon-renewal/data.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "The Perfect BQE",
+  "description": "This cocktail recipe, inspired by the iconic New York highway, is made with equal parts dry and sweet vermouth.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 7.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass.",
+    "Add ice and stir until chilled.",
+    "Strain into a Nick & Nora glass.",
+    "Garnish with a cherry."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Luxardo cherry",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/perfect-bqe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-perfect-bqe/data.json" }
+}

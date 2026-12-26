@@ -1,0 +1,27 @@
+{
+  "name": "Our Man in Havana",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "tsp" },
+    { "name": "Orange Curaçao", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 5 Star", "amount": 1, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Byrrh Grand Quinquina", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass over ice."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Over ice cubes",
+  "garnish": "Spiraled lime twist",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Existing Conditions", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 106" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/our-man-in-havana.json", "generatedSteps": true }
+}

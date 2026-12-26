@@ -1,0 +1,28 @@
+{
+  "name": "Santa Cruz Royal Cobbler",
+  "ingredients": [
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 4, "unit": "whole" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Loganberry liqueur", "variant": "Clear Creek Loganberry liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a collins glass over crushed ice.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 85" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/santa-cruz-royal-cobbler.json", "generatedSteps": true }
+}

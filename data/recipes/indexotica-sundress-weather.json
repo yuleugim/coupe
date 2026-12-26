@@ -1,0 +1,26 @@
+{
+  "name": "Sundress Weather",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Aquavit", "amount": 0.5, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 1.5, "unit": "oz" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Chad Austin" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 270" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/sundress-weather.json", "generatedSteps": true }
+}

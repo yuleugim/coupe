@@ -1,0 +1,28 @@
+{
+  "name": "Three of a Kind",
+  "description": "At Bar Cleeta in Bentonville, Arkansas, the appeal of Italian flavors led to the creation of this simple combo. “Though assertively spirit-forward, the maraschino and Cocchi Americano provide a smooth, lush base for the London dry gin,” says partner and beverage director Weisi Basore. “It’s quickly become a guest and staff favorite, for its complexity and aperitivo vibes.\"",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 30, "unit": "ml", "note": "Bianco" },
+    { "name": "Maraschino", "amount": 30, "unit": "ml" },
+    { "name": "Grapefruit bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Stir all of the ingredients with ice",
+    "Strain into a glass filled with fresh ice"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Aperitivo"],
+  "attributions": [
+    { "role": "Created by", "name": "Weisi Basore" },
+    { "role": "Bar", "name": "Bar Cleeta" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/three-of-a-kind-from-bar-cleeta/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/three-of-a-kind/data.json" }
+}

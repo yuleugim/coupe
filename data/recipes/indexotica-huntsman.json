@@ -1,0 +1,26 @@
+{
+  "name": "Huntsman",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.5, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all liquid ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into a chilled coupe glass.",
+    "Express orange oil over the drink."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed orange oil",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=vECQyr3-Lyw&t=465s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/huntsman.json" }
+}

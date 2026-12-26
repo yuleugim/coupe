@@ -1,0 +1,24 @@
+{
+  "name": "Calypso",
+  "description": "Named for the ship belonging to French ocean explorer Jacques Cousteau, this tropical port cocktail—combining rum from Barbados, tawny Port from Portugal, and bergamot liqueur from Italy—showcases the fortified wine's summery side.",
+  "ingredients": [
+    { "name": "Barbados Rum", "amount": 1.5, "unit": "oz", "note": "Armani/Ristorante 5th Avenue uses Mount Gay Eclipse" },
+    { "name": "Tawny Port", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker, add ice, then shake vigorously. Double-strain into a rocks glass with a large cube, then garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Dried sage leaf",
+  "tastingNotes": ["Citrusy", "Tropical", "Fruity", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/calypso-tropical-port-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/calypso/data.json" }
+}

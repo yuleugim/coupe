@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bar-assistant-data",
+    "name": "Bar Assistant data",
+    "url": "https://github.com/bar-assistant/data/tree/v5/data/cocktails",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/bar-assistant/data/blob/v5/LICENSE",
+    "copyright": "Copyright (c) 2026 Bar Assistant",
+    "attribution": "Recipe data from Bar Assistant; original recipe sources are linked by each recipe.",
+    "reuseNote": "MIT-licensed JSON seed; images omitted.",
+    "licenseNoticeFile": "bar-assistant-LICENSE.txt",
+    "fileUrl": "https://github.com/bar-assistant/data/blob/v5/",
+    "recipeAttribution": "Recipe data from Bar Assistant (MIT).",
+    "recipeReuseNote": "Seeded from the v5 data; images omitted.",
+    "upstream": {
+      "repository": "https://github.com/bar-assistant/data",
+      "branch": "v5",
+      "forkedFrom": "5bad994720ebd6815b740d396a40885455ab115e",
+      "reviewedUpTo": "5bad994720ebd6815b740d396a40885455ab115e"
+    }
+  },
+  {
+    "id": "indexotica",
+    "name": "Indexotica",
+    "url": "https://github.com/sboudrias/cocktails/tree/main/packages/data/data/recipes",
+    "license": "AGPL-3.0",
+    "licenseUrl": "https://github.com/sboudrias/cocktails/blob/main/LICENSE",
+    "copyright": "Copyright (c) Simon Boudrias and Indexotica contributors",
+    "attribution": "Recipe data from Indexotica; the book, video or website behind each recipe is credited on it.",
+    "reuseNote": "AGPL-3.0 data, modified for Coupe: ingredients are matched to Coupe's names, and steps for book recipes are generated.",
+    "licenseNoticeFile": "LICENSE",
+    "fileUrl": "https://github.com/sboudrias/cocktails/blob/main/",
+    "recipeAttribution": "Recipe data from Indexotica (AGPL-3.0).",
+    "recipeReuseNote": "Ingredient names were matched to Coupe's.",
+    "upstream": {
+      "repository": "https://github.com/sboudrias/cocktails",
+      "branch": "main",
+      "forkedFrom": "0f1028af9cb6c944665ca052f1ef58914b087610",
+      "reviewedUpTo": "0f1028af9cb6c944665ca052f1ef58914b087610"
+    }
+  }
+]

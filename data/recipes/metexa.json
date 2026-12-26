@@ -1,0 +1,23 @@
+{
+  "name": "Metexa",
+  "description": "The Metexa is a tequila drink made with blanco tequila, Lillet and Swedish punsch. Here, Cocchi Americano swaps in for the Lillet.",
+  "ingredients": [
+    { "name": "Cocchi Aperitivo Americano", "amount": 45, "unit": "ml" },
+    { "name": "Tequila Blanco", "amount": 15, "unit": "ml" },
+    { "name": "Swedish punsch", "amount": 15, "unit": "ml" },
+    { "name": "Grapefruit", "amount": 1, "unit": "peel" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Stir with ice.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a grapefruit twist.",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/metexa/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/metexa/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Gram-Arita",
+  "description": "A Cadillac Margarita served at the Copper Room in Yucca Valley made with reposado tequila, Grand Marnier and lime juice.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Grand Marnier", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rim half of a glass with salt and set aside.",
+    "Combine first three ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into the prepared glass over ice.",
+    "Float Grand Marnier on top."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lime wheel",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Margarita"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gram-arita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gram-arita/data.json" }
+}

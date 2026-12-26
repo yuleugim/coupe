@@ -1,0 +1,27 @@
+{
+  "name": "Circe",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 0.5, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
+    { "name": "Manzanilla sherry", "sourceName": "Sherry (Manzanilla)", "amount": 0.75, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "3 grapes",
+  "attributions": [
+    { "role": "Created by", "name": "Channing Centeno" },
+    { "role": "Bar", "name": "Otis", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 138" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/circe.json", "generatedSteps": true }
+}

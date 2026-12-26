@@ -1,0 +1,30 @@
+{
+  "name": "The Bainbridge",
+  "description": "A shaken tiki-style drink combining aged rum and Amaro di Angostura with orgeat, lime juice, and pineapple juice. It is citrusy and fruity with nutty and bittersweet accents.",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro di Angostura", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "amount": 1, "unit": "oz", "note": "Bacardi 8" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Build the orgeat, lime juice, pineapple juice, Amaro di Angostura, and aged rum in a shaker.",
+    "Add ice and shake.",
+    "Pour the contents into a glass.",
+    "Top with more ice as needed.",
+    "Garnish with frond, mint, lime wheel, and cherry."
+  ],
+  "ice": "cubes",
+  "garnish": "Frond, mint, lime wheel, and cherry",
+  "tastingNotes": ["Nutty", "Citrusy", "Fruity", "Herbal"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Matt Pietrek" }
+  ],
+  "references": [
+    { "type": "Website", "title": "old.reddit.com", "url": "https://old.reddit.com/r/cocktails/comments/1xt98dv/the_bainbridge/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-bainbridge/data.json" }
+}

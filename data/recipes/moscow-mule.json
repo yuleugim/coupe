@@ -1,0 +1,21 @@
+{
+  "name": "Moscow Mule",
+  "description": "The Moscow Mule is a classic cocktail that gained popularity in the mid-20th century. It is known for its distinctive presentation in a copper mug and its refreshing combination of flavors.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "In a Mule Cup or rocks glass, combine the vodka and ginger beer. Add lime juice and gently stir to involve all ingredients."
+  ],
+  "glass": "Copper mug",
+  "ice": "cubes",
+  "garnish": "Garnish with a lime slice",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Mule"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/moscow-mule/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/moscow-mule/data.json" }
+}

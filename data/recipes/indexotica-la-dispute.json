@@ -1,0 +1,26 @@
+{
+  "name": "La Dispute",
+  "ingredients": [
+    { "name": "Génépy", "variant": "Dolin Génépy des Alpes", "amount": 1, "unit": "tsp" },
+    { "name": "Pineau des Charentes", "variant": "Jean-Luc Pasquet Pineau des Charentes", "amount": 0.5, "unit": "oz" },
+    { "name": "Sour apple liqueur", "variant": "Leopold Bros. New York Sour Apple", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Damoiseau VSOP Rhum", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Dupont Fine Reserve Calvados", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Dehydrated apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 258" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/la-dispute.json", "generatedSteps": true }
+}

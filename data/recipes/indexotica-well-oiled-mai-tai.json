@@ -1,0 +1,25 @@
+{
+  "name": "Well-Oiled Mai Tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Blended aged rum (Barbados)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake and strain into an old fashioned glass with crushed ice.",
+    "Garnish with a mint sprig and a spent lime shell."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and spent lime shell",
+  "attributions": [
+    { "role": "Created by", "name": "Craig Toone" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=r3QB4HvSJFs" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/well-oiled-mai-tai.json" }
+}

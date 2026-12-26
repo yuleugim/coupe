@@ -1,0 +1,22 @@
+{
+  "name": "Champs-Élysées",
+  "description": "A Sidecar riff named after the Parisian avenue, combining Cognac, herbal Chartreuse, lemon, rich sugar syrup and aromatic bitters. Its first known recipe appeared in Nina Toye and Arthur H. Adair's 1925 book Drinks—Long and Short.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 45, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 10, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 20, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a coupe glass and prepare a lemon zest twist.",
+    "Shake all ingredients with ice, omitting the chilled water if using wet ice.",
+    "Fine-strain into the chilled glass.",
+    "Express the lemon zest twist over the cocktail and use it as the garnish."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Lemon zest twist",
+  "tastingNotes": ["Citrusy", "Herbal", "Sweet"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/champs-elysees/data.json" }
+}

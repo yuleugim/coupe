@@ -1,0 +1,25 @@
+{
+  "name": "Strangers in Paradise",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "variant": "Macadamia nut orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Yola 1971 Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger liqueur", "variant": "Giffard Ginger of the Indies", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Coeur de Canne", "amount": 1, "unit": "oz" },
+    { "name": "Amaro", "variant": "Fernet Vallet", "amount": 0.125, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Amaro with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Float the Amaro on top."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Scored lime shell, fresh mint, 2 to 3 pineapple spears, and dehydrated pineapple wedge",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 95" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/strangers-in-paradise.json", "generatedSteps": true }
+}

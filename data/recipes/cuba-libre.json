@@ -1,0 +1,21 @@
+{
+  "name": "Cuba Libre",
+  "description": "The cocktail originated in the early 20th century in Cuba, after the country won independence in the Spanish–American War. It subsequently became popular across Cuba, the United States, and other countries. Its simple recipe and inexpensive, ubiquitous ingredients have made it one of the world's most-popular alcoholic drinks. Drink critics often consider the drink mediocre, but it has been noted for its historical significance.\n\nTraditionally, the cola ingredient is Coca-Cola (\"Coke\") and the alcohol is a light rum such as Bacardi; however, the drink may be made with various types of rums and cola brands, and lime juice may or may not be included.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 50, "unit": "ml" },
+    { "name": "Cola", "amount": 120, "unit": "ml" },
+    { "name": "Lime juice", "amount": 10, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a highball glass filled with ice."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with lime wedge.",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Summer"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/cuba-libre/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cuba-libre/data.json" }
+}

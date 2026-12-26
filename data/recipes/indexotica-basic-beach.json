@@ -1,0 +1,25 @@
+{
+  "name": "Basic Beach",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.75, "unit": "oz" },
+    { "name": "Melon liqueur", "variant": "Midori melon liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Don Q Cristal Rum", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over crushed ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Two banana chips",
+  "attributions": [
+    { "role": "Bar", "name": "Trailer Happiness", "location": "London, UK" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 260" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/basic-beach.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "La Siesta",
+  "ingredients": [
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Garnish with grapefruit zest"
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit zest",
+  "attributions": [
+    { "role": "Created by", "name": "Katie Stipe" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=e6ir4Wj4u9Q" },
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=lHhTXziSBIU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/la-siesta.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Phantom Mood",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Miracle Mile Chocolate Chili Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Amaretto", "variant": "Caffo Amaretto", "amount": 1, "unit": "tsp" },
+    { "name": "Pedro Ximénez", "variant": "González Byass Nectar Pedro Ximénez", "amount": 0.25, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Springbank 10 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "variant": "Torres 15 Year Brandy", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/phantom-mood.json", "generatedSteps": true }
+}

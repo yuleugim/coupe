@@ -1,0 +1,32 @@
+{
+  "name": "Scarlet Fog",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Fassionola", "variant": "Red Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 0.25, "unit": "oz" },
+    { "name": "Limoncello", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Hine Rare VSOP Cognac", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/15_Innovation - Liqueurs/scarlet-fog.json", "generatedSteps": true }
+}

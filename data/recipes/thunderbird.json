@@ -1,0 +1,28 @@
+{
+  "name": "Thunderbird",
+  "description": "At Philadelphia's Zahav, this gin fizz variation strikes an appealing balance between citrus-first refresher and creamy, sweet dessert drink.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Bluecoat" },
+    { "name": "Maraschino", "amount": 0.5, "unit": "oz", "note": "such as Luxardo" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "1:1" },
+    { "name": "Sugar", "amount": 0.5, "unit": "barspoon", "note": "Powdered" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients, except club soda, in a mixing tin and shake with ice.",
+    "Strain into a Collins glass over ice.",
+    "Top with club soda.",
+    "Garnish with orange wheel."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "orange wheel",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/thunderbird/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/thunderbird/data.json" }
+}

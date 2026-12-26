@@ -1,0 +1,27 @@
+{
+  "name": "Terra Firma",
+  "description": "A cocktail recipe for a Vieux Carré riff made with Japanese whisky, apple brandy, blanc vermouth, Bénédictine and Angostura bitters.",
+  "ingredients": [
+    { "name": "Japanese Whiskey", "amount": 0.75, "unit": "oz", "note": "such as Suntory Toki" },
+    { "name": "Apple Brandy", "amount": 0.75, "unit": "oz", "note": "such as Laird's Bonded Apple Brandy" },
+    { "name": "Vermouth Bianco", "amount": 0.75, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice cubes and strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "lemon twist",
+  "tastingNotes": ["Fruity", "Herbal", "Sweet", "Spicy"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeffrey Morgenthaler" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/terra-firma/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/terra-firma/data.json" }
+}

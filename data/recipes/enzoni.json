@@ -1,0 +1,23 @@
+{
+  "name": "Enzoni",
+  "description": "The Enzoni Cocktail is a true modern classic that will impress your guests! This gin-based drink is perfect for any occasion and is a fun and delicious take on some of your favorite classic cocktails!",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Grapes", "amount": 5, "unit": "whole" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle grapes, add ingredients, shake then double strain. Garnish with more green grapes on a cocktail pick."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Grapes on a pick",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/10cogce/enzoni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/enzoni/data.json" }
+}

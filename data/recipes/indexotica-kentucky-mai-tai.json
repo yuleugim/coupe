@@ -1,0 +1,28 @@
+{
+  "name": "Kentucky Mai Tai",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Evan Williams Black Label", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Nuestra Soledad Espadin Joven Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, cherry, and pineapple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Dan Sabo" },
+    { "role": "Bar", "name": "Pali Society", "location": "Los Angeles, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 133" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ve0A397FfA0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/kentucky-mai-tai.json", "generatedSteps": true }
+}

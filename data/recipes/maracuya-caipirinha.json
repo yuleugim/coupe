@@ -1,0 +1,28 @@
+{
+  "name": "Maracuya Caipirinha",
+  "description": "A little passion fruit and peach go a long way in this Caipirinha remix.",
+  "ingredients": [
+    { "name": "Cachaça", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit puree", "amount": 0.5, "unit": "oz", "substitutes": ["passionfruit syrup"] },
+    { "name": "Peach liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Absinthe", "amount": 4, "unit": "dash" },
+    { "name": "Lime", "amount": 2, "unit": "wheels" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in shaker with ice, shake vigorously to chill and pour contents into a rocks glass."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy", "Tropical", "Fruity", "Herbal"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Andrew Larson" },
+    { "role": "Bar", "name": "The Nolen Rooftop" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/maracuya-caipirinha/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/maracuya-caipirinha/data.json" }
+}

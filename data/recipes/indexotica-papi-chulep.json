@@ -1,0 +1,27 @@
+{
+  "name": "Papi Chulep",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 7, "unit": "leaves", "note": "Muddled" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Grand Marnier", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Chichicapa Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Calle 23 Blanco", "amount": 1.5, "unit": "oz", "note": "Infused with cacao nibs" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Mint.",
+    "Shake all the ingredients with ice.",
+    "Strain into a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Armstrong" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/papi-chulep.json", "generatedSteps": true }
+}

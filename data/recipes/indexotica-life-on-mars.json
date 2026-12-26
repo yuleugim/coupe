@@ -1,0 +1,26 @@
+{
+  "name": "Life on Mars",
+  "ingredients": [
+    { "name": "Miracle Mile Redeye Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Swedish punsch", "variant": "Kronan Swedish Punsch", "amount": 1, "unit": "tsp" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Ruby port", "variant": "Taylor Fladgate Ruby Port", "amount": 1, "unit": "oz" },
+    { "name": "Whiskey", "variant": "Barrell Dovetail", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Brandied cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 258" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/life-on-mars.json", "generatedSteps": true }
+}

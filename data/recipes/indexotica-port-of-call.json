@@ -1,0 +1,24 @@
+{
+  "name": "Port of Call",
+  "ingredients": [
+    { "name": "Tangerine juice", "amount": 6.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 10, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3.33, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "Hamilton Pimento Dram", "amount": 2.5, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 3.33, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 3.33, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 10, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 8,
+  "garnish": "Freshly grated lime zest and freshly grated nutmeg",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 153" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/port-of-call.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Man O' War",
+  "description": "A zingy, fruity, sweet-and-sour bourbon cocktail with triple sec, sweet vermouth and fresh lemon juice. It is said to be named after the celebrated American racehorse Man o' War, although its origins remain uncertain.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Orange Curaçao", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 2.5, "unit": "ml", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a coupe glass and prepare a lemon zest twist and skewered maraschino cherry.",
+    "Shake all ingredients with ice.",
+    "Fine strain into the chilled glass.",
+    "Express the lemon zest twist over the cocktail and discard it.",
+    "Garnish with the skewered maraschino cherry."
+  ],
+  "glass": "Coupe",
+  "garnish": "Skewered Luxardo maraschino cherry; lemon zest expressed and discarded",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/man-o-war/data.json" }
+}

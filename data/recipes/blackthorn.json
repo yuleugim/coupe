@@ -1,0 +1,22 @@
+{
+  "name": "Blackthorn",
+  "description": "With roots dating back to 19th-century New Orleans, the Blackthorn cocktail is one of the few classics to highlight Irish whiskey. Here's how they make it at Lazy Bird in Chicago.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients with ice, then strain into a glass filled with fresh ice, and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/blackthorn-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blackthorn/data.json" }
+}

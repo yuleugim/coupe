@@ -1,0 +1,25 @@
+{
+  "name": "Hedge Maze",
+  "description": "This cocktail recipe from San Francisco bar Stoa combines gin, blanc vermouth and green Chartreuse in a simple stirred drink.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz", "note": "such as St. George Spirits Terroir Gin" },
+    { "name": "Vermouth Bianco", "amount": 0.5, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice and stir until chilled and diluted.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Herbal", "Floral"],
+  "tags": ["Dry", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Yanni Kehagiaras" },
+    { "role": "Bar", "name": "Stoa" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/hedge-maze/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hedge-maze/data.json" }
+}

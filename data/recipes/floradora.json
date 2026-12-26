@@ -1,0 +1,24 @@
+{
+  "name": "Floradora",
+  "description": "A little spice and a burst of berry flavor - this highball is perfect for a sunny afternoon.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Raspberry Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Short shake all ingredients except soda water",
+    "Strain into a highball glass filled with ice",
+    "Top with soda water and stir."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "lime wedge or fresh raspberries",
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/fiery-ginger-syrup-recipes/products/floradora" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/floradora/data.json" }
+}

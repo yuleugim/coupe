@@ -1,0 +1,25 @@
+{
+  "name": "Industry Sour",
+  "description": "The Industry Sour was created by St. Louis bartender Ted Kilgore in 2011. By his own account, it was created for another industry person and the thought going into it was simply “what would happen if I put all my favorite things into one drink” usually this thought leads nowhere good but on this occasion it created a legendary drink.",
+  "ingredients": [
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a shaking tin.",
+    "Add ice.",
+    "Shake for 8-10 seconds.",
+    "Double strain into a chilled coupe.",
+    "Enjoy!"
+  ],
+  "glass": "Coupe",
+  "garnish": "Dehydrated Lime Wheel",
+  "tastingNotes": ["Herbal", "Citrusy", "Bitter"],
+  "references": [
+    { "type": "Website", "title": "theeducatedbarfly.com", "url": "https://www.theeducatedbarfly.com/industry-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/industry-sour/data.json" }
+}

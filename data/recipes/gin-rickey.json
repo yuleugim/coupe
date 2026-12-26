@@ -1,0 +1,29 @@
+{
+  "name": "Gin Rickey",
+  "description": "Andra \"AJ\" Johnson created this juicy, aromatic Gin Rickey cocktail recipe while consulting for a Mediterranean restaurant.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Green Hat" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Citrus-Basil Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with club soda.",
+    "Garnish with straw, lemon and lime ribbons and fresh basil."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "straw, lemon and lime ribbons, fresh basil",
+  "tastingNotes": ["Citrusy", "Herbal"],
+  "tags": ["Refreshing", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Andra Johnson" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/andra-aj-johnsons-gin-rickey/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-rickey/data.json" }
+}

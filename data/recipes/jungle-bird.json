@@ -1,0 +1,25 @@
+{
+  "name": "Jungle Bird",
+  "description": "A tiki cocktail lush with pineapple and lime - plus a hint of Campari's bitterness. The Jungle Bird took off first in 1978 at the Aviary Bar in Kuala Lumpur, but it wasn't until Beachbum Berry himself resurrected it in 2002 that it got back on the radar. This recipe perfectly employs our Pineapple Gum Syrup!",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 45, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 45, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker",
+    "Add a few pieces of ice and whip shake for 5 seconds",
+    "Strain into a glass filled with crushed ice"
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "Lime wedge and pineapple leaves",
+  "tags": ["Tiki", "Summer"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/products/jungle-bird?_pos=1&_sid=c5ac35365&_ss=r" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jungle-bird/data.json" }
+}

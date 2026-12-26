@@ -1,0 +1,20 @@
+{
+  "name": "Alaska",
+  "description": "One of the great Chartreuse cocktails and a fundamental three-ingredient recipe",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 15, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients with ice in a mixing glass and stir at length, until the sides of the glass are frosty",
+    "Strain into a cocktail glass and serve up"
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/alaska-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/alaska/data.json" }
+}

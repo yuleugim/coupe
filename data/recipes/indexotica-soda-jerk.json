@@ -1,0 +1,27 @@
+{
+  "name": "Soda Jerk",
+  "ingredients": [
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz", "note": "Infused with vanilla bean" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Cream soda", "amount": 2, "unit": "oz" },
+    { "name": "Egg White", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry shake all ingredients except cream soda.",
+    "Shake with ice.",
+    "Strain into glass, top with cream soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Kevin Diedrich" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=9VperTUEFHQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/soda-jerk.json" }
+}

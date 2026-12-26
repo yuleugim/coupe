@@ -1,0 +1,24 @@
+{
+  "name": "Arrowhead Limited",
+  "description": "Ever a lover of combining beer with bitters, Damon Boelte tops this \"mezcal Negroni\" cocktail recipe with IPA.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz", "note": "preferably Del Maguey Vida" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Beer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add Campari, mezcal and Carpano Antica to a high ball glass.",
+    "Add ice, and top with IPA.",
+    "Garnish with grapefruit slices."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "grapefruit slices",
+  "tastingNotes": ["Savory"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/arrowhead-limited/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/arrowhead-limited/data.json" }
+}

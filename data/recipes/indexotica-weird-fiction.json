@@ -1,0 +1,30 @@
+{
+  "name": "Weird Fiction",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "whole", "note": "Muddled" },
+    { "name": "Acid phosphate", "amount": 1, "unit": "tsp" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro Nonino", "amount": 0.25, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 0.5, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 1, "unit": "oz" },
+    { "name": "Red wine", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange.",
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange slice and seasonal berries",
+  "attributions": [
+    { "role": "Created by", "name": "Al Sotack" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 191" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/weird-fiction.json", "generatedSteps": true }
+}

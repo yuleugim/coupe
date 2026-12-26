@@ -1,0 +1,23 @@
+{
+  "name": "Mai Kai No",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Top with soda."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=koqudLa4p1c&t=152s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-kai-no.json" }
+}

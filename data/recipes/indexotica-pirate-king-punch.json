@@ -1,0 +1,29 @@
+{
+  "name": "Pirate King Punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 10, "unit": "dash" },
+    { "name": "Orange juice", "amount": 2, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 2, "unit": "oz" },
+    { "name": "Lime juice", "amount": 3, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 2, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 3, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Bacardí Heritage", "amount": 3, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over crushed ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated cinnamon",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 221" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/pirate-king-punch.json", "generatedSteps": true }
+}

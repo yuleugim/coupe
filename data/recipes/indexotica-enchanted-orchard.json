@@ -1,0 +1,26 @@
+{
+  "name": "Enchanted Orchard",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "Campo de Encanto Acholado", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 210" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/enchanted-orchard.json", "generatedSteps": true }
+}

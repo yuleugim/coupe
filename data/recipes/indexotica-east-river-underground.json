@@ -1,0 +1,30 @@
+{
+  "name": "East River Underground",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 8, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 18, "unit": "cube" },
+    { "name": "Makrut lime leaf", "amount": 8, "unit": "whole", "note": "Muddled" },
+    { "name": "Lime juice", "amount": 4, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 2, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 4, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 4, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 4, "unit": "oz" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "steps": [
+    "Muddle the Cucumber and Makrut lime leaf.",
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 cucumber wheels and 6 fresh Kaffir lime leaves",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 234" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/east-river-underground.json", "generatedSteps": true }
+}

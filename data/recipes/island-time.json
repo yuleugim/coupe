@@ -1,0 +1,27 @@
+{
+  "name": "Island Time",
+  "description": "In this tropical take on the classic Negroni, rum stands in for gin while banana liqueur enters the equation.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz", "note": "Cocchi di Torino" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "amount": 0.5, "unit": "oz", "note": "Giffard" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients in a mixing glass with ice, then strain into a rocks glass over a large ice cube and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Lime twist",
+  "tastingNotes": ["Bitter", "Sweet", "Fruity"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Courtney McKamey" },
+    { "role": "Bar", "name": "Weather Up" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/island-time-a-rum-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/island-time/data.json" }
+}

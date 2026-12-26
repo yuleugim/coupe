@@ -1,0 +1,24 @@
+{
+  "name": "Scorched Earth",
+  "description": "A wild and daring twist on the Negroni",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Cynar", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash", "optional": true }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients with ice in a mixing glass and stir",
+    "Strain into a lowball or whiskey glass over ice",
+    "Flame orange peel (optionally) and garnish"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "orange peel for garnish",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/scorched-earth-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scorched-earth/data.json" }
+}

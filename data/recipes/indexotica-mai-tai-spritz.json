@@ -1,0 +1,25 @@
+{
+  "name": "Mai Tai Spritz",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Brown Rum", "variant": "Denizen Merchants Reserve", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the lime juice, orgeat, dry curaçao, and rum, then chill for 1 to 2 hours.",
+    "Pour into a wine glass and top with sparkling wine."
+  ],
+  "glass": "Wine",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Martin Cate" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZWfeOUh4_RM&t=321s" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=NtoREIn6mos&t=246s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-tai-spritz.json" }
+}

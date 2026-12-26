@@ -1,0 +1,26 @@
+{
+  "name": "Perfect Crime",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Raspberry liqueur", "variant": "Jean-Luc Pasquet Marie-Framboise", "amount": 0.5, "unit": "oz", "aliases": ["chambord"] },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Sombra Mezcal", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Raspberries",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 193" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/perfect-crime.json", "generatedSteps": true }
+}

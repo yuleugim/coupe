@@ -1,0 +1,28 @@
+{
+  "name": "Jimmy Dean",
+  "description": "This brunch cocktail plays off the classic southern flavors of sweet tea and mint, and adds orange juice, bourbon and honey liqueur to the mix.",
+  "ingredients": [
+    { "name": "Mint", "amount": 3, "unit": "leaves" },
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Honey liqueur", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange juice", "amount": 30, "unit": "ml" },
+    { "name": "Tea", "amount": 120, "unit": "ml", "note": "cold black tea" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Fill a shaker with ice. Bruise 3 mint leaves between your fingers, then add them to the shaker. Add bourbon, Bärenjäger and orange juice. Shake and strain into a chilled, ice-filled Collins glass. Top with brewed tea, then garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "mint sprig",
+  "tastingNotes": ["Herbal", "Sweet", "Citrusy"],
+  "tags": ["Refreshing", "Light"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeff Hagley" },
+    { "role": "Bar", "name": "Restaurant Eugene" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/jimmy-dean-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jimmy-dean/data.json" }
+}

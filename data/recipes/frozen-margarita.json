@@ -1,0 +1,27 @@
+{
+  "name": "Frozen Margarita",
+  "description": "A frozen Margarita cocktail recipe made with tequila, Cointreau, fresh lime and orange juices and raw agave.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "note": "preferably Milagro Silver" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Prepare the glass, if using the lime-salt rim. Moisten half the rim of a double rocks glass with a lime wheel, then dip gently in kosher salt.",
+    "Combine all ingredients in a blender.",
+    "Fill a 13-ounce double rocks glass with a heaping scoop of pebble ice (see Editor’s Note).",
+    "Add ice to the blender and blend until smooth.",
+    "Pour into a double rocks glass."
+  ],
+  "glass": "Lowball",
+  "ice": "blended",
+  "garnish": "lime and kosher salt rim, optional",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/haley-traubs-frozen-margarita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/frozen-margarita/data.json" }
+}

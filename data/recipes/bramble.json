@@ -1,0 +1,31 @@
+{
+  "name": "Bramble",
+  "description": "The Bramble was created in London, in 1984, by Dick Bradsell. At the time, Bradsell worked at a bar in Soho called Fred&#039;s Club, and he wanted to create a British cocktail. Memories of going blackberrying in his childhood on the Isle of Wight provided the inspiration for the Bramble.",
+  "ingredients": [
+    { "name": "Gin", "amount": 50, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 25, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 12, "unit": "ml" },
+    { "name": "Crème de mûre", "amount": 15, "unit": "ml", "substitutes": ["crème de cassis"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "If crème de mûre is unavailable, many bartenders will substitute creme de cassis for it.",
+    "Pour all ingredients into a cocktail shaker except the Crème de Mûre",
+    "Shake well with ice",
+    "Strain into chilled old fashioned glass filled with crushed ice",
+    "Pour the blackberry liqueur (Crème de Mûre) over the top of the drink, in a circular motion."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Garnish optionally with a lemon slice and blackberries.",
+  "tastingNotes": ["Fruity"],
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "attributions": [
+    { "role": "Created by", "name": "Dick Bradsell" },
+    { "role": "Bar", "name": "Fred's Club" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/bramble/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bramble/data.json" }
+}

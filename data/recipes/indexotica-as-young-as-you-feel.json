@@ -1,0 +1,24 @@
+{
+  "name": "As Young As You Feel",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.3, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Sparkling wine", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine everything except the sparkling wine in a shaker with ice.",
+    "Shake and strain into a coupe.",
+    "Top with the sparkling wine.",
+    "Garnish with a dehydrated lime wheel."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Dehydrated lime wheel",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=ynjeh_dxCk0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/as-young-as-you-feel.json" }
+}

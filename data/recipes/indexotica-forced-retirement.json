@@ -1,0 +1,25 @@
+{
+  "name": "Forced Retirement",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Malört", "variant": "Jeppson's Malört", "amount": 0.75, "unit": "oz", "aliases": ["malört"] },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Garnish with pineapple fronds and a cocktail umbrella."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds and cocktail umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=shi2LNARyxk&t=421s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/forced-retirement.json" }
+}

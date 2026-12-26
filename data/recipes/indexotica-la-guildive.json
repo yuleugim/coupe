@@ -1,0 +1,26 @@
+{
+  "name": "La Guildive",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Mathilde pêche", "amount": 0.25, "unit": "oz" },
+    { "name": "Licor 43", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 2, "unit": "oz" },
+    { "name": "Ginger beer", "amount": 1, "unit": "oz" },
+    { "name": "Cinnamon", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Ginger beer with ice.",
+    "Strain into a coupe.",
+    "Top with the Ginger beer."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 116" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/la-guildive.json", "generatedSteps": true }
+}

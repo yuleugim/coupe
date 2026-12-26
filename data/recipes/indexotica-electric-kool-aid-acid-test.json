@@ -1,0 +1,26 @@
+{
+  "name": "Electric Kool-Aid Acid Test",
+  "ingredients": [
+    { "name": "Blackberries", "sourceName": "Blackberry", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1, "unit": "oz" },
+    { "name": "Sloe Gin", "variant": "Plymouth Sloe Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Blackberries.",
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 252" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/18_Multiple Choice/electric-kool-aid-acid-test.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Espresso Martini",
+  "description": "It is not a true martini as it contains neither gin nor vermouth, but is one of many drinks that incorporate the term martini into their names.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 50, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 10, "unit": "ml" },
+    { "name": "Espresso", "amount": 1, "unit": "strong" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "tastingNotes": ["Coffee", "Sweet"],
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "attributions": [
+    { "role": "Created by", "name": "Dick Bradsell" },
+    { "role": "Bar", "name": "Soho Brasserie" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/espresso-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/espresso-martini/data.json" }
+}

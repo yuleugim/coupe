@@ -1,0 +1,29 @@
+{
+  "name": "Doomsday Machine",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Blood Orange Juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Banana syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz", "note": "Infused with hibiscus" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Baijiu", "variant": "Ming River Baijiu", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "El Gobernador Pisco", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple frond, blood orange wedge, and dried hibiscus petals",
+  "attributions": [
+    { "role": "Created by", "name": "Gergö \"Sergio\" Muráth" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 265" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/doomsday-machine.json", "generatedSteps": true }
+}

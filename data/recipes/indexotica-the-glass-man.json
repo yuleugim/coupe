@@ -1,0 +1,28 @@
+{
+  "name": "The Glass Man",
+  "ingredients": [
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 5 year", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Rum-Bar Silver", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, dehydrated lime wheel, swizzle stick, and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Eli Sanchez" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 232" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/the-glass-man.json", "generatedSteps": true }
+}

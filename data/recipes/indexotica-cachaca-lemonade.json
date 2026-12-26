@@ -1,0 +1,19 @@
+{
+  "name": "Cachaça Lemonade",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Brazilian Lemonade", "amount": 6, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Unaged cachaça", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a highball glass over ice.",
+    "Stir to combine."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-Eg2827uckc&t=290s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cachaca-lemonade.json" }
+}

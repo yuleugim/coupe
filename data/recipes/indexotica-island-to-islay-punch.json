@@ -1,0 +1,27 @@
+{
+  "name": "Island to Islay Punch",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Bruichladdich Port Charlotte", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Mount Gay Eclipse", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Freshly grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Taylor Rae Adorno" },
+    { "role": "Bar", "name": "Ghost Donkey", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 147" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/island-to-islay-punch.json", "generatedSteps": true }
+}

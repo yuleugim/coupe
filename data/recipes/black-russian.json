@@ -1,0 +1,24 @@
+{
+  "name": "Black Russian",
+  "description": "Variations:\n\nWHITE RUSSIAN – Float fresh cream on the top and stir in slowly.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour the ingredients into the old fashioned glass filled with ice cubes. Stir gently."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Coffee", "Sweet"],
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "attributions": [
+    { "role": "Created by", "name": "Gustave Tops" },
+    { "role": "Bar", "name": "Metropolitan Hotel" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/black-russian/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/black-russian/data.json" }
+}

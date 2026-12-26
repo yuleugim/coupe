@@ -1,0 +1,26 @@
+{
+  "name": "Creole Saz",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "note": "To rinse the glass" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 3, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt White", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a lowball glass with the Absinthe.",
+    "Stir everything except the Absinthe with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 255" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/20_Sazerac Variations/creole-saz.json", "generatedSteps": true }
+}

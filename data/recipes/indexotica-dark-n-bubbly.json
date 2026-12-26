@@ -1,0 +1,25 @@
+{
+  "name": "Dark 'N' Bubbly",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Curried ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Champagne with ice.",
+    "Strain into a flute.",
+    "Top with the Champagne."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 221" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/dark-n-bubbly.json", "generatedSteps": true }
+}

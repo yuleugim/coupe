@@ -1,0 +1,28 @@
+{
+  "name": "Harvest Moon Punch",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 6, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 9, "unit": "oz" },
+    { "name": "Tea", "variant": "black tea", "amount": 24, "unit": "oz", "note": "Chilled" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 3, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Rothman & Winter Orchard Pear Liqueur", "amount": 6, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 9, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 12, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the ingredients in a pitcher or punch bowl.",
+    "Serve over ice cubes.",
+    "Garnish with grated nutmeg."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=S5ipwEU7uHo&t=199s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/harvest-moon-punch.json" }
+}

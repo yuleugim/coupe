@@ -1,0 +1,29 @@
+{
+  "name": "Amityville",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Acid phosphate", "amount": 0.5, "unit": "tsp" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Juice", "variant": "Granny Smith apple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 0.25, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Bacardi Ron Superior Limited Edition", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Granny Smith apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 175" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/amityville.json", "generatedSteps": true }
+}

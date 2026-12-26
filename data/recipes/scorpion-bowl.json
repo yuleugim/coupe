@@ -1,0 +1,27 @@
+{
+  "name": "Scorpion Bowl",
+  "description": "The Scorpion, like many tiki cocktails, has gone through countless iterations, from a gin and wine-laced libation to this contemporary version of Trader Vic’s 1946 recipe (even he prescribes several riffs in his own books). It’s difficult to know where the original recipe ends and the contemporary begins, especially when so much rum is involved. But it is thought that, while in Hawaii, Vic first tried the punch from which the Scorpion was modeled, which mostly likely contained okolehao, an indigenous spirit distilled from the Polynesian ti plant. Orgeat is a constant ingredient in most interpretations and is key to the balance of dark rum and fruit.",
+  "ingredients": [
+    { "name": "Orange juice", "amount": 180, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 120, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 45, "unit": "ml" },
+    { "name": "Light Rum", "amount": 180, "unit": "ml" },
+    { "name": "Brandy", "amount": 30, "unit": "ml" },
+    { "name": "Crushed ice", "amount": 480, "unit": "ml" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Put everything in a blender.",
+    "Blend for up to 10 seconds.",
+    "Pour unstrained into a Tiki bowl."
+  ],
+  "glass": "Tiki",
+  "ice": "blended",
+  "garnish": "Garnish with a gardenia.",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet", "Nutty"],
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Source", "title": "Trader Vic" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scorpion-bowl/data.json" }
+}

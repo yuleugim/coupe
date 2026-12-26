@@ -1,0 +1,25 @@
+{
+  "name": "Queen Snake",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "disc", "note": "Disc; Muddled" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 1, "unit": "tsp" },
+    { "name": "Lychee liqueur", "variant": "Giffard Lichi Li", "amount": 2, "unit": "tsp" },
+    { "name": "Birch brandy", "variant": "Clear Creek Douglas Fir Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "variant": "Cobrafire Eau-de-Vie de Raisin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Muddle the Lime.",
+    "Combine all the ingredients in a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/queen-snake.json", "generatedSteps": true }
+}

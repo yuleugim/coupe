@@ -1,0 +1,27 @@
+{
+  "name": "Old Ironsides",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Fee Brothers Whiskey Barrel-Aged Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Amaretto", "variant": "Lazzaroni Amaretto", "amount": 1, "unit": "tsp" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Sweet Vermouth de Chambéry", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 179" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BCt6BLN6n_A" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/old-ironsides.json", "generatedSteps": true }
+}

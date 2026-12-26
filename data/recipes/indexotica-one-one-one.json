@@ -1,0 +1,24 @@
+{
+  "name": "One, One, One",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 1, "unit": "dash" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 254" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/19_Aquavit/one-one-one.json", "generatedSteps": true }
+}

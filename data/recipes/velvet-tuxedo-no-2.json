@@ -1,0 +1,25 @@
+{
+  "name": "Velvet Tuxedo No. 2",
+  "description": "A Martini-style riff on the Tuxedo No. 2, featuring sloe gin alongside gin, Maraschino liqueur, and two vermouths. It is aromatic and slightly sweet, with berry, cherry, floral, juniper, and anise notes.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.75, "unit": "oz" },
+    { "name": "Sloe Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.25, "unit": "oz" },
+    { "name": "Vermouth Bianco", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the gin, sloe gin, Maraschino liqueur, dry vermouth, blanc vermouth, and orange bitters with ice.",
+    "Stir and strain into a coupe glass.",
+    "Garnish with spritzes of absinthe and a cherry."
+  ],
+  "glass": "Coupe",
+  "garnish": "Absinthe spritzes and a cherry; optional orange peel",
+  "tastingNotes": ["Herbal", "Fruity", "Floral"],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2025/10/velvet-tuxedo-no-2.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/velvet-tuxedo-no-2/data.json" }
+}

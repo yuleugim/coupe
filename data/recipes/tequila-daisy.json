@@ -1,0 +1,25 @@
+{
+  "name": "Tequila Daisy",
+  "description": "A Tequila Daisy cocktail recipe from one of Punch's Best New Bartenders fine-tunes the ratios of the classic drink.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml", "note": "preferably Cascahuín Tahona" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "To prepare a coupe or cocktail glass, rim the edge with sugar.",
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into the prepared coupe or cocktail glass.",
+    "Garnish with 3 drops of orange flower water."
+  ],
+  "glass": "Coupe",
+  "garnish": "sugar (to rim the glass), orange flower water",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/laura-maddoxs-tequila-daisy/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-daisy/data.json" }
+}

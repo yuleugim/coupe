@@ -4,6 +4,7 @@ import {
   devEndpoint,
   offlineApp,
   pageFiles,
+  recipeData,
   recipeFiles,
   recipeIndex,
   saveableItems,
@@ -13,6 +14,7 @@ import {
 export default defineConfig({
   plugins: [
     react(),
+    recipeData(),
     saveableItems(),
     recipeIndex(),
     recipeFiles(),

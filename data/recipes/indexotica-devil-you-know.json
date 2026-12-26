@@ -1,0 +1,27 @@
+{
+  "name": "Devil You Know",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 1, "unit": "oz" },
+    { "name": "Mango brandy", "sourceName": "Brandy (mango)", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz", "note": "Infused with butterfly pea tea" },
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "note": "Infused with butterfly pea tea", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple crescent, pineapple fronds, and butterfly pea tea leaves",
+  "attributions": [
+    { "role": "Created by", "name": "Kevin Beary" },
+    { "role": "Bar", "name": "Three Dots and a Dash", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 186" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/devil-you-know.json", "generatedSteps": true }
+}

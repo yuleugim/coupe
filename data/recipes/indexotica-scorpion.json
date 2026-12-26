@@ -1,0 +1,26 @@
+{
+  "name": "Scorpion",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 2.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 2.25, "unit": "oz" },
+    { "name": "Orange juice", "amount": 3, "unit": "oz" },
+    { "name": "Cognac", "amount": 2, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 2, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Ron del Barrilito 3 Star", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a punch bowl or cups."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "garnish": "Rum-soaked lime shell and lime and orange half-wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Jane Danger" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 76" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/scorpion.json", "generatedSteps": true }
+}

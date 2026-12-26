@@ -1,0 +1,22 @@
+{
+  "name": "Margarita",
+  "description": "The true Margarita—a blend of fresh lime juice, tequila and orange liqueur with an optional sweetener—is a potent, well-built entry in the cocktail canon. Plenty claim credit for its invention: a restaurateur based south of Tijuana in the 1930s, a socialite in Acapulco in the 1940s. Others believe it evolved as a south-of-the-border twist on the then-popular Daisy (the Spanish word for “daisy” is “Margarita,” after all), dreamed up during Prohibition when Americans would travel abroad to drink. The Margarita was named Esquire’s cocktail of the month in December 1953, and it has hardly flagged in popularity since, rising in stature alongside tequila, which got a pop-culture boost from the Eagles (“Tequila Sunrise”), Rolling Stones (the Cocaine and Tequila Sunrise Tour of ’72), and of course, Jimmy Buffet (“Margaritaville”).",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 60, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 1, "unit": "barspoon", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a shaker with ice.",
+    "Shake and strain into a chilled cocktail glass"
+  ],
+  "glass": "Margarita",
+  "garnish": "Half salt rim (Optional)",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Margarita"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/margarita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/margarita/data.json" }
+}

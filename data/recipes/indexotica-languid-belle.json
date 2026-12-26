@@ -1,0 +1,33 @@
+{
+  "name": "Languid Belle",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Almond extract", "amount": 6, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "tsp" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Sarsaparilla syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 1, "unit": "tsp" },
+    { "name": "Brown Rum", "variant": "Panamá-Pacific 9 Year Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 5 Star", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a pilsner glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 202" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8CSun3cBjpk" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/languid-belle.json", "generatedSteps": true }
+}

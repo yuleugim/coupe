@@ -1,0 +1,27 @@
+{
+  "name": "Crane Kick",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 1, "unit": "tsp" },
+    { "name": "Coconut liqueur", "variant": "Kalani Coconut Liqueur", "amount": 2, "unit": "tsp" },
+    { "name": "Japanese Whiskey", "variant": "Yamazaki 12 Year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 198" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/crane-kick.json", "generatedSteps": true }
+}

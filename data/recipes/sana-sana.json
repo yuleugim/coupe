@@ -1,0 +1,30 @@
+{
+  "name": "Sana Sana",
+  "description": "In this riff on the Saturn, Demi Natoli swaps mango for passionfruit and adds a subtle savory note by way of garlic-infused falernum.",
+  "ingredients": [
+    { "name": "Navy Strength Gin", "amount": 1.5, "unit": "oz", "note": "preferably Hayman's Royal Dock" },
+    { "name": "Mango puree", "amount": 0.75, "unit": "oz", "note": "preferably Perfect Puree" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Garlic falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 1, "unit": "barspoon", "note": "preferably St. Elizabeth" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in Collins glass or tiki mug and fill with crushed ice.",
+    "Swizzle the ingredients until the drink is properly chilled.",
+    "Garnish with mint and an edible orchid."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "mint, edible orchid",
+  "tastingNotes": ["Tropical", "Citrusy", "Fruity", "Savory", "Spicy"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Demi Natoli" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/sana-sana/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sana-sana/data.json" }
+}

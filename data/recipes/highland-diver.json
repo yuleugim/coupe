@@ -1,0 +1,24 @@
+{
+  "name": "Highland Diver",
+  "description": "If you thought Scotch whisky would be out of place at a luau, think again. “The Highland Diver brings scotch into a more refreshing, approachable context—something you can enjoy in warmer weather without losing the integrity of the spirit,” says Ryan Liloia, head bartender at Clover Club. The whisky’s smoky backbone plays well with the sweetness and acidity of pineapple and lemon, while the coconut and honey add body and richness to this take on the tropical classic Pearl Diver. “It’s layered, balanced, and proof that whisky can be bright and versatile.”",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 2, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz", "note": "unsweetened" },
+    { "name": "Honey", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients with ice, strain into a mug filled with crushed ice, then garnish."
+  ],
+  "glass": "Tiki",
+  "ice": "crushed",
+  "garnish": "Fresh pineapple wedge and grated nutmeg",
+  "tastingNotes": ["Smoky", "Tropical", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/highland-diver-tropical-whisky-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/highland-diver/data.json" }
+}

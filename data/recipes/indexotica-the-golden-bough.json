@@ -1,0 +1,27 @@
+{
+  "name": "The Golden Bough",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Walnut Liqueur", "variant": "Nux Alpina Walnut Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Plum Brandy", "variant": "Louis Roque La Vieille Prune", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Sam Johnson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 253" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/the-golden-bough.json", "generatedSteps": true }
+}

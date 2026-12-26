@@ -1,0 +1,28 @@
+{
+  "name": "Hot Lips",
+  "ingredients": [
+    { "name": "Salt", "variant": "Kosher salt", "amount": 1, "unit": "whole" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 0.75, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Mezcal", "variant": "Los Amantes Joven Mezcal", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 192" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/hot-lips.json", "generatedSteps": true }
+}

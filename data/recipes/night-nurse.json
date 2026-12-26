@@ -1,0 +1,27 @@
+{
+  "name": "Night Nurse",
+  "description": "A layered, tropical Negroni, the Night Nurse builds on a base of Jamaican rum, dials up the bitterness with a splash of Cynar, and adds complementary hints of coffee and banana.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 1, "unit": "oz", "note": "Aged" },
+    { "name": "Punt e Mes", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "amount": 0.5, "unit": "oz", "note": "Jamaican rum" },
+    { "name": "Cynar", "amount": 0.25, "unit": "oz" },
+    { "name": "Crème de banane", "amount": 1, "unit": "barspoon" },
+    { "name": "Coffee liqueur", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass and stir with ice to chill.",
+    "Strain into a double rocks glass with a large ice cube, then garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Bitter", "Sweet", "Tropical"],
+  "tags": ["Complex", "Negroni"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/night-nurse-tropical-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/night-nurse/data.json" }
+}

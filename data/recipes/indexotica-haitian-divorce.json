@@ -1,0 +1,27 @@
+{
+  "name": "Haitian Divorce",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Hibiscus Shrub", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 8 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Edible flower",
+  "attributions": [
+    { "role": "Created by", "name": "Al Sotack" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 219" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/haitian-divorce.json", "generatedSteps": true }
+}

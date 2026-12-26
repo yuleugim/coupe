@@ -1,0 +1,25 @@
+{
+  "name": "Alembic",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "note": "To rinse the glass" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 3, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Genever", "variant": "Anchor Genevieve Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a lowball glass with the Absinthe.",
+    "Stir everything except the Absinthe with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 255" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/20_Sazerac Variations/alembic.json", "generatedSteps": true }
+}

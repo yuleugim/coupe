@@ -1,0 +1,27 @@
+{
+  "name": "Terms of Treaty",
+  "ingredients": [
+    { "name": "Bitter Truth Jerry Thomas' Own Decanter Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Zurbaran Cream Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Buffalo Trace Bourbon", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 268" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/terms-of-treaty.json", "generatedSteps": true }
+}

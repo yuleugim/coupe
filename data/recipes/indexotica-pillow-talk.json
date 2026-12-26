@@ -1,0 +1,27 @@
+{
+  "name": "Pillow Talk",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Sloe Gin", "variant": "Plymouth Sloe Gin", "amount": 0.25, "unit": "oz" },
+    { "name": "Crème de Violette", "variant": "Crème Yvette", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater 24 Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Sparkling rosé", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling rosé with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling rosé."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 226" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/pillow-talk.json", "generatedSteps": true }
+}

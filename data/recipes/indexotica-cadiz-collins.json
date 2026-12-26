@@ -1,0 +1,29 @@
+{
+  "name": "Cádiz Collins",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Angostura aromatic bitters", "variant": "Whiskey Barrel-Aged Bitters", "amount": 3, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange.",
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Orange crescent",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 154" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/cadiz-collins.json", "generatedSteps": true }
+}

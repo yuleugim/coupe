@@ -1,0 +1,24 @@
+{
+  "name": "Mexican Razor Blade",
+  "description": "The Mexican Razor Blade is anything but basic. Simple but bold, the recipe is a mix of cucumber, lime, syrup and tequila or mezcal.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 60, "unit": "ml", "substitutes": ["mezcal"] },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Cucumber", "amount": 2, "unit": "slice" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add ingredients to a shaking tin with ice and shake until chilled.",
+    "Strain into a coupe, if using, or a rocks glass over fresh ice.",
+    "Float a cucumber slice as garnish and sprinkle piquín chile, cayenne or other powdered chile on top."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "cucumber slice and piquín chile, cayenne or other powdered chile",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mexican-razor-blade/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mexican-razor-blade/data.json" }
+}

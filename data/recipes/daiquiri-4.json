@@ -1,0 +1,23 @@
+{
+  "name": "Daiquiri #4",
+  "description": "A frozen Daiquiri cocktail recipe from Cafe La Trova, also known as the Hemingway Daiquiri, after the author who was known to drink them.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Sugar", "amount": 0.5, "unit": "barspoon" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients with a scoop of crushed ice for 15 seconds.",
+    "Pour into an 8 1/2-ounce coupe glass.",
+    "Serve with straws."
+  ],
+  "glass": "Coupe",
+  "ice": "blended",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/daiquiri-4-daiquiri-floridita-hemingway-daiquiri/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/daiquiri-4/data.json" }
+}

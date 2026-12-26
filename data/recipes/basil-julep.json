@@ -1,0 +1,24 @@
+{
+  "name": "Basil Julep",
+  "description": "Pick a high-character Irish Whiskey - something with rich, oily spice notes to pull down the basil's volatile peppery aroma.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Basil", "amount": 1, "unit": "sprig" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Muddle 2-3 basil leaves with gum syrup in a julep cup",
+    "Fill with crushed ice and add whiskey",
+    "Stir until cold and frosty, then top with more crushed ice"
+  ],
+  "glass": "Julep",
+  "ice": "crushed",
+  "garnish": "Basil",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Julep"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/basil-julep" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/basil-julep/data.json" }
+}

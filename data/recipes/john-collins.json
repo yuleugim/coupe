@@ -1,0 +1,24 @@
+{
+  "name": "John Collins",
+  "description": "A John Collins is a cocktail which was attested in 1869, but may be older. It is believed to have originated with a headwaiter of that name who worked at Limmer's Old House in Conduit Street in Mayfair, which was a popular London hotel and coffee house around 1790–1817.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml", "substitutes": ["old tom gin"] },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients directly into a highball filled with ice. Stir gently.",
+    "NOTE:",
+    "Use ‘Old Tom’ Gin for Tom Collins."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lemon slice and maraschino cherry.",
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/john-collins/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/john-collins/data.json" }
+}

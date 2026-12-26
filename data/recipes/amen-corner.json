@@ -1,0 +1,24 @@
+{
+  "name": "Amen Corner",
+  "description": "Created by PDT alum Nick Brown, the bourbon-based cocktail recipe is a riff on the classic Paper Plane without the lemon juice.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Aperol", "amount": 30, "unit": "ml" },
+    { "name": "Amaro Nonino", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 4, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Gently muddle the mint in a mixing tin.",
+    "Combine remaining ingredients in the mixing tin and shake with ice.",
+    "Strain into a chilled coupe.",
+    "Garnish with brandied cherries."
+  ],
+  "glass": "Coupe",
+  "garnish": "brandied cherries",
+  "tastingNotes": ["Citrusy", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/amen-corner/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amen-corner/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Lorikeet",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 6, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange twist and 2 pineapple spears",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 70" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=v2hWnRFJhf4" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=vziYnOb1ce4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/lorikeet.json", "generatedSteps": true }
+}

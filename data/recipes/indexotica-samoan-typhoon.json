@@ -1,0 +1,30 @@
+{
+  "name": "Samoan Typhoon",
+  "ingredients": [
+    { "name": "Honey", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Orange juice", "amount": 2, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 2, "unit": "oz" },
+    { "name": "Lime juice", "amount": 4, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Myers's Original Dark Rum", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Blended with ice",
+  "servings": 2,
+  "garnish": "Pineapple slices speared to cherries",
+  "attributions": [
+    { "role": "Created by", "name": "Joe King Sui" },
+    { "role": "Bar", "name": "Hawaiian Village Motel and Restaurant", "location": "Tampa, FL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/samoan-typhoon.json", "generatedSteps": true }
+}

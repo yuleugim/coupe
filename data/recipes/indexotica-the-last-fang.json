@@ -1,0 +1,27 @@
+{
+  "name": "The Last Fang",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "variant": "passion fruit syrup (Reàl)", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Trois Rivières Ambré", "amount": 2.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a snifter.",
+    "Top with the Club soda."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and bamboo skewer with three speared cocktail cherries",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 194" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-last-fang.json", "generatedSteps": true }
+}

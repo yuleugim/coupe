@@ -1,0 +1,26 @@
+{
+  "name": "Sangria Swizzle",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.75, "unit": "oz" },
+    { "name": "Red wine", "variant": "Red Rioja Wine", "amount": 1, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Wild Turkey Rye", "amount": 1.5, "unit": "oz", "note": "Infused with dried currant" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 251" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/sangria-swizzle.json", "generatedSteps": true }
+}

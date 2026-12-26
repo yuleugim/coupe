@@ -1,0 +1,25 @@
+{
+  "name": "Message in a Bottle",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Rooibos tea", "amount": 2.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Rum-Bar Gold", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "HSE Blanc", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig and fresh peach slice",
+  "attributions": [
+    { "role": "Bar", "name": "Laki Kane", "location": "London, UK" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 236" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/message-in-a-bottle.json", "generatedSteps": true }
+}

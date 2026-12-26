@@ -1,0 +1,25 @@
+{
+  "name": "El Abuelo",
+  "description": "This Old Fashioned-inspired cocktail by Carolina González of Chicago's Trino adds warmth and depth to the whiskey cocktail using the earthy herbaceousness of a Mexican amaro and the baking spices of a spiced brown nectar. \"It’s the kind of drink you want when it’s cold out, sitting by a fire, or winding down after dinner,\" says González.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Amaro", "amount": 1, "unit": "oz", "note": "Trino uses Maxico Mistico Licor del Sobador" },
+    { "name": "Spiced brown nectar", "amount": 1, "unit": "barspoon" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Saline solution", "amount": 2, "unit": "drops" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice and stir for approximately 10 seconds.",
+    "Strain over a large ice cube into the glass.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Sprig of thyme and an orange swath",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/el-abuelo-old-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-abuelo/data.json" }
+}

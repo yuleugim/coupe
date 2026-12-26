@@ -1,0 +1,28 @@
+{
+  "name": "Honshu Punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Fee Brothers Whiskey Barrel-Aged Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Japanese Whiskey", "variant": "Yamazaki 12 Year", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a snifter over one large ice cube.",
+    "Top with the Club soda."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 200" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/honshu-punch.json", "generatedSteps": true }
+}

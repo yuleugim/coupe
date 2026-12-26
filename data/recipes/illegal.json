@@ -1,0 +1,22 @@
+{
+  "name": "Illegal",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Light Rum", "amount": 15, "unit": "ml" },
+    { "name": "Falernum", "amount": 15, "unit": "ml" },
+    { "name": "Maraschino", "amount": 1, "unit": "teaspoon" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "drops", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into the shaker. Shake vigorously with ice.  Strain into a chilled cocktail glass, or “on the rocks” in a traditional clay or terracotta mug."
+  ],
+  "glass": "Fizzio",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/illegal/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/illegal/data.json" }
+}

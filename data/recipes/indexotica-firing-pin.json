@@ -1,0 +1,28 @@
+{
+  "name": "Firing Pin",
+  "ingredients": [
+    { "name": "Hot sauce", "variant": "Cholula Hot Sauce", "amount": 1, "unit": "tsp" },
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Sombra Mezcal", "amount": 2, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Campari with ice.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Float the Campari on top."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 215" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/firing-pin.json", "generatedSteps": true }
+}

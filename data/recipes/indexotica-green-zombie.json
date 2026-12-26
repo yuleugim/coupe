@@ -1,0 +1,32 @@
+{
+  "name": "Green Zombie",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Pandan Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 0.5, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc 100", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Tiki Lovers White", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients into a shaking tin with pebble ice.",
+    "Shake for 5-8 seconds.",
+    "Open pour into a collins glass and top with more pebble ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Don the Beachcomber" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=jA8YWRdSZYM" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/green-zombie.json" }
+}

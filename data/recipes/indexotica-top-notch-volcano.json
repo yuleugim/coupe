@@ -1,0 +1,26 @@
+{
+  "name": "Top notch volcano",
+  "ingredients": [
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 3, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 4, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 4, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 4, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a punch bowl or cups."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 134" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/top-notch-volcano.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Victory Lap",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Strawberry liqueur", "variant": "Merlet Crème de Fraise des Bois", "amount": 1, "unit": "tsp" },
+    { "name": "Tomato brandy", "variant": "Laurent Cazottes 72 Tomatoes", "amount": 0.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/victory-lap.json", "generatedSteps": true }
+}

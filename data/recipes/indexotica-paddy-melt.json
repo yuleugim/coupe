@@ -1,0 +1,25 @@
+{
+  "name": "Paddy Melt",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 0.5, "unit": "oz", "note": "Infused with chamomile" },
+    { "name": "Amaro Meletti", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Knappogue Castle 12 Year Irish Whiskey", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 201" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/paddy-melt.json", "generatedSteps": true }
+}

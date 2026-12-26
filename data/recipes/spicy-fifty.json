@@ -1,0 +1,21 @@
+{
+  "name": "Spicy Fifty",
+  "ingredients": [
+    { "name": "Vodka", "amount": 50, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 10, "unit": "ml" },
+    { "name": "Chilli Pepper", "amount": 2, "unit": "slices" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker, shake well with ice, double-strain into chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a red chilli pepper",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/spicy-fifty/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spicy-fifty/data.json" }
+}

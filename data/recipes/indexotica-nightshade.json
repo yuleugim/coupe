@@ -1,0 +1,28 @@
+{
+  "name": "Nightshade",
+  "ingredients": [
+    { "name": "Hot sauce", "variant": "Cholula Hot Sauce", "amount": 1, "unit": "tsp" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Red bell pepper juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Tomato juice", "amount": 1, "unit": "oz" },
+    { "name": "Manzanilla sherry", "variant": "Orleans Borbon Manzanilla Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Brennivin Aquavit", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchid flower and lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 202" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/nightshade.json", "generatedSteps": true }
+}

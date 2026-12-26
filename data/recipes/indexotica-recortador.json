@@ -1,0 +1,27 @@
+{
+  "name": "Recortador",
+  "ingredients": [
+    { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 0.5, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 1, "unit": "tsp" },
+    { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey San Luis del Rio Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tapatio 110 Proof Blanco", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/recortador.json", "generatedSteps": true }
+}

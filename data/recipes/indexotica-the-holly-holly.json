@@ -1,0 +1,31 @@
+{
+  "name": "The Holly Holly",
+  "ingredients": [
+    { "name": "Cocktail cherry", "amount": 2, "unit": "whole" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice and two maraschino cherries.",
+    "Pour into a tiki glass over crushed ice.",
+    "Garnish with grated nutmeg."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Nick Vitolo" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=f08zXDOdn8w" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/spike-breezeway-cocktail-hour/the-holly-holly.json" }
+}

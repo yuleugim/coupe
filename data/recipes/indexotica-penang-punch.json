@@ -1,0 +1,33 @@
+{
+  "name": "Penang Punch",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Barbancourt White", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "English Harbour 5 Year Old Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 50" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aQq0eLv4Emo&t=367s" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=270omsGw3zg&t=281s" },
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=_Mn0Uwp3prc&t=706s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/penang-punch.json", "generatedSteps": true }
+}

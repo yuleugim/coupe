@@ -1,0 +1,22 @@
+{
+  "name": "Yuzu Negroni",
+  "description": "At Hong Kong's Bar Leone (named 50 Best Bars' best bar in Asia and Spirited Awards' Best International Bar) the yuzu Negroni is one of the most ordered cocktails. For his take on the White Negroni, the bar's owner Lorenzo Antinori introduces yuzu sake to brighten up the bitter classic with citrus and floral notes.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.75, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 0.5, "unit": "oz" },
+    { "name": "Sake", "amount": 0.25, "unit": "oz", "note": "Yuzu" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all the ingredients to a mixing glass with ice. Stir to chill and strain into the glass over a large ice cube. Express with a lemon peel and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Lemon twist",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/yuzu-negroni-from-bar-leone/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/yuzu-negroni/data.json" }
+}

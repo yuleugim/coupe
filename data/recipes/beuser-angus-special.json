@@ -1,0 +1,29 @@
+{
+  "name": "Beuser & Angus Special",
+  "description": "Chartreuse sour from Berlin, the Beuser & Angus Special takes inspiration from the Last Word and the Ramos Gin Fizz. Created in 2007 by Gonçalo de Sousa Monteiro for fellow bartenders Bastian Heuser and Angus Winchester, the drink has gone on to become a modern classic.",
+  "ingredients": [
+    { "name": "Green Chartreuse", "amount": 52.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Maraschino", "amount": 10, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "part" },
+    { "name": "Simple Syrup", "amount": 2.5, "unit": "ml" },
+    { "name": "Orange Flower Water", "amount": 5, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the first five ingredients in a cocktail shaker and shake hard with ice.",
+    "Strain into a rocks glass filled with ice.",
+    "Top with orange flower water."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lime wedge.",
+  "tastingNotes": ["Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Gonçalo de Sousa" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/beuser-angus-special/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/beuser-angus-special/data.json" }
+}

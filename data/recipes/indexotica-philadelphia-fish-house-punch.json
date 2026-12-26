@@ -1,0 +1,30 @@
+{
+  "name": "Philadelphia Fish House Punch",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Water", "amount": 2, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Rothman & Winter Orchard Peach Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Straight Applejack 86", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the ingredients in a shaking tin.",
+    "Shake with ice for about 15 seconds.",
+    "Add two or three ice cubes to a punch cup.",
+    "Double strain into the punch cup.",
+    "Garnish with grated nutmeg."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grated nutmeg",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=cJhKGTM3z20&t=372s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/philadelphia-fish-house-punch.json" }
+}

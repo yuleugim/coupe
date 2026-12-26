@@ -1,0 +1,27 @@
+{
+  "name": "St. James Infirmary",
+  "ingredients": [
+    { "name": "Bitter Truth Jerry Thomas' Own Decanter Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Saint James Royal Ambre Rhum Agricole", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Emilio Hidalgo \"Morenita\" Cream Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Plantation Barbados 5 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 269" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/23_Manhattan Variations/st-james-infirmary.json", "generatedSteps": true }
+}

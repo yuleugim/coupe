@@ -1,0 +1,23 @@
+{
+  "name": "Staggering Gentleman",
+  "ingredients": [
+    { "name": "Walnut Liqueur", "variant": "Nux Alpina Walnut Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Stagg Jr. Barrel Strength Bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until chilled and diluted.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "No garnish."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=QFjRjAP-k1k&t=278s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=S0tjh7LkLLE&t=71s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/staggering-gentleman.json" }
+}

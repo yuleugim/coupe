@@ -1,0 +1,24 @@
+{
+  "name": "Tom & Jerry",
+  "ingredients": [
+    { "name": "Tom & Jerry batter", "amount": 2, "unit": "oz" },
+    { "name": "Water", "variant": "Hot water", "amount": 3, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 12 Year", "amount": 0.75, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Warm an Irish coffee glass or mug.",
+    "Add batter, rum, and cognac.",
+    "Stir to combine.",
+    "Top with hot water and stir until fluffy.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=tfPrLUlFO8k&t=386s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/tom-and-jerry.json" }
+}

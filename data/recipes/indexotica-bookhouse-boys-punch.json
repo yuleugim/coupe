@@ -1,0 +1,28 @@
+{
+  "name": "Bookhouse Boys Punch",
+  "ingredients": [
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 3.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 3, "unit": "oz", "note": "Infused with chamomile" },
+    { "name": "Bourbon Whiskey", "variant": "Old Weller Antique 107 Bourbon", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 5, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 grapefruit crescents",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/bookhouse-boys-punch.json", "generatedSteps": true }
+}

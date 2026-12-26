@@ -1,0 +1,30 @@
+{
+  "name": "Three Dots and a Dash",
+  "description": "A tiki drink cocktail recipe made with rum, rhum agricole, dry curaçao, falernum, allspice dram liqueur, lime juice and honey syrup.",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 30, "unit": "ml", "note": "preferably Duquesne Agricole Eleve Sous Bois" },
+    { "name": "Brown Rum", "amount": 30, "unit": "ml", "note": "preferably El Dorado 5 Year" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker.",
+    "Add crushed ice and shake briefly.",
+    "Strain into a tiki mug or a snifter filled with crushed ice.",
+    "Garnish with pineapple leaves, pineapple spear, an orchid and three brandied cherries."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "pineapple leaves, pineapple spear, an orchid and three brandied cherries",
+  "tastingNotes": ["Sweet", "Tropical"],
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/three-dots-and-a-dash/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/three-dots-and-a-dash/data.json" }
+}

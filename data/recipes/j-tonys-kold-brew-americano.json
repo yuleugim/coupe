@@ -1,0 +1,24 @@
+{
+  "name": "J & Tony’s Kold Brew Americano",
+  "description": "This Americano cocktail recipe combines the Italian cocktail and the espresso drink for a bitter, low-proof serve.",
+  "ingredients": [
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Coffee", "amount": 30, "unit": "ml", "note": "Cold brew" },
+    { "name": "Lemon juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a Collins glass with ice. Add the first four ingredients and stir.",
+    "Top with seltzer, then garnish with half an orange wheel."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "half orange wheel",
+  "tastingNotes": ["Coffee", "Bitter", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/j-tonys-kold-brew-americano/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/j-tonys-kold-brew-americano/data.json" }
+}

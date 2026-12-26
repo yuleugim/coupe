@@ -1,0 +1,26 @@
+{
+  "name": "Sling of Aphrodite",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Juice", "amount": 1, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Coeur d'Ambre", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Apple fan",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 174" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/sling-of-aphrodite.json", "generatedSteps": true }
+}

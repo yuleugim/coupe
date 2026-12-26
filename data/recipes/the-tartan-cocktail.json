@@ -1,0 +1,30 @@
+{
+  "name": "The Tartan Cocktail",
+  "description": "The Tartan Cocktail is a rich, layered winter drink that balances warmth and complexity. It starts with a foundation of single malt Scotch whisky, its oak and caramel notes softened by sweet vermouth’s cacao and citrus. Drambuie adds honeyed depth, while Amaro Ramazzotti introduces bitter-sweet orange and anise, all harmonized by a touch of Angostura bitters. Served stirred over a large ice cube, it evolves on the palate—perfect for cozy evenings.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Drambuie", "amount": 7.5, "unit": "ml" },
+    { "name": "Amaro Ramazzotti", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Add ice and stir for 20-30 seconds.",
+    "Strain into a cocktail glass over a large ice cube.",
+    "Garnish with a dried rose bud and/or an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist, dried rose bud",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/the-tartan-cocktail" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-tartan-cocktail/data.json" }
+}

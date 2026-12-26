@@ -1,0 +1,27 @@
+{
+  "name": "Faded Memories",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 1, "unit": "tsp" },
+    { "name": "Plum Brandy", "variant": "Trimbach Mirabelle Plum Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Mathilde poire", "amount": 0.5, "unit": "oz" },
+    { "name": "Shochu", "variant": "Beniotome Shochu", "amount": 1, "unit": "oz" },
+    { "name": "Sake", "variant": "Asahiyama Junmai Sake", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 250" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/faded-memories.json", "generatedSteps": true }
+}

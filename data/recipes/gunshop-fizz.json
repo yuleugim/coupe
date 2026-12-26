@@ -1,0 +1,29 @@
+{
+  "name": "Gunshop Fizz",
+  "description": "The Gunshop Fizz was the signature cocktail of the original Rogue Cocktails, self-published in 2009 by Maks Pazuniak and Kirk Estopinal, two bartenders at Cure in New Orleans. It was the drink that first caught everyone’s attention, and no wonder. The improbable Gunshop Fizz uses a full two ounces of Peychaud’s bitters, which is usually used only in dashes. It’s enough to make the same drink’s use of Sanbitter, a bright-red bitter Italian soda, seem almost dull. The rest of the drink includes lemon juice, simple syrup, strawberries, cucumbers and several twists of orange and grapefruit. It was a through-the-looking glass take on the Pimm’s Cup recipe at Chicago’s Violet Hour, where Estopinal had worked.",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Strawberry", "amount": 2, "unit": "whole" },
+    { "name": "Cucumber", "amount": 3, "unit": "slice" },
+    { "name": "Grapefruit", "amount": 3, "unit": "peel" },
+    { "name": "Orange", "amount": 3, "unit": "peel" },
+    { "name": "Bitter soda", "variant": "Sanbitter", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients except the Sanbitter in a mixing glass. Muddle and set aside for two minutes.",
+    "Add ice to mixing glass and shake until chilled.",
+    "Strain into a Collins glass over ice.",
+    "Top with Sanbitter."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Cucumber slice",
+  "tastingNotes": ["Sweet", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gunshop-fizz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gunshop-fizz/data.json" }
+}

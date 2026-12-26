@@ -1,0 +1,29 @@
+{
+  "name": "Dubonnet Frappé",
+  "ingredients": [
+    { "name": "Sugar", "variant": "white sugar", "amount": 1, "unit": "tsp" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.75, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Dubonnet Rouge", "amount": 1.5, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all the ingredients to a blender with 1 1/2 cups of crushed or nugget ice.",
+    "Blend until smooth.",
+    "Pour into a glass and garnish with orange zest."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "garnish": "Orange zest",
+  "attributions": [
+    { "role": "Adapted by", "name": "Julia McKinley" },
+    { "role": "Bar", "name": "Lost Lake", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jdysbgNL3DE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/dubonnet-frappe.json" }
+}

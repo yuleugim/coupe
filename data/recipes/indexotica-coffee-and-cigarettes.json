@@ -1,0 +1,24 @@
+{
+  "name": "Coffee and Cigarettes",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 1, "unit": "tsp" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 0.5, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Caol Ila 12 Year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 205" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/coffee-and-cigarettes.json", "generatedSteps": true }
+}

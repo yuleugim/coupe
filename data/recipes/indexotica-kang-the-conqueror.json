@@ -1,0 +1,21 @@
+{
+  "name": "Kang the Conqueror",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Empress 1908 Gin", "amount": 2, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz", "note": "Set with 210s; Floated on top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Amaro Averna with ice until cold.",
+    "Strain into a lowball glass over one large ice cube.",
+    "Float the Amaro Averna on top."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BXdM4Cin9io" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/kang-the-conqueror.json", "generatedSteps": true }
+}

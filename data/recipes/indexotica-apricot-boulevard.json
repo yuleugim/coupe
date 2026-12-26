@@ -1,0 +1,22 @@
+{
+  "name": "Apricot Boulevard",
+  "ingredients": [
+    { "name": "Apricot liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "oz", "aliases": ["fernet-branca"] },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain over a large ice cube.",
+    "Garnish with a mint leaf."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Mint leaf",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=CSPGRxGFDT4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/apricot-boulevard.json" }
+}

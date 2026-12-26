@@ -1,0 +1,28 @@
+{
+  "name": "Roselita",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "SC Hibiscus liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Mathilde poire", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 120" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=gIIod50BWDo&t=269s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/roselita.json", "generatedSteps": true }
+}

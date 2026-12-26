@@ -1,0 +1,25 @@
+{
+  "name": "Brooklyn",
+  "description": "A rye-forward cocktail with dry vermouth, bittersweet amaro, and a touch of maraschino liqueur.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 2, "unit": "oz", "note": "Rittenhouse 100" },
+    { "name": "Dry Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro CioCiaro", "amount": 0.25, "unit": "oz" },
+    { "name": "Maraschino", "amount": 1, "unit": "tsp" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Herbal", "Spicy", "Bitter"],
+  "tags": ["Dry", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Jacob. A. Grohusko" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/brooklyn/data.json" }
+}

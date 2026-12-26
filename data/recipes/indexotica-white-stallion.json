@@ -1,0 +1,27 @@
+{
+  "name": "White Stallion",
+  "ingredients": [
+    { "name": "Ice cream", "variant": "Vanilla ice cream", "amount": 30, "unit": "gram" },
+    { "name": "Grand Marnier", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Champagne", "variant": "Taittinger Brut Champagne", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add softened vanilla ice cream, gin, and orange liqueur to a shaking tin.",
+    "Shake without ice until the ice cream is liquid.",
+    "Pour Champagne into a chilled flute.",
+    "Gently add the ice cream mixture, stirring partway through to incorporate.",
+    "Garnish with expressed orange or lemon oil."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed orange or lemon oil",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=E1TfYiFrnXk&t=224s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/white-stallion.json" }
+}

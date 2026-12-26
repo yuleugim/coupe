@@ -1,0 +1,22 @@
+{
+  "name": "Gin Old Fashioned",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 3, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "60 brix" },
+    { "name": "Old Tom Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a big rock.",
+    "Garnish with lemon zest and a cocktail cherry."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon zest and cocktail cherry",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=0rnil0_xFnM&t=869s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/gin-old-fashioned.json" }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Screwdriver",
+  "description": "A screwdriver is a simple and popular alcoholic highball drink made with orange juice and vodka. In the UK, it is referred to as a \"vodka and orange\". While the basic drink is simply the two ingredients, there are many variations. Many of the variations have different names in different parts of the world.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Orange juice", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add ice to tumbler glass first.",
+    "Add vodka and orange juice next"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with slice of orange or homemade orange twists",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "baranddrink.com", "url": "https://baranddrink.com/screwdriver/#mv-creation-7-jtr" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/screwdriver/data.json" }
+}

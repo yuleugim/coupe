@@ -1,0 +1,27 @@
+{
+  "name": "Field of Mars",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Juice", "variant": "Granny Smith apple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Fassionola", "variant": "Red Fassionola", "amount": 0.75, "unit": "oz" },
+    { "name": "Makrut lime leaf tincture", "amount": 0.25, "unit": "tsp" },
+    { "name": "Blended Scotch Whisky", "variant": "Compass Box Artist Blend Scotch Whisky", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 119" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/field-of-mars.json", "generatedSteps": true }
+}

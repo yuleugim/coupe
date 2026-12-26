@@ -1,0 +1,22 @@
+{
+  "name": "Headhunter",
+  "ingredients": [
+    { "name": "Horchata", "variant": "Red Rice Horchata", "amount": 1, "unit": "oz" },
+    { "name": "Amaro", "variant": "Fernet Vallet", "amount": 0.125, "unit": "oz" },
+    { "name": "Amaro", "variant": "Cardamaro", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint, orange twist, and flaming lime shell",
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 105" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/headhunter.json", "generatedSteps": true }
+}

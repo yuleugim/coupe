@@ -1,0 +1,31 @@
+{
+  "name": "Family Affair Punch",
+  "ingredients": [
+    { "name": "Moroccan bitters", "variant": "Bitter End Moroccan Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Tropical bitters", "variant": "Dale DeGroff's Pimento Bitters", "amount": 8, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 2, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Amaro", "variant": "Nardini Amaro", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "oz" },
+    { "name": "Old Tom Gin", "variant": "Greenhook Ginsmiths Old Tom", "amount": 3, "unit": "oz" },
+    { "name": "Red wine", "variant": "Gamay", "amount": 8, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 8, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 8,
+  "garnish": "Lemon wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 215" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/family-affair-punch.json", "generatedSteps": true }
+}

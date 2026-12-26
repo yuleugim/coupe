@@ -1,0 +1,29 @@
+{
+  "name": "Slippah Sippah",
+  "ingredients": [
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 1, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Dark Rum with ice.",
+    "Strain into a hurricane glass over crushed ice.",
+    "Float the Dark Rum on top."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Skewered pineapple and cherry flag",
+  "attributions": [
+    { "role": "Created by", "name": "Chad Austin" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/slippah-sippah.json", "generatedSteps": true }
+}

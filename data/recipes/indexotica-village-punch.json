@@ -1,0 +1,26 @@
+{
+  "name": "Village Punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash", "note": "Infused with Vanilla" },
+    { "name": "Fassionola", "variant": "Doc Parks' Gold Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Rum-Bar Gold", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Fresh mint sprig and gardenia flower",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 275" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/village-punch.json", "generatedSteps": true }
+}

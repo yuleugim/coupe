@@ -1,0 +1,27 @@
+{
+  "name": "Ranglum",
+  "description": "The Ranglum was invented by bartender Gonçalo de Sousa Monteiro in Berlin in the aughts and has since become a known entity at craft cocktail bars across Germany. While it remains a relative rarity in the States, it is perhaps only a matter of time before its challenges are embraced by a new generation of bartenders. Despite its complexities of flavor, it is a drink that thrives on the combination of a few simple ingredients. As de Sousa Monteiro summarizes: “You just need them in perfect balance.”",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1.5, "unit": "oz", "note": "such as El Dorado 12, Hampden Estate or Goslings Black" },
+    { "name": "Overproof Rum", "amount": 0.25, "unit": "oz", "note": "such as Wray & Nephew" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz", "note": "to taste (depending on the sweetness of the falernum" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into an ice-filled rocks glass.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lime wedge",
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Gonçalo de Sousa" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ranglum/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ranglum/data.json" }
+}

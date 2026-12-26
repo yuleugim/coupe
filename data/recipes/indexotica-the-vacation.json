@@ -1,0 +1,28 @@
+{
+  "name": "The Vacation",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash", "note": "Infused with vanilla" },
+    { "name": "Mango Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 1, "unit": "oz" },
+    { "name": "Pisco", "variant": "Capurro Acholado", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 159" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=i9790lVvSMc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-vacation.json", "generatedSteps": true }
+}

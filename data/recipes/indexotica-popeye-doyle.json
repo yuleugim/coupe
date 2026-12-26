@@ -1,0 +1,26 @@
+{
+  "name": "Popeye Doyle",
+  "ingredients": [
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.25, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Kirsch", "variant": "Massenez Kirschwasser", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Caffo Amaretto", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Ron Navazos Palazzi Oloroso Cask Strength Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Springbank 10 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Brandied cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 263" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/popeye-doyle.json", "generatedSteps": true }
+}

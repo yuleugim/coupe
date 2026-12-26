@@ -1,0 +1,26 @@
+{
+  "name": "Mr. Brown",
+  "description": "A modern Manhattan cocktail recipe, a combination of bourbon, Coffee Heering, and vanilla syrup served on the rocks.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 22.5, "unit": "ml", "note": "preferably Coffee Heering" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon", "note": "Vanilla infused" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice and stir until chilled.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange twist",
+  "tastingNotes": ["Coffee"],
+  "tags": ["Manhattan"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mr-brown/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mr-brown/data.json" }
+}

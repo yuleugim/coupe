@@ -1,0 +1,21 @@
+{
+  "name": "White Coffee Negroni",
+  "ingredients": [
+    { "name": "Vermouth Bianco", "sourceName": "Blanc vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Bianco bitter", "variant": "Luxardo Bitter Bianco", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 1.25, "unit": "oz", "note": "Fat-washed with coffee oil" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice.",
+    "Strain over a large clear ice cube.",
+    "Garnish with a white chocolate disk and three coffee beans."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "White chocolate disk and three coffee beans",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=5pRGj9A2TPk" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/white-coffee-negroni.json" }
+}

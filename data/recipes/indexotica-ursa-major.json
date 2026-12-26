@@ -1,0 +1,25 @@
+{
+  "name": "Ursa Major",
+  "ingredients": [
+    { "name": "Lactart", "amount": 0.5, "unit": "tsp" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Genmaicha", "variant": "Rare Tea Company Genmaicha", "amount": 4, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard Crème de Cacao Blanc", "amount": 0.25, "unit": "oz" },
+    { "name": "Shochu", "variant": "St. George California Rice Shochu", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 190" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/ursa-major.json", "generatedSteps": true }
+}

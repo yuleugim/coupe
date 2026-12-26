@@ -1,0 +1,25 @@
+{
+  "name": "Kill Devyl Reef",
+  "ingredients": [
+    { "name": "Honey", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Damoiseau Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint and freshly grated nutmeg",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 80" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=PwchTmkVvxU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/kill-devyl-reef.json", "generatedSteps": true }
+}

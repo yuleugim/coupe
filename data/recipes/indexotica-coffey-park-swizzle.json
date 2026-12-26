@@ -1,0 +1,27 @@
+{
+  "name": "Coffey Park Swizzle",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt White", "amount": 1, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash", "note": "To top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Angostura aromatic bitters to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Angostura aromatic bitters."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/coffey-park-swizzle.json", "generatedSteps": true }
+}

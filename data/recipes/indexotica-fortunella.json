@@ -1,0 +1,27 @@
+{
+  "name": "Fortunella",
+  "ingredients": [
+    { "name": "Calamansi purée", "amount": 1, "unit": "tsp" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Clément Créole Shrubb", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Spring44", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 215" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/fortunella.json", "generatedSteps": true }
+}

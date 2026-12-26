@@ -1,0 +1,25 @@
+{
+  "name": "PaNOma",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Guava purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Non-alcoholic tequila", "variant": "Ritual Tequila Alternative", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the seltzer with ice.",
+    "Pour the seltzer into a highball glass and add a spear of ice.",
+    "Strain the shaken cocktail into the glass so it mixes with the seltzer.",
+    "Garnish with a freeze-dried grapefruit wheel."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Freeze-dried grapefruit wheel",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=iWKlsh7Bf94&t=772s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/pa-n-oma.json" }
+}

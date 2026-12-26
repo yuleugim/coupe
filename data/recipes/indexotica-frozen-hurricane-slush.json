@@ -1,0 +1,23 @@
+{
+  "name": "Frozen Hurricane Slush",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 2.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 2.5, "unit": "oz" },
+    { "name": "Fassionola", "amount": 5, "unit": "oz" },
+    { "name": "Water", "amount": 25, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Chinola Passion Fruit Liqueur", "amount": 5, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Rum", "amount": 10, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Blended with ice",
+  "servings": 8,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=xd5MXWYyOOA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-hurricane-slush.json", "generatedSteps": true }
+}

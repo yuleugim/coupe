@@ -1,0 +1,22 @@
+{
+  "name": "De La Louisiane",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 3, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Absinthe", "amount": 3, "unit": "dash" },
+    { "name": "Bénédictine", "amount": 0.75, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Three brandied cherries",
+  "references": [
+    { "type": "Website", "title": "Punch", "url": "https://punchdrink.com/recipes/de-la-louisiane/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/de-la-louisiane.json", "generatedSteps": true }
+}

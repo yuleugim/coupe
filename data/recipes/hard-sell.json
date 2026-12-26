@@ -1,0 +1,23 @@
+{
+  "name": "Hard Sell",
+  "description": "The Hard Sell cocktail recipe combines gin, St-Germain elderflower liqueur, Malört (Chicago's famous shot) and lemon juice.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1, "unit": "oz", "note": "such as Beefeater" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 1, "unit": "oz" },
+    { "name": "Malört", "sourceName": "Malört", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into a coupe.",
+    "Express a grapefruit peel over the surface of the drink and discard."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy", "Bitter", "Herbal"],
+  "tags": ["Complex", "Classic", "Refreshing"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/hard-sell/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hard-sell/data.json" }
+}

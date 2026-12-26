@@ -1,0 +1,29 @@
+{
+  "name": "Lust for Life Punch",
+  "ingredients": [
+    { "name": "Orange", "amount": 3, "unit": "whole", "note": "Zested; Muddled" },
+    { "name": "Sugar", "variant": "Demerara sugar cube", "amount": 9, "unit": "cube" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Punt e Mes", "amount": 3, "unit": "oz", "note": "Infused with grapefruit" },
+    { "name": "Champagne", "amount": 4.5, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 6, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "steps": [
+    "Muddle the Orange.",
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 lemon wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 237" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/lust-for-life-punch.json", "generatedSteps": true }
+}

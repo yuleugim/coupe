@@ -1,0 +1,25 @@
+{
+  "name": "Sly Fox",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Suze Orange Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Spent Citrus Cordial", "amount": 1.5, "unit": "oz" },
+    { "name": "Plum Brandy", "variant": "Clear Creek Mirabelle Plum Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Dehydrated orange slice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 204" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/sly-fox.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Eternal Mystery Blossom",
+  "ingredients": [
+    { "name": "Mango puree", "amount": 0.5, "unit": "oz", "aliases": ["mango purée"] },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Yuzu liqueur", "variant": "Marie Brizard Yuzu Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Pisco", "variant": "Macchu Pisco", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated lime zest",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 127" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/eternal-mystery-blossom.json", "generatedSteps": true }
+}

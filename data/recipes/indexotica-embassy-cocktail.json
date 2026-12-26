@@ -1,0 +1,23 @@
+{
+  "name": "Embassy Cocktail",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Marie Brizard Orange Curaçao", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a coupe glass.",
+    "Lime wheel for garnish."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VnuAR_wPOZA&t=482s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/embassy-cocktail.json" }
+}

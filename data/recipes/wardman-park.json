@@ -1,0 +1,19 @@
+{
+  "name": "Wardman Park",
+  "ingredients": [
+    { "name": "Sherry", "amount": 37.5, "unit": "ml", "note": "Fino sherry" },
+    { "name": "Brandy", "amount": 22.5, "unit": "ml" },
+    { "name": "Drambuie", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "tastingNotes": ["Fruity", "Smoky"],
+  "references": [
+    { "type": "Source", "title": "Wardman Park Hotel, Washington, D. C." }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wardman-park/data.json" }
+}

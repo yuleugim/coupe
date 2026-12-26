@@ -1,0 +1,25 @@
+{
+  "name": "Humuhumunukunukuapua'a",
+  "description": "This Smuggler's Cove original is hard to say but easy to drink. If you're wondering, Hawaii's state fish is the namesake.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker",
+    "Add ice and shake hard for 10 seconds",
+    "Strain into a chilled rocks glass filled with crushed ice"
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "orchid",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/humuhumunukunukuapuaa" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/humuhumunukunukuapuaa/data.json" }
+}

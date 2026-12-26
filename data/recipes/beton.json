@@ -1,0 +1,21 @@
+{
+  "name": "Beton",
+  "description": "The Beton is a Czech cocktail starring Becherovka, an herbal liqueur, and tonic water, that is sometimes compared to a Gin and Tonic.",
+  "ingredients": [
+    { "name": "Tonic", "amount": 120, "unit": "ml" },
+    { "name": "Becherovka", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add ingredients to a highball glass with ice.",
+    "Garnish with a lemon slice."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "lemon slice",
+  "tags": ["Light"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/beton/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/beton/data.json" }
+}

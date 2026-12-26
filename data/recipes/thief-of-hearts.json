@@ -1,0 +1,26 @@
+{
+  "name": "Thief of Hearts",
+  "description": "Emily Mistell describes this winter cocktail, named for a 1984 erotic drama, as an elegant Manhattan riff with seductive aromatics.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 15, "unit": "ml" },
+    { "name": "Maraschino", "amount": 7.5, "unit": "ml" },
+    { "name": "Pear Brandy", "amount": 7.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Islay Scotch Whiskey", "amount": 3, "unit": "drops" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients (except the peaty scotch) with ice, then strain into a chilled coupe.",
+    "Float a cucumber slice on top of the drink, and top with 3 drops of the peaty scotch."
+  ],
+  "glass": "Coupe",
+  "garnish": "Cucumber slice",
+  "tastingNotes": ["Smoky"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/thief-of-hearts-winter-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/thief-of-hearts/data.json" }
+}

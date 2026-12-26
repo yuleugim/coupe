@@ -1,0 +1,23 @@
+{
+  "name": "Aguila de Desierto",
+  "ingredients": [
+    { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 2, "unit": "dash" },
+    { "name": "Tepache", "amount": 0.75, "unit": "oz" },
+    { "name": "Salted honey syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Tequila Tromba Reposado", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Scored lime wedge and toasted cinnamon stick",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 88" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/aguila-de-desierto.json", "generatedSteps": true }
+}

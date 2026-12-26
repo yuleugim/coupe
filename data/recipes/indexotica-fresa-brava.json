@@ -1,0 +1,27 @@
+{
+  "name": "Fresa Brava",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 1, "unit": "whole", "note": "Muddled" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 2, "unit": "oz", "note": "Infused with jalapeño" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Strawberry.",
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 183" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/fresa-brava.json", "generatedSteps": true }
+}

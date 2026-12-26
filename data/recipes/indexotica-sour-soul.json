@@ -1,0 +1,27 @@
+{
+  "name": "Sour Soul",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 0.5, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "St. George Spiced Pear", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt 100 Proof Rye", "amount": 1, "unit": "oz" },
+    { "name": "Red wine", "variant": "Dry red wine", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Red wine with ice.",
+    "Strain into a lowball glass over one large ice cube.",
+    "Float the Red wine on top."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 225" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/sour-soul.json", "generatedSteps": true }
+}

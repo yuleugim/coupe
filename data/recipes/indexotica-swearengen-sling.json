@@ -1,0 +1,26 @@
+{
+  "name": "Swearengen Sling",
+  "ingredients": [
+    { "name": "Cocktail cherry", "amount": 2, "unit": "whole" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro Nonino", "amount": 0.5, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Bourbon Whiskey", "variant": "Bulleit Bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "1 brandied cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 202" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/swearengen-sling.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Income Tax",
+  "description": "An old-timey double dose of vermouth",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "part" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker and shake for about ten seconds",
+    "Strain into a cocktail glass and garnish"
+  ],
+  "glass": "Cocktail",
+  "garnish": "dashes angostura bitters\n\norange wedge for garnish",
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/bronx-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/income-tax/data.json" }
+}

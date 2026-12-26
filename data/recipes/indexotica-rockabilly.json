@@ -1,0 +1,25 @@
+{
+  "name": "Rockabilly",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum JM VSOP", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Domaine du Manoir de Montreuil Calvados", "amount": 1, "unit": "oz" },
+    { "name": "Pineau des Charentes", "variant": "J. Navarre Vieux Pineau des Charentes", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Adam Griggs" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 223" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/rockabilly.json", "generatedSteps": true }
+}

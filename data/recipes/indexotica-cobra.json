@@ -1,0 +1,25 @@
+{
+  "name": "Cobra",
+  "ingredients": [
+    { "name": "Pastis", "variant": "Pernod", "amount": 6, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a highball glass."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Kon-Tiki Restaurant", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/cobra.json", "generatedSteps": true }
+}

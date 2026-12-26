@@ -1,0 +1,29 @@
+{
+  "name": "Silverheels",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 2 Year Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Whiskey", "variant": "High West Silver Oat", "amount": 1, "unit": "oz" },
+    { "name": "Dry apple cider", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Dry apple cider with ice.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Top with the Dry apple cider."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Apple slice and mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 189" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/silverheels.json", "generatedSteps": true }
+}

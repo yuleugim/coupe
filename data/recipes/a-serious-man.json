@@ -1,0 +1,27 @@
+{
+  "name": "A Serious Man",
+  "description": "A mezcal White Negroni variation with Chartreuse Elixir Vegetal. Orange, vegetal, and smoky aromas lead into a vaguely fruity sip, followed by herbal and smoky notes.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 25, "unit": "ml" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 25, "unit": "ml" },
+    { "name": "Lillet Blanc", "amount": 25, "unit": "ml" },
+    { "name": "Elixir Végétal de la Grande-Chartreuse", "amount": 2.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a rocks glass filled with ice.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Smoky", "Herbal", "Fruity", "Citrusy"],
+  "attributions": [
+    { "role": "Bar", "name": "Satans Whiskers" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2025/03/a-serious-man.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/a-serious-man/data.json" }
+}

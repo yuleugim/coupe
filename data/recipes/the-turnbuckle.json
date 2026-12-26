@@ -1,0 +1,28 @@
+{
+  "name": "The Turnbuckle",
+  "description": "Bartender Jen Akin adds bitter Cynar amaro to her tiki-style cocktail, built on Jamaican rum, for added depth.",
+  "ingredients": [
+    { "name": "Cynar", "amount": 30, "unit": "ml" },
+    { "name": "Jamaican Rum", "amount": 22.5, "unit": "ml", "substitutes": ["dark rum"] },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a mixing tin filled with crushed ice and shake until chilled.",
+    "Pour contents of shaker into a double Old-Fashioned glass or tropical tiki glass.",
+    "Garnish with an orchid and a mint bouquet."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Orchid and a mint bouquet",
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Jen Akin" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-turnbuckle/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-turnbuckle/data.json" }
+}

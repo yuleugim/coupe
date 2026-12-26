@@ -1,0 +1,26 @@
+{
+  "name": "Root Beer Float Popsicle",
+  "ingredients": [
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 2.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 3.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Cream", "variant": "Half and half", "amount": 5, "unit": "oz" },
+    { "name": "Absinthe", "amount": 0.25, "unit": "oz" },
+    { "name": "Root beer", "amount": 11.5, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients until homogeneous.",
+    "Pour into popsicle molds.",
+    "Freeze until solid."
+  ],
+  "glass": "Punch",
+  "servedOn": "Blended with ice",
+  "servings": 5,
+  "attributions": [
+    { "role": "Created by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=pyAdpZbcEdg&t=266s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/root-beer-float-popsicle.json" }
+}

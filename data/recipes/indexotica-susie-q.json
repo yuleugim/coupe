@@ -1,0 +1,28 @@
+{
+  "name": "Susie Q",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 1.5, "unit": "oz" },
+    { "name": "Sparkling rosé", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling rosé with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling rosé."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 227" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/susie-q.json", "generatedSteps": true }
+}

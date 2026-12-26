@@ -1,0 +1,23 @@
+{
+  "name": "Home on the Range",
+  "description": "It’s back to basics with another delicious simple Sasha Petraske recipe!\n\nI have really fallen in love with built-in-glass drinks. These are just constructed and mixed in a standard rocks glass or whatever you’re drinking from, and requires no additional equipment to stir, shake, or strain.\n\nNot only is it ultra simple with fewer things to wash, the extra potency to start sets the mood and anchors your palate for the rest of the drink as you slowly sip. I personally looove the super spirit-forward libations, and this intensity actually helps keep me from drinking it too quickly (often a problem for me for cocktails!). Something about the more rustic nature of it compared to a carefully chilled stirred&strained cocktail just really hits the spot for me.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 7.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients into a rocks glass",
+    "Stir to combine",
+    "Add a large ice cube and give it all a stir to chill",
+    "Finish with both a lemon and orange twist, making sure the peel oil is expressed into the surface"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "references": [
+    { "type": "Website", "title": "barfaith.com", "url": "https://barfaith.com/home-on-the-range/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/home-on-the-range/data.json" }
+}

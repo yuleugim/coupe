@@ -1,0 +1,28 @@
+{
+  "name": "Winchester",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz", "note": "50 brix" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Old Tom Gin", "variant": "Hayman's Old Tom Gin", "amount": 1, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Martin Miller Westbourne Strength Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a highball glass."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=O0PUAFURZPw" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/winchester.json", "generatedSteps": true }
+}

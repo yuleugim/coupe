@@ -1,0 +1,23 @@
+{
+  "name": "Plank Walk",
+  "ingredients": [
+    { "name": "Papaya Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Marie Brizard Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Shannon Mustipher's Navy Rum Blend", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and flaming lime shell",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 82" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/plank-walk.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Copa de Oro",
+  "ingredients": [
+    { "name": "Hot sauce", "variant": "Cholula Hot Sauce", "amount": 3, "unit": "dash", "note": "3 to 4" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz", "note": "63 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a lemon slice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon slice",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=2EzFeUQIEdg&t=230s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/copa-de-oro.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Whiskey Sour",
+  "description": "The oldest historical mention of a whiskey sour was published in the Wisconsin newspaper, Waukesha Plain Dealer, in 1870. With egg white included, it is sometimes called a Boston Sour; when the whiskey used is a Scotch, it is called a Scotch Sour. With a few bar spoons of full-bodied red wine floated on top, it is often referred to as a New York Sour. It is shaken and served either straight up or over ice.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 25, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 20, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "drops", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker filled with ice.",
+    "Shake well.",
+    "Strain into cobbler glass.",
+    "If served “On the rocks”, strain ingredients into an old fashioned glass filled with ice.",
+    "NOTE:",
+    "If egg white is used shake little harder to release and incorporate the foam from the egg white."
+  ],
+  "glass": "Lowball",
+  "garnish": "Garnish with a half orange slice and maraschino cherry, optionally use orange zest.",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/whiskey-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-sour/data.json" }
+}

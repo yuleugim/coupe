@@ -1,0 +1,24 @@
+{
+  "name": "Fumata Bianca",
+  "description": "This cocktail recipe is a soft, yet edgy mixture of sweet blanca vermouth, herbal Suze, and smoky mezcal that goes down easy.",
+  "ingredients": [
+    { "name": "Vermouth Bianco", "amount": 1, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz", "note": "preferably Del Maguey Vida" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients except the grapefruit twist in a collins glass.",
+    "Add ice and top with club soda.",
+    "Express a grapefruit twist over the drink and drop into the glass."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "grapefruit twist",
+  "tastingNotes": ["Smoky", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/fumata-bianca/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fumata-bianca/data.json" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Manager's Meeting",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 52.5, "unit": "ml" },
+    { "name": "Amaro Montenegro", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Mole Bitters", "amount": 1, "unit": "dash", "substitutes": ["angostura cocoa bitters"] }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice and stir. Pour over a large cube/sphere in a rocks glass."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "use a hand torch to blacken an orange peel over the glass. Rub the peel over the rim of the glass and drop into the drink. Serve.",
+  "tastingNotes": ["Smoky"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/1mwg6mm/managers_meeting/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/managers-meeting/data.json" }
+}

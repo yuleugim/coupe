@@ -1,0 +1,31 @@
+{
+  "name": "Amari Palmer",
+  "description": "For something to brighten an evening or lighten the rich flavors of a decadent feast, stir up this amaro highball. The palate-priming cocktail combines Cynar, Amaro Montenegro, and Italicus \"while delivering a bright, herbaceous, slightly bitter, and incredibly easy beverage to enjoy,\" says Carlos Hugo Meza, beverage director of Denver's BearLeek.",
+  "ingredients": [
+    { "name": "Cynar", "amount": 1, "unit": "oz" },
+    { "name": "Amaro Montenegro", "amount": 1, "unit": "oz" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.75, "unit": "oz", "note": "2:1" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients, except the sparkling water, to a Collins glass over ice.",
+    "Top with sparkling water and gently stir to combine.",
+    "Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Dehydrated lemon slice",
+  "tastingNotes": ["Floral", "Bitter", "Citrusy", "Herbal", "Sweet"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Carlos Hugo Meza" },
+    { "role": "Bar", "name": "BearLeek" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/amari-palmer-amaro-highball/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amari-palmer/data.json" }
+}

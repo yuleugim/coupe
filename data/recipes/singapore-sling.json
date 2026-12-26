@@ -1,0 +1,26 @@
+{
+  "name": "Singapore Sling",
+  "description": "This long drink was developed sometime before 1915 by bartender Ngiam Tong Boon, who was working at the Long Bar in Raffles Hotel, Singapore. It was initially called the gin sling – a sling was originally a North American drink composed of spirit and water, sweetened and flavored.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 15, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 7.5, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 10, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker filled with ice cubes. Shake well. Strain into Hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "ice": "cubes",
+  "garnish": "Garnish with pineapple and maraschino cherry",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/singapore-sling/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/singapore-sling/data.json" }
+}

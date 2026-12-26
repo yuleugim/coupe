@@ -1,0 +1,23 @@
+{
+  "name": "Ti’ Punch",
+  "description": "This Caribbean favorite is the laid back cousin to the daiquiri. Kick your feet up with the 'Ti Punch.",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 45, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Slice half a lime into wedges",
+    "Muddle limes and syrup in a rocks glass",
+    "Add 2-3 pieces of ice and stir until melted"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/ti-punch" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ti-punch/data.json" }
+}

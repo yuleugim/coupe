@@ -1,0 +1,25 @@
+{
+  "name": "Jim's Special",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz" },
+    { "name": "Tiki-Ti Mai Tai Mix", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Myers's Original Dark Rum", "amount": 2, "unit": "oz" },
+    { "name": "Tequila", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge speared to a cherry",
+  "attributions": [
+    { "role": "Bar", "name": "Tiki-Ti", "location": "Los Angeles, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/jims-special.json", "generatedSteps": true }
+}

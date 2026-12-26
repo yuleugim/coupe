@@ -1,0 +1,21 @@
+{
+  "name": "Spring Awakening",
+  "ingredients": [
+    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "variant": "St. George All Purpose Vodka", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a chilled glass.",
+    "Garnish with a lemon or orange twist for the Spring Awakening, or a rosemary sprig for the Winter's Nap."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon or orange twist for the Spring Awakening, or rosemary sprig for the Winter's Nap",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=2gYbnb705YQ&t=305s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/spring-awakening.json" }
+}

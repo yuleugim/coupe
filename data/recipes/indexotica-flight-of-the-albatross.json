@@ -1,0 +1,21 @@
+{
+  "name": "Flight of the Albatross",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Horchata", "variant": "Red Rice Horchata", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 2, "unit": "oz", "note": "Infused with anise" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated cinnamon and freshly grated lime zest",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 124" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/flight-of-the-albatross.json", "generatedSteps": true }
+}

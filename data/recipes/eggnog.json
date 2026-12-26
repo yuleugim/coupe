@@ -1,0 +1,31 @@
+{
+  "name": "Eggnog",
+  "description": "An archetypal example of a traditional eggnog recipe with farm-fresh dairy and a blend of whiskey, rum and Cognac.",
+  "ingredients": [
+    { "name": "Egg", "amount": 12, "unit": "whole" },
+    { "name": "Sugar", "amount": 450, "unit": "g" },
+    { "name": "Bourbon Whiskey", "amount": 240, "unit": "ml", "note": "preferably Old Grand-Dad" },
+    { "name": "Cognac", "amount": 240, "unit": "ml", "note": "preferably Pierre Ferrand 1840" },
+    { "name": "Dark Rum", "amount": 240, "unit": "ml", "note": "preferably Myers's" },
+    { "name": "Milk", "amount": 1000, "unit": "ml" },
+    { "name": "Cream", "amount": 1000, "unit": "ml" },
+    { "name": "Salt", "amount": 0.5, "unit": "barspoon" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Separate the eggs.",
+    "Whisk the yolks and sugar together until they firm up and their bright orange color fades to a more opaque pale yellow.",
+    "Slowly add the spirits, milk and cream while continuing to whisk air into the batch.",
+    "Beat the egg whites and salt together to stiff peaks.",
+    "Whisk the egg whites into the mixture.",
+    "Bottle and store in the refrigerator until chilled, the longer the better.",
+    "When ready to serve, pour into a chilled Nick & Nora glass and top with freshly grated nutmeg."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "freshly grated nutmeg",
+  "tags": ["Batch"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/max-overstrom-colemans-eggnog/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eggnog/data.json" }
+}

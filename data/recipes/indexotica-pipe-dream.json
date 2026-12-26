@@ -1,0 +1,27 @@
+{
+  "name": "Pipe Dream",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.75, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "oz" },
+    { "name": "Kiwi purée", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Brandied cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Dave Anderson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 203" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/pipe-dream.json", "generatedSteps": true }
+}

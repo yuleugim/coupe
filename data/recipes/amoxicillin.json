@@ -1,0 +1,28 @@
+{
+  "name": "Amoxicillin",
+  "description": "Unlike the classic Penicillin, which calls for ¾ ounce honey-ginger syrup, this cocktail recipe uses yellow Chartreuse for honeyed sweetness.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 15, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients, except the peated Scotch, in a mixing tin and shake with ice.",
+    "Strain into a rocks glass over ice.",
+    "Finish with six sprays of peated Scotch from an atomizer.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lemon wheel",
+  "tastingNotes": ["Smoky", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Chris Yamka" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/amoxicillin/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amoxicillin/data.json" }
+}

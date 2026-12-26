@@ -1,0 +1,28 @@
+{
+  "name": "Hyde Park Swizzle",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 3, "unit": "leaves", "note": "Muddled" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 2, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash", "note": "To top" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "note": "To top", "aliases": ["peychaud's bitters"] }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Muddle the Mint.",
+    "Add everything except the Angostura aromatic bitters and Peychauds Bitters to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Angostura aromatic bitters and Peychauds Bitters."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 250" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/hyde-park-swizzle.json", "generatedSteps": true }
+}

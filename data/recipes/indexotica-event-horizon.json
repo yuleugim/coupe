@@ -1,0 +1,25 @@
+{
+  "name": "Event Horizon",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "variant": "Orgeat Works Ltd macadamia nut syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Macadamia nut liqueur", "variant": "Trader Vic's Macadamia Nut Liqueur", "amount": 0.5, "unit": "tsp" },
+    { "name": "Amaro", "variant": "Fernet Vallet", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila", "variant": "Siete Leguas Añejo Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Sam Johnson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/event-horizon.json", "generatedSteps": true }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Iron Chancellor",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "Infused with espresso" },
+    { "name": "Stout", "variant": "Mackeson Stout", "amount": 2, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Champagne in a flute.",
+    "Top with the Champagne."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 223" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/iron-chancellor.json", "generatedSteps": true }
+}

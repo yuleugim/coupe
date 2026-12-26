@@ -1,0 +1,28 @@
+{
+  "name": "The Right Hand",
+  "description": "Michael McIlroy’s the Right Hand cocktail recipe, created during his tenure at Milk & Honey, reads like a rum-based take on the Negroni.",
+  "ingredients": [
+    { "name": "Brown Rum", "amount": 1.75, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a coupe glass.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "garnish": "orange twist",
+  "tastingNotes": ["Bitter", "Herbal", "Sweet", "Citrusy"],
+  "tags": ["Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Michael McIlroy" },
+    { "role": "Bar", "name": "Milk & Honey" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-right-hand/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-right-hand/data.json" }
+}

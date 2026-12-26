@@ -1,0 +1,29 @@
+{
+  "name": "Prospector Cocktail",
+  "description": "Created by Vancouver Pourhouse co-owner Jay Jones and named after pioneering saloon keeper and former prospector Gassy Jack Deighton, this Cognac cocktail combines orange peel, grassy herbal, and chocolate notes with a surprisingly dry balance.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 1.5, "unit": "oz", "note": "Château de Plassons VSOP" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a double rocks glass.",
+    "Add ice cubes and garnish with a lemon twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "tags": ["Dry", "Chocolatey"],
+  "attributions": [
+    { "role": "Created by", "name": "Jay Jones" },
+    { "role": "Bar", "name": "Pourhouse" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2009/12/prospector-cocktail.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/prospector-cocktail/data.json" }
+}

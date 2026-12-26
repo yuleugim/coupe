@@ -1,0 +1,21 @@
+{
+  "name": "Isla de Botanica",
+  "ingredients": [
+    { "name": "Mango puree", "amount": 0.5, "unit": "oz", "aliases": ["mango purée"] },
+    { "name": "Passion fruit honey syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Yaguara Cachaça Ouro", "amount": 2, "unit": "oz", "note": "Fat-washed with avocado oil" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "garnish": "Edible flower",
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 131" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/isla-de-botanica.json", "generatedSteps": true }
+}

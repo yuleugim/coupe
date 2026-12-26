@@ -1,0 +1,29 @@
+{
+  "name": "Tropical Itch",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Almond extract", "amount": 6, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Mango puree", "amount": 0.75, "unit": "oz", "aliases": ["mango purée"] },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.25, "unit": "oz" },
+    { "name": "Pear Brandy", "sourceName": "Brandy (pear)", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Saint James blanc", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a highball glass."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 39" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/tropical-itch.json", "generatedSteps": true }
+}

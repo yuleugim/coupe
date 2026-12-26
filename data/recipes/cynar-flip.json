@@ -1,0 +1,23 @@
+{
+  "name": "Cynar Flip",
+  "description": "A magnificent application of Cynar in the holiday canon",
+  "ingredients": [
+    { "name": "Cynar", "amount": 60, "unit": "ml" },
+    { "name": "Egg", "amount": 1, "unit": "whole" },
+    { "name": "Simple Syrup", "amount": 2, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry shake the whole egg in a cocktail shaker",
+    "Add Cynar, simple syrup, and ice before shaking again",
+    "Strain into a cocktail glass and drop several dashes of the bitters into the foam"
+  ],
+  "glass": "Wine",
+  "garnish": "Angostura bitters for garnish",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Flip", "Winter"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/cynar-flip-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cynar-flip/data.json" }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Little Coconut",
+  "ingredients": [
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 1, "unit": "whole" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avua Amburana", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a glass mug."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "George Nunez" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 277" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/little-coconut.json", "generatedSteps": true }
+}

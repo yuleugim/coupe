@@ -17,7 +17,7 @@ It is built with Vite, React, and TypeScript. A Cloudflare Worker serves the sit
 
 | Document | What it covers |
 | --- | --- |
-| [Recipe data](docs/recipe-data.md) | Where the recipes come from, how the two sources are combined, and how to rebuild or update them |
+| [Recipe data](docs/recipe-data.md) | Where the recipes come from, and how to edit them |
 | [Accounts and saving](docs/accounts.md) | Google sign-in, using Coupe without an account, and the endpoint and key that save changes |
 | [AI agents](docs/agents.md) | Connecting an agent, the MCP tools, how agents reach an account, and how to set that up or switch it off |
 | [Website and hosting](docs/website.md) | Pages, search engines, themes, names, measurements, servings, the installed app, feedback, and Cloudflare |
@@ -66,8 +66,8 @@ You need Node.js 22.22.2 or later in version 22, 24.15 or later in version 24, o
 | --- | --- |
 | `npm run dev` | Runs the app and the save endpoint. It doesn't run the endpoint for AI agents, make the page files, or open offline |
 | `npm test` | Runs the tests with Vitest |
-| `npm run validate:cocktails` | Checks both recipe catalogs: their structure, ingredient names, ranking examples, credits, and license notices |
-| `npm run build` | Checks the types, then builds the site into `dist` and the Worker into `dist-worker` |
+| `npm run validate:cocktails` | Builds the recipe data and checks it: structure, ingredient names, ranking examples, credits, and license notices |
+| `npm run build` | Builds the recipe data, checks the types, then builds the site into `dist` and the Worker into `dist-worker` |
 | `npx wrangler dev` | Runs the last build as Cloudflare would, with both endpoints, at `http://localhost:8787`. It reads `COUPE_SAVE_KEY` from `.env.local` |
 | `npm run preview` | Serves only the files in `dist`, so it can't save to an account or answer agents |
 

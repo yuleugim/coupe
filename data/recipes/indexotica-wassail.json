@@ -1,0 +1,33 @@
+{
+  "name": "Wassail",
+  "ingredients": [
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 4, "unit": "whole" },
+    { "name": "Cardamom pods", "amount": 4, "unit": "whole" },
+    { "name": "Ginger", "amount": 4, "unit": "whole" },
+    { "name": "Clove", "sourceName": "Cloves", "amount": 8, "unit": "whole" },
+    { "name": "Allspice berry", "amount": 8, "unit": "whole" },
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 125, "unit": "gram" },
+    { "name": "Apple Juice", "variant": "unfiltered apple juice", "amount": 24, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 4, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 16, "unit": "oz" },
+    { "name": "Beer", "variant": "Porter", "amount": 8, "unit": "oz" }
+  ],
+  "steps": [
+    "Place cloves, allspice, cinnamon, cardamom, and ginger slices in a muslin bag.",
+    "Combine apple juice, sherry, beer, brandy, and sugar in a pot.",
+    "Add spice bag to the pot.",
+    "Heat over low, stirring until sugar dissolves.",
+    "Simmer for 20-30 minutes (do not boil).",
+    "Remove spice bag.",
+    "Ladle into Irish coffee glasses.",
+    "Garnish with dried apple slices."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "servings": 8,
+  "garnish": "Dried apple slices",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=9cp5upHowwI&t=312s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/wassail.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Tijuana Taxi",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "drop" },
+    { "name": "Crème de banane", "variant": "Banana Bunch Liqueur (Tropical Standard)", "amount": 0.25, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.25, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Noilly Prat Extra Dry Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Mattei Cap Corse Blanc Quinquina", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Chichicapa Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 145" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/tijuana-taxi.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Cafe Calva",
+  "description": "The Cafe Calva is an Espresso Martini cocktail recipe from Denver bar Mensano. It combines Calvados with coffee and Bénédictine liqueur.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 1.5, "unit": "oz", "note": "such as Lemorton Calvados Selection" },
+    { "name": "Espresso", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz", "note": "such as Mr Black" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.38, "unit": "oz", "note": "2:1, sugar to water" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and hard shake with ice.",
+    "Strain into a chilled coupe.",
+    "Garnish with coffee beans."
+  ],
+  "glass": "Coupe",
+  "garnish": "coffee beans",
+  "tastingNotes": ["Coffee", "Fruity", "Herbal", "Sweet"],
+  "attributions": [
+    { "role": "Bar", "name": "Mensano" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/cafe-calva/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cafe-calva/data.json" }
+}

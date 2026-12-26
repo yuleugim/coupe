@@ -1,0 +1,27 @@
+{
+  "name": "Doctor funk",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz", "note": "50 brix" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Absinthe", "variant": "Herbsaint", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black pot still unaged rum", "amount": 2.25, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a lowball glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 266" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/doctor-funk.json", "generatedSteps": true }
+}

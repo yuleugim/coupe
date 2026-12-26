@@ -1,0 +1,26 @@
+{
+  "name": "Kingdom Keys",
+  "ingredients": [
+    { "name": "Lavender bitters", "variant": "Scrappy's Lavender Bitters", "amount": 0.5, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pear liqueur", "variant": "Mathilde poire", "amount": 0.25, "unit": "oz" },
+    { "name": "Hazelnut brandy", "variant": "Reisetbauer Hazelnut Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Knappogue Castle 12 Year Irish Whiskey", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 199" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/kingdom-keys.json", "generatedSteps": true }
+}

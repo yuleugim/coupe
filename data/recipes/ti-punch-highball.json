@@ -1,0 +1,23 @@
+{
+  "name": "Ti’ Punch Highball",
+  "description": "Paul McGee stretches the classic Ti' Punch into a highball-like format with the addition of coconut water and tonic.",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 45, "unit": "ml", "note": "preferably J.M Rhum Agricole Blanc" },
+    { "name": "Demerara Syrup", "amount": 0.75, "unit": "barspoon", "note": "preferably Petite Canne" },
+    { "name": "Coconut water", "amount": 60, "unit": "ml" },
+    { "name": "Tonic", "amount": 60, "unit": "ml", "note": "preferably Fever-Tree" },
+    { "name": "Lime", "amount": 1, "unit": "part", "note": "half-dollar-sized lime coin with some flesh on it" }
+  ],
+  "method": "Build",
+  "steps": [
+    "In a highball glass, add the lime coin and muddle it to express the oils.",
+    "Add the sugar syrup, rum and 4 ice cubes and stir for a few seconds.",
+    "Add the coconut water and tonic water, then give one quick stir to integrate the ingredients."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ti-punch-highball/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ti-punch-highball/data.json" }
+}

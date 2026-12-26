@@ -1,0 +1,23 @@
+{
+  "name": "Piña Colada",
+  "description": "The name piña colada (Spanish) literally means \"strained pineapple\", a reference to the freshly pressed and strained pineapple juice used in the drink's preparation.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 50, "unit": "ml" },
+    { "name": "Cream of Coconut", "amount": 30, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 50, "unit": "ml" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice in an electric blender, pour into a large glass, and serve with straws.",
+    "*Note:**",
+    "Historically a few drops of fresh lime juice were added to taste. 4 slices of fresh pineapple can be used instead of juice"
+  ],
+  "glass": "Hurricane",
+  "ice": "blended",
+  "garnish": "Garnish with a slice of pineapple with a cocktail cherry.",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/pina-colada/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pina-colada/data.json" }
+}

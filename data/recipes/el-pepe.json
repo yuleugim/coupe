@@ -1,0 +1,28 @@
+{
+  "name": "El Pepe",
+  "description": "Although A16’s El Pepe cocktail recipe looks innocent in a glass, it’s delightfully complex, built with a structure similar to Margarita.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1, "unit": "oz", "note": "such as Del Maguey Vida" },
+    { "name": "Génépy", "amount": 0.5, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "1:1, sugar to water" },
+    { "name": "Basil", "amount": 2, "unit": "leaves" },
+    { "name": "Chilli Pepper", "amount": 1, "unit": "slice", "note": "thin" },
+    { "name": "Angostura aromatic bitters", "amount": 4, "unit": "dash" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all ingredients to a cocktail shaker.",
+    "Add ice and shake until chilled.",
+    "Strain over a large rock into a rocks glass.",
+    "Garnish with a basil leaf."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "basil leaf",
+  "tastingNotes": ["Savory"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/el-pepe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-pepe/data.json" }
+}

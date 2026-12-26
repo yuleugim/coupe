@@ -1,0 +1,21 @@
+{
+  "name": "Smooth Kiss",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 40, "unit": "ml" },
+    { "name": "Apple Juice", "amount": 20, "unit": "ml" },
+    { "name": "Lime juice", "amount": 20, "unit": "ml" },
+    { "name": "Rose syrup", "amount": 10, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except the soda water.",
+    "Top up with soda water"
+  ],
+  "glass": "Wine",
+  "garnish": "Dehydrated apple, rose bud",
+  "references": [
+    { "type": "Website", "title": "botanica.hr", "url": "https://botanica.hr/index.php?route=recipe/recipe&recipe_id=105" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/smooth-kiss/data.json" }
+}

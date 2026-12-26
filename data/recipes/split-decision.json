@@ -1,0 +1,25 @@
+{
+  "name": "Split Decision",
+  "description": "A delicious cocktail built on a split base of scotch and apple brandy, with Madagascar vanilla and Aperol. It’s warm, balanced, and thoughtfully composed.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.25, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker tin",
+    "Add ice and shake for 10-15 seconds",
+    "Strain into a glass with large format ice",
+    "Express an orange peel"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange peel",
+  "tastingNotes": ["Fruity", "Sweet", "Bitter", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/products/vanilla" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/split-decision/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Bali Hai Bastard",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "La Luna Mezcal", "amount": 0.25, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "Cutwater Bali Hai Tiki Gold Pineapple Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Two pineapple fronds and pineapple wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Marie King" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 190" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bali-hai-bastard.json", "generatedSteps": true }
+}

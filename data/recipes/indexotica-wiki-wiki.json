@@ -1,0 +1,26 @@
+{
+  "name": "Wiki Wiki",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 2, "unit": "drop" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Starfruit cordial", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple crescent, two pineapple fronds, lime wheel, and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Kevin Beary" },
+    { "role": "Bar", "name": "Three Dots and a Dash", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 185" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/wiki-wiki.json", "generatedSteps": true }
+}

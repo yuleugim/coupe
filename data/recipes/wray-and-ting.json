@@ -1,0 +1,22 @@
+{
+  "name": "Wray and Ting",
+  "description": "Wray and Ting is a simple highball cocktail made with delicious overproof Jamaican rum and a refreshing grapefruit soda. Perfect for summer cookouts.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 1.5, "unit": "oz", "note": "Wray & Nephew White Rum" },
+    { "name": "Grapefruit soda", "variant": "Ting", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add ice to a collins glass.",
+    "Measure in the rum.",
+    "Top with Ting and garnish if you'd like."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy", "Tropical", "Fruity"],
+  "tags": ["Refreshing", "Light", "Classic", "Summer"],
+  "references": [
+    { "type": "Website", "title": "drinkinghobby.com", "url": "https://drinkinghobby.com/wray-and-ting-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wray-and-ting/data.json" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Root of all Evil",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 1, "unit": "oz" },
+    { "name": "Root beer", "amount": 3, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Root beer in a highball glass over ice.",
+    "Top with the Root beer."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=laOctsP6v4U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/root-of-all-evil.json", "generatedSteps": true }
+}

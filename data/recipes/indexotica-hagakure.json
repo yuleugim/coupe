@@ -1,0 +1,27 @@
+{
+  "name": "Hagakure",
+  "ingredients": [
+    { "name": "Yuzu bitters", "variant": "Miracle Mile Yuzu Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "tsp" },
+    { "name": "Aloe liqueur", "variant": "Chareau Aloe", "amount": 0.25, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Caol Ila 12 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Japanese Whiskey", "variant": "Yamazaki 12 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/hagakure.json", "generatedSteps": true }
+}

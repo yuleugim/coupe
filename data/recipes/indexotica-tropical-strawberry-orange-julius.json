@@ -1,0 +1,26 @@
+{
+  "name": "Tropical Strawberry Orange Julius",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 150, "unit": "gram" },
+    { "name": "Sugar", "amount": 43, "unit": "gram" },
+    { "name": "Egg White", "amount": 23, "unit": "gram" },
+    { "name": "Vanilla Extract", "amount": 1, "unit": "tsp" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz" },
+    { "name": "Milk", "variant": "2% milk", "amount": 3.1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 7.1, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 1.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 3.75, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.5, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend with 100 grams of ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Blended with ice",
+  "servings": 2,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=wp6NFgJAWX8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tropical-strawberry-orange-julius.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Cirque Swizzle",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Violette", "variant": "Crème Yvette", "amount": 1, "unit": "tsp" },
+    { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Anchor Junipero Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Crème de Violette", "variant": "Crème Yvette", "note": "To top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Crème de Violette to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Crème de Violette."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 248" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/cirque-swizzle.json", "generatedSteps": true }
+}

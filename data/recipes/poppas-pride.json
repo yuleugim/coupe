@@ -1,0 +1,28 @@
+{
+  "name": "Poppa’s Pride",
+  "description": "Made with Buck and a Whiskey Smash, this ginger-laced bourbon drink is one of Brooklyn bartender Jay Zimmerman's signature cocktail recipe.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 30, "unit": "ml" },
+    { "name": "Lemon", "amount": 2, "unit": "wedges" },
+    { "name": "Mint", "amount": 5, "unit": "leaves" },
+    { "name": "Club soda", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add bourbon, ginger juice, lemon wedges and mint to cocktail shaker.",
+    "Add ice and shake until chilled.",
+    "Strain into a highball or Collins glass over fresh ice.",
+    "Top with soda water and Angostura bitters (don't be shy about the bitters).",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "mint sprig",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Smash"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/poppas-pride/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/poppas-pride/data.json" }
+}

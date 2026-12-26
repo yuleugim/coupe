@@ -1,0 +1,23 @@
+{
+  "name": "Tunnel",
+  "description": "This recipe for the Tunnel is a Negroni-like drink from Paris bar Cravan. It combines gin, Campari and two types of vermouth.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Punt e Mes", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients until chilled in a mixing glass filled with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "garnish": "grapefruit twist",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Aperitivo"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/tunnel/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tunnel/data.json" }
+}

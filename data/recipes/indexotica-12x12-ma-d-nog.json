@@ -1,0 +1,25 @@
+{
+  "name": "12x12 MaD Nog",
+  "ingredients": [
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 6, "unit": "whole" },
+    { "name": "Sugar", "amount": 200, "unit": "gram" },
+    { "name": "Vanilla Extract", "amount": 2, "unit": "tsp" },
+    { "name": "Vanilla paste", "amount": 2, "unit": "tsp" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 12, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 18, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 16, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 2, "unit": "tsp" }
+  ],
+  "steps": [
+    "Combine the eggs and sugar, then blend or mix in the dairy, spirits, vanilla, and nutmeg.",
+    "Bottle and refrigerate before serving."
+  ],
+  "glass": "Punch",
+  "servedOn": "Up, without ice",
+  "servings": 12,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Me4sb7g8KQA&t=204s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/12x12-ma-d-nog.json" }
+}

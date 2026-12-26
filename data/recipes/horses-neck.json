@@ -1,0 +1,23 @@
+{
+  "name": "Horse’s Neck",
+  "description": "Dating back to the 1890s, it was a non-alcoholic mixture of ginger ale, ice and lemon peel. By the 1910s, brandy, or bourbon would be added for a \"Horse's Neck with a Kick\" or a \"Stiff Horse's Neck\". The non-alcoholic version was still served in upstate New York in the late 1950s and early 60s, but eventually it was phased out.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 40, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 120, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Pour Cognac and ginger ale directly into a highball glass with ice cubes.",
+    "Stir gently.",
+    "If preferred, add dashes of Angostura Bitter."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with a rind of one lemon spiral.",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Brandy"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/horses-neck/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/horses-neck/data.json" }
+}

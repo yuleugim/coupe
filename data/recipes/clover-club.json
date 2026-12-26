@@ -1,0 +1,28 @@
+{
+  "name": "Clover Club",
+  "description": "The Clover Club Cocktail is a drink that pre-dates Prohibition in the United States, and is named for the Philadelphia men's club of the same name, which met in the Bellevue-Stratford Hotel at South Broad and Walnut Streets in Center City. The Clover Club was chartered in 1882.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Raspberry Syrup", "amount": 15, "unit": "ml", "substitutes": ["grenadine syrup", "chambord"] },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Egg White", "amount": 30, "unit": "ml", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into cocktails shaker.",
+    "Shake well with ice.",
+    "Strain into chilled cocktail glass.",
+    "The egg white is not added for the purpose of giving the drink flavor, but rather acts as an emulsifier. Thus when the drink is shaken a characteristic foamy head is formed."
+  ],
+  "glass": "Coupe",
+  "garnish": "Fresh raspberries",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet", "Creamy"],
+  "tags": ["IBA Cocktail", "The Unforgettables", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Paul Lowe" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/clover-club/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/clover-club/data.json" }
+}

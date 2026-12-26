@@ -1,0 +1,26 @@
+{
+  "name": "Lavender & Espresso",
+  "description": "For her sophisticated and moody variation on the Espresso Martini, LP O'Brien—drink consultant and the winner of Netflix's Drink Masters—introduces a lavender syrup and balances the additional sweetness with Averna. The liqueur's bold flavors prevent \"the drink from being just another sweet Martini,\" she says.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 2, "unit": "oz" },
+    { "name": "Espresso", "amount": 1.25, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Lavender syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice and shake.",
+    "Strain into the glass over a large ice rock.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "3 espresso beans",
+  "tastingNotes": ["Coffee", "Herbal", "Sweet", "Bitter"],
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/lavender-espresso-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lavender-espresso/data.json" }
+}

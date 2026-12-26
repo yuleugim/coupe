@@ -1,0 +1,23 @@
+{
+  "name": "Hawaiian Scorpion",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 2, "unit": "tbsp" },
+    { "name": "Lemon juice", "amount": 3.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 5.5, "unit": "oz" },
+    { "name": "Okolehao", "amount": 10, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients with ice and shake or stir to dissolve sugar",
+    "Strain into glasses over crushed ice",
+    "Garnish with mint and an orange slice"
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "servings": 5,
+  "garnish": "Mint and orange slice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=EXpopwRVk5Y&t=342s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/hawaiian-scorpion.json" }
+}

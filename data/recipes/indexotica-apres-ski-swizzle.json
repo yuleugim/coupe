@@ -1,0 +1,26 @@
+{
+  "name": "Après-Ski Swizzle",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a highball glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge, pineapple fronds, and dusting of confectioners' sugar",
+  "attributions": [
+    { "role": "Created by", "name": "Nathan Hazard" },
+    { "role": "Bar", "name": "Coconut Club", "location": "Los Angeles, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 126" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/apres-ski-swizzle.json", "generatedSteps": true }
+}

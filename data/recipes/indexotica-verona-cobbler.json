@@ -1,0 +1,25 @@
+{
+  "name": "Verona Cobbler",
+  "ingredients": [
+    { "name": "Rose water", "amount": 3, "unit": "drop" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Kirsch", "variant": "Massenez Kirsch Vieux", "amount": 0.25, "unit": "oz" },
+    { "name": "Brandy", "variant": "Domaine d'Espérance Blanche Armagnac", "amount": 0.75, "unit": "oz" },
+    { "name": "Sparkling wine", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a wine glass over crushed ice."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Sam Johnson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/verona-cobbler.json", "generatedSteps": true }
+}

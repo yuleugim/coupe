@@ -1,0 +1,25 @@
+{
+  "name": "Imperial March",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 1, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Martin Miller Westbourne Strength Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a flute."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 163" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/03_Gin Stirred/imperial-march.json", "generatedSteps": true }
+}

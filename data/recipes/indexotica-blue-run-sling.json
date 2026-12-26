@@ -1,0 +1,26 @@
+{
+  "name": "Blue Run Sling",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Juice", "variant": "Fuji apple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.25, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "1 orange flag topped with a few drops of Whiskey Barrel-Aged Bitters",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 198" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/blue-run-sling.json", "generatedSteps": true }
+}

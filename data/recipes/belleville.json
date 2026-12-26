@@ -1,0 +1,25 @@
+{
+  "name": "Belleville",
+  "description": "At Atlanta bistro Little Sparrow, the cocktails skew classic with French accents. This Manhattan-inspired cocktail balances bourbon with crème de cassis, sweet vermouth, and a French bitter for an elegant and layered sipper.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de cassis", "amount": 0.75, "unit": "oz" },
+    { "name": "Bigallet China China", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz", "note": "Lustau Vermut Rojo" },
+    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz", "note": "Lustau Vermut Rojo" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all of the ingredients in a mixing glass with ice and expressed lemon peel. Stir to chill, then strain over a large ice cube in the glass. Garnish with a lemon peel.",
+    "Note“This cocktail calls for a very under-utilized technique called the ‘Royal Stir’ where we incorporate a lemon peel in the mixing glass to gently add brightness and texture during the stir—but not getting in the way of the aromatics of the final cocktail via an expression. We encourage home bartenders to experiment with this approach if they want to highlight the high quality of the spirits that are being used rather than the citrus garnish.”—Allison Lovelace"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Lemon peel (not expressed)",
+  "tastingNotes": ["Sweet"],
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/belleville-bourbon-and-cassis-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/belleville/data.json" }
+}

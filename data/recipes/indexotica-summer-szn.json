@@ -1,0 +1,26 @@
+{
+  "name": "Summer Szn",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.375, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.375, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Non-alcoholic whiskey", "variant": "Ritual Whiskey Alternative", "amount": 2, "unit": "oz" },
+    { "name": "Lambrusco", "amount": 1, "unit": "oz", "note": "1 to 2; Floated on top" },
+    { "name": "Ginger beer", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except Ginger beer and Lambrusco with ice.",
+    "Strain into a highball glass over fresh ice.",
+    "Top with Ginger beer.",
+    "Float Lambrusco on top.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=5I6CsA9IY1M&t=582s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/summer-szn.json" }
+}

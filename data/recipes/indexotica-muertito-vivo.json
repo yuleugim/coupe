@@ -1,0 +1,23 @@
+{
+  "name": "Muertito Vivo",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.375, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.375, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jägermeister", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Flor de Caña 7 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "2 cinnamon sticks and edible flower",
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 109" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/muertito-vivo.json", "generatedSteps": true }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Acadia",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Maple syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Birch brandy", "variant": "Clear Creek Douglas Fir Eau-de-Vie", "amount": 2, "unit": "tsp" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Macallan 15 Year", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Keely Sutherland" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 247" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/acadia.json", "generatedSteps": true }
+}

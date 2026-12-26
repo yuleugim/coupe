@@ -1,0 +1,28 @@
+{
+  "name": "The Gift Shop",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 3, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro", "variant": "Cardamaro", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Cucumber.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "3 cucumber wheels fanned",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 172" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/the-gift-shop.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Haymaker",
+  "description": "This rich combo of rye whiskey, espresso, and cream drinks like a boozy iced latte.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 22.5, "unit": "ml", "note": "Rittenhouse" },
+    { "name": "Espresso", "amount": 22.5, "unit": "ml", "note": "freshly brewed, or sub a coffee concentrate" },
+    { "name": "Coffee liqueur", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker, fill with ice, and shake well. Double strain into a rocks glass filled with fresh ice. Garnish with a large dollop of fresh whipped cream, a sprinkle of Maldon salt, and instant espresso powder."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Whipped cream, sea salt, instant coffee powder",
+  "tastingNotes": ["Coffee"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/haymaker-espresso-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/haymaker/data.json" }
+}

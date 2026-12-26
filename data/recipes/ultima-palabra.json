@@ -1,0 +1,25 @@
+{
+  "name": "Ultima Palabra",
+  "description": "Named after the direct Spanish translation of Last Word, hence the use of mezcal in place of the gin in a classic Last Word cocktail. Pineapple juice, another distinguishing feature of this riff on the classic, works brilliantly – adding a fruity sweetness and complexity.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 22.5, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 22.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 22.5, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml", "note": "freshly squeezed" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "SHAKE all ingredients with ice and fine strain into chilled glass"
+  ],
+  "glass": "Coupe",
+  "garnish": "Thyme sprig",
+  "tastingNotes": ["Citrusy", "Herbal"],
+  "attributions": [
+    { "role": "Created by", "name": "Simone De Luca" }
+  ],
+  "references": [
+    { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/3663/ultima-palabra" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ultima-palabra/data.json" }
+}

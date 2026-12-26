@@ -1,0 +1,27 @@
+{
+  "name": "Scarlet Tanager",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 1, "unit": "dash" },
+    { "name": "Citric Acid Solution", "amount": 1, "unit": "tsp" },
+    { "name": "Strawberry syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Water", "amount": 1, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Yaguara Cachaça Ouro", "amount": 0.5, "unit": "oz", "note": "Infused with Niçoise olive" },
+    { "name": "Aperitivo Cappelletti", "sourceName": "Cappelletti Vino Aperitivo", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a flute."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "1 olive",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 187" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/scarlet-tanager.json", "generatedSteps": true }
+}

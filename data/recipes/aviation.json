@@ -1,0 +1,26 @@
+{
+  "name": "Aviation",
+  "description": "Aviation was created in New York at the Walkick hotel by the head bartender Hugo Ensslin while he was writing his book “Recipes for Mixed Drinks” (1916) one of the last cocktail books published before the start of American Prohibition.\n\nLately David Wondrich found the aviation recipe in a 1911 magazine, so the recipe is thought to have been born earlier then 1916.\n\nIn his book Ensslin also indicates the type of Gin to be used ‘El Bart Gin “and the recipe is made up in addition to gin, with lemon juice, maraschino and Creme di Violette.\n\nThe recipe is found again in Harry Craddock’s 1930 Savoy Cocktail Book but without the Creme de Violette, this probably due to the difficulty of finding the violet cream during the post-war period In the 1960s it was still unavailable and therefore, simply, the basic ingredient of the Aviation cocktail was discontinued and the bartenders definitively gave up the characteristic blue color of the drink.\n\nThe IBA proposes it today in its original version with the creme de violette which is now on the market again.  This fragrant ingredient not only gave the mix a sweetly floral taste, but also gave it a beautiful sky blue color.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 15, "unit": "ml" },
+    { "name": "Crème de Violette", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a cocktail shaker.",
+    "Shake with cracked ice and strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Maraschino Cherry.",
+  "tastingNotes": ["Herbal"],
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "attributions": [
+    { "role": "Created by", "name": "Hugo R. Ensslin" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/iba-cocktail/aviation/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/aviation/data.json" }
+}

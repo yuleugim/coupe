@@ -1,0 +1,23 @@
+{
+  "name": "Apple Cider Guava Margarita",
+  "ingredients": [
+    { "name": "Guava syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Apple Juice", "variant": "unfiltered apple juice", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "aliases": ["tequila (blanco)"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a rocks glass filled with crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Adapted by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=LqifvblyXDE&t=116s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/apple-cider-guava-margarita.json" }
+}

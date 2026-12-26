@@ -1,0 +1,24 @@
+{
+  "name": "Dr. Wong",
+  "ingredients": [
+    { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 0.1, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.4, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 1, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a pilsner glass."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Steve Crane's Luau Restaurant", "location": "Beverly Hills, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dr-wong.json", "generatedSteps": true }
+}

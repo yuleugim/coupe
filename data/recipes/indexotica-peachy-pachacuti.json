@@ -1,0 +1,27 @@
+{
+  "name": "Peachy Pachacuti",
+  "ingredients": [
+    { "name": "Peach", "amount": 3, "unit": "slice", "note": "Ripe; Sliced; Muddled" },
+    { "name": "Greek yogurt", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Pisco", "variant": "Macchu Pisco", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Peach.",
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over one large ice cube."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 214" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/peachy-pachacuti.json", "generatedSteps": true }
+}

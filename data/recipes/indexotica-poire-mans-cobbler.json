@@ -1,0 +1,25 @@
+{
+  "name": "Poire Man's Cobbler",
+  "ingredients": [
+    { "name": "Pear", "amount": 0.25, "unit": "whole", "note": "Ripe; Cubed; Muddled" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Pear.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Bartlett pear slice",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 214" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/poire-mans-cobbler.json", "generatedSteps": true }
+}

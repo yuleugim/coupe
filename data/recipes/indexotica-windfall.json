@@ -1,0 +1,29 @@
+{
+  "name": "Windfall",
+  "ingredients": [
+    { "name": "Pear", "amount": 1, "unit": "whole", "note": "Roasted; Sectioned" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Yola 1971 Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Sake", "variant": "Sho Chiku Bai Nigori Sake", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon", "amount": 1, "unit": "pinch", "note": "Zested" },
+    { "name": "Amaro Sibilla", "sourceName": "Varnelli Amaro Sibilla", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend everything except the Amaro Sibilla with ice until smooth.",
+    "Pour into a coupe.",
+    "Float the Amaro Sibilla on top."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "garnish": "Fresh rosemary sprig or edible flower",
+  "attributions": [
+    { "role": "Created by", "name": "Karen Jarman" },
+    { "role": "Bar", "name": "Yola Mezcal", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 136" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/windfall.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Café Sandinista",
+  "ingredients": [
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.25, "unit": "oz", "note": "Infused with coffee; Infused with chile" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Salt", "variant": "Kosher salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Few grates of coffee bean",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 229" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/13_Fortified Wine Cocktails/cafe-sandinista.json", "generatedSteps": true }
+}

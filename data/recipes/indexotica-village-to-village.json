@@ -1,0 +1,27 @@
+{
+  "name": "Village to Village",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "tsp" },
+    { "name": "Tequila Blanco", "variant": "Chinaco Verde Blanco Tequila", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Bitters and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 189" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/village-to-village.json", "generatedSteps": true }
+}

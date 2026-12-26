@@ -1,0 +1,29 @@
+{
+  "name": "Hell or High Water",
+  "description": "A Teardrop Lounge standard since 2010, this delicate whiskey sour is brushed with the flavors of peach liqueur and honey.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Egg White", "amount": 0.5, "unit": "oz", "note": "pasteurized if you like" },
+    { "name": "Peach liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients without ice until foamy, then add ice and shake again to chill.",
+    "Strain into a chilled glass, and express the oils from an orange twist over the drink (then discard the twist)."
+  ],
+  "glass": "Coupe",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Citrusy", "Herbal", "Sweet", "Fruity"],
+  "attributions": [
+    { "role": "Created by", "name": "Sean Hoard" },
+    { "role": "Bar", "name": "Teardrop Lounge" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/hell-or-high-water-irish-whiskey-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hell-or-high-water/data.json" }
+}

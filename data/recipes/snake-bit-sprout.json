@@ -1,0 +1,25 @@
+{
+  "name": "Snake Bit Sprout",
+  "description": "The bar team at Julep commonly taps regional and historic ingredients to make the house drinks. In this refreshing chamomile cocktail, the flowers bring a floral depth to the mix. And did you know chamomile was once used as a southern remedy for snake bites? That's inspired the drink's name.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz", "note": "Chamomile-infused" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "1:1" },
+    { "name": "Apple Cider", "amount": 1.5, "unit": "oz", "note": "Dry cider" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients except the cider with ice and strain into glass filled with 4 large ice cubes.",
+    "Top with crushed ice, fill with chilled cider.",
+    "Garnish"
+  ],
+  "ice": "crushed",
+  "garnish": "Dried chamomile flowers (optional)",
+  "tastingNotes": ["Fruity", "Citrusy", "Floral", "Herbal"],
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/snake-bit-sprout-chamomile-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/snake-bit-sprout/data.json" }
+}

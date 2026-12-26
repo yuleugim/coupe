@@ -1,0 +1,24 @@
+{
+  "name": "Stone’s Throw",
+  "description": "What started as a thoughtful exercise about balance, turned into one of the favorite cocktails at Juniper and Ivy in San Diego. \"I wanted something bright, grounded, herbal but refreshing, a cocktail that felt like it belonged in the roaring '20s—whether in a dimly lit bar or on a sun-drenched patio,\" says drink creator and bar lead Alex Siegelin.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Cynar", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mint", "amount": 5, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all the ingredients to a shaker with ice.",
+    "Shake to chill and strain into the glass.",
+    "Garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Dehydrated lemon wheel",
+  "tags": ["Dessert"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/stones-throw-from-juniper-and-ivy/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/stones-throw/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Scotch Sling",
+  "description": "The Improved Scotch Sling is a sour cocktail recipe that gets stirred, rather than shaken. Here, whisky meets honey, lemon and maraschino.",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Maraschino", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with a lemon peel."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lemon peel",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/improved-scotch-sling/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scotch-sling/data.json" }
+}

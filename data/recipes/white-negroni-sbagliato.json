@@ -1,0 +1,22 @@
+{
+  "name": "White Negroni Sbagliato",
+  "description": "This White Negroni Sbagliato recipe by Brooklyn's Long Island Bar mixes herbal Suze and bianco vermouth for a summer to fall spritz.",
+  "ingredients": [
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 30, "unit": "ml" },
+    { "name": "Vermouth Bianco", "amount": 30, "unit": "ml" },
+    { "name": "Prosecco", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build over a large cube in a double Old-Fashioned glass.",
+    "Garnish with a long slice of cucumber and a twist of orange zest."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "cucumber and orange peel",
+  "tastingNotes": ["Savory"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/white-negroni-sbagliato/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/white-negroni-sbagliato/data.json" }
+}

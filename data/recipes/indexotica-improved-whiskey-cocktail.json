@@ -1,0 +1,24 @@
+{
+  "name": "Improved Whiskey Cocktail",
+  "ingredients": [
+    { "name": "Cardamom bitters", "amount": 3, "unit": "dash" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "60 brix" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir until well chilled.",
+    "Strain into an old fashioned glass with a large ice cube.",
+    "Express lemon oil over the drink and garnish with lemon peel."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Expressed lemon oil; lemon peel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=8Mj790thvm8&t=331s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/improved-whiskey-cocktail.json" }
+}

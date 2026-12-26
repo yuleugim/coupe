@@ -1,0 +1,26 @@
+{
+  "name": "Puka-Puka Punch",
+  "ingredients": [
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprigs and 2 dashes of Angostura bitters",
+  "attributions": [
+    { "role": "Created by", "name": "Jane Danger" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 73" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/puka-puka-punch.json", "generatedSteps": true }
+}

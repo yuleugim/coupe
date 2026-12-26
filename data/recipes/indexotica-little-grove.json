@@ -1,0 +1,23 @@
+{
+  "name": "Little Grove",
+  "ingredients": [
+    { "name": "Lemongrass Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut water", "amount": 1, "unit": "oz", "note": "Infused with rice" },
+    { "name": "Ginger liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 1.5, "unit": "oz" },
+    { "name": "Shochu", "variant": "Iichiko Mugi Shochu", "amount": 1.5, "unit": "oz", "aliases": ["barley shochu"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 55" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/little-grove.json", "generatedSteps": true }
+}

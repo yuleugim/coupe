@@ -1,0 +1,23 @@
+{
+  "name": "Save the Robots",
+  "description": "Inspired by the Nautical Mile and Ce Soir, this cocktail combines gin and Calvados with herbal modifiers. Pine and herbal aromas lead to caramel and honey notes, followed by juniper, apple, and vegetal flavors. It is named after an after-hours club in New York City's East Village.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.25, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.75, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass."
+  ],
+  "glass": "Lowball",
+  "tastingNotes": ["Herbal", "Bitter", "Sweet", "Fruity"],
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2025/12/save-robots.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/save-the-robots/data.json" }
+}

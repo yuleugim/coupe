@@ -1,0 +1,19 @@
+{
+  "name": "Strawberry Daiquiri Slush",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 6, "unit": "oz" },
+    { "name": "Strawberry syrup", "amount": 6, "unit": "oz", "note": "50 brix" },
+    { "name": "Water", "amount": 8, "unit": "oz" },
+    { "name": "Rum", "amount": 12, "unit": "oz" }
+  ],
+  "steps": [
+    "Add the chilled batch to a slush machine and freeze until pourable."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Blended with ice",
+  "servings": 4,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=VXCiiGJHhmE&t=233s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/strawberry-daiquiri-slush.json" }
+}

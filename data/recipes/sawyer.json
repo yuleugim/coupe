@@ -1,0 +1,24 @@
+{
+  "name": "Sawyer",
+  "description": "The Sawyer, a cocktail recipe from Ssäm Bar, is an icy, bitters-soaked twist on a gimlet doctored with nearly thirty dashes of bitters.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Beefeater" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "1:1, sugar:water" },
+    { "name": "Angostura aromatic bitters", "amount": 14, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 7, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 7, "unit": "dash", "note": "equal parts Fee Brothers West Indian Orange Bitters and Regans' Orange Bitters No. 6" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker.",
+    "Add ice and shake.",
+    "Strain into a chilled rocks glass."
+  ],
+  "glass": "Lowball",
+  "tastingNotes": ["Bitter", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/sawyer/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sawyer/data.json" }
+}

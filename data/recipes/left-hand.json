@@ -1,0 +1,27 @@
+{
+  "name": "Left Hand",
+  "description": "Sam Ross created a Manhattan/Negroni mash up known as the Left Hand (bourbon whiskey, Campari, sweet vermouth & chocolate bitters) in the early 2000s. Ross wasn't familiar with the Boulevardier (bourbon whiskey, Campari & sweet vermouth) at the time he created it - almost identical ingredients list but the ratios slightly skewed. Sam favoured the 2:1 Manhattan specs in relation to the whiskey and vermouth. It went on to become a modern classic and was part of a series of \"hand\" cocktails that the Milk & Honey team created - The Right Hand featured an aged rum, Tres Hand was made with mezcal and tequila, and the Smoking Hand contained an Islay and Highland whisky.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a mixing glass, combine the ingredients",
+    "Stir with ice for 15-30 seconds",
+    "Strain into a chilled stemmed cocktail glass"
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a maraschino cherry",
+  "tastingNotes": ["Bitter", "Herbal", "Sweet"],
+  "tags": ["Classic", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Sam Ross" }
+  ],
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/left-hand/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/left-hand/data.json" }
+}

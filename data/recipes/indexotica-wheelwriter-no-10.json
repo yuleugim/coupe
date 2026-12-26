@@ -1,0 +1,27 @@
+{
+  "name": "Wheelwriter No. 10",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 0.25, "unit": "oz", "note": "To rinse the glass" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 1, "unit": "tsp" },
+    { "name": "Blended Scotch Whisky", "variant": "Famous Grouse", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz", "note": "Infused with coffee bean" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a nick and nora glass with the Absinthe.",
+    "Stir everything except the Absinthe with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Emily Hoon" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/wheelwriter-no-10.json", "generatedSteps": true }
+}

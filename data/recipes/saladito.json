@@ -1,0 +1,25 @@
+{
+  "name": "Saladito",
+  "description": "A mezcal riff on the Bee’s Knees that recalls a Margarita without the orange liqueur. Honey syrup balances the lime, while cayenne and sea salt give the smoky drink a spicy, savory finish.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 2, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the mezcal, honey syrup, and lime juice with ice.",
+    "Strain into a coupe.",
+    "Sprinkle with cayenne and fine sea salt."
+  ],
+  "glass": "Coupe",
+  "garnish": "Cayenne and fine sea salt",
+  "tastingNotes": ["Smoky", "Citrusy", "Spicy"],
+  "attributions": [
+    { "role": "Created by", "name": "Marcos Tello" }
+  ],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/saladito-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/saladito/data.json" }
+}

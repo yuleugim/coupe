@@ -1,0 +1,21 @@
+{
+  "name": "Brainstorm",
+  "description": "This classic Irish whiskey cocktail from Hugo Ensslin’s 1917 Recipes for Mixed Drinks has been adapted for contemporary use, with the French vermouth and honeyed herbal liqueur Bénédictine given greater billing in the glass.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients with ice, then strain into a chilled glass.",
+    "Twist an orange peel over the cocktail and use as garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/brainstorm-irish-whiskey-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/brainstorm/data.json" }
+}

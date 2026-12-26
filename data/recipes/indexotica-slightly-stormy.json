@@ -1,0 +1,30 @@
+{
+  "name": "Slightly Stormy",
+  "ingredients": [
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 0.25, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Jameson", "amount": 1.5, "unit": "oz" },
+    { "name": "Tonic", "sourceName": "Tonic water", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Tonic with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Tonic."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Piece of ginger candy",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Created by", "name": "Dave Anderson" },
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 189" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/slightly-stormy.json", "generatedSteps": true }
+}

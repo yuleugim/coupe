@@ -1,0 +1,24 @@
+{
+  "name": "Maghrebi Mint Sour",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Moroccan mint tea syrup", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Don Q Cristal Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Skewered dried apricot and mint sprig",
+  "attributions": [
+    { "role": "Bar", "name": "Navy Strength", "location": "Seattle, WA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 244" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/maghrebi-mint-sour.json", "generatedSteps": true }
+}

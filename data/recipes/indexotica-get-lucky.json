@@ -1,0 +1,31 @@
+{
+  "name": "Get Lucky",
+  "ingredients": [
+    { "name": "Blackberries", "sourceName": "Blackberry", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Flor de Caña 4 year", "amount": 2, "unit": "oz" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Blackberries.",
+    "Shake everything except the Peychauds Bitters with ice.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Top with the Peychauds Bitters."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Thin layer of bitters",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 171" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=eCmkfjNTBBI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/get-lucky.json", "generatedSteps": true }
+}

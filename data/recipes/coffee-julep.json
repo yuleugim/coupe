@@ -1,0 +1,26 @@
+{
+  "name": "Coffee Julep",
+  "description": "Coffee liqueur and Demerara Gum Syrup give this Julep a jolt of rich flavor.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 75, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 7.5, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Mint", "amount": 1, "unit": "sprig" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Muddle 5-10 mint leaves with syrup in a julep cup",
+    "Fill with crushed ice and add bourbon and coffee liqueur",
+    "Stir until cold and frosty, then top with more crushed ice",
+    "Smack a mint sprig between your hands to express its oils, then garnish"
+  ],
+  "glass": "Julep",
+  "ice": "crushed",
+  "garnish": "mint sprig",
+  "tastingNotes": ["Coffee"],
+  "tags": ["Julep"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/coffee-julep" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/coffee-julep/data.json" }
+}

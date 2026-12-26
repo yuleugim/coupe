@@ -1,0 +1,26 @@
+{
+  "name": "Gatekeeper",
+  "ingredients": [
+    { "name": "Malic Acid Solution", "amount": 0.75, "unit": "tsp" },
+    { "name": "Celery syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Cyril Zangs 00 Apple Cider Eau-de-Vie", "amount": 1, "unit": "tsp" },
+    { "name": "Navy Strength Gin", "variant": "Cadenhead's Old Raj Blue Label Gin", "amount": 1, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Mattei Cap Corse Blanc Quinquina", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a flute."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 181" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/gatekeeper.json", "generatedSteps": true }
+}

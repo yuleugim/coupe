@@ -1,0 +1,25 @@
+{
+  "name": "Silver Lake Smash",
+  "ingredients": [
+    { "name": "Lemon", "amount": 5, "unit": "whole", "note": "Sectioned" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Simple Syrup", "variant": "gum syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime punch syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Q Reserva 7 Rum", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 74" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/silver-lake-smash.json", "generatedSteps": true }
+}

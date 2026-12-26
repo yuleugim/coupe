@@ -1,0 +1,26 @@
+{
+  "name": "Mexi-Gin Martini",
+  "ingredients": [
+    { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Mezcal", "variant": "Del Maguey Crema de Mezcal", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 0.25, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 166" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/03_Gin Stirred/mexi-gin-martini.json", "generatedSteps": true }
+}

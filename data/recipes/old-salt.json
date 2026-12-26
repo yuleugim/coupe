@@ -1,0 +1,24 @@
+{
+  "name": "Old Salt",
+  "description": "A cross between the Paloma and Salty Dog cocktails, this gin or tequila drink recipe calls for fluffy grapefruit juice and saline solution.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml", "substitutes": ["gin"] },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Saline solution", "amount": 2, "unit": "dash" },
+    { "name": "Grapefruit juice", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker, but do not shake.",
+    "Pour directly over ice into a 10-ounce Collins glass."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with an oversized salted grapefruit wedge on top.",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/old-salt/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-salt/data.json" }
+}

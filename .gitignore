@@ -8,3 +8,4 @@ dist-worker/
 .cache/
 .wrangler/
 .dev.vars
+src/data/

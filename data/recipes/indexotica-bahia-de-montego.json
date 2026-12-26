@@ -1,0 +1,28 @@
+{
+  "name": "Bahia de Montego",
+  "ingredients": [
+    { "name": "Herbstura", "amount": 1, "unit": "dash" },
+    { "name": "Molasses", "amount": 1, "unit": "tsp" },
+    { "name": "Grapefruit juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Banana syrup", "variant": "Banana Syrup (Reàl)", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 273" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/bahia-de-montego.json", "generatedSteps": true }
+}

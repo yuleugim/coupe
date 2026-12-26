@@ -1,0 +1,26 @@
+{
+  "name": "Minaseno",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Japanese Whiskey", "variant": "Hibiki Japanese Harmony", "amount": 1, "unit": "oz", "note": "Infused with shiitake" },
+    { "name": "Tequila Reposado", "variant": "Calle 23 Reposado", "amount": 1, "unit": "oz", "note": "Infused with dried mango" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon and orange twists",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 237" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/minaseno.json", "generatedSteps": true }
+}

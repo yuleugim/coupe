@@ -1,0 +1,19 @@
+{
+  "name": "Palmetto No. 2",
+  "ingredients": [
+    { "name": "Brown Rum", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Strain into a coupe."
+  ],
+  "glass": "Lowball",
+  "garnish": "Garnish with an orange peel.",
+  "references": [
+    { "type": "Website", "title": "alpenz.com", "url": "https://alpenz.com/recipe-yubeBzov2U.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/palmetto-no-2/data.json" }
+}

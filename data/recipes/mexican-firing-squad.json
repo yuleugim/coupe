@@ -1,0 +1,25 @@
+{
+  "name": "Mexican Firing Squad",
+  "description": "A classic first illustrated in Charles H. Baker’s The Gentlemen’s Companion, the Mexican Firing Squad is a tequila cocktail that deserves attention. It’s served at Ward III in New York City, where bartender Kenneth McCoy says he added it to his summer menu because “it’s fun and delicious and a bit more under the radar than a Margarita or a Paloma.”",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 5, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker.",
+    "Add ice and shake until chilled.",
+    "Strain into a rocks glass over ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lime wheel.",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mexican-firing-squad/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mexican-firing-squad/data.json" }
+}

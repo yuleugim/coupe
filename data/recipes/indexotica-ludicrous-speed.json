@@ -1,0 +1,28 @@
+{
+  "name": "Ludicrous Speed",
+  "ingredients": [
+    { "name": "Makrut lime leaf", "amount": 1, "unit": "whole" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 0.5, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Rhum agricole", "variant": "La Favorite Coeur de Canne", "amount": 1, "unit": "oz" },
+    { "name": "Beer", "variant": "Victory Prima Pils", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Beer with ice.",
+    "Strain into a pilsner glass over ice.",
+    "Top with the Beer."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 185" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/ludicrous-speed.json", "generatedSteps": true }
+}

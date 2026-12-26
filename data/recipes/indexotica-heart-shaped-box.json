@@ -1,0 +1,28 @@
+{
+  "name": "Heart-Shaped Box",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 1, "unit": "whole", "note": "Muddled" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Balsamic vinegar", "variant": "Aged balsamic vinegar", "amount": 0.5, "unit": "tsp" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.75, "unit": "oz" },
+    { "name": "Cognac", "variant": "Hine Rare VSOP Cognac", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Strawberry.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Half a strawberry",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 211" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/heart-shaped-box.json", "generatedSteps": true }
+}

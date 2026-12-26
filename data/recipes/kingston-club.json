@@ -1,0 +1,31 @@
+{
+  "name": "Kingston Club",
+  "description": "Drambuie gets top billing in this tropical recipe from Jeffrey Morgenthaler, alongside pineapple, lime, Fernet Branca, Angostura and soda.",
+  "ingredients": [
+    { "name": "Drambuie", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" },
+    { "name": "Club soda", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients, except the soda water, in a mixing tin and shake with ice.",
+    "Strain into a Collins glass over ice.",
+    "Top with soda water.",
+    "Garnish with orange twist."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "orange twist",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeffrey Morgenthaler" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/kingston-club/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kingston-club/data.json" }
+}

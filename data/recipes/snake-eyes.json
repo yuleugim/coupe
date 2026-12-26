@@ -1,0 +1,25 @@
+{
+  "name": "Snake Eyes",
+  "description": "Inspired by the Caribbean combo of blended Scotch and coconut, this cocktail recipe swaps in smoky mezcal in lieu of whisky.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml", "note": "preferably Agave de Cortes Espadin" },
+    { "name": "Coconut water", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Crème de banane", "amount": 1, "unit": "barspoon", "note": "preferably Tempus Fugit" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Salt the rim of a large rocks glass.",
+    "Combine all ingredients in a cocktail shaker, add ice, then shake until chilled.",
+    "Fine strain into the large rocks glass filled with ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "salt rim",
+  "tastingNotes": ["Smoky"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/snake-eyes/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/snake-eyes/data.json" }
+}

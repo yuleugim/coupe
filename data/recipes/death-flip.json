@@ -1,0 +1,22 @@
+{
+  "name": "Death Flip",
+  "description": "When this cocktail first appeared on the menu at the Black Pearl in Melbourne, in 2010, no ingredients were listed. And if you asked what was in the drink, the bartender would not tell you. The only thing offering the customer a hint as to what they were getting into was the ominous description: “You don’t wanna meet this cocktail in a dark alley.”\n\nOf course, plenty of people stepped up to take the bait, and many ended up liking the cocktail—something that likely wouldn’t have happened if the ingredients were listed: tequila, yellow Chartreuse, Jägermeister and a whole egg. To date, it is the only flip to become a modern classic.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 30, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 15, "unit": "ml" },
+    { "name": "Jägermeister", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "dash" },
+    { "name": "Egg", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice. Strain into a sour glass."
+  ],
+  "glass": "Coupe",
+  "garnish": "Garnish with freshly grated nutmeg.",
+  "tags": ["Flip"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/death-flip/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/death-flip/data.json" }
+}

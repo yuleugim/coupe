@@ -1,0 +1,23 @@
+{
+  "name": "Bobby's Manhattan",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Aged rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a chilled goblet.",
+    "Express an orange twist over the drink and discard."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded)",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=Ttg_0kP0XHI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/bobbys-manhattan.json" }
+}

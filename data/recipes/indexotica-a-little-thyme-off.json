@@ -1,0 +1,25 @@
+{
+  "name": "A Little Thyme Off",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "oz", "note": "60 brix; Infused with thyme" },
+    { "name": "Ginger beer", "amount": 4.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake lemon juice and thyme-infused simple syrup briefly with ice.",
+    "Pour into a collins glass filled with ice.",
+    "Top with ginger beer.",
+    "Garnish with thyme sprigs and a lemon wheel."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Thyme sprigs and lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=ZE3G8aUyOn0&t=180s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/a-little-thyme-off.json" }
+}

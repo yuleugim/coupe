@@ -1,0 +1,22 @@
+{
+  "name": "Your Mother’s Spritz",
+  "description": "The white wine spritzer, popularized by \"ladies who lunch\" during the '50s, gets reimagined through a modern lens. While the original simply called for chilled white wine and club soda, this version is \"punchier, brighter, and far from basic, thanks to citrus-forward Italicus, with notes of bergamot and grapefruit that round it out beautifully,\" says Mary Jones, the director of entertainment and nightlife for Virgin Hotels.",
+  "ingredients": [
+    { "name": "White wine", "amount": 2, "unit": "oz", "note": "Pinot Grigio" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 1, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the ingredients, except the grapefruit soda, to a wine glass over ice. Top with the soda. Garnish."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Dehydrated grapefruit wheel",
+  "tags": ["Dessert"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/your-mothers-spritz-white-wine-spritzer/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/your-mothers-spritz/data.json" }
+}

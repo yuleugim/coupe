@@ -1,0 +1,26 @@
+{
+  "name": "Molasses Energy Balances",
+  "description": "A bright and herbaceous cocktail designed to highlight the unique characteristics of a specific rum. The drink balances the herbal notes of Green Chartreuse and citrus with the rum's rich flavors of dried fruit, citrus zest, and buttery baked goods, resulting in a complex, floral, and fruity profile reminiscent of a fruit and cheese danish.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 2, "unit": "oz", "note": "Variable Dunderclap (49% abv)" },
+    { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "3:1" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add ingredients to a shaking tin.",
+    "Add ice and shake until chilled.",
+    "Strain into a highball glass over crushed ice.",
+    "Garnish with a cherry and lime peel."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "cherry and lime peel",
+  "tastingNotes": ["Tropical", "Citrusy", "Herbal", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "instagram.com", "url": "https://www.instagram.com/p/DXakAUPDb6n" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/molasses-energy-balances/data.json" }
+}

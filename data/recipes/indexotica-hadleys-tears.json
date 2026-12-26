@@ -1,0 +1,27 @@
+{
+  "name": "Hadley's Tears",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 0.5, "unit": "tsp" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Genever", "variant": "Bols Genever", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 178" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/hadleys-tears.json", "generatedSteps": true }
+}

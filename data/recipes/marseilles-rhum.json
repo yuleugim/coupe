@@ -1,0 +1,22 @@
+{
+  "name": "Marseilles Rhum",
+  "description": "The Marseilles Rum is a bright, herbaceous cocktail made with equal parts rhum agricole, Bénédictine liqueur, Green Chartreuse, and freshly squeezed lime juice. Learn how to make this original cocktail from Santa Monica's Pasjoli restaurant.",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 0.75, "unit": "oz", "note": "Barbancourt 4-year rhum" },
+    { "name": "Bénédictine", "amount": 0.75, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz", "note": "freshly squeezed" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Fill an ice-filled shaker tin with rhum, liqueurs, and lime juice and shake until well chilled.",
+    "Double strain through a fine mesh strainer into a Nick & Nora cocktail glass."
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Herbal", "Citrusy", "Sweet", "Bitter"],
+  "tags": ["Complex", "Refreshing"],
+  "references": [
+    { "type": "Website", "title": "foodandwine.com", "url": "https://www.foodandwine.com/marseilles-rhum-cocktail-recipe-11763040" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/marseilles-rhum/data.json" }
+}

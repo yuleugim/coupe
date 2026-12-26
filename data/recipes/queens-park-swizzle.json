@@ -1,0 +1,28 @@
+{
+  "name": "Queens Park Swizzle",
+  "description": "An old school island drink with a beautiful presentation",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 5, "unit": "sprigs" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dashes" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "In a tall glass, gently muddle mint leaves with simple syrup and lime juice",
+    "Add rum and top with crushed ice",
+    "Swizzle briefly to mix until glass frosts",
+    "Add more crushed ice, top with bitters and sprig of mint"
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "mint sprig for garnish",
+  "tastingNotes": ["Sweet"],
+  "tags": ["Swizzle", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/queens-park-swizzle-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/queens-park-swizzle/data.json" }
+}

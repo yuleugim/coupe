@@ -1,0 +1,23 @@
+{
+  "name": "Oaxaca Old Fashioned",
+  "description": "A Mexican-accented Old Fashioned riff, created by Phil Ward, mixes reposado tequila with mezcal and mole bitters.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 45, "unit": "ml" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Mole Bitters", "amount": 2, "unit": "dashes", "substitutes": ["angostura aromatic bitters"] }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all the ingredients except the orange twist in an Old Fashioned glass filled with one large ice cube. Stir until chilled. To top with a flamed orange twist, carefully hold a piece of orange peel about the size of a silver dollar, skin side down, over the drink. Light a match and use it to warm the skin side of the peel. Holding the match a few inches above the drink, quickly squeeze the peel in the direction of the match. The oil from the peel will briefly ignite, landing over the drink’s surface."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange twist",
+  "tastingNotes": ["Smoky"],
+  "tags": ["Old Fashioned"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/oaxaca-old-fashioned-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oaxaca-old-fashioned/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Cock 'n Bull Special",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 0.75, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a rocks glass over a big chunk of ice.",
+    "Stir down in the glass to chill.",
+    "Express an orange twist over the drink and garnish with the twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Bar", "name": "Cock 'n Bull Pub", "location": "Los Angeles, CA" },
+    { "role": "Book", "name": "Bottoms Up" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=hkEFkawvKg0&t=134s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cock-n-bull-special.json" }
+}

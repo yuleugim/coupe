@@ -1,0 +1,28 @@
+{
+  "name": "King Ghidora",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Dale DeGroff's Pimento Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Papaya Purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard Crème de Cacao Blanc", "amount": 1, "unit": "tsp" },
+    { "name": "Brown Rum", "variant": "Banks 7 Golden Age Rum", "amount": 1, "unit": "oz" },
+    { "name": "Japanese Whiskey", "variant": "Yamazaki 12 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Parasol",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 199" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/king-ghidora.json", "generatedSteps": true }
+}

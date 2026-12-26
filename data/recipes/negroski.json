@@ -1,0 +1,22 @@
+{
+  "name": "Negroski",
+  "description": "A vodka-based Negroni.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice and strain into ice-filled glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange slice",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/1325/milano" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/negroski/data.json" }
+}

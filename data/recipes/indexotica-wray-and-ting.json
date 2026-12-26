@@ -1,0 +1,22 @@
+{
+  "name": "Wray & ting",
+  "ingredients": [
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1.5, "unit": "oz" },
+    { "name": "Grapefruit soda", "variant": "Ting grapefruit soda", "amount": 4, "unit": "oz", "aliases": ["ting"] }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Ting with ice until cold.",
+    "Strain into a collins glass over ice.",
+    "Top with the Ting."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 176" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/wray-and-ting.json", "generatedSteps": true }
+}

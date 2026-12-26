@@ -1,0 +1,25 @@
+{
+  "name": "Alta Negroni",
+  "ingredients": [
+    { "name": "Gentian Liqueur", "variant": "Salers Gentian Apéritif", "amount": 0.5, "unit": "oz", "aliases": ["salers"] },
+    { "name": "Pajarote Toronja Arandense & Romero", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "St. George Terroir Gin", "amount": 1, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grapefruit wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 247" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/alta-negroni.json", "generatedSteps": true }
+}

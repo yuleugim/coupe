@@ -1,0 +1,21 @@
+{
+  "name": "Division Bell",
+  "description": "Mezcal takes the place of gin and Aperol that of Chartreuse in this simple riff on the Last Word.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into a coupe.",
+    "Express a grapefruit twist over the surface of the drink, then discard."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/division-bell/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/division-bell/data.json" }
+}

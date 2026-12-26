@@ -1,0 +1,24 @@
+{
+  "name": "Painkiller",
+  "description": "The Painkiller combines dark rum, pineapple juice, cream of coconut, and orange juice to create a refreshing drink perfect for the beach.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 2, "unit": "oz", "note": "such as Pusser's rum" },
+    { "name": "Pineapple juice", "amount": 4, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz", "note": "freshly squeezed" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the rum, pineapple juice, orange juice, and cream of coconut to a shaker with cubed ice and shake vigorously but briefly to combine.",
+    "Strain into a hurricane glass or snifter over crushed ice.",
+    "Garnish with freshly grated nutmeg and a pineapple wedge. Serve with a straw."
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "Pineapple wedge",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "foodandwine.com", "url": "https://www.foodandwine.com/painkiller-cocktail-recipe-11749373?hid=dec8fc2165b72d88598eae22c0501f2158b61050&did=18311640-20250705&utm_campaign=faw-bottle-service_newsletter&utm_source=faw&utm_medium=email&utm_content=070525&lctg=dec8fc2165b72d88598eae22c0501f2158b61050&lr_input=0b09e40904724adff668f21361ae04dde7989c3ffd9deb3afb8c6bde01b57ac1" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/painkiller/data.json" }
+}

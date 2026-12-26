@@ -1,0 +1,27 @@
+{
+  "name": "A Coy Decoy",
+  "ingredients": [
+    { "name": "Bittermens Boston Bittahs", "amount": 4, "unit": "drop" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Uncle Val's Botanical gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Pamplemousse Liqueur", "variant": "Giffard crème de pamplemousse rose", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Fords Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over crushed ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint, edible orchid, and lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Chris Coy" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 129" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/a-coy-decoy.json", "generatedSteps": true }
+}

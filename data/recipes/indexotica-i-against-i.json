@@ -1,0 +1,28 @@
+{
+  "name": "I Against I",
+  "ingredients": [
+    { "name": "Strega", "amount": 0.25, "unit": "oz", "note": "To rinse the glass" },
+    { "name": "Jamaican jerk bitters", "variant": "Bitter End Jamaican Jerk Bitters", "amount": 0.5, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Compass Box Great King Street Glasgow Blend", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hampden Estate 46", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a lowball glass with the Strega.",
+    "Stir everything except the Strega with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/i-against-i.json", "generatedSteps": true }
+}

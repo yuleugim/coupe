@@ -1,0 +1,23 @@
+{
+  "name": "Antilles Jewel",
+  "ingredients": [
+    { "name": "Coconut water", "amount": 8.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 12, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Giffard Crème de Cacao Blanc", "amount": 3.33, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 6.75, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 8.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Mount Gay Black Barrel", "amount": 17, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "garnish": "Citrus wheels and edible flowers",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 151" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/antilles-jewel.json", "generatedSteps": true }
+}

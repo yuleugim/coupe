@@ -1,0 +1,27 @@
+{
+  "name": "Smoky Embrace",
+  "description": "A spirit-forward rye and mezcal cocktail sweetened with maple syrup, with aromatic bitters, rosemary smoke, and an orange twist.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Rosemary", "amount": 1, "unit": "sprig", "optional": true, "note": "To smoke glass" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the rye, mezcal, maple syrup, and Angostura bitters in a mixing glass.",
+    "Light the rosemary sprig and invert a rocks glass over it to extinguish the flame and trap the smoke.",
+    "Add ice to the mixing glass and stir until well chilled.",
+    "Turn the smoked rocks glass upright, add a large ice cube, and strain the cocktail into the glass.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Smoky", "Herbal", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "old.reddit.com", "url": "https://old.reddit.com/r/cocktails/comments/1yirdzh/smoky_embrace/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/smoky-embrace/data.json" }
+}

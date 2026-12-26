@@ -1,0 +1,27 @@
+{
+  "name": "Water-Tiger",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Verjus", "variant": "Fusion Verjus Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Aloe liqueur", "variant": "Chareau Aloe", "amount": 0.25, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Carpano Bianco Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Suntory Roku", "amount": 1, "unit": "oz" },
+    { "name": "Sake", "variant": "Dewazakura Tobiroku Sparkling Sake", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a flute."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Cucumber slice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 191" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/water-tiger.json", "generatedSteps": true }
+}

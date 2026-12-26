@@ -1,0 +1,26 @@
+{
+  "name": "Silhouettes",
+  "description": "A shaken gin cocktail recipe made with gin, lemon juice, vanilla syrup, grenadine and Empirical Spirits’ Plum, I Suppose.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz", "note": "preferably St. George Terroir" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Plum Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grenadine Syrup", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and shake with ice.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet"],
+  "tags": ["Refreshing", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Death & Co" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/silhouettes/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/silhouettes/data.json" }
+}

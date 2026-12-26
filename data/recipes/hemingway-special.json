@@ -1,0 +1,20 @@
+{
+  "name": "Hemingway Special",
+  "description": "Ernest Hemingway, who stayed in Cuba, tried the Floridita's signature drink, the Floridita Daiquiri, and said \"That's good but I prefer it without sugar and double rum,\" which became a cocktail now known as the Hemingway Daiquiri or the Papa Doble. This recipe was later modified further, adding grapefruit juice to the mix, at which point the drink was dubbed the \"Hemingway Special\".",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 60, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 40, "unit": "ml" },
+    { "name": "Maraschino", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a shaker with ice. Shake well and strain into a large cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/hemingway-special/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hemingway-special/data.json" }
+}

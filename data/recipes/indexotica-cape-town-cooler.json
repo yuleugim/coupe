@@ -1,0 +1,28 @@
+{
+  "name": "Cape Town Cooler",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Mr. Black coffee liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Q Gold Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and spent lime shell topped with espresso beans",
+  "attributions": [
+    { "role": "Created by", "name": "Justin Wojslaw" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 23" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/cape-town-cooler.json", "generatedSteps": true }
+}

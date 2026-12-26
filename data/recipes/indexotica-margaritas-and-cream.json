@@ -1,0 +1,24 @@
+{
+  "name": "Margaritas & Cream",
+  "ingredients": [
+    { "name": "Strawberry Rhubarb Sorbet", "amount": 130, "unit": "gram" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Salted cream", "note": "To top" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend everything except the Salted cream with ice until smooth.",
+    "Pour into a lowball glass.",
+    "Top with the Salted cream."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Bar", "name": "Schmuck", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=0hpf8ZRe1ss&t=648s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/margaritas-and-cream.json", "generatedSteps": true }
+}

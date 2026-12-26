@@ -1,0 +1,27 @@
+{
+  "name": "The Third Oath",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "Bitter Truth Golden Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Cinnamon stick and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Jason Alexander" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 167" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-third-oath.json", "generatedSteps": true }
+}

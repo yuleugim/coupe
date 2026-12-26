@@ -1,0 +1,31 @@
+{
+  "name": "A Moment of Silence",
+  "description": "Maks Pazuniak riffs on the rye-based La Louisiane cocktail recipe for a more bitter, fruitier punch with apricot liqueur and apple brandy.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 1, "unit": "oz", "note": "preferably Marie Brizard Apry" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 0.25, "unit": "oz", "note": "preferably Laird's Bonded" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Fill a rocks glass with ice. Rinse ice in glass with Campari.",
+    "Combine remaining ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into rocks glass.",
+    "Garnish with orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "orange twist",
+  "tastingNotes": ["Bitter", "Fruity", "Spicy", "Sweet", "Herbal"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Maks Pazuniak" },
+    { "role": "Bar", "name": "Cure" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/a-moment-of-silence/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/a-moment-of-silence/data.json" }
+}

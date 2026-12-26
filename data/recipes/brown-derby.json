@@ -1,0 +1,19 @@
+{
+  "name": "Brown Derby",
+  "description": "The Brown Derby cocktail, a classic bourbon drink, was named for the famous Los Angeles diner and is both sweet and sour.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 30, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the ingredients into a shaker with ice and shake until well-chilled.",
+    "Fine-strain into a cocktail glass.",
+    "Express the oil from a grapefruit twist over the drink and drop the twist into the drink to garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Grapefruit twist",
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/brown-derby/data.json" }
+}

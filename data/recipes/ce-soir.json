@@ -1,0 +1,25 @@
+{
+  "name": "Ce Soir",
+  "description": "A mix of Cognac, with touches of yellow Chartreuse and Cynar, and two types of bitters, this cocktail recipe is potent and elegant.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 60, "unit": "ml", "note": "preferably Pierre Ferrand 1840" },
+    { "name": "Cynar", "amount": 22.5, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a chilled coupe or cocktail glass.",
+    "Express the lemon peel and discard."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "expressed lemon peel",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Aperitivo"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ce-soir/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ce-soir/data.json" }
+}

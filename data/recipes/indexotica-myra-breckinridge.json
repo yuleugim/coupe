@@ -1,0 +1,24 @@
+{
+  "name": "Myra Breckinridge",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a pilsner glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 250" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/myra-breckinridge.json", "generatedSteps": true }
+}

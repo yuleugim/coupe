@@ -1,0 +1,28 @@
+{
+  "name": "Black Poodle",
+  "ingredients": [
+    { "name": "Cucumber Magnesium Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Aloe liqueur", "variant": "Chareau Aloe", "amount": 0.5, "unit": "tsp" },
+    { "name": "Amaro Montenegro", "amount": 0.25, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Tyrconnell Single Malt", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineau des Charentes", "variant": "J. Navarre Vieux Pineau des Charentes", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Club soda with ice until cold.",
+    "Strain into a highball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Cucumber slice",
+  "attributions": [
+    { "role": "Created by", "name": "Amanda Harbour" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 178" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/black-poodle.json", "generatedSteps": true }
+}

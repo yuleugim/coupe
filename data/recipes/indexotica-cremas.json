@@ -1,0 +1,25 @@
+{
+  "name": "Crémas",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "whole" },
+    { "name": "Sweetened condensed milk", "amount": 0.5, "unit": "whole" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "whole" },
+    { "name": "Evaporated milk", "amount": 2, "unit": "whole" },
+    { "name": "Vanilla Extract", "amount": 1, "unit": "tsp" },
+    { "name": "Almond extract", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "amount": 15, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 1, "unit": "tsp" },
+    { "name": "Cinnamon", "amount": 1, "unit": "tsp" }
+  ],
+  "steps": [
+    "Blend the dairy, cream of coconut, spices, extracts, lime zest, lime juice, and rum, then chill before serving."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Up, without ice",
+  "servings": 8,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=MJ4EDgJuf_4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cremas.json" }
+}

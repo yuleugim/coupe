@@ -1,0 +1,23 @@
+{
+  "name": "Absinthe Frappé",
+  "description": "A dreamy classic that makes absinthe approachable and surprisingly refreshing.",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 45, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine syrup and absinthe in a shaker filled with ice",
+    "Shake for 10 seconds",
+    "Strain into a chilled glass filled with crushed ice"
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "Fresh mint",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/absinthe-frappe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/absinthe-frappe/data.json" }
+}

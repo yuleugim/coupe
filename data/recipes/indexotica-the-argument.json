@@ -1,0 +1,28 @@
+{
+  "name": "The Argument",
+  "ingredients": [
+    { "name": "Blackberries", "sourceName": "Blackberry", "amount": 3, "unit": "whole" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.33, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.67, "unit": "oz" },
+    { "name": "Campari", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "variant": "Lustau Solera Reserva Brandy de Jerez", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 209" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/the-argument.json", "generatedSteps": true }
+}

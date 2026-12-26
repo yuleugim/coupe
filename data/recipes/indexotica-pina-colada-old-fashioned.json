@@ -1,0 +1,23 @@
+{
+  "name": "Piña Colada Old Fashioned",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Water", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro di Angostura", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "CANE pineapple-infused rum", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange slice or pineapple wedge and Luxardo cherry",
+  "attributions": [
+    { "role": "Bar", "name": "CANE Rhum Bar", "location": "Charleston, SC" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 224" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pina-colada-old-fashioned.json", "generatedSteps": true }
+}

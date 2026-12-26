@@ -1,0 +1,24 @@
+{
+  "name": "Rocinante",
+  "description": "Named after Don Quixote's horse, this mezcal sipper blends \"smoky, bitter, floral, and sweet notes that tell a story of exploration and timeless landscapes,\" says Aaron Sanchez of Denver's Lady Jane cocktail bar.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.5, "unit": "oz" },
+    { "name": "Gentian Liqueur", "amount": 15, "unit": "ml", "note": "Salers" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "barspoon", "note": "3:1" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice.",
+    "Stir and strain over a large cube in a glass.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange rose",
+  "tags": ["Dessert"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/rocinante-from-lady-jane/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rocinante/data.json" }
+}

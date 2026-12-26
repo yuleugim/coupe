@@ -1,0 +1,27 @@
+{
+  "name": "Buko Gimlet",
+  "ingredients": [
+    { "name": "Coconut water", "amount": 0.5, "unit": "oz" },
+    { "name": "Pandan Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut liqueur", "variant": "Kalani Coconut Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Novo Fogo Silver", "amount": 0.75, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Four Pillars Navy Strength Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grated lime zest",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 193" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/buko-gimlet.json", "generatedSteps": true }
+}

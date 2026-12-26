@@ -1,0 +1,27 @@
+{
+  "name": "Ponche de Crème",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "whole", "note": "Zested" },
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 3, "unit": "whole" },
+    { "name": "Vanilla Extract", "amount": 2, "unit": "tsp" },
+    { "name": "Sweetened condensed milk", "amount": 10, "unit": "oz" },
+    { "name": "Evaporated milk", "amount": 12, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Angostura 1919 rum", "amount": 12, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" }
+  ],
+  "steps": [
+    "In a mixing bowl, whisk together the eggs and lime zest.",
+    "Add the evaporated milk, followed by the sweetened condensed milk, and mix until fully incorporated.",
+    "Add the rum, bitters, vanilla, and nutmeg, and mix to combine.",
+    "Fine-strain, bottle, and rest in the fridge for at least 12 hours.",
+    "Shake gently before serving on the rocks with freshly grated nutmeg. Keep refrigerated and enjoy within 3-5 days."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=_PYZd-sstE0&t=314s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/ponche-de-creme.json" }
+}

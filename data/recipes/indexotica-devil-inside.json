@@ -1,0 +1,27 @@
+{
+  "name": "Devil Inside",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "note": "To rinse the glass" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Islay Scotch Whiskey", "variant": "Bruichladdich Port Charlotte", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a lowball glass with the Islay Scotch Whiskey.",
+    "Stir everything except the Islay Scotch Whiskey with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 256" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/20_Sazerac Variations/devil-inside.json", "generatedSteps": true }
+}

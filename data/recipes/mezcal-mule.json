@@ -1,0 +1,27 @@
+{
+  "name": "Mezcal Mule",
+  "description": "In this take on a mule Jim Meehan, of New York’s PDT, was set on developing a cocktail recipe with traditional Oaxacan flavors.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.5, "unit": "oz", "note": "preferably Sombra" },
+    { "name": "Ginger beer", "amount": 1, "unit": "oz", "note": "PDT's house recipe" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Passionfruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cucumber", "amount": 3, "unit": "slice" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Add cucumber slices and agave nectar to a mixing glass and muddle.",
+    "Add all other ingredients, add ice and shake until chilled.",
+    "Strain over ice into a chilled rocks glass.",
+    "Garnish with a slice of cucumber, a piece of candied ginger and dust gently with chili powder."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "1 slice cucumber, candied ginger and chili powder",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mezcal-mule/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mezcal-mule/data.json" }
+}

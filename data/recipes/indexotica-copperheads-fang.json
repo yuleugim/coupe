@@ -1,0 +1,30 @@
+{
+  "name": "Copperhead's Fang",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 3, "unit": "drop" },
+    { "name": "Guava syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Mango Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 0.25, "unit": "oz" },
+    { "name": "Swedish punsch", "variant": "Kronan Swedish Punsch", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Two pineapple fronds, cinnamon stick, and orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Chris Coy" },
+    { "role": "Created by", "name": "Eli Sanchez" },
+    { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 267" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/copperheads-fang.json", "generatedSteps": true }
+}

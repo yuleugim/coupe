@@ -1,0 +1,25 @@
+{
+  "name": "HippopotoMai-Tai",
+  "ingredients": [
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Bols orange curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Bacardi Superior", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Trader Sam's Enchanted Tiki Bar", "location": "Anaheim, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JwW-qdhqsUQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/hippopoto-mai-tai.json", "generatedSteps": true }
+}

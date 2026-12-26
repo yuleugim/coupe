@@ -1,0 +1,29 @@
+{
+  "name": "Mirage",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 1, "unit": "dash" },
+    { "name": "Citric Acid Solution", "amount": 0.5, "unit": "tsp" },
+    { "name": "Acid phosphate", "amount": 1, "unit": "tsp" },
+    { "name": "Watermelon syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Tomato brandy", "variant": "Laurent Cazottes 72 Tomatoes", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Mezcal Vago Elote", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 201" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/mirage.json", "generatedSteps": true }
+}

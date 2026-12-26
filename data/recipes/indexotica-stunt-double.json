@@ -1,0 +1,27 @@
+{
+  "name": "Stunt Double",
+  "ingredients": [
+    { "name": "Kiwi syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Strega", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.25, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Kilkerran 12 Year", "amount": 0.75, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Compass Box Great King Street Glasgow Blend", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Kiwi slice",
+  "attributions": [
+    { "role": "Created by", "name": "Javelle Taft" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 204" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/stunt-double.json", "generatedSteps": true }
+}

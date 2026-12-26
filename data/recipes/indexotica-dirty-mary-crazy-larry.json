@@ -1,0 +1,21 @@
+{
+  "name": "Dirty Mary, Crazy Larry",
+  "ingredients": [
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 2, "unit": "oz" },
+    { "name": "Beer", "variant": "Full Sail Session Black Lager", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Beer in a pilsner glass over ice.",
+    "Top with the Beer."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 222" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/dirty-mary-crazy-larry.json", "generatedSteps": true }
+}

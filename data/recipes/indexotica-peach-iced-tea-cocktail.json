@@ -1,0 +1,21 @@
+{
+  "name": "Peach Iced Tea Cocktail",
+  "ingredients": [
+    { "name": "Peach Iced Tea Cordial", "amount": 4, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Dry gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build over ice in a Collins glass.",
+    "Stir gently.",
+    "Garnish with fresh peach slices."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Fresh peach slices",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=H-jSQOFhJ-s&t=380s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/peach-iced-tea-cocktail.json" }
+}

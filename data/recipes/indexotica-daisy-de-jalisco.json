@@ -1,0 +1,25 @@
+{
+  "name": "Daisy de Jalisco",
+  "ingredients": [
+    { "name": "Hopped Lime Acid", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Apricot Brandy", "variant": "Blume Marillen Apricot Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Cimarron Reposado Tequila", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Pineapple wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 195" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/daisy-de-jalisco.json", "generatedSteps": true }
+}

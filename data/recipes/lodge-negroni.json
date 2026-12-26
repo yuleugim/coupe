@@ -1,0 +1,26 @@
+{
+  "name": "Lodge Negroni",
+  "description": "In this Negroni recipe, scotch replaces gin, and coffee liqueur enters the equation.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.5, "unit": "oz", "note": "Cinzano Rosso" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz", "note": "Lucano Cafe" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice to chill. Strain over a large ice cube in a rocks glass. Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Flamed orange peel",
+  "tags": ["Negroni"],
+  "attributions": [
+    { "role": "Created by", "name": "James Grant" },
+    { "role": "Bar", "name": "Wilfred's" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/lodge-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lodge-negroni/data.json" }
+}

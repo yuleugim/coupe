@@ -1,0 +1,26 @@
+{
+  "name": "Lion’s Tail",
+  "description": "A whiskey-based cocktail recipe adapted from the 1937 Café Royal Cocktail Book that seems to have all the trappings of a tiki drink.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a chilled coupe or cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Spicy", "Citrusy", "Sweet"],
+  "tags": ["Classic", "Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "W.J. Tarling" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/lions-tail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lions-tail/data.json" }
+}

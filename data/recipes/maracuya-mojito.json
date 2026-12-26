@@ -1,0 +1,26 @@
+{
+  "name": "Maracuyá Mojito",
+  "description": "This refreshing, rum based cocktail carries summer poolside/porch-side vibes. As a Cuban mojito riff, it has the essential mojito ingredients like mint, rum, and club soda, but adds tropical flavor with the passionfruit syrup. For extra mint flavor, muddle the mint with the syrup in the bottom of your highball glass. Otherwise, shaking hard for 15 seconds with the mint in the shaker is enough.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 30, "unit": "ml" },
+    { "name": "Mint", "amount": 4, "unit": "leaves" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients except club soda to a cocktail shaker with ice",
+    "Shake for 15 seconds and strain into glass",
+    "Top with club soda and garnish with mint"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "mint",
+  "tastingNotes": ["Tropical"],
+  "tags": ["Summer", "Tiki", "Mojito"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/maracuya-mojito" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/maracuya-mojito/data.json" }
+}

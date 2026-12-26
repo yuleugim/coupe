@@ -1,0 +1,26 @@
+{
+  "name": "Spindrift",
+  "description": "In 2005 the Spindrift was put on the menu of the Taboo Cove bar, at the Venetian Hotel in Las Vegas. Two months later Taboo Cove closed. We don’t know if the Spindrift was directly responsible, but there’s no denying that the drink takes a lot of time to make.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 60, "unit": "ml", "note": "Dark" },
+    { "name": "Demerara Rum", "amount": 45, "unit": "ml" },
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Orange juice", "amount": 90, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 60, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Vanilla Extract", "amount": 2.5, "unit": "ml" },
+    { "name": "Crushed ice", "amount": 600, "unit": "ml" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "3 ounces orange juice 2 ounces fresh lemon juice 1 ounce passion fruit syrup 3/4 ounce sugar syrup 1/2 teaspoon vanilla extract 2 ounces dark jamaican rum 1 1/2 ounces demerara rum 1 ounce light rum 20 ounces crushed ice Put everything in a blender. Blend for up to 10 seconds. Pour unstrained into a large snifter."
+  ],
+  "glass": "Wine",
+  "ice": "blended",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Source", "title": "Beachbum Berry" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spindrift/data.json" }
+}

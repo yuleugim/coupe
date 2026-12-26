@@ -1,0 +1,30 @@
+{
+  "name": "Tobacco Road",
+  "description": "Created in 2014, the Tobacco Road is a modern mezcal-and-amaro cocktail characterized by a dry, dark profile with aromas of smoke, earth, and cured leaf. It features a bitter, vegetal core balanced by anise notes from bitters, finished with bright citrus aroma and saline sharpness.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Cynar", "amount": 37.5, "unit": "ml" },
+    { "name": "Fino", "amount": 15, "unit": "ml" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add Mezcal, Cynar, Fino Sherry, and Peychaud's Bitters to a mixing glass with fresh cubed ice.",
+    "Stir with a bar spoon until thoroughly chilled and properly diluted.",
+    "Strain into a double old fashioned glass over one large ice cube.",
+    "Express a grapefruit twist over the surface, then tuck it beside the ice.",
+    "Scatter salt lightly across the top of the large ice cube and serve."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Grapefruit Twist and Salt",
+  "tastingNotes": ["Smoky", "Bitter", "Herbal"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Nick Caruana" }
+  ],
+  "references": [
+    { "type": "Website", "title": "seriouseats.com", "url": "https://www.seriouseats.com/mezcal-drink-recipes-beginners-cocktails-with-mezcal" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tobacco-road/data.json" }
+}

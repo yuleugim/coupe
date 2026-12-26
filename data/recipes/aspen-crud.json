@@ -1,0 +1,20 @@
+{
+  "name": "Aspen Crud",
+  "description": "Invented at Hotel Jerome during Prohibition, the Aspen Crud cocktail is a symbol of the ski town's pre-glitz history and an enduring staple.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml", "note": "preferably Buffalo Trace" },
+    { "name": "Ice cream", "amount": 3, "unit": "scoop", "note": "Vanilla" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add bourbon and ice cream to a blender and blitz until creamy.",
+    "Pour into a pint glass or Mason jar and garnish with cherries, if using. Serve with a straw."
+  ],
+  "glass": "Lowball",
+  "garnish": "2 Luxardo cherries (optional)",
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/aspen-crud/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/aspen-crud/data.json" }
+}

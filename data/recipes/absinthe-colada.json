@@ -1,0 +1,26 @@
+{
+  "name": "Absinthe Colada",
+  "description": "Mint and coconut are an excellent pairing that's underused in cocktails. This piña colada variant from Maison Premiere in Brooklyn employs mint in two ways in this boldly flavored cocktail.",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 30, "unit": "ml" },
+    { "name": "Rhum agricole", "amount": 15, "unit": "ml" },
+    { "name": "Coconut Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Crème de menthe", "amount": 1, "unit": "barspoon" },
+    { "name": "Pineapple juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker",
+    "Add ice and shake hard for 10 seconds",
+    "Strain into a hurricane glass filled with crushed ice"
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "fresh mint",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Tiki", "Summer"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/absinthe-colada" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/absinthe-colada/data.json" }
+}

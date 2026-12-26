@@ -1,0 +1,28 @@
+{
+  "name": "Frosty Buck",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 3, "unit": "drop" },
+    { "name": "Cardamom tincture", "amount": 1, "unit": "dash" },
+    { "name": "Lime cordial", "amount": 0.375, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.375, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.375, "unit": "oz" },
+    { "name": "Water", "amount": 3.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Mount Gay Black Barrel", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a goblet."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 112" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frosty-buck.json", "generatedSteps": true }
+}

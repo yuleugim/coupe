@@ -1,0 +1,21 @@
+{
+  "name": "MaD Old Fashioned",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 5, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "El Dorado LBI/DHE", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Stir with ice until well chilled.",
+    "Strain over a large ice cube in an old fashioned glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dtsphH_dIb0&t=670s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ma-d-old-fashioned.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Kissy Suzuki",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "tsp" },
+    { "name": "Kirsch", "sourceName": "Brandy (cherry)", "amount": 0.5, "unit": "tsp" },
+    { "name": "Vodka", "variant": "St. George All Purpose Vodka", "amount": 0.75, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.75, "unit": "oz" },
+    { "name": "Shochu", "variant": "Mizu Lemongrass Shochu", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 258" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/kissy-suzuki.json", "generatedSteps": true }
+}

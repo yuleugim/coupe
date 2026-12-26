@@ -1,0 +1,28 @@
+{
+  "name": "Imaginary Grace",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.5, "unit": "tsp" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "tsp" },
+    { "name": "Cream sherry", "variant": "Emilio Hidalgo \"Morenita\" Cream Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Siete Leguas Reposado Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 192" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/imaginary-grace.json", "generatedSteps": true }
+}

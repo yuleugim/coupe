@@ -1,0 +1,22 @@
+{
+  "name": "Bacardi Cocktail",
+  "description": "The Bacardí Cocktail was originally the same as the Daiquiri, containing rum, lime juice, and sugar; The Grenadine version of the Bacardí Cocktail originated in the US, while the original non-red Bacardí company recipe originated from Cuba.\nOn April 28, 1936 the New York Supreme Court ruled that the drink must contain Bacardí rum in order to be called a Bacardí cocktail.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake together with ice. Strain into glass and serve"
+  ],
+  "glass": "Coupe",
+  "garnish": "Lime",
+  "tastingNotes": ["Sweet"],
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Bacardi_cocktail" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bacardi-cocktail/data.json" }
+}

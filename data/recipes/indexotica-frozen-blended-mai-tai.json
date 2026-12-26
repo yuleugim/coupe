@@ -1,0 +1,30 @@
+{
+  "name": "Frozen Blended Mai Tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Bols orange curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 1, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients except the float with about 150 grams of nugget or crushed ice until smooth.",
+    "Pour into a glass and float the dark rum on top.",
+    "Garnish with a mint sprig and a lime wheel.",
+    "The xanthan gum is optional; it keeps the drink emulsified and slows separation."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Blended with ice",
+  "garnish": "Mint sprig and lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=tpxiov2unCo&t=114s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-blended-mai-tai.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Tempting Tigress",
+  "ingredients": [
+    { "name": "Tamarind simple syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Russell's Reserve Bourbon", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Nomad Lounge at Disney's Animal Kingdom Park", "location": "Orlando, FL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DEIq8uzQWpI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tempting-tigress.json", "generatedSteps": true }
+}

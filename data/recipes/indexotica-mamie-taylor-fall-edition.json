@@ -1,0 +1,21 @@
+{
+  "name": "Mamie Taylor - Fall Edition",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz" },
+    { "name": "Ginger ale", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a chilled highball glass with ice",
+    "Stir gently",
+    "Garnish with a lemon wheel"
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheel",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=B0bZyraafA0&t=68s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/mamie-taylor-fall-edition.json" }
+}

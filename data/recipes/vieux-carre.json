@@ -1,0 +1,26 @@
+{
+  "name": "Vieux Carrè",
+  "description": "It originated with Walter Bergeron, a bartender at New Orleans’ Carousel Bar in the Hotel Monteleone. The name is French for \"old square”, in reference to the city's French Quarter neighborhood.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Cognac", "amount": 30, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 1, "unit": "teaspoon" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into a chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with orange zest and maraschino cherry.",
+  "tags": ["IBA Cocktail", "The Unforgettables", "Brandy"],
+  "attributions": [
+    { "role": "Created by", "name": "Walter Bergeron" },
+    { "role": "Bar", "name": "Monteleone Hotel" }
+  ],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/vieux-carre/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/vieux-carre/data.json" }
+}

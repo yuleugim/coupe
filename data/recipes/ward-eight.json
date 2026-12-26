@@ -1,0 +1,23 @@
+{
+  "name": "Ward Eight",
+  "description": "The Ward Eight cocktail is a relative of the Whiskey Sour and thought to have been invented at Boston’s Locke-Ober Café in 1898.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 60, "unit": "ml", "substitutes": ["bourbon whiskey"] },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Orange juice", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake ingredients with ice and strain into a chilled glass. Add an ice cube and a splash of sparkling water."
+  ],
+  "glass": "Cocktail",
+  "ice": "cubes",
+  "garnish": "orange zest",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Classic"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/ward-eight-cocktail-history/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ward-eight/data.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Humm Martini",
+  "description": "This is the house Martini served at Humm in New York City. At the restaurant, the finishing touch on the cocktail is a proprietary house-pickled onion; at home, use your favorite pickled onion recipe or store-bought option.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Fino", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz", "note": "such as Four Pillars" },
+    { "name": "Apricot liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Strega", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass and stir with ice.",
+    "Strain into a V-shaped Martini glass, with the leftover Martini and a pickled olive and lemon twist in a sidecar."
+  ],
+  "glass": "Cocktail",
+  "garnish": "pickled onion, lemon twist",
+  "tastingNotes": ["Herbal", "Savory", "Fruity", "Nutty"],
+  "tags": ["Dry", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Javelle Taft" },
+    { "role": "Bar", "name": "Humm" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/humm-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/humm-martini/data.json" }
+}

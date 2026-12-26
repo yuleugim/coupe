@@ -1,0 +1,23 @@
+{
+  "name": "Jamaican Milk Punch",
+  "description": "For sweet, creamy decadence, blend up a batch of Jamaican Milk Punch with this easy adaptation from Martin Cate, owner of San Francisco’s Smuggler’s Cove. “It’s yet another wonderful way to enjoy rum—the perfect spirit for before dinner, after dinner ... and breakfast,” says Cate.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 10, "unit": "oz" },
+    { "name": "Milk", "amount": 10, "unit": "oz" },
+    { "name": "Cream", "amount": 10, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 5, "unit": "oz", "note": "2:1" },
+    { "name": "Vanilla Extract", "amount": 2.5, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 10, "unit": "dash" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all of the ingredients in a sealable container, mix well, then chill for at least 6 hours. Before serving, mix briefly in a blender without ice until light and fluffy. Serve over ice cubes and garnish with freshly grated nutmeg."
+  ],
+  "ice": "cubes",
+  "garnish": "Nutmeg",
+  "tags": ["Punch"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/jamaican-milk-punch/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jamaican-milk-punch/data.json" }
+}

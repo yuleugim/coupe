@@ -1,0 +1,26 @@
+{
+  "name": "Savoy Special #1",
+  "description": "For those who find martinis overly dry, this variation incorporates a hint of grenadine to craft a smoother and well-balanced flavor profile.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice",
+    "Stir 20 seconds and strain into a chilled martini glass"
+  ],
+  "glass": "Cocktail",
+  "garnish": "orange twist",
+  "tastingNotes": ["Herbal", "Sweet", "Citrusy"],
+  "tags": ["Dry", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Harry Craddock" }
+  ],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/savoy-special-1" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/savoy-special-1/data.json" }
+}

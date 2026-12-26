@@ -1,0 +1,26 @@
+{
+  "name": "Negroni Standing Room",
+  "ingredients": [
+    { "name": "Cucumber juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Mango brandy", "variant": "Rhine Hall Mango Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Cimarron Blanco Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 1, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Coriander flower",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 259" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/negroni-standing-room.json", "generatedSteps": true }
+}

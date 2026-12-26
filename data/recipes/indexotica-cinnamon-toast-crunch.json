@@ -1,0 +1,20 @@
+{
+  "name": "Cinnamon Toast Crunch",
+  "ingredients": [
+    { "name": "Cinnamon liqueur", "variant": "Fireball Cinnamon Whisky", "amount": 1, "unit": "oz" },
+    { "name": "Cream liqueur", "variant": "RumChata", "amount": 1, "unit": "oz" },
+    { "name": "Root beer", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add Fireball Cinnamon Whisky to an ice-filled glass.",
+    "Add RumChata.",
+    "Top with root beer and stir."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=jeZaorUB72A&t=605s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/cinnamon-toast-crunch.json" }
+}

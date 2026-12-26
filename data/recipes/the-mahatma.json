@@ -1,0 +1,25 @@
+{
+  "name": "The Mahatma",
+  "description": "An homage to Martin \"Mahatma\" Lomasney, who received the first Ward Eight cocktail, this riff adds hibiscus-infused grenadine and orange oil.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 2, "unit": "oz", "note": "preferably Bulleit bourbon" },
+    { "name": "Grenadine Syrup", "amount": 0.75, "unit": "oz", "note": "Hibiscus infused" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour the liquids into shaker with ice and shake hard for 10 seconds.",
+    "Express orange oil from an orange peel over a chilled coupe glass and discard.",
+    "Double strain into the coupe.",
+    "## Editors note:",
+    "### Hibiscus Grenadine:"
+  ],
+  "glass": "Cocktail",
+  "garnish": "dried roses and sprig of thyme",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-mahatma/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-mahatma/data.json" }
+}

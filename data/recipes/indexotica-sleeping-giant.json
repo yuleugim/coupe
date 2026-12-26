@@ -1,0 +1,25 @@
+{
+  "name": "Sleeping Giant",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet & Sour Cordial", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and cherry",
+  "attributions": [
+    { "role": "Bar", "name": "Lagoon Cocktail Terrace, Coco Palms Resort", "location": "Kapaa, HI" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/sleeping-giant.json", "generatedSteps": true }
+}

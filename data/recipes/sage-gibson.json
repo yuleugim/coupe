@@ -1,0 +1,21 @@
+{
+  "name": "Sage Gibson",
+  "description": "Gary Wallach, partner of Lindens NYC, infuses vodka with one of his favorite herbs, sage, for his take on the Gibson cocktail. \"I wanted to craft a cocktail that was an ode to the enduring harvest of the colder months,\" he said.",
+  "ingredients": [
+    { "name": "Sage-infused vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 1, "unit": "oz" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice and stir to chill. Add the onion and sage to a chilled glass. Pour the cocktail into the glass.",
+    "Sage-Infused VodkaAllow fresh sage (roughly 1 leafy sprig per 8 oz) to steep and infuse vodka for 3 days."
+  ],
+  "garnish": "Pickled onion and fresh sage leaf",
+  "tastingNotes": ["Herbal", "Citrusy", "Savory"],
+  "tags": ["Dry"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/sage-gibson-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sage-gibson/data.json" }
+}

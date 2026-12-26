@@ -1,0 +1,28 @@
+{
+  "name": "Blue Hawaii",
+  "description": "Adapted from a recipe created in 1957 by Harry K. Yee at Henry Kaiser's Hawaiian Village Hotel (latterly the Hilton) in Waikiki, Oahu, Hawaii. The drink, created at the behest of Bols to aid sales of their blue curaçao, is named after the hit song from the 1937 Bing Crosby film, Waikiki Wedding, and not after what is generously described as a \"musical-comedy\" Elvis Presley 1961 film of the same name. That said, the Elvis film probably contributed to this cocktail's popularity.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 22.5, "unit": "ml" },
+    { "name": "Vodka", "amount": 22.5, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 90, "unit": "ml" },
+    { "name": "Blue Curaçao", "amount": 15, "unit": "ml", "note": "preferably Giffard" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients in a shaker tin.",
+    "Flash-blend for 4 to 5 seconds with 4 ounces of crushed ice.",
+    "Pour into a hurricane glass over 8 ounces of crushed ice.",
+    "Garnish with sliced pineapple, pineapple fronds and an orchid."
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "sliced pineapple, pineapple fronds, orchid",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/blue-hawaii/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blue-hawaii/data.json" }
+}

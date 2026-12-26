@@ -1,0 +1,27 @@
+{
+  "name": "Doctor Mindbender",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Guava syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tapatio Blanco Tequila", "amount": 0.5, "unit": "oz" },
+    { "name": "Chile liqueur", "variant": "Empirical Spirits Habanero", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tapatio 110 Proof Blanco", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 179" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/doctor-mindbender.json", "generatedSteps": true }
+}

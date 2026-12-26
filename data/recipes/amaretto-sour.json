@@ -1,0 +1,26 @@
+{
+  "name": "Amaretto Sour",
+  "description": "Amaretto is an Italian liqueur that’s typically flavored with almonds or apricot stones. Its distinctive flavor can be incorporated into numerous cocktails, but it’s best known for the Amaretto Sour, a drink that tends to get a bad rap. That’s because, too often, the cocktail is overly sweet and relies on premade sour mix.",
+  "ingredients": [
+    { "name": "Amaretto", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Egg White", "amount": 15, "unit": "ml", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients and, if using an egg white, dry shake",
+    "Add ice and shake for 10 sec",
+    "Strain into a glass"
+  ],
+  "glass": "Lowball",
+  "garnish": "Spray aromatic bitters over foaming cocktail from atomiser and then garnish with lemon & cherry sail (lemon slice & Luxardo Maraschino cherry on stick)",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Mark Torre" }
+  ],
+  "references": [
+    { "type": "Source", "title": "The Bartender's Cherry" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amaretto-sour/data.json" }
+}

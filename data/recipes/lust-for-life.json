@@ -1,0 +1,25 @@
+{
+  "name": "Lust for Life",
+  "description": "This easy mezcal cocktail recipe combines the agave spirit with palo cortado sherry, orgeat, pineapple and lemon juice.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.5, "unit": "oz" },
+    { "name": "Sherry", "amount": 0.75, "unit": "oz", "note": "Palo cortado" },
+    { "name": "Orgeat Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice and shake until chilled.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with cocoa powder."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "cocoa powder",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/lust-for-life/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lust-for-life/data.json" }
+}

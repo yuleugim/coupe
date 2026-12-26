@@ -1,0 +1,22 @@
+{
+  "name": "The Ole Bull",
+  "ingredients": [
+    { "name": "Aquavit", "amount": 45, "unit": "ml", "note": "Linie Aquavit" },
+    { "name": "Dark Rum", "amount": 15, "unit": "ml", "note": "Goslings Black Seal Rum" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Crème de Cacao (White)", "amount": 7.5, "unit": "ml", "note": "Marie Brizard" },
+    { "name": "Maple syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "whole", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake ingredients"
+  ],
+  "glass": "Cocktail",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/16z9ttn/the_ole_bull_credit_to_death_co/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-ole-bull/data.json" }
+}

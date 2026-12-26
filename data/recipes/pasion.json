@@ -1,0 +1,27 @@
+{
+  "name": "Pasión",
+  "description": "Cocktail by @subtletiki. We mess around with highballs all year round, but especially in the summer months. This cocktail is a regular in the rotation. It features mezcal alongside Aperol, passionfruit syrup, and soda water. Super refreshing.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Aperol", "amount": 15, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients except the soda to shaker with ice",
+    "Shake for 10 seconds",
+    "Strain into Collins glass over large ice column",
+    "Top with club soda"
+  ],
+  "glass": "Highball",
+  "ice": "large",
+  "garnish": "passionfruit",
+  "tastingNotes": ["Tropical"],
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/pasion" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pasion/data.json" }
+}

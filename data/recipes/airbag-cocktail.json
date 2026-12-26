@@ -1,0 +1,29 @@
+{
+  "name": "Airbag Cocktail",
+  "description": "A stirred, spirit-forward cocktail built around reposado tequila, Batavia Arrack, and joven mezcal, rounded with sweet vermouth, allspice dram, and Benedictine, then finished with chocolate bitters. The recipe describes it as an unlikely but tasty combination created for a visiting guest.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 1, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Arrack", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Serve up."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Smoky", "Herbal", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Website", "title": "forums.egullet.org", "url": "https://forums.egullet.org/topic/107674-batavia-arrack/#comment-1609852" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/airbag-cocktail/data.json" }
+}

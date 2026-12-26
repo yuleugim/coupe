@@ -1,0 +1,25 @@
+{
+  "name": "Mojito Criollo No. 1",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 10, "unit": "leaves" },
+    { "name": "Sugar", "amount": 2, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a highball glass over crushed ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Pablo Moix" },
+    { "role": "Bar", "name": "Dama", "location": "Los Angeles, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 105" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/mojito-criollo-no-1.json", "generatedSteps": true }
+}

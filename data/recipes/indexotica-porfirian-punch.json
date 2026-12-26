@@ -1,0 +1,26 @@
+{
+  "name": "Porfirian Punch",
+  "ingredients": [
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 9, "unit": "cube" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1.5, "unit": "oz", "note": "Infused with cinnamon orange tea" },
+    { "name": "Manzanilla sherry", "variant": "Hidalgo \"La Gitana\" Manzanilla Sherry", "amount": 1.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Azul Blanco", "amount": 6, "unit": "oz", "note": "Infused with spiced pear" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 9, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 pear slices",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/porfirian-punch.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Caribbean Parachute",
+  "description": "This rum and tonic adds the building blocks of a Silver Fizz and the balance of a rich amaro, resulting in a beautifully textured highball.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Amaro Montenegro", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Tonic", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients except tonic water to a shaker with no ice.",
+    "Shake to combine, then add ice and shake well until chilled and foamy.",
+    "Add chilled tonic water to an empty Collins glass, then strain the cocktail into the tonic until the top of the drink is half an inch below the rim.",
+    "Wait for the foam to completely settle, then finish straining the remainder of the cocktail."
+  ],
+  "glass": "Highball",
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/caribbean-parachute-rum-highball/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/caribbean-parachute/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Tiger Lily",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "Giffard Fleur de Sureau Sauvage", "amount": 0.125, "unit": "oz", "aliases": ["st-germain"] },
+    { "name": "Yuzu liqueur", "variant": "Marie Brizard Yuzu Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "Campo de Encanto Pisco", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple spear, orange twist, and edible flower",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 74" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/tiger-lily.json", "generatedSteps": true }
+}

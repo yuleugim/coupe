@@ -1,0 +1,16 @@
+{
+  "name": "Gemišt",
+  "description": "Coming from a german word \"gemischt\", meaning mixed. Popular in Balkan countries, especially with homemade dry white wines.",
+  "ingredients": [
+    { "name": "White wine", "amount": 150, "unit": "ml" },
+    { "name": "Club soda", "amount": 100, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine cold ingredients in a glass.",
+    "Ingredient amounts are usually eyeballed depending on the glass."
+  ],
+  "glass": "Lowball",
+  "tags": ["Spritz", "Wine"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gemist/data.json" }
+}

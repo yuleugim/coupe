@@ -1,0 +1,29 @@
+{
+  "name": "Pilikia",
+  "ingredients": [
+    { "name": "Basil", "sourceName": "Basil leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry liqueur", "variant": "Chambord", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and bamboo chopstick",
+  "attributions": [
+    { "role": "Created by", "name": "Shea Hogan" },
+    { "role": "Bar", "name": "The Shameful Tiki Room", "location": "Vancouver, BC" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 257" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pilikia.json", "generatedSteps": true }
+}

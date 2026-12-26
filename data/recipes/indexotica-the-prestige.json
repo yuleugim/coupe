@@ -1,0 +1,23 @@
+{
+  "name": "The Prestige",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Flor de Caña 7 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain in coupe and serve up.",
+    "Garnish with pineapple wedges."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Pineapple wedges",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=CGkWnYhu4ag&t=176s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-prestige.json" }
+}

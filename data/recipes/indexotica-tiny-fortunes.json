@@ -1,0 +1,28 @@
+{
+  "name": "Tiny Fortunes",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Blackberry syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Génépy", "variant": "Dolin Génépy des Alpes", "amount": 0.25, "unit": "oz" },
+    { "name": "Pisco", "variant": "Barsol Pisco", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Woody Creek", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "1 lemon wheel and 1 blackberry",
+  "attributions": [
+    { "role": "Created by", "name": "Kenny Martinez" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 190" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/tiny-fortunes.json", "generatedSteps": true }
+}

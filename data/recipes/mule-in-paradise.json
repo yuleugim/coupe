@@ -1,0 +1,26 @@
+{
+  "name": "Mule in Paradise",
+  "description": "The tart tang of passionfruit helps transports a classic Kentucky Mule build to the tropics.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 15, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients except club soda to a cocktail shaker",
+    "Short shake for 5 seconds and strain into a rocks glass filled with ice",
+    "Top with club soda and stir"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lime wedge",
+  "tastingNotes": ["Fruity"],
+  "tags": ["Mule"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/mule-in-paradise" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mule-in-paradise/data.json" }
+}

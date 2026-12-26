@@ -1,0 +1,25 @@
+{
+  "name": "Frozen Blended Banana Daiquiri",
+  "ingredients": [
+    { "name": "Banana", "amount": 1, "unit": "whole" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Planteray Xaymaca", "amount": 1, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients with 1 ½ cups crushed or nugget ice until smooth."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Created by", "name": "Julie Reiner" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=bD3AYzlZtO0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-blended-banana-daiquiri.json" }
+}

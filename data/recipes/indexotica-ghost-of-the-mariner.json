@@ -1,0 +1,22 @@
+{
+  "name": "Ghost of the Mariner",
+  "ingredients": [
+    { "name": "Toasted coconut-honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Yola 1971 Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Bounty Dark Rum", "amount": 2, "unit": "oz", "note": "Infused with coffee, cacao, and chicory" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and toasted cinnamon stick",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 86" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/ghost-of-the-mariner.json", "generatedSteps": true }
+}

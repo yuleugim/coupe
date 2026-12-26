@@ -1,0 +1,25 @@
+{
+  "name": "Logan's Run",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry liqueur", "variant": "Giffard Muroise du Val de Loire", "amount": 1, "unit": "tsp", "aliases": ["chambord"] },
+    { "name": "Mezcal", "variant": "Nuestra Soledad Espadin Joven Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 201" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/logans-run.json", "generatedSteps": true }
+}

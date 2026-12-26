@@ -1,0 +1,28 @@
+{
+  "name": "Ransom Note",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Crème de Cacao (White)", "variant": "Giffard Crème de Cacao Blanc", "amount": 1, "unit": "tsp" },
+    { "name": "Amaro Ramazzotti", "sourceName": "Ramazzotti Amaro", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Del Professore Vermouth Rosso", "amount": 0.75, "unit": "oz" },
+    { "name": "Brandy", "variant": "Lustau Brandy de Jerez", "amount": 1, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 203" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/ransom-note.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Jersey Lightning",
+  "ingredients": [
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 12, "unit": "cube" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 3, "unit": "oz", "note": "Infused with cinnamon orange tea" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 6, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 9, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 apple slices and 3 cinnamon sticks snapped in half",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 236" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/jersey-lightning.json", "generatedSteps": true }
+}

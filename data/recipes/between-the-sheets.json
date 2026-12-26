@@ -1,0 +1,22 @@
+{
+  "name": "Between the Sheets",
+  "description": "The origin of the cocktail is usually credited to Harry MacElhone at Harry's New York Bar in Paris in the 1930s as a derivative of the sidecar. However, competing theories exist that claim the cocktail was created at The Berkeley in approximately 1921, or in French brothels as an apéritif for consumption by the prostitutes.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Cognac", "amount": 30, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 20, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a cocktail shaker",
+    "Shake with ice and strain into a chilled cocktail glass"
+  ],
+  "glass": "Fizzio",
+  "tastingNotes": ["Citrusy", "Sweet", "Fruity"],
+  "tags": ["IBA Cocktail", "The Unforgettables", "Classic"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/between-the-sheets/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/between-the-sheets/data.json" }
+}

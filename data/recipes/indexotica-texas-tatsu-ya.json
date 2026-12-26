@@ -1,0 +1,25 @@
+{
+  "name": "Texas Tatsu-Ya",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Raspberry liqueur", "variant": "St. George Raspberry liqueur", "amount": 1, "unit": "oz", "aliases": ["chambord"] },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Justin Wojslaw" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 93" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/texas-tatsu-ya.json", "generatedSteps": true }
+}

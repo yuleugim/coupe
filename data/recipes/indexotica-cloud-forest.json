@@ -1,0 +1,27 @@
+{
+  "name": "Cloud Forest",
+  "ingredients": [
+    { "name": "Thai basil leaves", "amount": 14, "unit": "leaves" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut mix", "amount": 1.5, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a goblet."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 109" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=iHjt-x46Rx8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/cloud-forest.json", "generatedSteps": true }
+}

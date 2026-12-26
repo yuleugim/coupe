@@ -1,0 +1,30 @@
+{
+  "name": "Porn Star Martini",
+  "description": "This easy passion fruit cocktail is bursting with zingy flavours and is perfect for celebrating with friends.",
+  "ingredients": [
+    { "name": "Vanilla Vodka", "amount": 60, "unit": "ml", "substitutes": ["vodka"] },
+    { "name": "Passion fruit liqueur", "variant": "Passoã", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Champagne", "amount": 60, "unit": "ml", "optional": true, "substitutes": ["prosecco"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Scoop the seeds from one of the passion fruits into the glass of a cocktail shaker",
+    "Add the vodka, passoa, lime juice and sugar syrup.",
+    "Add a handful of ice and shake well",
+    "Strain into a martini glass",
+    "Serve with shot of chilled Champagne on the side"
+  ],
+  "glass": "Coupe",
+  "garnish": "Half a passion fruit on top",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Douglas Ankrah" },
+    { "role": "Bar", "name": "The Townhouse" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Douglas Ankrah, The Townhouse | London" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/porn-star-martini/data.json" }
+}

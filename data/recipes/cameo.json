@@ -1,0 +1,30 @@
+{
+  "name": "Cameo",
+  "description": "This cocktail recipe demonstrates the pan-seasonal appeal of cachaça, complementing the flavor of apple brandy with Avuá Amburana.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 1.5, "unit": "oz", "note": "preferably Lairds 7 1/2 Year" },
+    { "name": "Cachaça", "amount": 0.25, "unit": "oz", "note": "preferably Avua Amburana" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Pear Brandy", "amount": 0.5, "unit": "oz", "note": "preferably Clear Creek" },
+    { "name": "Sweet Vermouth", "amount": 0.5, "unit": "oz", "note": "preferably Cocchi Vermouth di Torino" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a small rocks glass.",
+    "Garnish with an apple slice."
+  ],
+  "glass": "Lowball",
+  "garnish": "apple slice",
+  "tastingNotes": ["Fruity", "Herbal", "Sweet", "Bitter"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Pietro Collina" },
+    { "role": "Bar", "name": "The NoMad Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/cameo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cameo/data.json" }
+}

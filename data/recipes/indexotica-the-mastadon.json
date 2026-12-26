@@ -1,0 +1,28 @@
+{
+  "name": "The Mastadon",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Licor 43", "amount": 0.5, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 251" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ve0A397FfA0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/the-mastadon.json", "generatedSteps": true }
+}

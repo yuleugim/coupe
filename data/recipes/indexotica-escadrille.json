@@ -1,0 +1,27 @@
+{
+  "name": "Escadrille",
+  "ingredients": [
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 4, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avua Amburana", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 0.75, "unit": "oz" },
+    { "name": "Brandy", "variant": "Domaine d'Espérance Blanche Armagnac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Dave Anderson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 195" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/escadrille.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Apricole Swizzle",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 2, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 8, "unit": "dash", "note": "Floated on top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Angostura aromatic bitters to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Float the Angostura aromatic bitters on top."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchids or pineapple fronds",
+  "attributions": [
+    { "role": "Created by", "name": "Matt Pietrek" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 216" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/apricole-swizzle.json", "generatedSteps": true }
+}

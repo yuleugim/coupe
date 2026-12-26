@@ -1,0 +1,39 @@
+{
+  "name": "Puka Punch",
+  "description": "Created by Ray Buhen at the Tiki-Ti in Los Angeles around the 1960s, Puka Punch is a blended tiki drink with citrus, pineapple, passion fruit, honey, and an overproof Demerara rum float.",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 30, "unit": "ml", "note": "Fresh" },
+    { "name": "Orange juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 22.5, "unit": "ml", "note": "Unsweetened" },
+    { "name": "Passionfruit syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Falernum", "amount": 7.5, "unit": "ml" },
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Brown Rum", "amount": 30, "unit": "ml" },
+    { "name": "Jamaican Rum", "amount": 22.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Crushed ice", "amount": 240, "unit": "ml" },
+    { "name": "Demerara Rum", "amount": 22.5, "unit": "ml", "note": "151-proof Demerara rum, Reserve for the float" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all ingredients except the 151-proof Demerara rum to a blender.",
+    "Blend on high for 5 seconds.",
+    "Pour unstrained into a tall glass.",
+    "Float the reserved Demerara rum on top.",
+    "Garnish with a cocktail cherry skewered with pineapple and orange slices."
+  ],
+  "glass": "Highball",
+  "ice": "blended",
+  "garnish": "Cocktail cherry skewered with pineapple and orange slices",
+  "tastingNotes": ["Citrusy", "Spicy"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Ray Buhen" },
+    { "role": "Bar", "name": "Tiki-Ti, Los Angeles" }
+  ],
+  "references": [
+    { "type": "Website", "title": "saveur.com", "url": "https://www.saveur.com/article/Recipes/Puka-Punch/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/puka-punch/data.json" }
+}

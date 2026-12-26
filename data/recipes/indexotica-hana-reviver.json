@@ -1,0 +1,26 @@
+{
+  "name": "Hana Reviver",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz", "note": "66 brix" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Pot still unaged rum", "amount": 2, "unit": "oz" },
+    { "name": "Li Hing Mui powder", "amount": 0.25, "unit": "tsp" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a pilsner glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 139" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/hana-reviver.json", "generatedSteps": true }
+}

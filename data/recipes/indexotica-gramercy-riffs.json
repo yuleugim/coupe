@@ -1,0 +1,31 @@
+{
+  "name": "Gramercy Riffs",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Svöl Swedish Style Aquavit", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.5, "unit": "oz" },
+    { "name": "Sour apple liqueur", "variant": "Leopold Bros. New York Sour Apple", "amount": 0.5, "unit": "oz" },
+    { "name": "White wine", "variant": "Dry Riesling", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Spring44", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a wine glass over ice.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheel and apple fan",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 181" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/gramercy-riffs.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Bobby Burns",
+  "description": "Simon Difford's 2017 Bobby Burns variation combines Scotch whisky, rosso vermouth and Bénédictine with Creole-style bitters and absinthe. It draws on recipes by Harry Craddock, David Embury and Albert Stevens Crockett.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 37.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 10, "unit": "ml" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pre-chill a Nick & Nora glass and prepare lemon zest and a slice of shortbread.",
+    "Stir all liquid ingredients with ice.",
+    "Fine strain into the chilled glass.",
+    "Express the lemon zest over the cocktail and discard.",
+    "Rest the shortbread across the rim."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Lemon zest expressed and discarded; a slice of shortbread rested across the rim",
+  "tastingNotes": ["Herbal", "Bitter"],
+  "attributions": [
+    { "role": "Created by", "name": "Simon Difford" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bobby-burns/data.json" }
+}

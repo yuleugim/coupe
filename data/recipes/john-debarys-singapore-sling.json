@@ -1,0 +1,30 @@
+{
+  "name": "John deBary’s Singapore Sling",
+  "description": "Made properly, says deBary, the Singapore Sling cocktail recipe should make a drink that's “juicy, fruity and refreshing.”",
+  "ingredients": [
+    { "name": "Navy Strength Gin", "amount": 45, "unit": "ml", "note": "preferably Plymouth" },
+    { "name": "Pineapple juice", "amount": 45, "unit": "ml", "note": "preferably fresh" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml", "note": "see Editor's Note" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 7.5, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a shaker, combine the drink ingredients. Add ice and shake for 15 seconds.",
+    "Strain into an ice-filled Collins or water glass. Garnish with the pineapple wedge and a cherry speared on a pick. Serve with a straw.",
+    "## Editors note:",
+    "### Grenadine:",
+    "Combine equal parts pomegranate juice with granulated sugar in a saucepan, over low heat. Whisk until dissolved. Place in airtight container and keep in refrigerator for up to one week."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "pineapple wedge, Luxardo cherry",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/john-debarys-singapore-sling/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/john-debarys-singapore-sling/data.json" }
+}

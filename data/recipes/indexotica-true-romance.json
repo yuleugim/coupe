@@ -1,0 +1,27 @@
+{
+  "name": "True Romance",
+  "ingredients": [
+    { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes Ancho Chile Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Punt e Mes", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Olmeca Altos Reposado Tequila", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange half wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Carey Jenkins" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 268" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/true-romance.json", "generatedSteps": true }
+}

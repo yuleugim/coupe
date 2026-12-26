@@ -1,0 +1,25 @@
+{
+  "name": "Peach and Sage Smash",
+  "ingredients": [
+    { "name": "Lemon", "amount": 0.5, "unit": "slice", "note": "Sliced" },
+    { "name": "Peach", "amount": 1, "unit": "whole" },
+    { "name": "Sage", "sourceName": "Sage Leaves", "amount": 9, "unit": "leaves" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Milagro Reposado Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Cut peach into pieces and muddle with lemon slices and sage leaves.",
+    "Add tequila and agave nectar.",
+    "Shake with ice.",
+    "Double strain into an old fashioned glass over crushed ice.",
+    "Garnish with peach slices and sage leaves."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Peach slices and sage leaves",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=3i4QnRLlPFc&t=333s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/peach-and-sage-smash.json" }
+}

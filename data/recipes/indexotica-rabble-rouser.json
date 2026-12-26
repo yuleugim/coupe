@@ -1,0 +1,29 @@
+{
+  "name": "Rabble-Rouser",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Violette", "variant": "Giffard Crème de Violette", "amount": 1, "unit": "tsp" },
+    { "name": "Genever", "variant": "Bols Genever", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Martini Riserva Speciale Ambrato Vermouth di Torino", "amount": 1, "unit": "oz" },
+    { "name": "Pisco", "variant": "Capurro Acholado", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Cucumber.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 cucumber slice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 221" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/rabble-rouser.json", "generatedSteps": true }
+}

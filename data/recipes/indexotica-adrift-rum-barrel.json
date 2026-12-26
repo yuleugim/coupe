@@ -1,0 +1,33 @@
+{
+  "name": "Adrift Rum Barrel",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Abbott's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Sarsaparilla bitters", "amount": 4, "unit": "dash" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hampden HLCF Classic", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Worthy Park Estate 109 Dark Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Vince Polizzi" },
+    { "role": "Bar", "name": "Adrift", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KQmE1lDgifU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/adrift-rum-barrel.json", "generatedSteps": true }
+}

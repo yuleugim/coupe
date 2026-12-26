@@ -1,0 +1,28 @@
+{
+  "name": "Benicia Park Swizzle",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Highland Park 12 Year", "amount": 1, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Raspberry liqueur", "variant": "Giffard Muroise du Val de Loire", "amount": 0.5, "unit": "oz", "note": "Floated on top", "aliases": ["chambord"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Chambord with ice.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Float the Chambord on top."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint leaf",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 210" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/benicia-park-swizzle.json", "generatedSteps": true }
+}

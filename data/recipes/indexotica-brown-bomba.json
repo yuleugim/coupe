@@ -1,0 +1,24 @@
+{
+  "name": "Brown Bomba",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Honey", "amount": 0.5, "unit": "oz" },
+    { "name": "Banana purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Tamarind liqueur", "variant": "Tamworth Distilling Von Humboldt's Natur Wasser Tamarind Cordial", "amount": 0.25, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Prizefight Irish Whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over crushed ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 93" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/brown-bomba.json", "generatedSteps": true }
+}

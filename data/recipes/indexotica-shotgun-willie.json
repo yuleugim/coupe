@@ -1,0 +1,27 @@
+{
+  "name": "Shotgun Willie",
+  "ingredients": [
+    { "name": "Kümmel", "amount": 0.5, "unit": "tsp" },
+    { "name": "Grand Marnier", "amount": 1, "unit": "tsp" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 0.25, "unit": "oz", "note": "Infused with jalapeño" },
+    { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Siete Leguas Reposado Tequila", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Pickled carrot or radish slice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 265" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/shotgun-willie.json", "generatedSteps": true }
+}

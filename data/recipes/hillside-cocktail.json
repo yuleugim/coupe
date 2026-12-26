@@ -1,0 +1,28 @@
+{
+  "name": "Hillside Cocktail",
+  "description": "A stirred gin cocktail with dry vermouth, Amaro Nonino, and Chartreuse Elixir Vegetal, created by Chris Bostick at The Varnish and demonstrated in a 2011 video. Lemon, herbal, and pine aromas lead into light caramel and herbal flavors.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Nonino", "amount": 0.75, "unit": "oz" },
+    { "name": "Elixir Végétal de la Grande-Chartreuse", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a coupe glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Herbal", "Bitter", "Citrusy"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Chris Bostick" },
+    { "role": "Bar", "name": "The Varnish" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/03/hillside-cocktail.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hillside-cocktail/data.json" }
+}

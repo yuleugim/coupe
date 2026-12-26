@@ -1,0 +1,23 @@
+{
+  "name": "The Cutter",
+  "description": "This cocktail recipe is a riff on The Paper Airplane that swaps house-made Campari for Aperol and house Amer Picon for Nonino.",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 37.5, "unit": "ml", "note": "preferably St. George B&E American" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Amaro Montenegro", "amount": 15, "unit": "ml", "note": "preferably CioCiaro" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml", "note": "2:1" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Citrusy", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-cutter/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-cutter/data.json" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Rum and Tonic",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Bittermens Boston Bittahs", "amount": 12, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.375, "unit": "oz" },
+    { "name": "Tonic Syrup", "variant": "Tomr's Tonic syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "tsp" },
+    { "name": "Brown Rum", "variant": "Mount Gay Black Barrel", "amount": 0.5, "unit": "tsp" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 89" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/rum-and-tonic.json", "generatedSteps": true }
+}

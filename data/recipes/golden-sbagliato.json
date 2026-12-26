@@ -1,0 +1,26 @@
+{
+  "name": "Golden Sbagliato",
+  "description": "Dante's elevated take on the classic Negroni Sbagliato cocktail recipe respects the drink's heritage while presenting it in a whole new way.",
+  "ingredients": [
+    { "name": "Aperitivo Cappelletti", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz", "note": "Cinzano 1757 Rosso Vermouth" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the Cappelletti, vermouth, Italicus and gold flakes to a small wine glass filled with ice.",
+    "Top with prosecco, and garnish with an orange wedge."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "orange wedge",
+  "tastingNotes": ["Herbal", "Bitter", "Floral", "Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Naren Young" },
+    { "role": "Bar", "name": "Dante" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/golden-sbagliato/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/golden-sbagliato/data.json" }
+}

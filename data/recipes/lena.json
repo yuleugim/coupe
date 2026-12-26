@@ -1,0 +1,28 @@
+{
+  "name": "Leña",
+  "description": "This cocktail recipe from one of the Best New Bartenders of 2025 merges a spicy Margarita and a Jungle Bird into a tropical mezcal drink.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz", "note": "such as Del Maguey Vida" },
+    { "name": "Gentian Liqueur", "amount": 0.5, "unit": "oz", "note": "such as Luxardo Bitter Bianco" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz", "note": "combine equal parts agave nectar and hot water" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes", "amount": 0.25, "unit": "oz", "substitutes": ["tabasco"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rim a rocks glass with Tajín and set aside.",
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into the prepared glass over ice.",
+    "Garnish with a pineapple half-wheel."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Tajín (to rim the glass), pineapple half-wheel",
+  "tastingNotes": ["Smoky", "Sweet", "Herbal"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/lena/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lena/data.json" }
+}

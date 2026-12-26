@@ -1,0 +1,22 @@
+{
+  "name": "Corpse Reviver №2",
+  "description": "The Corpse Reviver №2 as described in the Savoy Cocktail Book is the most commonly drunk of the corpse revivers, and consists of equal parts gin, lemon juice, curaçao (commonly Cointreau), Kina Lillet (now usually replaced with Cocchi Americano, as a closer match to Kina Lillet than modern Lillet Blanc), and a dash of absinthe. The dash of absinthe can either be added to the mix before shaking, or added to the cocktail glass and moved around until the glass has been coated with a layer of absinthe to give a subtle absinthe aroma and flavor to the drink.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 30, "unit": "ml" },
+    { "name": "Lillet Blanc", "amount": 30, "unit": "ml", "substitutes": ["cocchi aperitivo americano"] },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into shaker with ice. Shake well and strain in chilled cocktail glass."
+  ],
+  "glass": "Fizzio",
+  "garnish": "Garnish with orange zest",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/corpse-reviver-2/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/corpse-reviver-2/data.json" }
+}

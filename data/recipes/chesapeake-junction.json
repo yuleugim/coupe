@@ -1,0 +1,28 @@
+{
+  "name": "Chesapeake Junction",
+  "description": "Shae Minnillo describes his Chesapeake Junction cocktail recipe as a\"grapefruit bomb,\" featuring the bitter citrus three ways.",
+  "ingredients": [
+    { "name": "Grapefruit bitters", "amount": 3, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Absinthe", "amount": 0.25, "unit": "oz", "note": "preferably Kubler" },
+    { "name": "Pamplemousse Liqueur", "amount": 0.5, "unit": "oz", "note": "preferably Giffard" },
+    { "name": "Apple Brandy", "amount": 1.5, "unit": "oz", "note": "preferably Laird's" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients until chilled then strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "tastingNotes": ["Citrusy", "Fruity", "Herbal", "Bitter"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Shae Minnillo" },
+    { "role": "Bar", "name": "Maison Premiere" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/chesapeake-junction/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/chesapeake-junction/data.json" }
+}

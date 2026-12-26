@@ -1,0 +1,28 @@
+{
+  "name": "Les Verts Monts",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 0.25, "unit": "oz" },
+    { "name": "Cognac", "variant": "Guillon-Painturaud VSOP", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 0.75, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Brandy", "variant": "Tariquet Classique VS Armagnac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded); Fuji apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 217" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/11_Brandy Stirred/les-verts-monts.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Verte Chaud",
+  "description": "An après-ski staple perfect for the chilly chartreuse fan",
+  "ingredients": [
+    { "name": "Green Chartreuse", "amount": 1.5, "unit": "oz" },
+    { "name": "Hot chocolate", "amount": 6, "unit": "oz" },
+    { "name": "Cream", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Stir together hot water and shaved chocolate until combined",
+    "Add Chartreuse and top with wet cream"
+  ],
+  "glass": "Wine",
+  "garnish": "wet heavy cream to top",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Hot"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/verte-chaud-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/verte-chaud/data.json" }
+}

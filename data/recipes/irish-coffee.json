@@ -1,0 +1,25 @@
+{
+  "name": "Irish Coffee",
+  "description": "Caffeinated alcoholic drink consisting of Irish whiskey, hot coffee, and sugar, stirred, and topped with cream (sometimes cream liqueur) The coffee is drunk through the cream.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 50, "unit": "ml" },
+    { "name": "Coffee", "amount": 120, "unit": "ml" },
+    { "name": "Cream", "amount": 50, "unit": "ml" },
+    { "name": "Sugar", "amount": 1, "unit": "teaspoon" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Warm black coffee is poured into a pre-heated Irish coffee glass.",
+    "Whiskey and at least one teaspoon of sugar is added and stirred until dissolved.",
+    "Fresh thick chilled cream is carefully poured over the back of a spoon held just above the surface of the coffee.",
+    "The layer of cream will float on the coffee without mixing.",
+    "Plain sugar can be replaced with sugar syrup"
+  ],
+  "glass": "Glass mug",
+  "tastingNotes": ["Coffee"],
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Hot"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/irish-coffee/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/irish-coffee/data.json" }
+}

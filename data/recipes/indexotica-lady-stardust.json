@@ -1,0 +1,27 @@
+{
+  "name": "Lady Stardust",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Strawberry syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro", "variant": "Amaro Zucca", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles Ancestral", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Tim Miner" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 184" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/lady-stardust.json", "generatedSteps": true }
+}

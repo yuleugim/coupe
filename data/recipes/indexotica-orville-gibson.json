@@ -1,0 +1,25 @@
+{
+  "name": "Orville Gibson",
+  "ingredients": [
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 1, "unit": "tsp", "note": "Infused with dashi kombu" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Oakland Spirits Co. Automatic Sea Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Spray of Dashi Kombu-Infused Pear Brandy",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 261" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/orville-gibson.json", "generatedSteps": true }
+}

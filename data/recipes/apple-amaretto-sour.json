@@ -1,0 +1,23 @@
+{
+  "name": "Apple Amaretto Sour",
+  "description": "Autumn variation of Amaretto Sour by Anders",
+  "ingredients": [
+    { "name": "Amaretto", "amount": 45, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml", "substitutes": ["cinnamon syrup"] },
+    { "name": "Egg White", "amount": 1, "unit": "whole", "optional": true }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Express lemon oils, add cocktail cherry",
+  "tastingNotes": ["Citrusy", "Fruity", "Sweet"],
+  "references": [
+    { "type": "Video", "title": "youtube.com", "url": "https://www.youtube.com/watch?v=_nIr7E-cMOs" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apple-amaretto-sour/data.json" }
+}

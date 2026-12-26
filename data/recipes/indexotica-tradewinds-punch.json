@@ -1,0 +1,23 @@
+{
+  "name": "Tradewinds punch",
+  "ingredients": [
+    { "name": "Blood Orange Juice", "amount": 3.33, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 6.75, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Mount Gay Black Barrel", "amount": 8.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Clément Créole Shrubb", "amount": 8.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 17, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "garnish": "Dehydrated blood orange wheels",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 152" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/tradewinds-punch.json", "generatedSteps": true }
+}

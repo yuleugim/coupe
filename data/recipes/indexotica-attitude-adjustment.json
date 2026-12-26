@@ -1,0 +1,26 @@
+{
+  "name": "Attitude Adjustment",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Beer", "variant": "Miller High Life", "amount": 3, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Beer with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Beer."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Tyler Fry" },
+    { "role": "Book", "name": "The Bartender's Manifesto" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=GBMlr3qFDlA&t=101s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/attitude-adjustment.json", "generatedSteps": true }
+}

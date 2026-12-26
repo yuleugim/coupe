@@ -1,0 +1,30 @@
+{
+  "name": "Her Majesty the Wife",
+  "description": "This mezcal sour from Dima Kalentos uses muddled lemon to provide sharp, textured acidity. Agave smoke, honeyed herbs from Drambuie, and cinnamon create a savory, spiced profile, served short over ice with a bright citrus finish.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 45, "unit": "ml" },
+    { "name": "Drambuie", "amount": 20, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 10, "unit": "ml", "note": "Liber & Co" },
+    { "name": "Lemon", "amount": 0.5, "unit": "part", "note": "quartered" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the lemon pieces in a cocktail shaker.",
+    "Add the remaining ingredients.",
+    "Shake with ice for 10-12 seconds.",
+    "Strain over ice into an old fashioned glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Smoky", "Herbal", "Spicy", "Citrusy", "Savory"],
+  "attributions": [
+    { "role": "Created by", "name": "Dima Kalentos" }
+  ],
+  "references": [
+    { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/her-majesty-the-wife" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/her-majesty-the-wife/data.json" }
+}

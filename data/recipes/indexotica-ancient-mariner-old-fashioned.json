@@ -1,0 +1,21 @@
+{
+  "name": "Ancient Mariner Old Fashioned",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Allspice bitters", "amount": 3, "unit": "dash" },
+    { "name": "Grapefruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the aged Jamaican rum, overproof Demerara rum, grapefruit syrup, homemade allspice bitters, and salt solution in a mixing glass with cubed ice.",
+    "Stir until chilled and diluted, then strain over a big rock in an old fashioned glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=NcwW4LsSv58" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/ancient-mariner-old-fashioned.json" }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Godfather",
+  "description": "The Godfather cocktail is a simple Scotch and amaretto drink that’s full of flavor! It pairs nutty sweetness with a spicy whiskey finish.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Amaretto", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the blended scotch and amaretto to a mixing glass and stir with ice.",
+    "Strain the drink into a lowball glass and fill it with ice. (To take it over the top, add a splash of single malt scotch on top)."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lemon peel.",
+  "references": [
+    { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/godfather-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/godfather/data.json" }
+}

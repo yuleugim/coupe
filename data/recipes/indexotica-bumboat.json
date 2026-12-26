@@ -1,0 +1,27 @@
+{
+  "name": "Bumboat",
+  "ingredients": [
+    { "name": "Almond extract", "amount": 3, "unit": "drop" },
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 6, "unit": "drop" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "sourceName": "Whiskey (rye)", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 252" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/bumboat.json", "generatedSteps": true }
+}

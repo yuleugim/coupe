@@ -1,0 +1,33 @@
+{
+  "name": "Donn's Demon",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Fassionola", "variant": "Red Fassionola", "amount": 0.5, "unit": "tsp" },
+    { "name": "Grapefruit punch syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 0.5, "unit": "tsp" },
+    { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.25, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Coruba", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 265" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YkgV9Uy5t-g" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/donns-demon.json", "generatedSteps": true }
+}

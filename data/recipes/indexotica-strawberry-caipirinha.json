@@ -1,0 +1,21 @@
+{
+  "name": "Strawberry Caipirinha",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "wedge", "note": "Wedged" },
+    { "name": "Sugar", "amount": 1, "unit": "tbsp" },
+    { "name": "Cachaça", "variant": "Aged cachaça", "amount": 2, "unit": "oz", "note": "Infused with freeze-dried strawberries" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the lime and sugar until juicy.",
+    "Add the strawberry-infused cachaça and fill with ice.",
+    "Shake and dirty dump into a rocks glass.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=6RYJdwlnfV8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/strawberry-caipirinha.json" }
+}

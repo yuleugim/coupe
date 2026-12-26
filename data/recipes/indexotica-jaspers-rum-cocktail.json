@@ -1,0 +1,23 @@
+{
+  "name": "Jasper's Rum Cocktail",
+  "ingredients": [
+    { "name": "Jasper's Mix", "amount": 1, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.75, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Jamaican Rum", "variant": "Blended lightly aged rum (Jamaica)", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jasper LeFranc" },
+    { "role": "Book", "name": "Trader Vic's Book of Rum Cookery and Drinkery" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=D96jYVXdxVE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jaspers-rum-cocktail.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Trembling Bell",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "whole", "note": "Zested" },
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Peach liqueur", "variant": "G.E. Massenez Crème de Pêche", "amount": 1, "unit": "tsp" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.75, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Knappogue Castle 12 Year Irish Whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 1.5, "unit": "oz", "note": "Infused with chamomile" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 209" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/trembling-bell.json", "generatedSteps": true }
+}

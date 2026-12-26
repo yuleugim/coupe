@@ -1,0 +1,21 @@
+{
+  "name": "Sea Breeze",
+  "description": "The cocktail is usually consumed during summer months. The drink may be shaken in order to create a foamy surface.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 40, "unit": "ml" },
+    { "name": "Cranberry juice", "amount": 120, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a highball glass filled with ice."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with orange zest and cherry",
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/sea-breeze/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sea-breeze/data.json" }
+}

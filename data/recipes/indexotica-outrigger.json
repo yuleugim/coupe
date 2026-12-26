@@ -1,0 +1,29 @@
+{
+  "name": "Outrigger",
+  "ingredients": [
+    { "name": "Cola extract", "variant": "Terra Spice Cola Extract", "amount": 1, "unit": "drop" },
+    { "name": "Acid phosphate", "amount": 1, "unit": "tsp" },
+    { "name": "Tamarind Demerara Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro Ramazzotti", "sourceName": "Ramazzotti Amaro", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "El Tesoro Reposado", "amount": 1.25, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 186" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/outrigger.json", "generatedSteps": true }
+}

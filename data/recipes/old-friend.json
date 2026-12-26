@@ -1,0 +1,22 @@
+{
+  "name": "Old Friend",
+  "description": "Created by Jim Meehan for the fall menu at Chef’s Club in Aspen, Colorado.The Old Friend is a distant cousin of the whiskey-based Old Pal classic cocktail. Meehan states that Beefeater works perfectly but most London dry gins will work too. Likewise, white, yellow or ruby red grapefruit will all work too but you may need to adjust the balance based on the acidity/sweetness of your grapefruit.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml", "note": "such as Beefeater" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 7.5, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, combine all the ingredients",
+    "Shake with ice for 10-12 seconds",
+    "Double strain into a chilled coupe glass"
+  ],
+  "glass": "Coupe",
+  "garnish": "Garnish with a lemon twist",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/old-friend/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-friend/data.json" }
+}

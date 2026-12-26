@@ -1,0 +1,22 @@
+{
+  "name": "Lake at Night",
+  "ingredients": [
+    { "name": "Cardamom bitters", "amount": 2, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Blue Curaçao", "variant": "Senior & Co. The Genuine Blue Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Vodka", "variant": "Monopolowa Vodka", "amount": 2, "unit": "oz", "note": "Infused with Lapsang souchong" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist or peel",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 44" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/lake-at-night.json", "generatedSteps": true }
+}

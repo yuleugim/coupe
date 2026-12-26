@@ -1,0 +1,27 @@
+{
+  "name": "The Gem",
+  "ingredients": [
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Sugar", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a chilled goblet.",
+    "Garnish with a lemon slice and freshly grated cinnamon."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon slice and freshly grated cinnamon",
+  "attributions": [
+    { "role": "Adapted by", "name": "Derek Cole" },
+    { "role": "Book", "name": "The Flowing Bowl" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rZf42P3_org&t=80s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-gem.json" }
+}

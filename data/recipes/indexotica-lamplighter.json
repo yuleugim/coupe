@@ -1,0 +1,26 @@
+{
+  "name": "Lamplighter",
+  "ingredients": [
+    { "name": "Moroccan bitters", "variant": "Bitter End Moroccan Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Carrot brandy", "variant": "Reisetbauer Carrot Eau-de-Vie", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.25, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Bowmore 12 Year", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 258" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/lamplighter.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Bella Luna",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Violette", "amount": 0.5, "unit": "oz" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a wine glass."
+  ],
+  "glass": "Wine",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 154" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/bella-luna.json", "generatedSteps": true }
+}

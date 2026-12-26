@@ -1,0 +1,25 @@
+{
+  "name": "The Dangerous Summer",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "whole", "note": "Zested" },
+    { "name": "Triple Sec", "variant": "Solerno Blood Orange Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Kirsch", "variant": "Massenez Kirsch Vieux", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Sweet Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Japanese Whiskey", "variant": "Yamazaki 12 Year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 205" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/the-dangerous-summer.json", "generatedSteps": true }
+}

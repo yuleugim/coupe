@@ -1,0 +1,28 @@
+{
+  "name": "Whiskey Peach Smash",
+  "description": "A riff on the OG Whiskey Smash, Dale DeGroff's Whiskey Peach Smash recipe adds fresh fruit and citrus to energize the classic formula.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 30, "unit": "ml" },
+    { "name": "Peach", "amount": 2, "unit": "slice" },
+    { "name": "Lemon", "amount": 3, "unit": "wedges" },
+    { "name": "Mint", "amount": 4, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the fruit and lemon wedges with the Curaçao.",
+    "Add the mint leaves and the bourbon.",
+    "Shake well and strain into a double rocks glass filled with ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a peach slice and a mint sprig",
+  "tags": ["Smash", "Summer"],
+  "attributions": [
+    { "role": "Created by", "name": "Dale DeGroff" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/whiskey-peach-smash/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-peach-smash/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Padua Paloma",
+  "description": "This Paloma-meets-spritz mashup cocktail recipe introduces Italian bitter Aperol into the mix. Sparkling water lengthens the drink.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine first four ingredients in a Collins glass over ice.",
+    "Top with sparkling water, and stir with a straw.",
+    "Garnish with dehydrated grapefruit wheel and black salt."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "dehydrated grapefruit wheel, pinch of black salt",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "tags": ["Spritz", "Refreshing"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/padua-paloma/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/padua-paloma/data.json" }
+}

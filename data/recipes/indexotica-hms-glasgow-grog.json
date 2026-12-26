@@ -1,0 +1,30 @@
+{
+  "name": "HMS Glasgow Grog",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz" },
+    { "name": "Rosemary honey syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1.25, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 1, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "servings": 2,
+  "garnish": "Citrus ship and smoldering rosemary",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 145" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/hms-glasgow-grog.json", "generatedSteps": true }
+}

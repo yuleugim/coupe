@@ -1,0 +1,26 @@
+{
+  "name": "Go-To",
+  "description": "Created by Rob Krueger, Extra Fancy, Brooklyn NY.He mentioned this to a guest one night, to which she responded, \"Oh, so it's your go-to?\" inspiring the cocktail's name.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml", "note": "originally Ford's" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Cucumber", "amount": 3, "unit": "slice" },
+    { "name": "Mint", "amount": 8, "unit": "leaves" },
+    { "name": "Ginger beer", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, combine all the ingredients except the ginger beer",
+    "Shake briefly with ice to combine",
+    "Strain over ice into a highball glass",
+    "Top with ginger beer"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with a mint sprig and cucumber wheels",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/go-to-st-germain-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/go-to/data.json" }
+}

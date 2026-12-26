@@ -1,0 +1,29 @@
+{
+  "name": "Golden Fang",
+  "ingredients": [
+    { "name": "Cardamom bitters", "variant": "Scrappy's Cardamom Bitters", "amount": 4, "unit": "drop" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "St. George Dry Rye Reposado", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a goblet over crushed ice."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchid flower and mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Armstrong" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 219" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/golden-fang.json", "generatedSteps": true }
+}

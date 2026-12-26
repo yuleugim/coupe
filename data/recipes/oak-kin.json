@@ -1,0 +1,24 @@
+{
+  "name": "OAK->KIN",
+  "description": "Big Bar's Negroni Week special is a hybrid of three Negroni riffs in one excellent aperitivo. Bar manager Eugene Lee combines the staff's two favorite Negroni variations—the Kingston Negroni and the mezcal Negroni—with an additional nod to the Rosita. \"I fussed with splitting the base, and rather than go with a simple Negroni spec, I went for a La Rosita style with both sweet and dry vermouth,\" he says.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Jamaican Rum", "amount": 15, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice and stir.",
+    "Strain into a chilled coupe.",
+    "Express with orange and lime peels and use as a garnish."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Orange and lime peels",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/oak-kin-mezcal-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oak-kin/data.json" }
+}

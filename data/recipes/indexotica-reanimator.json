@@ -1,0 +1,28 @@
+{
+  "name": "Reanimator",
+  "ingredients": [
+    { "name": "Donn's Zombie Mix", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Planteray Xaymaca", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a tiki mug."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Jason Alexander" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 167" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=98EJn7MkzSM" },
+    { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=LXkXR_PbmsI" },
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=ouqZ3fpwx-I&t=291s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/reanimator.json", "generatedSteps": true }
+}

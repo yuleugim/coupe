@@ -1,0 +1,27 @@
+{
+  "name": "Racketeer Julep",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 1, "unit": "leaves" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" },
+    { "name": "Genever", "variant": "Bols Genever", "amount": 2, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash", "note": "To top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Angostura aromatic bitters to a julep cup with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Angostura aromatic bitters."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Gonzalez" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 244" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/racketeer-julep.json", "generatedSteps": true }
+}

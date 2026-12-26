@@ -1,0 +1,28 @@
+{
+  "name": "Crimson Affair",
+  "description": "The Crimson Affair cocktail recipe is a tropical aperitivo drink combining Campari, guava juice, fish sauce syrup, dry vermouth and lime.",
+  "ingredients": [
+    { "name": "Guava juice", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Fish sauce syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker and shake with ice.",
+    "Strain into a rocks glass over ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Savory", "Tropical", "Citrusy", "Bitter", "Fruity"],
+  "tags": ["Aperitivo"],
+  "attributions": [
+    { "role": "Created by", "name": "Nel Pen" },
+    { "role": "Bar", "name": "Kravat Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/crimson-affair/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/crimson-affair/data.json" }
+}

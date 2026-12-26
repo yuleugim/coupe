@@ -1,0 +1,23 @@
+{
+  "name": "Italicus Spritz",
+  "description": "A luscious cocktail that's begging for poolside.",
+  "ingredients": [
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 60, "unit": "ml" },
+    { "name": "White wine", "amount": 60, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients except soda to a glass filled with ice",
+    "Stir to combine and top with soda"
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "tastingNotes": ["Tropical"],
+  "tags": ["Summer", "Spritz"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/italicus-spritz" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/italicus-spritz/data.json" }
+}

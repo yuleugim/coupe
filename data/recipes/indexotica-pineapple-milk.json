@@ -1,0 +1,29 @@
+{
+  "name": "Pineapple Milk",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 75, "unit": "gram", "note": "Chunked" },
+    { "name": "Vanilla paste", "amount": 0.25, "unit": "tsp" },
+    { "name": "Sugar", "variant": "Brown sugar", "amount": 1, "unit": "tbsp" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 4, "unit": "oz" },
+    { "name": "Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients with 1/2 cup of ice.",
+    "Pour into a goblet.",
+    "Garnish with a pineapple slice."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Blended with ice",
+  "garnish": "Pineapple slice",
+  "attributions": [
+    { "role": "Adapted by", "name": "Derek Cole" },
+    { "role": "Book", "name": "The Gentleman's Companion" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Euuhf8bF_xc&t=91s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pineapple-milk.json" }
+}

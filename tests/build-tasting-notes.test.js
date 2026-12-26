@@ -2,7 +2,6 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { cocktails, tastingNoteNames } from "../src/lib/recipes";
-import { buildCatalogs } from "../scripts/build-cocktails.cjs";
 import { addTastingNotes, estimateNotes, noteNames } from "../scripts/tasting-notes.cjs";
 
 const drink = (...parts) =>
@@ -49,25 +48,21 @@ describe("estimated tasting notes", () => {
   });
 });
 
-describe("tasting notes from the source", () => {
-  it("keeps them first, fills up to three, and leaves other tags alone", () => {
-    const recipe = addTastingNotes({
-      tags: ["IBA Cocktail", "Smokey", "Sour"],
-      ingredients: drink(["mezcal", 1, "oz"], ["pineapple juice", 2, "oz"], ["campari", 1, "oz"]),
-    });
-    expect(recipe.tags).toEqual(["IBA Cocktail"]);
-    expect(recipe.tastingNotes).toHaveLength(3);
-    expect(recipe.tastingNotes.slice(0, 2)).toEqual([
+describe("tasting notes in a recipe's file", () => {
+  it("come first, and estimates fill up to three", () => {
+    const ingredients = drink(["mezcal", 1, "oz"], ["pineapple juice", 2, "oz"], ["campari", 1, "oz"]);
+    const notes = addTastingNotes(["Citrusy", "Smoky"], ingredients);
+    expect(notes).toHaveLength(3);
+    expect(notes.slice(0, 2)).toEqual([
       { name: "Smoky", estimated: false },
       { name: "Citrusy", estimated: false },
     ]);
-    expect(recipe.tastingNotes[2].estimated).toBe(true);
+    expect(notes[2].estimated).toBe(true);
   });
 
-  it("are part of building the catalog", () => {
-    const [sour] = buildCatalogs(resolve("tests/fixtures/bar-assistant")).cocktails.recipes;
-    expect(sour.tags).toEqual([]);
-    expect(sour.tastingNotes[0]).toEqual({ name: "Citrusy", estimated: false });
+  it("all stay when there are more than three", () => {
+    const given = ["Citrusy", "Fruity", "Spicy", "Nutty"];
+    expect(addTastingNotes(given, drink(["mezcal", 1, "oz"])).map(({ name }) => name)).toEqual(given);
   });
 });
 

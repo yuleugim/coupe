@@ -1,0 +1,23 @@
+{
+  "name": "Frozen Strawberry Margarita",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 1.25, "unit": "cup", "note": "Frozen" },
+    { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Marie Brizard Orange Curaçao", "amount": 1, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Milagro Reposado Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients with 1/2 cup crushed ice until smooth.",
+    "Pour into an old fashioned glass.",
+    "Garnish with a strawberry."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "garnish": "Strawberry",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=jxpT11WEtWQ&t=259s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/frozen-strawberry-margarita.json" }
+}

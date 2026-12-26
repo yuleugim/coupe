@@ -1,0 +1,24 @@
+{
+  "name": "Seelbach",
+  "description": "The Seelbach Cocktail may not be a julep, but it doesn't have to be: it's respectable, powerful, and delicious right down to the bottom of the glass.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 5, "unit": "dashes" },
+    { "name": "Peychauds Bitters", "amount": 5, "unit": "dashes" },
+    { "name": "Champagne", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the bourbon, Cointreau, Angostura bitters and Peychaud’s bitters into a mixing glass with ice and stir until well-chilled.",
+    "Strain into a chilled flute.",
+    "Top with cold Champagne or other sparkling wine.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Champagne",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Website", "title": "seriouseats.com", "url": "https://www.seriouseats.com/seelbach-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/seelbach/data.json" }
+}

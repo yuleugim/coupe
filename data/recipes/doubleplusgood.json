@@ -1,0 +1,22 @@
+{
+  "name": "Doubleplusgood",
+  "description": "Doubleplusgood is Boston barman John Gertsen’s take on a Mai Tai, crossed with a Pisco Sour. It’s mildly sweet, with the gentle almond flavor of orgeat laced through the delicate foam of egg white (or aquafaba, if you prefer).\n\nThe garnish is a signature of Gertsen’s recipe: two plus signs, drawn in the foam with aromatic bitters.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry-shake all ingredients (except the bitters) first without ice, then again with ice added. Double-strain through a fine mesh strainer into a chilled short glass, no ice. Drop the bitters atop the foam in the shape of two plus symbols."
+  ],
+  "glass": "Lowball",
+  "garnish": "two plus signs, drawn in the foam with aromatic bitters",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2009/06/doubleplusgood.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/doubleplusgood/data.json" }
+}

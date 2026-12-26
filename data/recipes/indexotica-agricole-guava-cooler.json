@@ -1,0 +1,26 @@
+{
+  "name": "Agricole guava cooler",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Licor 43", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 2, "unit": "oz" },
+    { "name": "Guava soda", "variant": "Bundaberg guava soda", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Bundaberg guava soda with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with the Bundaberg guava soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 209" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=RTxvM8MqchA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/agricole-guava-cooler.json", "generatedSteps": true }
+}

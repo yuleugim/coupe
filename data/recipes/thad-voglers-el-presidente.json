@@ -1,0 +1,22 @@
+{
+  "name": "Thad Vogler’s El Presidente",
+  "description": "The Cuban classic cocktail recipe gets an update from Obispo bar owner Thad Vogler who swaps in bianco vermouth for the traditional dry.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Vermouth Bianco", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 1, "unit": "barspoon" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir and strain into a chilled stem glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "lemon twist",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/thad-voglers-el-presidente/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/thad-voglers-el-presidente/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Scully Court Punch",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 3.33, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 6.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 8.5, "unit": "oz" },
+    { "name": "Peychauds Bitters", "amount": 0.5, "unit": "oz", "aliases": ["peychaud's bitters"] },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4.25, "unit": "oz" },
+    { "name": "Corn whiskey", "variant": "Mellow Corn Straight Corn Whiskey", "amount": 17, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 10,
+  "garnish": "Lime wheels",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 160" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/scully-court-punch.json", "generatedSteps": true }
+}

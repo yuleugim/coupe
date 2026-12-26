@@ -1,0 +1,29 @@
+{
+  "name": "Radio Days",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "whole", "note": "Sectioned; Muddled" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash", "note": "Muddled" },
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Salers Gentian Apéritif", "amount": 0.75, "unit": "oz", "aliases": ["salers"] },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 1, "unit": "part", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange and Angostura aromatic bitters.",
+    "Shake everything except the Champagne with ice.",
+    "Strain into a coupe.",
+    "Top with the Champagne."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "1 orange crescent",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 226" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/radio-days.json", "generatedSteps": true }
+}

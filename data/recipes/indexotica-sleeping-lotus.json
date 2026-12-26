@@ -1,0 +1,26 @@
+{
+  "name": "Sleeping Lotus",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 10, "unit": "leaves" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Edible orchid and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Sierra Kirk" },
+    { "role": "Bar", "name": "Hale Pele", "location": "Portland, OR" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 145" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/sleeping-lotus.json", "generatedSteps": true }
+}

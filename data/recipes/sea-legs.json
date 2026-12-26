@@ -1,0 +1,24 @@
+{
+  "name": "Sea Legs",
+  "description": "The Sea Legs cocktail encapsulates \"a nautical feel without the kitsch\", says its creator Alejandro Olivares. Big smoke flavor from the scotch and mezcal is lightened up with fresh lime and almond orgeat... and don't skip the celery bitters on this one.",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Celery bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a Hybrid Cocktail Shaker.",
+    "Add ice and shake hard for 20 seconds.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "Coupe",
+  "garnish": "Garnish with a salted rim and lime wheel.",
+  "tastingNotes": ["Smoky"],
+  "references": [
+    { "type": "Website", "title": "elevatedcraft.com", "url": "https://elevatedcraft.com/blogs/cocktail-recipes/sea-legs" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sea-legs/data.json" }
+}

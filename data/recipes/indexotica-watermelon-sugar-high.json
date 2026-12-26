@@ -1,0 +1,23 @@
+{
+  "name": "Watermelon Sugar High",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Whiskey", "variant": "Ole Smoky Watermelon Whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Whip shake all ingredients except the Aperol with ice.",
+    "Strain into an old fashioned glass over ice.",
+    "Float the Aperol on top.",
+    "Garnish with fresh watermelon cubes."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Fresh watermelon cubes",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=BOKkyaHV7vI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/watermelon-sugar-high.json" }
+}

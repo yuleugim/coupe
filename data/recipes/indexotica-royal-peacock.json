@@ -1,0 +1,27 @@
+{
+  "name": "Royal Peacock",
+  "ingredients": [
+    { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Mango Juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 0.5, "unit": "oz", "aliases": ["passoã"] },
+    { "name": "Rhum agricole", "variant": "Neisson Rhum Agricole Blanc", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "3 pineapple leaves",
+  "attributions": [
+    { "role": "Created by", "name": "Dani DeLuna" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 76" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/royal-peacock.json", "generatedSteps": true }
+}

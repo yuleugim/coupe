@@ -1,0 +1,26 @@
+{
+  "name": "Dixieland Julep",
+  "ingredients": [
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Bittermens' New Orleans coffee liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.25, "unit": "oz", "aliases": ["fernet-branca"] },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Zacapa 23", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Dehydrated pineapple slice and mint bouquet; grated coffee",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 231" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/dixieland-julep.json", "generatedSteps": true }
+}

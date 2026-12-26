@@ -1,0 +1,28 @@
+{
+  "name": "Arsenic and Old Lace",
+  "description": "The Arsenic and Old Lace is a Martini cocktail recipe made with gin, absinthe, dry vermouth, crème de violette and Angostura bitters.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Citadelle Gin Original 88" },
+    { "name": "Dry Vermouth", "amount": 0.75, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Crème de Violette", "amount": 0.25, "unit": "oz", "note": "such as Rothman & Winter" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash", "note": "such as Angostura" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Using an atomizer, spritz a chilled coupe glass with absinthe.",
+    "Combine all other ingredients in a mixing glass and stir with ice.",
+    "Strain into prepared glass.",
+    "Express a lemon twist over the drink, then use as garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "lemon twist",
+  "tastingNotes": ["Herbal", "Citrusy", "Bitter"],
+  "tags": ["Dry", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Crosby Gaige" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/arsenic-and-old-lace/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/arsenic-and-old-lace/data.json" }
+}

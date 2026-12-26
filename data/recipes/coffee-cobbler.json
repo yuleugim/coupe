@@ -1,0 +1,27 @@
+{
+  "name": "Coffee Cobbler",
+  "description": "A balanced, long-style cocktail that blends aged rum with coffee and orange liqueurs for a smooth, approachable profile. Chilled over pebble ice, it is characterized by its moderate strength and easy drinkability.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1, "unit": "oz", "note": "rich or dem style, not Jamaican" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in a highball glass over pebble ice.",
+    "Stir, then fill with additional ice."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Orange wheel and mint sprig",
+  "tastingNotes": ["Coffee", "Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Steve The Bartender" }
+  ],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/15j9ggj/ranking_youtuber_cocktails_steve_the_bartender" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/coffee-cobbler/data.json" }
+}

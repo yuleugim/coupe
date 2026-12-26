@@ -1,0 +1,24 @@
+{
+  "name": "Heart of Stone",
+  "description": "Stuart Weaver, general manager and partner of Denver's Lady Jane, says this Boulevardier variation was the result of a last-minute menu change at the bar, quickly coming together 30 minutes before service began. \"I find it so funny that a cocktail I put five minutes of work into turns out to be one of my favorites and a staple here at Lady Jane,\" he says.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Cynar", "amount": 22.5, "unit": "ml" },
+    { "name": "Saline solution", "amount": 3, "unit": "drops" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to mixing glass with ice and stir.",
+    "Strain over a large ice cube in a glass.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Flamed orange peel",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/heart-of-stone-boulevardier-variation/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/heart-of-stone/data.json" }
+}

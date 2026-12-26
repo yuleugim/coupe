@@ -1,0 +1,25 @@
+{
+  "name": "Derby Daiquiri",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "dash" },
+    { "name": "Orange syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Q Gold Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 188" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZcYY2Advi7k" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/derby-daiquiri.json", "generatedSteps": true }
+}

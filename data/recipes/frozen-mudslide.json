@@ -1,0 +1,23 @@
+{
+  "name": "Frozen Mudslide",
+  "description": "Death and Co. bartender, Devon Tarby, reworked the 1980s mudslide. Incorporating ice cream into the mudslide removes the need for ice resulting in a richer flavour.",
+  "ingredients": [
+    { "name": "Coffee liqueur", "amount": 30, "unit": "ml" },
+    { "name": "Vodka", "amount": 30, "unit": "ml" },
+    { "name": "Irish cream", "variant": "Baileys Irish Cream", "amount": 45, "unit": "ml" },
+    { "name": "Ice cream", "amount": 3, "unit": "scoops" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "In a blender jug, combine all the ingredients",
+    "Blend until smooth",
+    "Served in a tall glass"
+  ],
+  "glass": "Highball",
+  "garnish": "Garnish with grated dark chocolate",
+  "tastingNotes": ["Coffee", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/frozen-mudslide/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/frozen-mudslide/data.json" }
+}

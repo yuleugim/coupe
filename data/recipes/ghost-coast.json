@@ -1,0 +1,26 @@
+{
+  "name": "Ghost Coast",
+  "description": "An unforgettable tour of western America in cocktail form",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 30, "unit": "ml" },
+    { "name": "Tequila Blanco", "amount": 15, "unit": "ml" },
+    { "name": "Crème de banane", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Maple syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients over ice and shake",
+    "Strain into a rocks glass over ice and garnish"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "eucalyptus leaf and/or banana chip for garnish",
+  "tastingNotes": ["Herbal", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/ghost-coast-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ghost-coast/data.json" }
+}

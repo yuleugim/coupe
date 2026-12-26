@@ -1,0 +1,28 @@
+{
+  "name": "Coffee Grog",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
+    { "name": "Gardenia Mix", "amount": 1, "unit": "tsp" },
+    { "name": "Coffee", "amount": 6, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 1, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 0.5, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 1, "unit": "pinch" },
+    { "name": "Clove", "sourceName": "Cloves", "amount": 1, "unit": "pinch" },
+    { "name": "Cinnamon", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a glass mug."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Cinnamon stick",
+  "attributions": [
+    { "role": "Bar", "name": "Don the Beachcomber", "location": "Hollywood, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/coffee-grog.json", "generatedSteps": true }
+}

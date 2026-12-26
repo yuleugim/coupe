@@ -1,0 +1,23 @@
+{
+  "name": "The Coffee House",
+  "description": "An improved, coffee-inflected Old-Fashioned cocktail recipe from the 1930 recipe book, The Saloon in the Home or a Garland of Rumblossoms.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 1.75, "unit": "oz", "note": "preferably Redemption or Old Overholt" },
+    { "name": "Coffee liqueur", "amount": 0.5, "unit": "oz", "note": "preferably Varnelli Caffe Moka" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Garnish with a long orange twist."
+  ],
+  "glass": "Glass mug",
+  "ice": "large",
+  "garnish": "orange twist",
+  "tastingNotes": ["Coffee"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-coffee-house/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-coffee-house/data.json" }
+}

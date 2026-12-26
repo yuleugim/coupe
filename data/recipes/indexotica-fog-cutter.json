@@ -1,0 +1,28 @@
+{
+  "name": "Fog Cutter",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Neisson Élevé Sous Bois", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Floret, mint bouquet, edible orchid, and swizzle stick",
+  "attributions": [
+    { "role": "Created by", "name": "Paul McGee" },
+    { "role": "Bar", "name": "Lost Lake", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 79" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=XEPtHqQ5DzE&t=357s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/fog-cutter.json", "generatedSteps": true }
+}

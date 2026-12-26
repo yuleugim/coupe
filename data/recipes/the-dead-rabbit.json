@@ -1,0 +1,25 @@
+{
+  "name": "The Dead Rabbit",
+  "description": "Arbella in Chicago envisions a Halloween cocktail as a mezcal sour with the juicy sweetness of raspberry balanced by the bitterness of Cynar.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Tequila Blanco", "amount": 22.5, "unit": "ml" },
+    { "name": "Cynar", "amount": 7.5, "unit": "ml" },
+    { "name": "Raspberry Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a shaker, add all the ingredients.",
+    "Vigorously dry shake for 30 seconds (without ice).",
+    "Add a scoop of ice to the shaker and shake for another 30 seconds.",
+    "Double strain into a coupe.",
+    "Note: For the Halloween edition, add 2 bags of Celestial Raspberry tea during the steep for that spooky black color."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-dead-rabbit-mezcal-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-dead-rabbit/data.json" }
+}

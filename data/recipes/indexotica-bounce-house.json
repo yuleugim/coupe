@@ -1,0 +1,28 @@
+{
+  "name": "Bounce House",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Strawberry Aloe Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Aloe liqueur", "variant": "Chareau Aloe", "amount": 1, "unit": "tsp" },
+    { "name": "Yellow Chartreuse", "amount": 1, "unit": "tsp" },
+    { "name": "Vodka", "variant": "Spring44", "amount": 1, "unit": "oz" },
+    { "name": "Fino", "variant": "Tio Pepe Fino", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 210" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/bounce-house.json", "generatedSteps": true }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Hurricane Kick",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "G.E. Massenez Crème de Pêche", "amount": 1, "unit": "tsp" },
+    { "name": "Tequila Blanco", "variant": "Siembra Valles High-Proof", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Santo Domingo Albarradas Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet, orchid, and pineapple fronds",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 219" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/hurricane-kick.json", "generatedSteps": true }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "White Zombie",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.17, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.25, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.33, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Absinthe", "amount": 1, "unit": "tsp" },
+    { "name": "Maraschino", "sourceName": "Maraschino liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.75, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Hayman's Royal Dock Navy Strength Gin", "amount": 1, "unit": "oz" },
+    { "name": "Pisco", "variant": "Macchu Pisco", "amount": 1.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange wheel, mint sprig, and umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Zac Overman" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 212" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/white-zombie.json", "generatedSteps": true }
+}

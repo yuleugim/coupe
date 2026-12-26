@@ -1,0 +1,28 @@
+{
+  "name": "Congress Park Swizzle",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 4, "unit": "leaves", "note": "Muddled" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Mango brandy", "variant": "Rhine Hall Mango Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 0.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Mint.",
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet and Peychaud's bitters",
+  "attributions": [
+    { "role": "Created by", "name": "Keely Sutherland" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 194" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/congress-park-swizzle.json", "generatedSteps": true }
+}

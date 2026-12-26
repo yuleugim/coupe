@@ -1,0 +1,33 @@
+{
+  "name": "Barrel-finished La Louisiane",
+  "description": "This batched version of the New Orleans classic highlights the herbal interplay between rye and Benedictine. The addition of water ensures the cocktail is properly diluted and ready to serve straight from the freezer. It is a spirit-forward pour with a lingering anise finish from the bitters and absinthe.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 425, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 160, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 160, "unit": "ml" },
+    { "name": "Absinthe", "amount": 8, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 8, "unit": "dash" },
+    { "name": "Water", "amount": 135, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Measure all ingredients except water and stir to combine.",
+    "Store in a seasoned oak barrel for 1-5 days, tasting daily.",
+    "Add the water.",
+    "Transfer to a bottle.",
+    "Store in the freezer before serving.",
+    "Pour into a chilled cocktail glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Herbal"],
+  "tags": ["Batch"],
+  "attributions": [
+    { "role": "Created by", "name": "Steve The Bartender" }
+  ],
+  "references": [
+    { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/barrel-finished-la-louisiane" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barrel-finished-la-louisiane/data.json" }
+}

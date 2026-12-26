@@ -1,0 +1,26 @@
+{
+  "name": "Gin-Gin Mule",
+  "description": "This cocktail recipe is essentially a Mojito (a rum drink) crossed with a Moscow Mule (a vodka drink), but made with gin.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Mint", "amount": 6, "unit": "sprigs" },
+    { "name": "Ginger beer", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the lime juice, syrup and mint in a mixing glass and muddle.",
+    "Add the gin and ginger beer and ice and shake well.",
+    "Strain into a highball glass filled with ice.",
+    "Garnish with mint leaves"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "mint leaves",
+  "tags": ["Mule"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gin-gin-mule/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-gin-mule/data.json" }
+}

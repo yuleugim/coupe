@@ -1,0 +1,27 @@
+{
+  "name": "Final Cut",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "tsp" },
+    { "name": "Bourbon Whiskey", "variant": "Booker's Bourbon", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Pikesville Rye", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hamilton Jamaican Pot Still Gold", "amount": 1, "unit": "tsp", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Jamaican Rum with ice.",
+    "Strain into a lowball glass over one large ice cube.",
+    "Float the Jamaican Rum on top."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 196" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/final-cut.json", "generatedSteps": true }
+}

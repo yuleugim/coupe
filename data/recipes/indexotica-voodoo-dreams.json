@@ -1,0 +1,28 @@
+{
+  "name": "Voodoo Dreams",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 0.5, "unit": "dash" },
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Diplomático Reserva Exclusiva", "amount": 1, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Naked Grouse", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet and dried banana slices",
+  "attributions": [
+    { "role": "Created by", "name": "Keely Sutherland" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 225" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/voodoo-dreams.json", "generatedSteps": true }
+}

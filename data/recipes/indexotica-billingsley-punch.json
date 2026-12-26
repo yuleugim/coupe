@@ -1,0 +1,27 @@
+{
+  "name": "Billingsley Punch",
+  "ingredients": [
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 12, "unit": "cube" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Grapefruit juice", "amount": 2, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 2, "unit": "oz" },
+    { "name": "Aperol", "amount": 2, "unit": "oz" },
+    { "name": "Gin", "variant": "Tanqueray No. Ten", "amount": 6, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 8, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 grapefruit crescents",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 232" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/billingsley-punch.json", "generatedSteps": true }
+}

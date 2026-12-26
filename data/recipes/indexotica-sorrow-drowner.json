@@ -1,0 +1,24 @@
+{
+  "name": "Sorrow Drowner",
+  "ingredients": [
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 4, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a shaker with ice.",
+    "Shake well and strain into an old fashioned glass.",
+    "Garnish with freshly grated nutmeg and cinnamon, and a torched cinnamon stick."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and cinnamon, and torched cinnamon stick",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=tav5ZfA0uKI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/sorrow-drowner.json" }
+}

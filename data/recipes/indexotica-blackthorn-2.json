@@ -1,0 +1,21 @@
+{
+  "name": "Blackthorn #2",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 2, "unit": "dash" },
+    { "name": "Sloe Gin", "variant": "Plymouth Sloe Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Sweet Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Express lemon oil over the glass as garnish."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Wqy0LuuERco&t=533s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blackthorn-2.json" }
+}

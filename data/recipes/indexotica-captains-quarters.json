@@ -1,0 +1,22 @@
+{
+  "name": "Captain's Quarters",
+  "ingredients": [
+    { "name": "Tea", "variant": "Ceylon tea", "amount": 1.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 4.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 4.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Coeur d'Ambre", "amount": 3.33, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Pusser's Gunpowder Proof British Navy Rum", "amount": 8.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "Citrus wheels and edible flowers",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 145" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/captains-quarters.json", "generatedSteps": true }
+}

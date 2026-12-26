@@ -1,0 +1,24 @@
+{
+  "name": "Scotch and Coconut",
+  "description": "A split base of rum and Scotch might sound like the perfect match for cold-weather sipping, but when curaçao and coconut water enter the equation, the combo takes a turn for the tropical.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 30, "unit": "ml" },
+    { "name": "Scotch whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Coconut water", "amount": 15, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 7.5, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Mole Bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Build",
+  "steps": [
+    "A day ahead of making the cocktail, freeze the coconut water in a large ice cube mold.",
+    "When ready to make the drink, combine the ingredients in a shaker with ice and stir until chilled.",
+    "Strain into a rocks glass over the frozen coconut water ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/scotch-and-coconut-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scotch-and-coconut/data.json" }
+}

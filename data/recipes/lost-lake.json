@@ -1,0 +1,31 @@
+{
+  "name": "Lost Lake",
+  "description": "The Lost Lake is a tropical rum and Campari cocktail recipe served at Echo Lake in NYC, one of the Best New Bars of 2026.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 2, "unit": "oz", "note": "such as Planteray Xaymaca" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz" },
+    { "name": "Campari", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with 1 cup of crushed ice.",
+    "Strain into a footed Collins glass.",
+    "Top 1 cup of crushed ice.",
+    "Garnish with pineapple fronds, an edible flower and a cocktail umbrella."
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "garnish": "pineapple crescent, pineapple fronds, edible flower",
+  "tastingNotes": ["Tropical", "Citrusy", "Fruity", "Sweet"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Paul McGee" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/lost-lake/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lost-lake/data.json" }
+}

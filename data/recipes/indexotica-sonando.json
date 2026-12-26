@@ -1,0 +1,28 @@
+{
+  "name": "Sonando",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Copalli White", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a goblet over crushed ice."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Three pineapple fronds and orange slice",
+  "attributions": [
+    { "role": "Created by", "name": "Chad Austin" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 275" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rIbEvkbG4lQ&t=264s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/sonando.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "New Fashioned",
+  "description": "This eye-catching spin on the Old Fashioned combines junmai (pure-rice) sake with Italian aperitivo Cocchi Americano and dry red wine.",
+  "ingredients": [
+    { "name": "Sake", "amount": 60, "unit": "ml" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 30, "unit": "ml" },
+    { "name": "Red wine", "amount": 30, "unit": "ml" },
+    { "name": "Grapefruit bitters", "amount": 3, "unit": "dashes" },
+    { "name": "Sugar", "amount": 1, "unit": "cube", "optional": true }
+  ],
+  "method": "Build",
+  "steps": [
+    "Place a sugar lump in a glass and add the bitters and Cocchi Americano; muddle to dissolve the sugar.",
+    "Add the sake and fill glass with crushed ice, then stir to combine.",
+    "Pour the wine over a spoon to “float” atop the drink, creating two layers."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/new-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/new-fashioned/data.json" }
+}

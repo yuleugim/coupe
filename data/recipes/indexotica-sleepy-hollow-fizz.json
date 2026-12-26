@@ -1,0 +1,28 @@
+{
+  "name": "Sleepy Hollow Fizz",
+  "ingredients": [
+    { "name": "Egg yolk", "amount": 1, "unit": "whole" },
+    { "name": "Pumpkin purée", "amount": 2, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "El Dorado 151", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Flor de Caña 7 Year", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 247" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/16_Flips and Fizzes/sleepy-hollow-fizz.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Alabazam",
+  "description": "One of the oldest sours, this drink also uses an enormous portion of Angostura bitters",
+  "ingredients": [
+    { "name": "Cognac", "amount": 60, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients with ice and shake",
+    "Strain into a chilled cocktail glass, serve up"
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/alabazam-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/alabazam/data.json" }
+}

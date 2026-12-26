@@ -1,0 +1,24 @@
+{
+  "name": "Smoky Spicy Margarita",
+  "ingredients": [
+    { "name": "Chilli Pepper", "variant": "Jalapeño", "amount": 3, "unit": "slice", "note": "Sliced" },
+    { "name": "Agave Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Marie Brizard Orange Curaçao", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Vida Mezcal", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Rim an old fashioned glass with Tajin.",
+    "Shake all ingredients with ice.",
+    "Double strain into the prepared glass over ice.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=jxpT11WEtWQ&t=123s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/smoky-spicy-margarita.json" }
+}

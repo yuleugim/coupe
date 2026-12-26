@@ -1,0 +1,21 @@
+{
+  "name": "Cosmopolitan",
+  "description": "A cosmopolitan, or informally a cosmo, is a relative of cranberry coolers.\n\nThe cosmopolitan gained popularity in the 1990s. It was further popularized among young women by its frequent mention on the television program Sex and the City, where Sarah Jessica Parker's character, Carrie Bradshaw, commonly ordered the drink when out with her girlfriends. The film adaptation made a reference to its popularity when Miranda asks why they stopped drinking them, Carrie replies \"because everyone else started.\"",
+  "ingredients": [
+    { "name": "Vodka", "amount": 40, "unit": "ml", "substitutes": ["vodka citron"] },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Cranberry juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a cocktail shaker filled with ice. Shake well and strain into a large cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a lemon twist.",
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/cosmopolitan/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cosmopolitan/data.json" }
+}

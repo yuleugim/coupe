@@ -1,0 +1,23 @@
+{
+  "name": "Cosa Nostra №2",
+  "description": "A delicious and simple Highball created by Dane Barca at Smuggler's Cove",
+  "ingredients": [
+    { "name": "Amaro Averna", "amount": 45, "unit": "ml" },
+    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Ginger beer", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the ginger ale with ice and strain into a pilsner glass over crushed ice.",
+    "Top with the ginger ale"
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/17p3tyu/cosa_nostra_2/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cosa-nostra-2/data.json" }
+}

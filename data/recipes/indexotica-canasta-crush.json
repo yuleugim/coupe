@@ -1,0 +1,24 @@
+{
+  "name": "Canasta Crush",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange sherbet", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange Soda", "variant": "Orange Crush", "amount": 1.5, "unit": "oz" },
+    { "name": "Ginger ale", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build the lime juice, gin, Orange Crush, and ginger ale in a glass with ice.",
+    "Add the orange sherbet."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Book", "name": "Fiesta Orange Crush" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=md99yqTm8mo&t=578s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/canasta-crush.json" }
+}

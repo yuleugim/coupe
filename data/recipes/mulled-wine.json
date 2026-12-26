@@ -1,0 +1,29 @@
+{
+  "name": "Mulled Wine",
+  "description": "Mulled Wine, or Hypocras, is one of those drinks that predates the era of cocktails. The earliest mentions of heated, spiced wine date back to ancient Rome. Right after they built all those roads, they used them to bring mulled wine all over Europe. It's been a common tradition in Germany, France, and England ever since and is especially popular around Christmas time. ⁣ ⁣",
+  "ingredients": [
+    { "name": "White wine", "amount": 1000, "unit": "ml", "substitutes": ["red wine"] },
+    { "name": "Orange juice", "amount": 90, "unit": "ml" },
+    { "name": "Orange", "amount": 2, "unit": "slices", "optional": true },
+    { "name": "Clove", "amount": 7, "unit": "whole" },
+    { "name": "Star anise", "amount": 1, "unit": "whole" },
+    { "name": "Sugar", "amount": 50, "unit": "g" },
+    { "name": "Brandy", "amount": 60, "unit": "ml", "substitutes": ["dark rum"] },
+    { "name": "Candied Ginger", "amount": 3, "unit": "whole", "optional": true }
+  ],
+  "method": "Build",
+  "steps": [
+    "Put everything except the rum into a pot and heat slowly on low/lowest heat, lid off. The longer this takes, the better, as the spices should infuse into the wine.",
+    "Do not boil!",
+    "Once hot, stir in the sugar until dissolved.",
+    "Add rum.",
+    "Strain and serve."
+  ],
+  "glass": "Wine",
+  "garnish": "Cinnamon stick, orange slice",
+  "tags": ["Wine"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/zhqrbx/gl%C3%BChwein_traditional_german_mulled_wine/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mulled-wine/data.json" }
+}

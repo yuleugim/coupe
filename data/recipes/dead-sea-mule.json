@@ -1,0 +1,22 @@
+{
+  "name": "Dead Sea Mule",
+  "description": "A house-made pomegranate grenadine is the key to the Dead Sea Mule, a mezcal-laced twist on the classic Moscow Mule.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml", "note": "freshly squeezed" },
+    { "name": "Grenadine Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 150, "unit": "ml", "note": "to top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a Collins glass with ice, then add the mezcal, lime juice and grenadine.",
+    "Top with the ginger beer and stir briefly and gently to combine.",
+    "Garnish with the mint sprig and 2 skewered pieces of candied ginger."
+  ],
+  "glass": "Collins",
+  "ice": "cubes",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/dead-sea-mule/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dead-sea-mule/data.json" }
+}

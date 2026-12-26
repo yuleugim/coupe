@@ -1,0 +1,21 @@
+{
+  "name": "Hugo Spritz",
+  "description": "As reported by the magazines Mixology and Der Spiegel, the Hugo was conceived in 2005 by Naturns bar manager Roland Gruber (aka A.K.) at San Zeno Bar, as an alternative to Spritz Veneziano, and quickly spread beyond the borders of South Tyrol. Initially, the recipe provided for the use of lemon balm syrup, then in practice replaced by elderflower syrup, more easily available.",
+  "ingredients": [
+    { "name": "Prosecco", "amount": 90, "unit": "ml", "substitutes": ["champagne", "white wine"] },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 60, "unit": "ml" },
+    { "name": "Club soda", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything in wine glass with ice"
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Mint sprig and lime wedge",
+  "tags": ["Wine", "Spritz", "Summer"],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Hugo_(cocktail)?useskin=vector" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hugo-spritz/data.json" }
+}

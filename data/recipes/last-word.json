@@ -1,0 +1,21 @@
+{
+  "name": "Last word",
+  "description": "While the drink eventually fell out of favor, it enjoyed a renewed popularity after being rediscovered by the bartender Murray Stenson in 2004 during his tenure at the Zig Zag Café and becoming a cult hit in the Seattle area.",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 22.5, "unit": "ml" },
+    { "name": "Maraschino", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a cocktail shaker. Shake with ice and strain into a chilled cocktail glass."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Cherry at the bottom of the cocktail",
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/last-word/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/last-word/data.json" }
+}

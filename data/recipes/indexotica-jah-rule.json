@@ -1,0 +1,24 @@
+{
+  "name": "Jah Rule",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Bianco bitter", "variant": "Luxardo Bitter Bianco", "amount": 0.5, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Novo Fogo Silver", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jessica Manzey" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 146" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jah-rule.json", "generatedSteps": true }
+}

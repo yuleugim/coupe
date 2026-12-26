@@ -1,0 +1,28 @@
+{
+  "name": "The twenty seventy swizzle",
+  "ingredients": [
+    { "name": "Herbstura", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Angostura 1919 rum", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 1, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 116" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=EaFb_6zlM6U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/the-twenty-seventy-swizzle.json", "generatedSteps": true }
+}

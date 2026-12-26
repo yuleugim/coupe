@@ -1,0 +1,27 @@
+{
+  "name": "Radio Flyer",
+  "ingredients": [
+    { "name": "Jamaican jerk bitters", "variant": "Bitter End Jamaican Jerk Bitters", "amount": 0.5, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Watermelon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Wyoming Whiskey", "amount": 0.5, "unit": "oz" },
+    { "name": "Aperitivo Cappelletti", "sourceName": "Cappelletti Vino Aperitivo", "amount": 0.5, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Monkey Shoulder Blended Scotch", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 221" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/radio-flyer.json", "generatedSteps": true }
+}

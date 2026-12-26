@@ -1,0 +1,24 @@
+{
+  "name": "Abeille",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Guava purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 0.25, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Damoiseau Pure Cane 110 Proof", "amount": 1.5, "unit": "oz", "note": "Infused with spice" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Edible flower and scored lime shell",
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 112" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/abeille.json", "generatedSteps": true }
+}

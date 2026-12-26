@@ -1,0 +1,31 @@
+{
+  "name": "Stranger in Paradise",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "tsp" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Whip shake all ingredients briefly with crushed ice.",
+    "Pour unstrained into a tiki mug and top with more crushed ice.",
+    "Garnish with a pineapple slice and pineapple leaves."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple slice and pineapple leaves",
+  "attributions": [
+    { "role": "Created by", "name": "Paul McGee" },
+    { "role": "Bar", "name": "Lost Lake", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dKraVus1Lk0&t=326s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/stranger-in-paradise.json" }
+}

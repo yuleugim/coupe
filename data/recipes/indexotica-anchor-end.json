@@ -1,0 +1,26 @@
+{
+  "name": "Anchor End",
+  "ingredients": [
+    { "name": "Grapefruit bitters", "variant": "Scrappy's Grapefruit Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Campari", "variant": "St. George Bruto Americano", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Anchor Hophead Vodka", "amount": 0.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grapefruit twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 248" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/anchor-end.json", "generatedSteps": true }
+}

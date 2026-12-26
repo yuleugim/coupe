@@ -1,0 +1,19 @@
+{
+  "name": "Stinger",
+  "description": "A Stinger is a duo cocktail made by adding crème de menthe to brandy (although recipes vary). The cocktail's origins can be traced to the United States in the 1890s, and the beverage remained widely popular in America until the 1970s. It was seen as a drink of the upper class, and has had a somewhat wide cultural impact.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 50, "unit": "ml" },
+    { "name": "Crème de menthe", "amount": 20, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Optional mint leave.",
+  "tags": ["IBA Cocktail", "The Unforgettables", "Brandy"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/stinger/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/stinger/data.json" }
+}

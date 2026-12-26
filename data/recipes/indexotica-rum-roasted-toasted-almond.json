@@ -1,0 +1,22 @@
+{
+  "name": "Rum Roasted Toasted Almond",
+  "ingredients": [
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaretto", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with grated nutmeg."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dKraVus1Lk0&t=154s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/rum-roasted-toasted-almond.json" }
+}

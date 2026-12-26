@@ -1,0 +1,26 @@
+{
+  "name": "Bali Hai",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Okolehao", "amount": 1, "unit": "oz" },
+    { "name": "Champagne", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Champagne with crushed ice for a few seconds.",
+    "Pour into a collins glass.",
+    "Top with the Champagne."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Hanalei Plantation Hotel", "location": "Hanalei, HI" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=plrC-2wSJfI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bali-hai.json", "generatedSteps": true }
+}

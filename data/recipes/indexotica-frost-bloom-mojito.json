@@ -1,0 +1,24 @@
+{
+  "name": "Frost Bloom Mojito",
+  "ingredients": [
+    { "name": "Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Mint and lime soda", "variant": "Frost Bloom Mint & Lime Soda", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Prepare the Frost Bloom Mint & Lime Soda: freeze fresh mint overnight, crush it, and infuse it for 24 hours in cold acidulated lime water (lime zest with citric and malic acid), then strain, sweeten to about 17% sugar by weight, and carbonate.",
+    "Fill a large highball glass with ice.",
+    "Add the rum and top with the Frost Bloom Mint & Lime Soda.",
+    "Stir gently and garnish with a mint leaf."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint leaf",
+  "attributions": [
+    { "role": "Bar", "name": "Sway", "location": "Sweden" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=vOfNJrZ1_Ug" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/frost-bloom-mojito.json" }
+}

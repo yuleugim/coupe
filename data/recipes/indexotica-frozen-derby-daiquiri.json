@@ -1,0 +1,25 @@
+{
+  "name": "Frozen Derby Daiquiri",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Sugar", "variant": "white sugar", "amount": 1.5, "unit": "tbsp" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 2, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 190" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/frozen-derby-daiquiri.json", "generatedSteps": true }
+}

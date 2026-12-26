@@ -1,0 +1,25 @@
+{
+  "name": "Jack Sparrow Flip",
+  "ingredients": [
+    { "name": "Egg", "sourceName": "Whole egg", "amount": 1, "unit": "whole" },
+    { "name": "Angostura aromatic bitters", "variant": "Fee Brothers Whiskey Barrel-Aged Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Madeira wine", "variant": "Sandeman Rainwater Madeira", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Flor de Caña 7 Year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Few grates of cinnamon",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/16_Flips and Fizzes/jack-sparrow-flip.json", "generatedSteps": true }
+}

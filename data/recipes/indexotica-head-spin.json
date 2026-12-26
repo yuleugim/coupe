@@ -1,0 +1,29 @@
+{
+  "name": "Head Spin",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Kumquat Cordial", "amount": 0.75, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Santa Teresa Orange Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Cabeza Blanco Tequila", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a coupe.",
+    "Top with the Club soda."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 184" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/head-spin.json", "generatedSteps": true }
+}

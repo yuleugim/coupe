@@ -1,0 +1,25 @@
+{
+  "name": "Sweet and Vicious",
+  "ingredients": [
+    { "name": "Apple", "variant": "Fuji apple", "amount": 2, "unit": "slice", "note": "Sliced" },
+    { "name": "Maple syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro Nonino", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "1 apple fan",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 208" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/sweet-and-vicious.json", "generatedSteps": true }
+}

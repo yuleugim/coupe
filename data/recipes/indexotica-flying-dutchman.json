@@ -1,0 +1,26 @@
+{
+  "name": "Flying Dutchman",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.5, "unit": "oz" },
+    { "name": "Genever", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Double strain into a chilled coupe.",
+    "Garnish with expressed lemon oil and a lemon swath."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil and lemon swath",
+  "attributions": [
+    { "role": "Created by", "name": "Brian McGregor" },
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=yh_WeCrFuRA&t=320s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/flying-dutchman.json" }
+}

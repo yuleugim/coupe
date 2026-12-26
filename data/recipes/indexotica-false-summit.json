@@ -1,0 +1,25 @@
+{
+  "name": "False Summit",
+  "ingredients": [
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 1, "unit": "tsp" },
+    { "name": "Pedro Ximénez", "variant": "González Byass Pedro Ximénez", "amount": 2, "unit": "tsp" },
+    { "name": "Brown Rum", "variant": "Ron Navazos Palazzi Oloroso Cask Strength Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Irish whiskey", "variant": "Tyrconnell Single Malt", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Sam Johnson" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/false-summit.json", "generatedSteps": true }
+}

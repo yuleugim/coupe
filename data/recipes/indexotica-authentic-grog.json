@@ -1,0 +1,25 @@
+{
+  "name": "Authentic Grog",
+  "ingredients": [
+    { "name": "Lime juice" },
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 10, "unit": "gram" },
+    { "name": "Water", "amount": 8, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray Mister Fogg Navy Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all ingredients and stir until the sugar dissolves.",
+    "Serve in an old fashioned glass with ice cubes.",
+    "Garnish with a half lime shell."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Half lime shell",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=pG7mU5eenRA&t=497s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/authentic-grog.json" }
+}

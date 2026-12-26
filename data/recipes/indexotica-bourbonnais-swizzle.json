@@ -1,0 +1,24 @@
+{
+  "name": "Bourbonnais Swizzle",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Quinquina", "variant": "Lillet Rouge", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Buffalo Trace Bourbon", "amount": 2, "unit": "oz", "note": "Infused with pecan" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 248" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/bourbonnais-swizzle.json", "generatedSteps": true }
+}

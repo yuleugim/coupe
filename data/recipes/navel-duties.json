@@ -1,0 +1,27 @@
+{
+  "name": "Navel Duties",
+  "description": "Bold espresso and bright citrus play well together in this spirit-free riff on the Mai Tai from barista Morgan Eckroth.",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz", "note": "Eckroth uses Cara Cara navel oranges" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "amount": 3, "unit": "oz" },
+    { "name": "Espresso", "amount": 2, "unit": "shot", "note": "or 2 oz. strongly brewed coffee, cooled" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the first 3 ingredients without ice, then pour into an ice-filled highball glass. Add sparkling water until almost full, then float espresso on top. Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Fresh mint sprig, orange slice",
+  "tastingNotes": ["Coffee", "Citrusy", "Sweet", "Tropical"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Morgan Eckroth" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/navel-duties-spirit-free-mai-tai-riff/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/navel-duties/data.json" }
+}

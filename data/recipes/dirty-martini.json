@@ -1,0 +1,25 @@
+{
+  "name": "Dirty Martini",
+  "description": "The Dirty Martini is a popular cocktail that adds olive brine to the classic Martini, giving it a savory flavor. It can be made with either gin or vodka, depending on personal preference.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Olive brine", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Select and pre-chill a Martini glass.",
+    "Prepare garnish of skewered Green Olives.",
+    "Stir all ingredients with ice.",
+    "Strain into chilled glass.",
+    "Garnish with skewered olives."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with skewered olives.",
+  "tastingNotes": ["Savory"],
+  "tags": ["Dry", "Classics"],
+  "attributions": [
+    { "role": "Created by", "name": "G. F. Steele" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dirty-martini/data.json" }
+}

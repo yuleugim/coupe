@@ -1,0 +1,21 @@
+{
+  "name": "Tommy’s Margarita",
+  "description": "Tommy's margarita was conceived in San Francisco in 1990 by Julio Bermejo at his parents' restaurant called Tommy's (not to be confused with Tommy's Place in Juárez, Mexico. See Margarita Origin). Bermejo had been recently introduced to agave nectar as an ingredient, and, although it was still expensive at the time, he preferred to use it to enhance the agave flavor of the cocktail instead of using triple sec to highlight the citrus flavor in the original Margarita recipe. In 2008, it became the first venue specific cocktail to be added to the IBA manual.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Agave Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into a cocktail shaker, shake well with ice, strain into a chilled rocks glass filled with ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a lime slice.",
+  "tags": ["IBA Cocktail", "New Era Drinks", "Margarita"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/tommys-margarita/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tommys-margarita/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Stirred Jungle Bird",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 3, "unit": "drop" },
+    { "name": "Citric Acid Solution", "amount": 3, "unit": "dash" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple Rum", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all the ingredients in a mixing glass with cubed ice and stir until chilled and diluted.",
+    "Strain over a big rock in an old fashioned glass.",
+    "Garnish with three pineapple fronds."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Three pineapple fronds",
+  "attributions": [
+    { "role": "Created by", "name": "Connor O'Steen" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=xADmW_Jo-mI&t=225s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/stirred-jungle-bird.json" }
+}

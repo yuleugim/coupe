@@ -1,0 +1,28 @@
+{
+  "name": "Anjou Mama",
+  "ingredients": [
+    { "name": "Pear", "amount": 3, "unit": "slice", "note": "Sliced; Ripe; Muddled" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Old Tom Gin", "variant": "Hayman's Old Tom Gin", "amount": 1, "unit": "oz", "note": "Infused with pennyroyal" },
+    { "name": "Gin", "variant": "Tanqueray No. Ten", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Pear.",
+    "Shake all the ingredients with ice.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 154" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/anjou-mama.json", "generatedSteps": true }
+}

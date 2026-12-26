@@ -1,0 +1,26 @@
+{
+  "name": "For Mezcalicus Sake",
+  "ingredients": [
+    { "name": "Sake", "amount": 50, "unit": "ml" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 15, "unit": "ml" },
+    { "name": "Bitters", "amount": 4, "unit": "drops", "optional": true, "note": "Margarita Bitters" },
+    { "name": "Saline solution", "amount": 3, "unit": "drops", "optional": true }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into chilled glass."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Express lime zest twist over cocktail and use as garnish.",
+  "tastingNotes": ["Smoky", "Herbal"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Simon Difford" }
+  ],
+  "references": [
+    { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/31894/for-mezcalicus-sake" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/for-mezcalicus-sake/data.json" }
+}

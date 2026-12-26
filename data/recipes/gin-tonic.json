@@ -1,0 +1,21 @@
+{
+  "name": "Gin & Tonic",
+  "description": "Called a “G and T” or gin tonic in some countries, this refreshing drink is made in countries all around the world. The Gin and Tonic was invented in the 1850’s by British soldiers, who mixed gin with their tonic water as a way to drink quinine (which was thought to cure malaria). Tonic water of today no longer has quinine, but the drink stuck around!",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Tonic", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add lots of ice to a large cocktail or wine glass and stir to chill the glass. Drain any melted water.",
+    "Pour in the gin. Add the garnishes. Pour the tonic water onto a bar spoon into the glass (to increase the bubbles). Stir once and serve."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Any of the following to spice your cocktail: Lime, lemon, cucumber, mint, orange peel, juniper berries, blood orange slice, rosemary",
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/best-gin-and-tonic/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-tonic/data.json" }
+}

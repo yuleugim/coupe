@@ -1,5 +1,5 @@
-// Gives each recipe its tasting notes. A source's own notes are kept. The rest
-// are estimated from what is in the drink and how much of it.
+// Gives each recipe its tasting notes. The ones in its file are kept. The rest are
+// estimated from what is in the drink and how much of it.
 
 const maxNotes = 3;
 
@@ -9,27 +9,10 @@ function plain(name) {
   return name.normalize("NFD").replace(/\p{M}/gu, "").replace(/’/g, "'");
 }
 
-// The notes Coupe uses, and the source tags that mean the same.
-const sourceTags = {
-  Citrusy: ["Citrusy", "Sour"],
-  Fruity: ["Fruity"],
-  Tropical: ["Tropical"],
-  Sweet: ["Sweet"],
-  Bitter: ["Bitter"],
-  Herbal: ["Herbal", "Herbacious", "Minty"],
-  Spicy: ["Spicy"],
-  Smoky: ["Smokey"],
-  Floral: ["Floral"],
-  Nutty: ["Nutty"],
-  Creamy: ["Creamy"],
-  Coffee: ["Coffee"],
-  Savory: ["Savory", "Briny"],
-  Boozy: ["spirit-forward"]
-};
-const noteNames = Object.keys(sourceTags);
-const noteByTag = new Map(
-  noteNames.flatMap((note) => sourceTags[note].map((tag) => [tag.toLowerCase(), note]))
-);
+const noteNames = [
+  "Citrusy", "Fruity", "Tropical", "Sweet", "Bitter", "Herbal", "Spicy",
+  "Smoky", "Floral", "Nutty", "Creamy", "Coffee", "Savory", "Boozy"
+];
 
 // How strongly an ingredient tastes of each note, from 0 to 10 for a juice,
 // syrup, or liqueur. What is used in dashes or drops goes higher. Every line
@@ -239,24 +222,17 @@ function estimateNotes(ingredients) {
   return notes.slice(0, maxNotes);
 }
 
-// Moves the source's notes out of its tags, and fills up to three with estimates.
-function addTastingNotes(recipe) {
-  const estimated = estimateNotes(recipe.ingredients);
+// The notes from the recipe's file, filled up to three with estimates.
+function addTastingNotes(given, ingredients) {
+  const estimated = estimateNotes(ingredients);
   const position = (note) => (estimated.includes(note) ? estimated.indexOf(note) : maxNotes);
-  const fromSource = [
-    ...new Set(recipe.tags.map((tag) => noteByTag.get(tag.toLowerCase())).filter(Boolean))
-  ].sort((a, b) => position(a) - position(b));
   const added = estimated
-    .filter((note) => !fromSource.includes(note))
-    .slice(0, Math.max(0, maxNotes - fromSource.length));
-  return {
-    ...recipe,
-    tags: recipe.tags.filter((tag) => !noteByTag.has(tag.toLowerCase())),
-    tastingNotes: [
-      ...fromSource.map((name) => ({ name, estimated: false })),
-      ...added.map((name) => ({ name, estimated: true }))
-    ]
-  };
+    .filter((note) => !given.includes(note))
+    .slice(0, Math.max(0, maxNotes - given.length));
+  return [
+    ...[...given].sort((a, b) => position(a) - position(b)).map((name) => ({ name, estimated: false })),
+    ...added.map((name) => ({ name, estimated: true }))
+  ];
 }
 
 module.exports = { addTastingNotes, estimateNotes, flavorOf, noteNames };

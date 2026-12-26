@@ -1,0 +1,26 @@
+{
+  "name": "Whiskey Business",
+  "description": "The Whiskey Business cocktail recipe is Meaghan Dorman's spicy riff on a Whiskey Sour featuring chile liqueur and cinnamon syrup.",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 1, "unit": "oz", "note": "preferably Rittenhouse" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes", "amount": 1, "unit": "oz", "note": "preferably Ancho Reyes" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a glass over a ice.",
+    "Garnish with lemon wheel dusted in ancho chile powder."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "lemon wheel dusted in ancho chile powder",
+  "tastingNotes": ["Spicy", "Citrusy", "Sweet"],
+  "tags": ["Complex"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/whiskey-business/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-business/data.json" }
+}

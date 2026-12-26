@@ -1,0 +1,24 @@
+{
+  "name": "Needle in the Hay",
+  "description": "The Needle in the Hay was created by Los Angeles-based mixologist Devon Tarby. She was a contributor to the well known cocktail book, Cocktail Codex (from the authors and owners of Death & Co). This Islay whisky cocktail is what you would imagine a Autumn cocktail to be - smoky, sweet maple flavours and undertones of apple from the brandy.",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 22.5, "unit": "ml" },
+    { "name": "Maple syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the ingredients into your mixing glass",
+    "Stir for 20-30 seconds with ice",
+    "Strain over fresh ice into an old fashioned glass"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a twist of lemon",
+  "tastingNotes": ["Smoky", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/needle-in-the-hay-smoky-autumn-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/needle-in-the-hay/data.json" }
+}

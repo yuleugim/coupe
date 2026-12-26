@@ -1,0 +1,24 @@
+{
+  "name": "Pistachio Martini",
+  "description": "A nutty, vanilla-accented dessert Martini with prominent pistachio notes and a creamy texture. Its origins are undocumented, but it is popular in Boston’s North End, where several bars and restaurants claim to have created it.",
+  "ingredients": [
+    { "name": "Vanilla Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Amaretto", "amount": 10, "unit": "ml" },
+    { "name": "Blue Curaçao", "amount": 2.5, "unit": "ml" },
+    { "name": "Pistachio cream liqueur", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a Martini glass and prepare a scoop of pistachio gelato or ice cream for garnish.",
+    "Pour the vanilla vodka, amaretto and blue curaçao into a shaker.",
+    "Add ice, then add the pistachio cream liqueur to help prevent splitting.",
+    "Shake and strain back into the shaker, removing the ice.",
+    "Dry shake without ice to emulsify.",
+    "Fine strain into the chilled glass.",
+    "Place the scoop of pistachio gelato or ice cream in the centre of the cocktail."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Scoop of pistachio gelato or ice cream",
+  "tastingNotes": ["Nutty", "Creamy"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pistachio-martini/data.json" }
+}

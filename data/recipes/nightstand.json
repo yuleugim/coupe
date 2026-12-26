@@ -1,0 +1,29 @@
+{
+  "name": "Nightstand",
+  "description": "Nathan McCarley-O’Neill uses both Suze and Aromatic Tonic for a double dose of herbal bitterness in his Calvados highball cocktail recipe.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 1.5, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.25, "unit": "oz" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Tonic", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the Calvados, Suze, saline solution and absinthe to a chilled highball glass over ice.",
+    "Top with chilled Fever-Tree Aromatic Tonic Water.",
+    "Lightly stir, and garnish with a lemon twist."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "lemon twist",
+  "tastingNotes": ["Fruity", "Bitter", "Herbal", "Sweet"],
+  "tags": ["Refreshing", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Nathan McCarley-O'Neill" },
+    { "role": "Bar", "name": "The NoMad Bar" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/nightstand/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/nightstand/data.json" }
+}

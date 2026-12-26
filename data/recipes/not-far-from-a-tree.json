@@ -1,0 +1,29 @@
+{
+  "name": "Not Far From A Tree",
+  "description": "A unique swizzle cocktail that reinvents the Chartreuse Swizzle with a Northern French spin, built on a base of calvados and yellow Chartreuse. Pear nectar provides deep fruitiness, mint adds freshness, and lime juice offers a tart kick, all balanced into a refreshing, flavor-packed drink.",
+  "ingredients": [
+    { "name": "Mint", "amount": 12, "unit": "leaf", "note": "slapped" },
+    { "name": "Yellow Chartreuse", "amount": 30, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 30, "unit": "ml" },
+    { "name": "Pear liqueur", "amount": 60, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Slap the mint leaves to release the aroma.",
+    "In a cocktail glass, combine mint leaves with all other ingredients.",
+    "Add crushed ice until the glass is at least half full.",
+    "Swizzle until the ingredients are fully mixed and chilled.",
+    "Top with more crushed ice.",
+    "Garnish with a sprig of mint and a pear fan."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Mint sprig and a pear fan",
+  "tastingNotes": ["Fruity", "Herbal", "Citrusy", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/grenadya-swizzle-xkh3g" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/not-far-from-a-tree/data.json" }
+}

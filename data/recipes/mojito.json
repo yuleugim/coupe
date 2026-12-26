@@ -1,0 +1,23 @@
+{
+  "name": "Mojito",
+  "description": "The combination of mint, lime, and rum creates a delightful balance of sweetness, acidity, and herbal freshness. Mojitos are popular in bars and restaurants and are often associated with a laid-back and tropical vibe. They are a favorite cocktail for summer gatherings and outdoor events.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 6, "unit": "sprigs" },
+    { "name": "Sugar", "amount": 2, "unit": "tsp", "substitutes": ["simple syrup"] },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Mix mint springs with sugar and lime juice. Add splash of soda water and fill the glass with ice. Pour the rum and top with soda water. Light stir to involve all ingredients."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with sprigs of mint and slice of lime.",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Mojito"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mojito/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mojito/data.json" }
+}

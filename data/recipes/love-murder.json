@@ -1,0 +1,22 @@
+{
+  "name": "Love & Murder",
+  "description": "Two polarising liqueurs come together resulting in a herbaceous, bittersweet concoction. Served at Porchlight in NYC and created by Nick Bennett. Whilst it does have a decent amount of sugar in the drink the strong flavours keep you intrigued.",
+  "ingredients": [
+    { "name": "Green Chartreuse", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Saline solution", "amount": 5, "unit": "drops" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients into your cocktail shaker",
+    "Shake with ice for 12-15 seconds",
+    "Double strain into a coupe glass"
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/love-murder-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/love-murder/data.json" }
+}

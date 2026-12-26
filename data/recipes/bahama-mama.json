@@ -1,0 +1,28 @@
+{
+  "name": "Bahama Mama",
+  "description": "Tiki master Paul McGee’s recalibrated version of this classic cocktail recipe involves dialing down the proportions and sweetness.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 1, "unit": "oz", "note": "preferably Plantation Xaymaca" },
+    { "name": "Overproof Rum", "amount": 0.75, "unit": "oz", "note": "preferably Rum-Bar Overproof White Jamaican Rum" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Coconut Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz", "note": "preferably Pierre Ferrand Dry Curacao" },
+    { "name": "Crème de banane", "amount": 7.5, "unit": "barspoon", "note": "preferably Giffard Banane du Bresil" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin. Add 5 ice cubes and shake for 5 seconds.",
+    "Strain into a Hurricane glass filled with crushed ice.",
+    "Garnish with tropical fruit."
+  ],
+  "glass": "Tiki",
+  "ice": "crushed",
+  "garnish": "tropical fruit",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bahama-mama/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bahama-mama/data.json" }
+}

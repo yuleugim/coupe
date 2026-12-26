@@ -1,0 +1,27 @@
+{
+  "name": "More Supreme",
+  "description": "The first cocktail recipe Alec Bales landed on the Ticonderoga Club menu, the More Supreme hews closely to the Daiquiri blueprint.",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 45, "unit": "ml", "note": "preferably Rhum Clement Select Barrel" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients, except Campari, in a mixing tin and shake with ice.",
+    "Strain into a chilled cocktail glass.",
+    "Slowly pour Campari against the inside edge of the glass.",
+    "Garnish with freshly cracked black pepper."
+  ],
+  "glass": "Coupe",
+  "garnish": "freshly cracked black pepper",
+  "tastingNotes": ["Citrusy", "Herbal", "Bitter", "Sweet", "Spicy"],
+  "attributions": [
+    { "role": "Created by", "name": "Alec Bales" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/more-supreme/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/more-supreme/data.json" }
+}

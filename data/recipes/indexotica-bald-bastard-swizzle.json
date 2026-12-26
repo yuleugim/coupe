@@ -1,0 +1,29 @@
+{
+  "name": "Bald Bastard Swizzle",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Rum-Bar Gold", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 1, "unit": "oz" },
+    { "name": "Peychauds Bitters", "note": "Floated on top", "aliases": ["peychaud's bitters"] }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Peychauds Bitters to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Float the Peychauds Bitters on top."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg, cocktail cherry, and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 197" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bald-bastard-swizzle.json", "generatedSteps": true }
+}

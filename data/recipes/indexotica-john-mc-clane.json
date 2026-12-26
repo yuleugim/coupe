@@ -1,0 +1,20 @@
+{
+  "name": "John McClane",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 8, "unit": "dash" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "dash" },
+    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=m4J7cQcoaZc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/john-mc-clane.json" }
+}

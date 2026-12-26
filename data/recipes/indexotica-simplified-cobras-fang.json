@@ -1,0 +1,25 @@
+{
+  "name": "Simplified Cobra's Fang",
+  "ingredients": [
+    { "name": "Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a shaker with ice.",
+    "Shake well and strain into a zombie glass filled with crushed ice.",
+    "Garnish with a mint sprig and an orange wheel."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and orange wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Don the Beachcomber" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=E5t88NeHHjk" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/simplified-cobras-fang.json" }
+}

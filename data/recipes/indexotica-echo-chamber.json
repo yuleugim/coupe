@@ -1,0 +1,28 @@
+{
+  "name": "Echo Chamber",
+  "ingredients": [
+    { "name": "Eucalyptus extract", "variant": "Terra Spice Eucalyptus Extract", "amount": 1, "unit": "drop" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 1, "unit": "tsp", "aliases": ["fernet-branca"] },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Calle 23 Blanco", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Oertel" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 275" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/echo-chamber.json", "generatedSteps": true }
+}

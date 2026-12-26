@@ -1,0 +1,25 @@
+{
+  "name": "House of Payne",
+  "ingredients": [
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Sloe Gin", "variant": "Plymouth Sloe Gin", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Muddle the Raspberry.",
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Raspberry",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 258" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/house-of-payne.json", "generatedSteps": true }
+}

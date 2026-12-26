@@ -1,0 +1,27 @@
+{
+  "name": "Blue Hawaiian Popsicle",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 1.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Cream of Coconut", "amount": 2.5, "unit": "oz" },
+    { "name": "Water", "amount": 3.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 12, "unit": "oz" },
+    { "name": "Blue Curaçao", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2.25, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients until homogeneous.",
+    "Pour into popsicle molds.",
+    "Freeze until solid."
+  ],
+  "glass": "Punch",
+  "servedOn": "Blended with ice",
+  "servings": 5,
+  "attributions": [
+    { "role": "Created by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=pyAdpZbcEdg&t=421s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/blue-hawaiian-popsicle.json" }
+}

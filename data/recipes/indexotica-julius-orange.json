@@ -1,0 +1,28 @@
+{
+  "name": "Julius Orange",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Cruzan Single Barrel", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 2, "unit": "oz", "aliases": ["dry curaçao"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Few grates of nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 172" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=q5QPWvgKMyw" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/julius-orange.json", "generatedSteps": true }
+}

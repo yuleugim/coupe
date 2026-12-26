@@ -1,0 +1,22 @@
+{
+  "name": "Italian Buck",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Cynar", "amount": 1, "unit": "oz" },
+    { "name": "Amaro Montenegro", "amount": 1, "unit": "oz" },
+    { "name": "Ginger beer", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Top with ginger beer.",
+    "Garnish with a lime twist."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=FOjO73ues48&t=452s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/italian-buck.json" }
+}

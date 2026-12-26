@@ -1,0 +1,25 @@
+{
+  "name": "Trader Vic's Kafe Colada",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "variant": "Trader Vic's Macadamia Nut Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut Syrup", "variant": "Trader Vic's Ko-Ko Kreme Coconut Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Raquel Rodriquez" },
+    { "role": "Created by", "name": "Claudia Dessai" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=yW8F6FMKrPM" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-kafe-colada.json", "generatedSteps": true }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Medicina Latina",
+  "description": "The Medicina Latina is an agave version of Sam Ross' Penicillin. The Penicillin pairs a blended Scotch whisky with a smoky Islay whisky whilst the Medicina Latina pairs a blanco tequila with smoky mezcal. A simple yet delicious riff on the original modern classic cocktail. The cocktail is featured in Sasha Petraske's Regarding Cocktails.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 10, "unit": "ml", "note": "3:1" },
+    { "name": "Ginger syrup", "amount": 10, "unit": "ml" },
+    { "name": "Mezcal", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, combine all ingredients except the mezcal",
+    "Shake with ice for 10-12 seconds",
+    "Double strain over ice into an old fashioned glass",
+    "Float the mezcal atop the drink",
+    "Garnish with skewered candied ginger"
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with skewered candied ginger",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/medicina-latina-penicillin-riff-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/medicina-latina/data.json" }
+}

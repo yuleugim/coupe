@@ -1,0 +1,27 @@
+{
+  "name": "Artichoke Hold",
+  "description": "The warm funk of Smith & Cross rum creates a heavy base for the bittersweet co-mingling of amaro and elderflower in this cocktail recipe.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 22.5, "unit": "ml" },
+    { "name": "Cynar", "amount": 22.5, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a cocktail shaker.",
+    "Add a small amount of ice and shake lightly.",
+    "Strain over crushed ice into a rocks glass.",
+    "Top with more crushed ice."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "Mint sprig",
+  "tastingNotes": ["Floral", "Sweet"],
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/artichoke-hold/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/artichoke-hold/data.json" }
+}

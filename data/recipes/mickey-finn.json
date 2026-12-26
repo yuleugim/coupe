@@ -1,0 +1,21 @@
+{
+  "name": "Mickey Finn",
+  "description": "The Mickey Finn is a classic stirred cocktail recipe combining navy-strength dry gin, vermouth, absinthe and crème de menthe.",
+  "ingredients": [
+    { "name": "Navy Strength Gin", "amount": 1.5, "unit": "oz", "note": "such as Plymouth" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz", "note": "such as Dolin" },
+    { "name": "Absinthe", "amount": 0.5, "unit": "oz", "note": "such as Pernod Absinthe Superieure" },
+    { "name": "Crème de menthe", "amount": 0.5, "unit": "oz", "note": "such as Giffard Menthe-Pastille" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine the ingredients in a mixing glass over cracked ice and stir until well-chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mickey-finn/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mickey-finn/data.json" }
+}

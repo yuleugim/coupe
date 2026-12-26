@@ -1,0 +1,26 @@
+{
+  "name": "El Viajero",
+  "description": "The Hungarian winner of Bacardí Legacy 2016 pairs light white rum and coconut water with sweet Pedro Ximénez sherry, bright lime, and chocolate bitters.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Coconut water", "amount": 45, "unit": "ml" },
+    { "name": "Pedro Ximénez", "amount": 10, "unit": "ml" },
+    { "name": "Lime juice", "amount": 5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 2.5, "unit": "ml" },
+    { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 4, "unit": "drop" }
+  ],
+  "steps": [
+    "Pre-chill a coupe glass.",
+    "Dust the side of the glass with coconut dust and prepare a lime zest twist.",
+    "Throw all ingredients with ice, pouring back and forth between two tins.",
+    "Strain into the chilled coupe and garnish with the lime zest twist."
+  ],
+  "glass": "Coupe",
+  "garnish": "Coconut dust on the side of the glass and a lime zest twist",
+  "tastingNotes": ["Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Norbert Schök" },
+    { "role": "Bar", "name": "Kollázs, Budapest" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-viajero/data.json" }
+}

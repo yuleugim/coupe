@@ -1,0 +1,25 @@
+{
+  "name": "Just Another Julep",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 2, "unit": "leaves" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Buffalo Trace Bourbon", "amount": 2, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 0.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Dark Rum to a julep cup with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Dark Rum."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 243" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/just-another-julep.json", "generatedSteps": true }
+}

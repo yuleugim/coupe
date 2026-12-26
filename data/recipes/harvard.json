@@ -1,0 +1,23 @@
+{
+  "name": "Harvard",
+  "description": "A brandy twist on a Manhattan that stands out with seltzer",
+  "ingredients": [
+    { "name": "Cognac", "amount": 60, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Club soda", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine cognac, vermouth, and bitters over ice and stir until chilled",
+    "Strain into a chilled cocktail glass",
+    "Top with soda water and garnish"
+  ],
+  "glass": "Cocktail",
+  "garnish": "orange peel for garnish",
+  "tags": ["Brandy"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/harvard-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/harvard/data.json" }
+}

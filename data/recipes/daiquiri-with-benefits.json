@@ -1,0 +1,26 @@
+{
+  "name": "Daiquiri With Benefits",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 2, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Arrack", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake with ice",
+    "Strain into a cocktail glass",
+    "Garnish with a lime wedge"
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a lime wedge.",
+  "tastingNotes": ["Citrusy", "Sweet", "Herbal"],
+  "tags": ["Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Website", "title": "forums.egullet.org", "url": "https://forums.egullet.org/topic/107674-batavia-arrack/#comment-1609852" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/daiquiri-with-benefits/data.json" }
+}

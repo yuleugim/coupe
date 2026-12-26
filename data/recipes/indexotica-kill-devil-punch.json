@@ -1,0 +1,28 @@
+{
+  "name": "Kill-Devil Punch",
+  "ingredients": [
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 15, "unit": "whole", "note": "Muddled" },
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 12, "unit": "cube" },
+    { "name": "Lime juice", "amount": 3, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Champagne", "amount": 3, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 6, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "steps": [
+    "Muddle the Raspberry.",
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "12 raspberries",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 236" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/kill-devil-punch.json", "generatedSteps": true }
+}

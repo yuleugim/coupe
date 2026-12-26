@@ -1,0 +1,26 @@
+{
+  "name": "Endless Summer",
+  "description": "Yanni Kehagiaras riffs on the Negroni cocktail recipe with Campari, gin, sweet vermouth, and an ounce of pineapple.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a large shaking tin, add all ingredients. Add ice, and shake well.",
+    "Fine strain into a Collins glass over ice."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Yanni Kehagiaras" },
+    { "role": "Bar", "name": "Liholiho Yacht Club" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/endless-summer/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/endless-summer/data.json" }
+}

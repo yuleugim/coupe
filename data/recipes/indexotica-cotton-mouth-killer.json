@@ -1,0 +1,29 @@
+{
+  "name": "Cotton Mouth Killer",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Juice", "amount": 1.25, "unit": "oz" },
+    { "name": "Guava juice", "amount": 1.25, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 0.25, "unit": "oz" },
+    { "name": "Rum", "amount": 1.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Jamaican Rum with ice.",
+    "Strain into a tiki mug over crushed ice.",
+    "Float the Jamaican Rum on top."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Drizzle of blue Wray & Nephew",
+  "attributions": [
+    { "role": "Bar", "name": "Trailer Happiness", "location": "London, UK" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 261" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/cotton-mouth-killer.json", "generatedSteps": true }
+}

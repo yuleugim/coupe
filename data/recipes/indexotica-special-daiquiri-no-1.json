@@ -1,0 +1,29 @@
+{
+  "name": "Special Daiquiri No.1",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 1, "unit": "tsp" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 43" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=QJTbaGcdCh0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/special-daiquiri-no-1.json", "generatedSteps": true }
+}

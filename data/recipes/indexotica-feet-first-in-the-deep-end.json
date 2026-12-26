@@ -1,0 +1,27 @@
+{
+  "name": "Feet First in the Deep End",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Amaro", "variant": "Luxardo Amaro Abano", "amount": 1, "unit": "tsp" },
+    { "name": "Crème de banane", "variant": "Tempus Fugit crème de banane", "amount": 0.35, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Casa Magdalena", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Don Pancho Orígenes 8 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Evan Williams White Label", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon and orange peels (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Shelby Allison" },
+    { "role": "Created by", "name": "Erin Hayes" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 201" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/feet-first-in-the-deep-end.json", "generatedSteps": true }
+}

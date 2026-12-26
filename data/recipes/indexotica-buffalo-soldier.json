@@ -1,0 +1,22 @@
+{
+  "name": "Buffalo Soldier",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Buffalo Trace Bourbon", "amount": 2, "unit": "oz", "note": "Infused with pecan" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 204" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/buffalo-soldier.json", "generatedSteps": true }
+}

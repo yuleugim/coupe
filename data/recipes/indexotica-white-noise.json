@@ -1,0 +1,21 @@
+{
+  "name": "White Noise",
+  "ingredients": [
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 1, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build St-Germain and Cocchi Americano in a rocks glass over ice.",
+    "Top with soda water and gently stir.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Grapefruit twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=xA-61VKgZzc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/white-noise.json" }
+}

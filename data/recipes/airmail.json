@@ -1,0 +1,22 @@
+{
+  "name": "Airmail",
+  "description": "An endlessly drinkable sparkler of debated origin",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Champagne", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml", "substitutes": ["simple syrup"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients except for the champagne in a mixer and shake for ten seconds",
+    "Strain into a flute and top with champagne"
+  ],
+  "glass": "Cocktail",
+  "garnish": "Orange or lime peel",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Airmail_(cocktail)" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/airmail/data.json" }
+}

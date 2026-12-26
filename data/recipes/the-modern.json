@@ -1,0 +1,33 @@
+{
+  "name": "The Modern",
+  "description": "The Modern is a Scotch and sloe gin cocktail with lemon, sugar, absinthe, and orange bitters. It balances warming malt and oak notes with sweet-tart fruitiness, aniseed, and citrus accents.",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Sugar", "amount": 4, "unit": "g" },
+    { "name": "Scotch whiskey", "amount": 45, "unit": "ml", "note": "Preferably Johnnie Walker Black Label" },
+    { "name": "Sloe Gin", "amount": 45, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine sugar and lemon juice in a cocktail shaker.",
+    "Stir until the sugar dissolves.",
+    "Add the remaining ingredients to the shaker.",
+    "Add ice and shake until chilled.",
+    "Double strain into a chilled cocktail glass.",
+    "Garnish with a lemon twist, a lime twist, and skewered cherries."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Lemon twist, lime twist, and cocktail cherries",
+  "tastingNotes": ["Fruity", "Herbal", "Citrusy", "Sweet"],
+  "tags": ["Complex", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "Charlie Mahoney" },
+    { "role": "Bar", "name": "Hoffman House" }
+  ],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/the-modern" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-modern/data.json" }
+}

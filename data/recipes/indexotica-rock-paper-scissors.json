@@ -1,0 +1,28 @@
+{
+  "name": "Rock, Paper, Scissors",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 2.5, "unit": "tsp" },
+    { "name": "Chocolate vodka", "variant": "Alchemia Chocolate Vodka", "amount": 2.5, "unit": "tsp" },
+    { "name": "Tawny Port", "variant": "Otima 10-Year Tawny Port", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Zacapa 23", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 180" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/rock-paper-scissors.json", "generatedSteps": true }
+}

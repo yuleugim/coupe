@@ -1,0 +1,29 @@
+{
+  "name": "Umami Martini",
+  "description": "A batched, spirit-forward Martini variation from Steve the Bartender that uses nori-infused dry vermouth to add savory, oceanic notes. The seaweed's salinity balances the gin's botanicals and the citrus oil from the garnish, making a savory drink designed to be kept frozen and served cold.",
+  "ingredients": [
+    { "name": "Gin", "amount": 570, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 190, "unit": "ml", "note": "Nori-infused" },
+    { "name": "Orange bitters", "amount": 10, "unit": "dash" },
+    { "name": "Water", "amount": 135, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Measure all ingredients and stir to combine.",
+    "Transfer to a bottle.",
+    "Store in the freezer before serving.",
+    "Pour into a chilled cocktail glass.",
+    "Garnish with a lemon twist or olive."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Lemon twist or olive",
+  "tastingNotes": ["Savory", "Citrusy"],
+  "tags": ["Batch"],
+  "attributions": [
+    { "role": "Created by", "name": "Steve The Bartender" }
+  ],
+  "references": [
+    { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/umami-martini" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/umami-martini/data.json" }
+}

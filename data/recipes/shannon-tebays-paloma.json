@@ -1,0 +1,26 @@
+{
+  "name": "Shannon Tebay’s Paloma",
+  "description": "Coming in on top in our Paloma tasting was this cocktail by Shannon Tebay of Death & Co. New York, using El Tesoro Blanco tequila.",
+  "ingredients": [
+    { "name": "Club soda", "amount": 2, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 2, "unit": "oz", "note": "such as El Tesoro" },
+    { "name": "Grapefruit juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Salt the rim of the Collins glass, then add the Topo Chico and set aside.",
+    "Combine all the remaining ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into the Collins glass, add ice, and garnish with a lime wedge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "salt rim, lime wedge",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Refreshing", "Bright"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/shannon-tebays-paloma/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shannon-tebays-paloma/data.json" }
+}

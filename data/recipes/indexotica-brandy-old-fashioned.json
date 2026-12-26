@@ -1,0 +1,25 @@
+{
+  "name": "Brandy Old Fashioned",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "wedge", "note": "Wedged" },
+    { "name": "Cocktail cherry", "amount": 1, "unit": "whole" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "60 brix" },
+    { "name": "Brandy", "sourceName": "Brandy (grapes)", "amount": 2, "unit": "oz" },
+    { "name": "Lemon-lime soda", "variant": "7 Up", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Muddle orange wedge and cherry with bitters and syrup in an old fashioned glass.",
+    "Add brandy and ice cubes.",
+    "Top with a splash of lemon-lime soda and stir.",
+    "Garnish with an orange slice and cocktail cherry."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Orange slice and cocktail cherry",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=0rnil0_xFnM&t=406s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/brandy-old-fashioned.json" }
+}

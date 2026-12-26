@@ -1,0 +1,23 @@
+{
+  "name": "Tia Mia",
+  "description": "This smoky twist on a Mai Tai from bartender Ivy Mix combines Jamaican rum with mezcal, orange curaçao, orgeat, and fresh lime juice.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Jamaican Rum", "amount": 30, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients into a shaker with ice and shake until well chilled.",
+    "Strain into a large rocks glass over crushed or pebbled ice.",
+    "Garnish with lime wheel, mint sprig and orchid (optional)."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/tia-mia-cocktail-recipe-7484869" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tia-mia/data.json" }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Fast Mojito",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 12, "unit": "leaves" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Clap the mint leaves and tap them around the inside of a collins glass with a barspoon.",
+    "Shake rum, Demerara syrup, and lime juice with ice.",
+    "Fill the collins glass with ice cubes and strain the drink over the ice.",
+    "Lift the mint with a barspoon to incorporate it.",
+    "Top with seltzer.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=KMypSCazyRw&t=225s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/fast-mojito.json" }
+}

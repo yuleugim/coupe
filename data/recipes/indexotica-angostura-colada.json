@@ -1,0 +1,27 @@
+{
+  "name": "Angostura Colada",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg, orange slice, and pineapple fronds",
+  "attributions": [
+    { "role": "Created by", "name": "Zac Overman" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 211" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-DnpmdGBmgs&t=293s" },
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=8khc6ujS9P4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/angostura-colada.json", "generatedSteps": true }
+}

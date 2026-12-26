@@ -1,0 +1,26 @@
+{
+  "name": "Passing Aden",
+  "ingredients": [
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 1, "unit": "whole" },
+    { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz", "note": "Infused with cinnamon orange tea" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Day" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 179" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/passing-aden.json", "generatedSteps": true }
+}

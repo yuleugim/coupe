@@ -1,0 +1,23 @@
+{
+  "name": "Original La Louisiane",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 4, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Absinthe", "variant": "Herbsaint", "amount": 4, "unit": "dash" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.5, "unit": "oz" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with a cocktail cherry."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cocktail cherry",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=9XLtsOKT6oY&t=300s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/original-la-louisiane.json" }
+}

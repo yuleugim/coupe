@@ -1,0 +1,24 @@
+{
+  "name": "Misi’s Negroni Sour",
+  "description": "This Negroni cocktail recipe turns the classic combination of Campari, gin and vermouth into a frothy sour.",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Vermouth Bianco", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange juice", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "part" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker then dry shake without ice to combine.",
+    "Add ice, and shake vigorously.",
+    "Strain into a coupe glass."
+  ],
+  "glass": "Lowball",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/misi-negroni-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/misis-negroni-sour/data.json" }
+}

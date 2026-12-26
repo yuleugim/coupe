@@ -1,0 +1,22 @@
+{
+  "name": "Grand Collins",
+  "description": "A riff on a Tom Collins, the Grand Collins playfully swaps out Old Tom Gin for Grand Marnier, creating an intriguing, layered flavour profile to match its lively effervescence.",
+  "ingredients": [
+    { "name": "Grand Marnier", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Place ice cubes in a highball glass and add Grand Marnier®, and then fresh lemon juice. Top up with soda water and stir."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Orange zest and a raspberry",
+  "tastingNotes": ["Sweet"],
+  "references": [
+    { "type": "Website", "title": "cocktailsdistilled.com", "url": "https://cocktailsdistilled.com/recipe/grand-collins/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grand-collins/data.json" }
+}

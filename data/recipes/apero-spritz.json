@@ -1,0 +1,24 @@
+{
+  "name": "Apèro Spritz",
+  "ingredients": [
+    { "name": "Pisco", "amount": 15, "unit": "ml" },
+    { "name": "Prosecco", "amount": 90, "unit": "ml" },
+    { "name": "Aperol", "amount": 30, "unit": "ml" },
+    { "name": "Rose syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add first four ingredients to a shaker tin with ice and short shake.",
+    "Double strain into a wine glass over cracked clear ice and top with prosecco.",
+    "Garnish with red currants if you have them, lemon wedge if you don’t"
+  ],
+  "glass": "Wine",
+  "ice": "crushed",
+  "garnish": "Red Currents or Lemon Wedge",
+  "tags": ["Spritz"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/107ev4w/ap%C3%A8ro_spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apero-spritz/data.json" }
+}

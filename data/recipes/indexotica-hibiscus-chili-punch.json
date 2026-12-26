@@ -1,0 +1,27 @@
+{
+  "name": "Hibiscus Chili Punch",
+  "ingredients": [
+    { "name": "Chilli Pepper", "variant": "Serrano pepper", "amount": 0.5, "unit": "whole", "note": "Muddled" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "50 brix; Infused with dried hibiscus flowers and cracked black pepper" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "For the black pepper hibiscus syrup, combine 250 g sugar and 250 g water over low to medium heat. Add 0.5 tbsp cracked black pepper and 15 g dried hibiscus flowers. Simmer gently for 5 minutes, remove from the heat, and infuse for another 5 minutes. Strain, cool, and refrigerate; the source recommends using it within 3 weeks.",
+    "Use blended light rum; the demonstration uses Saison Pale.",
+    "Adjust the serrano pepper to taste, removing its seeds for less heat. Muddle it with the lemon juice and syrup.",
+    "Add the rum and ice, then shake and strain into a chilled nick & nora glass.",
+    "Garnish with a freeze-dried lemon slice."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Freeze-dried lemon slice",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=mJt2VJrZ8FU&t=372s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/hibiscus-chili-punch.json" }
+}

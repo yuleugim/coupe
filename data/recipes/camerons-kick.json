@@ -1,0 +1,29 @@
+{
+  "name": "Cameron's Kick",
+  "description": "This classic whiskey sour pairs equal parts blended Scotch and Irish whiskey with tart lemon and nutty orgeat. It appeared in Harry MacElhone's ABC in the early 1920s, and David Wondrich's Killer Cocktails helped bring it back to modern menus.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 1, "unit": "oz" },
+    { "name": "Irish whiskey", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the orgeat bottle before measuring if it has separated.",
+    "Add both whiskies, lemon juice, and orgeat to a shaker with ice.",
+    "Shake until cold, then strain into the chilled coupe.",
+    "Express the orange peel over the drink and add it as garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Orange peel",
+  "tastingNotes": ["Nutty", "Citrusy"],
+  "tags": ["Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "David Wondrich" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Killer Cocktails" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/camerons-kick/data.json" }
+}

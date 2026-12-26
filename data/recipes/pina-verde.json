@@ -1,0 +1,24 @@
+{
+  "name": "Piña Verde",
+  "description": "This Piña Colada riff relies on Green Chartreuse rather than rum. Pineapple juice and lime add a fruity kick, and Coco Lopez adds coconut.",
+  "ingredients": [
+    { "name": "Green Chartreuse", "amount": 45, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 45, "unit": "ml" },
+    { "name": "Cream of Coconut", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into rocks glass over pebble ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "mint sprig",
+  "tastingNotes": ["Herbal", "Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pina-verde/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pina-verde/data.json" }
+}

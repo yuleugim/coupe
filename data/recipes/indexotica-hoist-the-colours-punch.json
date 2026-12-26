@@ -1,0 +1,30 @@
+{
+  "name": "Hoist the Colours Punch",
+  "ingredients": [
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 9, "unit": "cube" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 3, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "El Dorado 151", "amount": 1.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 3, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 4.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "Several grates of nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 236" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/hoist-the-colours-punch.json", "generatedSteps": true }
+}

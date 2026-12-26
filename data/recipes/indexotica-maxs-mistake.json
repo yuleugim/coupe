@@ -1,0 +1,26 @@
+{
+  "name": "Max's mistake",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 1, "unit": "oz", "note": "66 brix" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 2, "unit": "oz" },
+    { "name": "Lemon soda", "variant": "Fentimans victorian lemonade", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Fentimans victorian lemonade with crushed ice for a few seconds.",
+    "Pour into a snifter.",
+    "Top with the Fentimans victorian lemonade."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 115" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/maxs-mistake.json", "generatedSteps": true }
+}

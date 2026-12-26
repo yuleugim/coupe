@@ -1,0 +1,27 @@
+{
+  "name": "Junior Colada",
+  "ingredients": [
+    { "name": "Coconut soda" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Coconut liqueur", "variant": "Rhum Clément Mahina Coco", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add everything except the Coconut soda to a highball glass with crushed ice.",
+    "Swizzle until the outside is frosty.",
+    "Top with the Coconut soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge and cocktail umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "David Perez" },
+    { "role": "Bar", "name": "Lei Low", "location": "Houston, TX" }
+  ],
+  "references": [
+    { "type": "Book", "title": "easy-tiki", "detail": "page 97" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/junior-colada.json", "generatedSteps": true }
+}

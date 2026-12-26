@@ -1,0 +1,30 @@
+{
+  "name": "Eagle-Eye Cherry",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Cherry bitters", "variant": "Bittercube Cherry Bark and Vanilla Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.5, "unit": "tsp" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 1, "unit": "tsp" },
+    { "name": "Chocolate vodka", "variant": "Alchemia Chocolate Vodka", "amount": 0.25, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz", "aliases": ["cherry heering"] },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Flor de Caña 7 Year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a wine glass."
+  ],
+  "glass": "Wine",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded); brandied cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 176" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/eagle-eye-cherry.json", "generatedSteps": true }
+}

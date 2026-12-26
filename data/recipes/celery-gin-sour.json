@@ -1,0 +1,21 @@
+{
+  "name": "Celery Gin Sour",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Celery", "amount": 1, "unit": "stalk" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the celery with the lemon juice and simple, then shake with the gin and ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Celery ends",
+  "tastingNotes": ["Citrusy", "Herbal"],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/1cw3xue/for_all_you_savory_heads_who_loved_my_arugula/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/celery-gin-sour/data.json" }
+}

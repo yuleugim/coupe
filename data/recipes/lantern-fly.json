@@ -1,0 +1,23 @@
+{
+  "name": "Lantern Fly",
+  "description": "The Lantern Fly is an easy rum cocktail recipe combining Jamaican pot still rum, amaro and lemon and ginger juices.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 0.75, "unit": "oz", "note": "such as Doctor Bird Jamaican rum" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro", "variant": "Amargo-Vallet", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with candied ginger."
+  ],
+  "glass": "Coupe",
+  "garnish": "candied ginger",
+  "tastingNotes": ["Citrusy", "Bitter", "Tropical"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/lantern-fly/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lantern-fly/data.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Eryn's Daiquiri",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Flor de Caña 4 year", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 264" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/eryns-daiquiri.json", "generatedSteps": true }
+}

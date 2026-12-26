@@ -1,0 +1,22 @@
+{
+  "name": "Apapacho Café",
+  "description": "This twist on classic Irish coffee from Rosewood Mayakoba's Zapote Bar, one of the 50 Best Bars in North America, is just the thing for a chilly day. Apapacho, which translates to \"a warm hug,\" combines hot coffee with bourbon and vermouth rosso and is topped with freshly whipped cream.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 22.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Coffee", "amount": 45, "unit": "ml" },
+    { "name": "Cream", "amount": 45, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour the first 4 ingredients into the glass and gently stir. Add the whipping cream to a shaker with an ice cube and shake very hard. Strain over the cocktail, then grate the nutmeg over the top.",
+    "Note: The bar mixes a bit of pinole with nutmeg (4:1) for the garnish, but nutmeg alone works fine if you don&#8217;t have pinole."
+  ],
+  "glass": "Coupe",
+  "garnish": "Grated nutmeg",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/apapacho-irish-coffee/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apapacho-cafe/data.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "New York Sour",
+  "description": "Largely similar to the whiskey sour, the New York sour adds a float of dry red wine to the drink.",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Egg White", "amount": 1, "unit": "drops", "optional": true },
+    { "name": "Red wine", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into the shaker. Shake vigorously with ice.  Strain into a chilled rocks glass filled with ice. Float the wine on top."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with lemon or orange zest with cherry.",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/new-york-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/new-york-sour/data.json" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Pineapple Daiquiri",
+  "description": "This simple and slightly fruity Daiquiri variation incorporates fresh pineapple juice alongside white rum, lime juice and simple syrup.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 2, "unit": "oz", "note": "preferably Barbancourt" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a chilled coupe or cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pineapple-daiquiri/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pineapple-daiquiri/data.json" }
+}

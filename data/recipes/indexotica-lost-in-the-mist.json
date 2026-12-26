@@ -1,0 +1,22 @@
+{
+  "name": "Lost in the Mist",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 3, "unit": "drop" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaking tin with cubed ice and shake for 12-15 seconds.",
+    "Double strain over a large cube in a double old fashioned glass.",
+    "Slap a single mint leaf and place it on top of the cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=-Mm-3bHUnjU&t=490s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/lost-in-the-mist.json" }
+}

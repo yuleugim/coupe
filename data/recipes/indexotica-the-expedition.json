@@ -1,0 +1,29 @@
+{
+  "name": "The Expedition",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Bittermens' New Orleans coffee liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a tiki mug.",
+    "Top with the Club soda."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 140" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=suNHnelA4xc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-expedition.json", "generatedSteps": true }
+}

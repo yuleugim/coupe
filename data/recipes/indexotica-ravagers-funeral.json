@@ -1,0 +1,26 @@
+{
+  "name": "Ravagers Funeral",
+  "ingredients": [
+    { "name": "Cucumber bitters", "amount": 2, "unit": "dash" },
+    { "name": "Tamarind simple syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Illegal Joven Mezcal", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tapatio Blanco Tequila", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Cucumber ribbon, mint sprig, and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Chad Austin" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 152" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/ravagers-funeral.json", "generatedSteps": true }
+}

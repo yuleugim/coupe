@@ -1,0 +1,25 @@
+{
+  "name": "Tucupi Martini",
+  "description": "The Tucupi Martini is a cocktail recipe from Iara in NYC. The base is gin infused with fermented cassava juice, which is paired with soju.",
+  "ingredients": [
+    { "name": "Tucupi-infused gin", "amount": 2, "unit": "oz" },
+    { "name": "Soju", "amount": 0.5, "unit": "oz", "note": "such as Hana Soju 20" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass and stir with ice.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "lemon twist",
+  "tastingNotes": ["Herbal", "Savory", "Citrusy"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Calvin Czypinsk" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/tucupi-martini/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tucupi-martini/data.json" }
+}

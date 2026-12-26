@@ -1,0 +1,27 @@
+{
+  "name": "Ty Cobbler",
+  "ingredients": [
+    { "name": "Cocktail cherry", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
+    { "name": "Mole Bitters", "variant": "Bittermens Xocolatl Mole Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Siete Leguas Blanco Tequila", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Cocktail cherry.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 189" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/ty-cobbler.json", "generatedSteps": true }
+}

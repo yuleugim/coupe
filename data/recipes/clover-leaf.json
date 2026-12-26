@@ -1,0 +1,21 @@
+{
+  "name": "Clover Leaf",
+  "description": "This recipe from James Beard Award-winning culinary historian and journalist Toni Tipton-Martin is a modern take on a century-old relative of the Clover Club cocktail, utilizing a base of gin and Chambord to create a berry-forward delight.",
+  "ingredients": [
+    { "name": "Raspberry liqueur", "variant": "Chambord", "amount": 15, "unit": "ml", "substitutes": ["grenadine syrup"] },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 30, "unit": "ml" },
+    { "name": "Old Tom Gin", "amount": 30, "unit": "ml" }
+  ],
+  "steps": [
+    "Combine the Chambord or grenadine, lemon juice, egg white or half-and-half, and gin in a cocktail shaker with ice cubes.",
+    "Shake vigorously for 10 seconds, until the ingredients are cold and the mix is frothy with a pink blush.",
+    "Strain into a Martini or coupe cocktail glass, making sure there is a thin layer of foam and a few small ice chips floating on top.",
+    "Garnish with the mint leaf."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/clover-leaf-cocktail-recipe-8576334" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/clover-leaf/data.json" }
+}

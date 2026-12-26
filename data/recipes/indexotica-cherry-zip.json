@@ -1,0 +1,27 @@
+{
+  "name": "Cherry Zip",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cherry juice", "variant": "Tart cherry juice", "amount": 1, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 1, "unit": "oz" },
+    { "name": "Tea", "variant": "black tea", "amount": 1, "unit": "oz", "note": "Chilled" },
+    { "name": "Red chili flakes", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Pour into a glass filled halfway with crushed ice.",
+    "Top with more crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=ZE3G8aUyOn0&t=309s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/cherry-zip.json" }
+}

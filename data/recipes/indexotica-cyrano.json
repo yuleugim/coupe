@@ -1,0 +1,27 @@
+{
+  "name": "Cyrano",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "disc", "note": "Disc; Muddled" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 0.25, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum JM VSOP", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Muddle the Lime.",
+    "Combine all the ingredients in a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Jonnie Long" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 231" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/cyrano.json", "generatedSteps": true }
+}

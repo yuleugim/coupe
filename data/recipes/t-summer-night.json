@@ -1,0 +1,30 @@
+{
+  "name": "T. Summer Night",
+  "description": "A special twist on the Hugo cocktail by Tjuvholmen.&nbsp;This breezy sparkling elderflower cocktail will take you straight to Italy in the summertime. And it couldn&#8217;t be easier to make.&nbsp;Bartender Tip:Add gin and mint for this special twist",
+  "ingredients": [
+    { "name": "Prosecco", "amount": 90, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 30, "unit": "ml" },
+    { "name": "Gin", "amount": 15, "unit": "ml" },
+    { "name": "Mint", "amount": 6, "unit": "leaves" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 20, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Cut your lime ready for squeeze and garnish and get your mint leaves and mint sprig",
+    "Fill your wine glass with cubed ice",
+    "Smash the mint in your hand and put it in the glass",
+    "Pour your gin, elderflower liqueur, and lime juice over the ice",
+    "Using your bar spoon, stir all the ingredients together well",
+    "Add more ice if needed and fill up with prosecco",
+    "Top up with soda",
+    "Stir gently and garnish with lime and mint sprig"
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "tags": ["Spritz", "Summer"],
+  "references": [
+    { "type": "Website", "title": "cocktailclub.com", "url": "https://cocktailclub.com/cocktails/hugo-summertime" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/t-summer-night/data.json" }
+}

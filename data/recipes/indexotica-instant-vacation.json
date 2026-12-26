@@ -1,0 +1,26 @@
+{
+  "name": "Instant Vacation",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 1, "unit": "oz" },
+    { "name": "Barbados Rum", "amount": 2, "unit": "oz", "note": "Infused with lemongrass and ginger" },
+    { "name": "Ginger beer", "amount": 0.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Ginger beer with ice.",
+    "Strain into a lowball glass over crushed ice.",
+    "Top with the Ginger beer."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel and bouquet of mint",
+  "attributions": [
+    { "role": "Bar", "name": "CANE Rhum Bar", "location": "Charleston, SC" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 224" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/instant-vacation.json", "generatedSteps": true }
+}

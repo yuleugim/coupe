@@ -1,0 +1,28 @@
+{
+  "name": "Shaken Hands",
+  "description": "For a tropical take on Audrey Saunders' Intro to Aperol cocktail, Aurele Berdoz, food and beverage director of The Rhymers' Club in New York City, trades out gin for tequila and introduces ginger and pineapple. Whip shaking the cocktail gives it a delightfully airy texture.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients in a shaker.",
+    "Add a small handful of ice and whip shake vigorously to create a light, frothy foam on top.",
+    "Strain into the glass."
+  ],
+  "tastingNotes": ["Tropical", "Bitter", "Spicy", "Citrusy", "Sweet"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Aurele Berdoz" },
+    { "role": "Bar", "name": "The Rhymers’ Club" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/shaken-hands-aperol-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shaken-hands/data.json" }
+}

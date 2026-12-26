@@ -1,0 +1,24 @@
+{
+  "name": "Quilty",
+  "description": "In this spirit-forward cocktail recipe, smoky whisky, mezcal, nutty amontillado sherry and bittersweet coffee liqueur are paired together.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Sherry", "amount": 22.5, "unit": "ml", "note": "Amontillado" },
+    { "name": "Coffee liqueur", "amount": 22.5, "unit": "ml" },
+    { "name": "Bourbon Whiskey", "amount": 15, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Strain into a double rocks glass over a large ice cube.",
+    "Garnish with lemon peel."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "thick piece of lemon peel",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/quilty/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/quilty/data.json" }
+}

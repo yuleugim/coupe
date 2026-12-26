@@ -1,0 +1,24 @@
+{
+  "name": "Day-O’ Fashioned",
+  "description": "The Day-O’ Fashioned is a tropical Old-Fashioned cocktail recipe made with rye whiskey, rum, banana liqueur, cold brew, orange and Angostura.",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Rye whiskey", "amount": 0.75, "unit": "oz", "note": "such as Rittenhouse Rye Bottled-In-Bond" },
+    { "name": "Dark Rum", "amount": 0.75, "unit": "oz", "note": "such as Worthy Park 109 Dark Jamaican Rum" },
+    { "name": "Crème de banane", "amount": 0.25, "unit": "oz", "note": "such as Giffard Banane du Brasil" },
+    { "name": "Cold brew coffee", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "In a rocks glass, muddle the orange peel with the bitters.",
+    "Add the rest of the ingredients and ice, and stir gently until well-chilled.",
+    "Garnish with an orange slice and a black cherry."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "orange slice, black cherry",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/day-o-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/day-o-fashioned/data.json" }
+}

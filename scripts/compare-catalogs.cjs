@@ -52,6 +52,8 @@ function compareCatalogs(before, after) {
   };
 }
 
+const longestList = 50;
+
 function formatReport(changes) {
   const sections = [
     ["Recipes added", changes.addedRecipes],
@@ -73,8 +75,14 @@ function formatReport(changes) {
       ])
     ]
   ];
-  return sections
-    .map(([title, lines]) => [`${title}: ${lines.length}`, ...lines.map((line) => `  - ${line}`)].join("\n"))
+  const shown = sections.filter(([, lines]) => lines.length > 0);
+  if (shown.length === 0) return "No recipe or ingredient changed.";
+  return shown
+    .flatMap(([title, lines]) => [
+      `${title}: ${lines.length}`,
+      ...lines.slice(0, longestList).map((line) => `  - ${line}`),
+      ...(lines.length > longestList ? [`  and ${lines.length - longestList} more`] : [])
+    ])
     .join("\n");
 }
 

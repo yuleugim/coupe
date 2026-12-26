@@ -1,0 +1,26 @@
+{
+  "name": "Smoked Horchata",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Death & Co Horchata", "amount": 2, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Fortaleza Reposado Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Del Maguey Crema de Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cinnamon stick",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 187" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/smoked-horchata.json", "generatedSteps": true }
+}

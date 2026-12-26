@@ -1,0 +1,30 @@
+{
+  "name": "Razzle-Dazzle Punch",
+  "ingredients": [
+    { "name": "Orange", "amount": 6, "unit": "whole", "note": "Zested; Muddled" },
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 18, "unit": "whole", "note": "Muddled" },
+    { "name": "Sugar", "variant": "superfine sugar", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 3, "unit": "oz" },
+    { "name": "Kümmel", "amount": 1.5, "unit": "oz" },
+    { "name": "Champagne", "amount": 2, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 12, "unit": "oz" }
+  ],
+  "steps": [
+    "Muddle the Orange and Raspberry.",
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "12 raspberries and 6 lemon wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/razzle-dazzle-punch.json", "generatedSteps": true }
+}

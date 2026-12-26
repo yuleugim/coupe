@@ -1,0 +1,19 @@
+{
+  "name": "The End of the Road",
+  "description": "McMillian’s “End of the Road” cocktail is just the sort of drink you would expect from the past, a simple equal parts combination of distinctive spirits that merge into something truly unique. The cocktail balances smoky Laphroaig scotch with bitter Campari and wildly herbal Chartreuse. It’s an unlikely blend with an unlikely ratio but wouldn’t you know, it’s perfectly balanced and delicious. It’s a sophisticated sipper, a gentleman’s nightcap, and features three ingredients easily found in most bars. Perhaps even found somewhere in the world, where puzzlers ponder, at the end of the road.",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "amount": 30, "unit": "ml", "note": "Laphroaig 10 Years" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients cold on ice and strain into pre-chilled glass."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Smoky", "Herbal", "Bitter"],
+  "references": [
+    { "type": "Website", "title": "galumbi.com", "url": "https://www.galumbi.com/blog/2023/10/27/the-end-of-the-road/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-end-of-the-road/data.json" }
+}

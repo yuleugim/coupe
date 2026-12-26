@@ -1,0 +1,22 @@
+{
+  "name": "Queen of the Rodeo",
+  "description": "This \"gussied-up\" Cosmo recipe replaces Cointreau and cranberry juice for a mix of grenadine, maraschino liqueur, and grapefruit juice.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 60, "unit": "ml" },
+    { "name": "Maraschino", "amount": 7.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a shaker along with ice and shake. Strain into a chilled glass. Garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lime wheel, a dusting of edible pink glitter (optional)",
+  "tastingNotes": ["Sweet"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/queen-of-the-rodeo-cosmo-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/queen-of-the-rodeo/data.json" }
+}

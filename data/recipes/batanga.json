@@ -1,0 +1,22 @@
+{
+  "name": "Batanga",
+  "description": "First created at a bar called La Capilla in the town of Tequila by Don Javier Delgado Corona in the 1960s, the Batanga is a favorite among fans of agave spirits. At Ghost Donkey (our 2020 Cocktail Bar of the Year) the classic combo of tequila, lime and cola gets an added layer of bittersweetness courtesy of a Mexican Fernet. You can experiment with whatever Fernet you have on hand, but Ignacio \"Nacho\" Jimenez says Fernet-Vallet will bring a deeper bark-like dryness to the mix.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Cola", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all of the ingredients in a highball glass with ice.",
+    "Stir to combine."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Citrus salt",
+  "tags": ["Classics"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/la-batanga-from-ghost-donkey/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/batanga/data.json" }
+}

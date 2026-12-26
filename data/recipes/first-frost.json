@@ -1,0 +1,29 @@
+{
+  "name": "First Frost",
+  "description": "Even though carrots are available year round, Isai Xolapa, beverage director of W Philadelphia's Living Room, wanted to celebrate how the veggie can lend an earthy warmth and a natural sweetness to cocktails. He layers the flavors with the slow heat of a homemade honey syrup infused with cloves and jalapeños.",
+  "ingredients": [
+    { "name": "Carrot juice", "amount": 3, "unit": "oz" },
+    { "name": "Vodka", "amount": 2, "unit": "oz" },
+    { "name": "Hot honey-clove syrup", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice.",
+    "Shake vigorously until well chilled.",
+    "Strain into a chilled coupe or rocks glass over a large ice cube.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Sprig of fresh dill",
+  "tastingNotes": ["Spicy", "Sweet", "Herbal"],
+  "tags": ["Earthy", "Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Isai Xolapa" },
+    { "role": "Bar", "name": "Living Room" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/first-frost-carrot-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/first-frost/data.json" }
+}

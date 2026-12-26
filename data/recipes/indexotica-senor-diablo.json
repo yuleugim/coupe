@@ -1,0 +1,28 @@
+{
+  "name": "Señor Diablo",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Blueberry syrup", "variant": "Blueberry syrup (Reàl)", "amount": 0.75, "unit": "oz" },
+    { "name": "Chile liqueur", "variant": "Ancho Reyes Ancho Chile Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Mezcal", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz", "aliases": ["tequila (blanco)"] },
+    { "name": "Ginger beer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Ginger beer with ice.",
+    "Strain into a collins glass over crushed ice.",
+    "Top with the Ginger beer."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Two red chilis",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 269" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/senor-diablo.json", "generatedSteps": true }
+}

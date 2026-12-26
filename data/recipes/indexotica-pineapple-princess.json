@@ -1,0 +1,27 @@
+{
+  "name": "Pineapple Princess",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Vanilla Extract", "amount": 5, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 5 Star", "amount": 2, "unit": "oz", "note": "Milk-washed with oolong tea milk" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 195" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=F60vThZDHA4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pineapple-princess.json", "generatedSteps": true }
+}

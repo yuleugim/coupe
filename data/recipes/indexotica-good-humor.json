@@ -1,0 +1,30 @@
+{
+  "name": "Good Humor",
+  "ingredients": [
+    { "name": "Strawberry", "amount": 1, "unit": "whole", "note": "Muddled" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Strawberry liqueur", "variant": "Merlet Crème de Fraise des Bois", "amount": 0.5, "unit": "tsp" },
+    { "name": "Genever", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 0.5, "unit": "oz" },
+    { "name": "Genever", "variant": "Bols Genever", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Strawberry.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Strawberry",
+  "attributions": [
+    { "role": "Created by", "name": "Brad Farran" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 157" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/good-humor.json", "generatedSteps": true }
+}

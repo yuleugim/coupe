@@ -1,0 +1,23 @@
+{
+  "name": "Hot Toddy",
+  "description": "This version of the hot toddy recipe is a template prime for riffing with a base of any dark spirit, hot water, citrus, honey and spices.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Water", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add spirit and honey or maple syrup to a mug.",
+    "Top with hot water and stir gently to dissolve honey or maple syrup.",
+    "Garnish with a lemon wheel and a cinnamon stick."
+  ],
+  "glass": "Glass mug",
+  "garnish": "lemon wheel and cinnamon stick",
+  "tastingNotes": ["Savory"],
+  "tags": ["Hot"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/hot-toddy/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hot-toddy/data.json" }
+}

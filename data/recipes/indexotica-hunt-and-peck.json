@@ -1,0 +1,26 @@
+{
+  "name": "Hunt and Peck",
+  "ingredients": [
+    { "name": "Campari", "amount": 1, "unit": "tsp" },
+    { "name": "Amaro Averna", "amount": 0.25, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Sombra Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded); brandied cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 257" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/hunt-and-peck.json", "generatedSteps": true }
+}

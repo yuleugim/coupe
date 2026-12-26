@@ -1,0 +1,25 @@
+{
+  "name": "Tea Time",
+  "description": "Fruity, spicy, and tea-infused elements converge to create a truly unique and delicious non-alcoholic cocktail!",
+  "ingredients": [
+    { "name": "Tea", "amount": 30, "unit": "ml", "note": "Earl grey" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Peach syrup", "amount": 30, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 1, "unit": "topup" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients, except ginger beer, to a shaker tin",
+    "Add ice and shake for 10-15 seconds",
+    "Strain over ice and top with ginger beer"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "mint",
+  "tags": ["Virgin"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/products/tea-time" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tea-time/data.json" }
+}

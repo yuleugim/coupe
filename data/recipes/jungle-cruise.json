@@ -1,0 +1,29 @@
+{
+  "name": "Jungle Cruise",
+  "description": "This tropical highball with pineapple, gin, Campari, and bubbly is the delicious result of when the French 75 meets the Jungle Bird. \"In a way, the Jungle Cruise also embodies the Negroni's legacy, evolving from classic bitterness into a refreshing, modern delight,\" says Alec Kass, beverage director at New York City's Rosevale Kitchen & Cocktail Room. \"Adult jungle juice done right.\"",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Gin", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Prosecco", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Add all of the ingredients, except the sparkling wine, to a shaker.",
+    "Break up 2 ice cubes with a rolling pin or muddler until they are in small pieces.",
+    "Add ice to the shaker, close, and whip shake until you can no longer hear the clacking ice inside the shaker.",
+    "Open the shaker and pour in the sparkling wine.",
+    "Then pour directly into the glass.",
+    "Garnish."
+  ],
+  "glass": "Highball",
+  "garnish": "Dehydrated pineapple slice",
+  "tastingNotes": ["Tropical", "Bitter", "Fruity"],
+  "tags": ["Fizz", "Aperitivo"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/jungle-cruise-tropical-highball/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jungle-cruise/data.json" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Dante’s Garibaldi",
+  "description": "The flagship drink at Dante is named after Italian revolutionary Giuseppe Garibaldi, who was a central figure in the unification of Italy. Its two ingredients—Campari from the north acting as a nod to the red shirts worn by Garibaldi’s freedom fighters and bright orange representing Sicily to the south—are symbolic of its heritage.",
+  "ingredients": [
+    { "name": "Campari", "amount": 45, "unit": "ml" },
+    { "name": "Orange juice", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build the Campari and orange juice in a small highball glass filled with ice.",
+    "Stir and garnish with the orange wedge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Orange wedge",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/dantes-garibaldi/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dantes-garibaldi/data.json" }
+}

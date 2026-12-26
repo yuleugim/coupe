@@ -1,0 +1,20 @@
+{
+  "name": "Diki-Diki",
+  "description": "A revived golden-era cocktail and fabulous way to tinker with Swedish Punsch",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 45, "unit": "ml" },
+    { "name": "Swedish punsch", "amount": 15, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients over ice and shake",
+    "Strain into a chilled cocktail glass, serve up"
+  ],
+  "glass": "Coupe",
+  "tags": ["Brandy"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/diki-diki-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/diki-diki/data.json" }
+}

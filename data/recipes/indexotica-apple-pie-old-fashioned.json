@@ -1,0 +1,25 @@
+{
+  "name": "Apple Pie Old Fashioned",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 1, "unit": "whole" },
+    { "name": "Black walnut bitters", "variant": "Fee Brothers Black Walnut Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "dash" },
+    { "name": "Apple Brandy", "sourceName": "Brandy (apple)", "amount": 2, "unit": "oz", "note": "Infused with winter spices" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Muddle the sugar cube with bitters and seltzer in an old fashioned glass.",
+    "Add the infused apple brandy and a large ice cube, then stir until chilled.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=eAbWoi8RDz0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/apple-pie-old-fashioned.json" }
+}

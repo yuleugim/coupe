@@ -1,0 +1,20 @@
+{
+  "name": "Bittered Margarita No. 2",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Amaro", "variant": "Amaro Angelino", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass over ice cubes."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=X9qUtz5hJcs&t=600s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/bittered-margarita-no-2.json" }
+}

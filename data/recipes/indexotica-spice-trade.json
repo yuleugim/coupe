@@ -1,0 +1,22 @@
+{
+  "name": "Spice Trade",
+  "ingredients": [
+    { "name": "Basil", "sourceName": "Basil leaves", "amount": 5, "unit": "leaves", "note": "Muddled" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Garnish with a basil leaf"
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Basil leaf",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=NIZEI5gxH1o" },
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=amV7m3Ycml8" },
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=tvO26B13OZc&t=25s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/spice-trade.json" }
+}

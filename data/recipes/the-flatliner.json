@@ -1,0 +1,22 @@
+{
+  "name": "The Flatliner",
+  "description": "For a decadent Espresso Martini-inspired cocktail, The National Telluride adds Irish cream to the coffee cocktail and garnishes with cinnamon whipped cream and a pizelle cookie. A touch of Grand Marnier gives it subtle bitter orange and vanilla notes.",
+  "ingredients": [
+    { "name": "Coffee liqueur", "amount": 1.5, "unit": "oz" },
+    { "name": "Vodka", "amount": 1, "unit": "oz" },
+    { "name": "Irish cream", "variant": "Baileys Irish Cream", "amount": 1, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice and shake to chill.",
+    "Fine-strain into the chilled glass.",
+    "Top the cocktail with cinnamon whipped cream and garnish."
+  ],
+  "garnish": "Cinnamon whipped cream and a pizzelle cookie",
+  "tastingNotes": ["Coffee"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-flatliner-coffee-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-flatliner/data.json" }
+}

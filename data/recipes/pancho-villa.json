@@ -1,0 +1,28 @@
+{
+  "name": "Pancho Villa",
+  "description": "This easy-drinking, semi-tropical cocktail recipe by Charles H. Baker is the Philippines’ answer to a Singapore Sling",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 45, "unit": "ml" },
+    { "name": "Gin", "amount": 15, "unit": "ml" },
+    { "name": "Apricot Brandy", "amount": 15, "unit": "ml" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" },
+    { "name": "Pineapple juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a chilled highball glass over ice.",
+    "Top with soda water.",
+    "Garnish with pineapple leaf, lime zest and lime wheels."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "pineapple leaf, lime zest, lime wheels",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pancho-villa/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pancho-villa/data.json" }
+}

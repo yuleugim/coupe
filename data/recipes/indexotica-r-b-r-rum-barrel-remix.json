@@ -1,0 +1,29 @@
+{
+  "name": "R.B.R. (Rum Barrel Remix)",
+  "ingredients": [
+    { "name": "Fassionola", "variant": "Doc Parks' Gold Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 1, "unit": "tsp" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hampden Estate 46", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Planteray Original Dark", "amount": 1.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds, spent lime shell, swizzle stick, and pineapple sphere",
+  "attributions": [
+    { "role": "Created by", "name": "Doc Parks" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=wciFLpzB8zc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/r-b-r-rum-barrel-remix.json", "generatedSteps": true }
+}

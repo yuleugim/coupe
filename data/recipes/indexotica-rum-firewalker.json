@@ -1,0 +1,27 @@
+{
+  "name": "Rum Firewalker",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig and edible flower",
+  "attributions": [
+    { "role": "Created by", "name": "Jason Alexander" },
+    { "role": "Bar", "name": "Tacoma Cabana", "location": "Tacoma, WA" },
+    { "role": "Bar", "name": "Devil's Reef", "location": "Tacoma, WA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 119" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dXH6BOSGioE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/rum-firewalker.json", "generatedSteps": true }
+}

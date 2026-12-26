@@ -1,0 +1,27 @@
+{
+  "name": "Drunken Punch",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Demerara sugar cube", "amount": 12, "unit": "cube" },
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 6, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 3, "unit": "oz" },
+    { "name": "Apple Juice", "amount": 4.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 1.5, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Famous Grouse", "amount": 6, "unit": "oz", "note": "Infused with Fuji apple" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 7.5, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 apple slices",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 234" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/drunken-punch.json", "generatedSteps": true }
+}

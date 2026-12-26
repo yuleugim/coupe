@@ -1,0 +1,19 @@
+{
+  "name": "Baby Guinness",
+  "ingredients": [
+    { "name": "Irish cream", "variant": "Baileys", "amount": 0.25, "unit": "oz", "aliases": ["baileys irish cream"] },
+    { "name": "Coffee liqueur", "variant": "Kahlua Original coffee liqueur", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add coffee liqueur to the glass.",
+    "Float Baileys on top."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=UbQO4xhiRIg&t=1120s" },
+    { "type": "Website", "title": "Original TikTok", "url": "https://www.tiktok.com/t/ZTLNGTFg4/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/baby-guinness.json" }
+}

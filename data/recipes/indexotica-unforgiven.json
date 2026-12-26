@@ -1,0 +1,31 @@
+{
+  "name": "Unforgiven",
+  "ingredients": [
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 0.25, "unit": "oz", "note": "To rinse the glass" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Kirsch", "variant": "Rhine Hall Cherry Brandy", "amount": 0.5, "unit": "tsp" },
+    { "name": "Brown Rum", "variant": "Brugal 1888", "amount": 0.25, "unit": "oz" },
+    { "name": "Drambuie", "amount": 0.25, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Monkey Shoulder Blended Scotch", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a lowball glass with the Islay Scotch Whiskey.",
+    "Stir everything except the Islay Scotch Whiskey with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 245" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/unforgiven.json", "generatedSteps": true }
+}

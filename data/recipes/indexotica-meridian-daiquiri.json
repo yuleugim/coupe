@@ -1,0 +1,27 @@
+{
+  "name": "Meridian Daiquiri",
+  "ingredients": [
+    { "name": "Cardamom pods", "amount": 5, "unit": "whole", "note": "Muddled" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Linie Aquavit", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Cardamom pods.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 263" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/meridian-daiquiri.json", "generatedSteps": true }
+}

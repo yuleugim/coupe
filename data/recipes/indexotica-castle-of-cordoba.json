@@ -1,0 +1,24 @@
+{
+  "name": "Castle of Córdoba",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Cognac", "variant": "Pierre Ferrand Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Apple slice",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 216" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/11_Brandy Stirred/castle-of-cordoba.json", "generatedSteps": true }
+}

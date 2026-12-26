@@ -1,0 +1,26 @@
+{
+  "name": "Reef Break",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 1, "unit": "tsp", "aliases": ["passoã"] },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 0.25, "unit": "oz" },
+    { "name": "Fino", "variant": "Lustau Jarana Fino Sherry", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "variant": "Suntory Haku Vodka", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 263" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/reef-break.json", "generatedSteps": true }
+}

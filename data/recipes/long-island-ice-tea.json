@@ -1,0 +1,27 @@
+{
+  "name": "Long Island Ice Tea",
+  "description": "The cocktail has been criticized for its large number of ingredients, making it cumbersome to prepare in busy bars. It is considered a favorite of university students in the United States and it has thus garnered negative connotations as \"an act of mixological atrocity favored by college students and wastrels\", in the words of one food critic.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 15, "unit": "ml" },
+    { "name": "Tequila Blanco", "amount": 15, "unit": "ml" },
+    { "name": "Light Rum", "amount": 15, "unit": "ml" },
+    { "name": "Gin", "amount": 15, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 20, "unit": "ml" },
+    { "name": "Cola", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add all ingredients into a highball glass filled with ice.",
+    "Stir gently."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Lemon Slice (Optional)",
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/iba-cocktail/long-island-iced-tea/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/long-island-ice-tea/data.json" }
+}

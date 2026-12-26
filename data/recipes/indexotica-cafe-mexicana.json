@@ -1,0 +1,22 @@
+{
+  "name": "Cafe Mexicana",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 2, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=nzydMhulR-s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cafe-mexicana.json", "generatedSteps": true }
+}

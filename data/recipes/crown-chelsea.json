@@ -1,0 +1,30 @@
+{
+  "name": "Crown Chelsea",
+  "description": "An easy-drinking cocktail recipe, the Crown Chelsea uses a base of bourbon mixed with just a hint of rum and orgeat syrup as a sweetener.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Allspice dram", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine ingredients in a double Old-Fashioned glass.",
+    "Add one large ice cube and stir approximately 20 times.",
+    "Express an orange peel over the drink and discard.",
+    "Garnish with another orange peel, spiked with cloves."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange twist, orange peel spiked with cloves",
+  "tastingNotes": ["Boozy", "Spicy", "Sweet", "Nutty", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "Meaghan Dorman" },
+    { "role": "Bar", "name": "Raines Law Room" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/crown-chelsea/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/crown-chelsea/data.json" }
+}

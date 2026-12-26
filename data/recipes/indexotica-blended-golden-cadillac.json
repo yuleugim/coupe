@@ -1,0 +1,25 @@
+{
+  "name": "Blended Golden Cadillac",
+  "ingredients": [
+    { "name": "Ice cream", "variant": "Vanilla ice cream", "amount": 200, "unit": "gram" },
+    { "name": "Cream", "variant": "Half and half", "amount": 1, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 1.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard Crème de Cacao Blanc", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add vanilla ice cream, Galliano, crème de cacao, and half and half to a blender.",
+    "Add 1/4 cup crushed ice.",
+    "Blend until smooth.",
+    "Pour into a goblet.",
+    "Top with crème de cacao whipped cream.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Blended with ice",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=x6QiK4firC4&t=489s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blended-golden-cadillac.json" }
+}

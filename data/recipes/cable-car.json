@@ -1,0 +1,25 @@
+{
+  "name": "Cable Car",
+  "description": "Tony Abou-Ganim, also known as The Modern Mixologist, is a bartending legend that co-founded the Starlight Room. He created the Cable Car cocktail to pay tribute to San Francisco's cable cars! The cable cars of San Francisco are an icon of a past era. They still climb the hills of San Francisco and carry commuters and tourists up and down busy streets.\n\nThis rum sour is sweet, tart, and lightly spiced, regardless of whether you are familiar with its name. The Cable Car cocktail is a modified Sidecar. It substitutes brandy with spiced rum, back then, spiced rum was very uncommon.\n\nAbou-Ganim's original cocktails helped to establish San Francisco as a cocktail destination in an era that was defined by Cosmopolitan and other similar drinks.\n\nCaptain Morgan was probably the most widely available spiced rum label at the time of Cable Car's inception. The Captain is probably still the most well-known of the category, but today there are plenty of other options. A more luxurious approach is to maybe use something like a Boukman Botanical Rhum.\n\nSimilar to a Sidecar or Brandy Crusta, the Cable Car includes an orange liqueur in addition to simple syrup for sweetness--specifically, orange curacao. using Bol's or something similar can make the drink heavy, so it's better to use a dry curacao. Abou-Ganim uses Marie Brizard Orange Curacao in the original recipe. Grand Marnier or maybe Cointreau would also work great.\n\nAnother aspect that made the Cable Car a classic is the way it was presented. Abou-Ganim uses a mixture of cinnamon and sugar to give the drink a punchier sweetness and a present hint of spice.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 45, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Start with rimming your cocktail glass with cinnamon and sugar!",
+    "Put your glass to the side and add ice to your shaker.",
+    "Add all the ingredients.",
+    "Shake cold!",
+    "Strain into your rimmed cocktail glass.",
+    "Serve!"
+  ],
+  "glass": "Coupe",
+  "garnish": "Cinnamon and sugar rim",
+  "references": [
+    { "type": "Website", "title": "drinkexistence.com", "url": "https://www.drinkexistence.com/cable-car-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cable-car/data.json" }
+}

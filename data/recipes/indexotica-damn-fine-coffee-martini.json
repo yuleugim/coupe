@@ -1,0 +1,21 @@
+{
+  "name": "Damn Fine Coffee Martini",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "oz", "aliases": ["fernet-branca"] },
+    { "name": "Grand Marnier", "amount": 0.5, "unit": "oz" },
+    { "name": "Spiced rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=nzydMhulR-s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/damn-fine-coffee-martini.json", "generatedSteps": true }
+}

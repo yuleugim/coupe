@@ -1,0 +1,23 @@
+{
+  "name": "Apple Pie Old Fashioned 2.0",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Angostura Orange Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Apple pie syrup", "variant": "Educated Barfly Apple Pie Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "sourceName": "Brandy (apple)", "amount": 2, "unit": "oz", "note": "Infused with apple and pear" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build in an old fashioned glass over a big ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=Jv7ol2BUGR4&t=162s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/apple-pie-old-fashioned-2-0.json" }
+}

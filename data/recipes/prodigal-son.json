@@ -1,0 +1,26 @@
+{
+  "name": "Prodigal Son",
+  "description": "A stirred bourbon cocktail featured at Teardrop Lounge, with mentions dating back to summer 2021. Caramel and peach aromas lead into bourbon, dark orange, and herbaceous flavors.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml", "note": "Evan Williams Bonded" },
+    { "name": "Amaro CioCiaro", "amount": 0.5, "unit": "oz" },
+    { "name": "Peach liqueur", "sourceName": "Crème de Pêche", "amount": 1, "unit": "tsp", "note": "Mathilde" },
+    { "name": "Elixir Végétal de la Grande-Chartreuse", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "tastingNotes": ["Bitter", "Herbal", "Citrusy", "Fruity", "Sweet"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Bar", "name": "Teardrop Lounge" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2024/03/prodigal-son.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/prodigal-son/data.json" }
+}

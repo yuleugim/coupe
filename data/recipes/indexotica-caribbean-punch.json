@@ -1,0 +1,31 @@
+{
+  "name": "Caribbean Punch",
+  "ingredients": [
+    { "name": "Almond extract", "amount": 3, "unit": "drop" },
+    { "name": "Pastis", "variant": "Pernod", "amount": 6, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 3, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "tsp" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Sarsaparilla", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sarsaparilla with ice.",
+    "Strain into a collins glass over crushed ice.",
+    "Top with the Sarsaparilla."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Don the Beachcomber" }
+  ],
+  "references": [
+    { "type": "Book", "title": "sippin-safari", "detail": "page 36" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=laOctsP6v4U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/caribbean-punch.json", "generatedSteps": true }
+}

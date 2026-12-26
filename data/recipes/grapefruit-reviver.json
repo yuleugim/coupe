@@ -1,0 +1,21 @@
+{
+  "name": "Grapefruit Reviver",
+  "description": "For this take on the Brown Derby, bartender James Sauer of Louisville's North of Bourbon leans into its grapefruit flavor with Malört. High-proof whiskey and rich demerara syrup help balance the strong, bitter notes, while creating a bourbon cocktail with depth.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "variant": "Cask-Proof Whiskey", "amount": 1.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Malört", "sourceName": "Malört", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice. Shake to chill. Strain into the glass. Garnish."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Dehydrated lime wheel (or fresh)",
+  "tastingNotes": ["Bitter", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/grapefruit-reviver-bourbon-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grapefruit-reviver/data.json" }
+}

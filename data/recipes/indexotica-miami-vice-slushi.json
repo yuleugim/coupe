@@ -1,0 +1,30 @@
+{
+  "name": "Miami Vice Slushi",
+  "ingredients": [
+    { "name": "Sugar", "amount": 85, "unit": "gram" },
+    { "name": "Sugar", "amount": 102, "unit": "gram" },
+    { "name": "Strawberry syrup", "amount": 5.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Coconut milk", "amount": 6, "unit": "oz" },
+    { "name": "Lime juice", "amount": 10, "unit": "oz" },
+    { "name": "Water", "amount": 10.75, "unit": "oz" },
+    { "name": "Water", "amount": 17, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 18, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 9.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 15.5, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine the lime juice, strawberry syrup, 85 grams of sugar, 15.5 ounces of light rum, and 17 ounces of water for the strawberry daiquiri side.",
+    "Combine the pineapple juice, 102 grams of sugar, coconut milk, 9.5 ounces of light rum, and 10.75 ounces of water for the piña colada side.",
+    "Add each mix to a separate slush machine tank and run until slushed.",
+    "Serve the strawberry daiquiri and piña colada sides together in an old fashioned glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Adapted by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=WhOjUVnvW28&t=533s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/miami-vice-slushi.json" }
+}

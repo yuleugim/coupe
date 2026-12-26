@@ -1,0 +1,27 @@
+{
+  "name": "Molokai Mountain Mai Tai",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "rock candy syrup", "amount": 0.125, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Bologne Aged Rhum", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Hamilton Petite Canne Shrubb", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "variant": "Holmes Cay Reunion Island Grand Arome Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "The Funk Jamaican Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Vince Polizzi" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=fBmqpTkQ_YM&t=507s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/molokai-mountain-mai-tai.json", "generatedSteps": true }
+}

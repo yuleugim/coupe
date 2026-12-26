@@ -1,0 +1,29 @@
+{
+  "name": "Pie for the People",
+  "description": "Inspired by the phrase \"as American as apple pie,\" Jeremy Buck, owner of Coterie in Charleston, South Carolina, wanted to play off the idea that apple pie itself is imported. The mezcal base of this stirred cocktail provides a note of subtle smoke that is balanced by Cocchi Americano and a classic American spirit—apple brandy. Buck offers the choice to serve it up or over a large rock.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.5, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 0.5, "unit": "oz", "note": "bottled in bond" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice and stir.",
+    "Strain into the rocks glass over one big rock or strain into a glass.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Apple slices, shaved nutmeg",
+  "tastingNotes": ["Smoky", "Herbal"],
+  "tags": ["Dry"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeremy Buck" },
+    { "role": "Bar", "name": "Coterie" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/pie-for-the-people-stirred-mezcal-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pie-for-the-people/data.json" }
+}

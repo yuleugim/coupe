@@ -1,0 +1,24 @@
+{
+  "name": "Bijou",
+  "description": "This cocktail was invented by Harry Johnson, \"the father of professional bartending\", who called it bijou because it combined the colors of three jewels: gin for diamond, vermouth for ruby, and chartreuse for emerald.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 22.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir in mixing glass with ice and strain"
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Maraschino cherry",
+  "tastingNotes": ["Herbal", "Floral"],
+  "attributions": [
+    { "role": "Created by", "name": "Harry Johnson" }
+  ],
+  "references": [
+    { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Bijou_(cocktail)" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bijou/data.json" }
+}

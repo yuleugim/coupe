@@ -1,0 +1,31 @@
+{
+  "name": "Full Sun",
+  "description": "In this cocktail recipe, allspice dram adds a baked spice note to a quasi-tropical mixture of vodka, coconut milk and lime juice.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 1, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "barspoon" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a mixing tin and shake with ice.",
+    "Strain into a hollowed out coconut or a double rocks glass over cracked or pebble ice.",
+    "Garnish with a dehydrated lime wheel."
+  ],
+  "glass": "Coconut shell",
+  "ice": "crushed",
+  "garnish": "dehydrated lime wheel",
+  "tastingNotes": ["Tropical", "Creamy", "Spicy", "Citrusy", "Sweet"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Kirk Estopinal" },
+    { "role": "Bar", "name": "Cane & Table" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/full-sun/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/full-sun/data.json" }
+}

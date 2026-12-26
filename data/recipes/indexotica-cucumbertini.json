@@ -1,0 +1,24 @@
+{
+  "name": "Cucumbertini",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cucumber juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Elderflower liqueur", "amount": 0.5, "unit": "oz", "aliases": ["st-germain"] },
+    { "name": "Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Bar", "name": "Pump", "location": "West Hollywood, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=epleXpr5LAw&t=569s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cucumbertini.json", "generatedSteps": true }
+}

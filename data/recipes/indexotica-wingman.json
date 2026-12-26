@@ -1,0 +1,22 @@
+{
+  "name": "Wingman",
+  "ingredients": [
+    { "name": "Falernum", "variant": "Falernum liqueur", "amount": 0.5, "unit": "oz", "note": "Infused with kaffir lime leaf" },
+    { "name": "Campari", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 2, "unit": "oz", "note": "Fat-washed with brown butter" },
+    { "name": "Pineapple cider", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir everything except the Pineapple cider with ice until cold.",
+    "Strain into a lowball glass over one large ice cube.",
+    "Top with the Pineapple cider."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Fresh pineapple leaves",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 68" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/wingman.json", "generatedSteps": true }
+}

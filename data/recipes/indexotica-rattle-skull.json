@@ -1,0 +1,26 @@
+{
+  "name": "Rattle Skull",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Beer", "variant": "Founder's Porter", "amount": 12, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add rum, cognac, lime juice, and Demerara syrup to a shaker with ice.",
+    "Shake until well chilled.",
+    "Strain into a collins glass with ice.",
+    "Top with porter.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=7JgKLcCqWR4&t=243s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Eg7DLBgwJqM&t=45s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/rattle-skull.json" }
+}

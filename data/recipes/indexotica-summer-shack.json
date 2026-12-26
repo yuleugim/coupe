@@ -1,0 +1,26 @@
+{
+  "name": "Summer Shack",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "peel", "note": "Peeled" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.25, "unit": "oz" },
+    { "name": "White wine", "variant": "Dry white wine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lillet Blanc", "amount": 0.75, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Martin Miller Westbourne Strength Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 169" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/03_Gin Stirred/summer-shack.json", "generatedSteps": true }
+}

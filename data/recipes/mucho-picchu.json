@@ -1,0 +1,27 @@
+{
+  "name": "Mucho Picchu",
+  "description": "A pisco cocktail with tart grapefruit and a touch of maraschino liqueur, finished with dry Champagne.",
+  "ingredients": [
+    { "name": "Pisco", "amount": 1.5, "unit": "oz", "note": "Macchu Pisco" },
+    { "name": "Maraschino", "amount": 0.25, "unit": "oz", "note": "Luxardo" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the pisco, maraschino liqueur, grapefruit juice, and simple syrup with ice.",
+    "Strain into a flute.",
+    "Top with dry Champagne and garnish with a grapefruit twist."
+  ],
+  "glass": "Champagne",
+  "garnish": "Grapefruit twist",
+  "tastingNotes": ["Citrusy", "Fruity"],
+  "tags": ["Fizz", "Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mucho-picchu/data.json" }
+}

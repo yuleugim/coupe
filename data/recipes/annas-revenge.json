@@ -1,0 +1,22 @@
+{
+  "name": "Anna’s Revenge",
+  "description": "Since Brooklyn's Bar Camillo features a range of bitter-forward cocktails, head bartender Anna Wang sought to create a lighter and refreshing alternative at Suono, the hi-fi bar below the restaurant. \"I wanted to make a cocktail that would introduce to our customers the more delicate floral notes often found in some of the lighter Italian amari and digestivi, like Montenegro and Strega,\" she says. And determined to keep the recipe simple, there's no fussy bar prep or homemade ingredients involved. But to keep the flavors balanced, Wang insists on using an agave-forward mezcal versus an \"overly smokey one\" so as not to overpower the amari's herbaceousness.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Amaro Montenegro", "amount": 0.5, "unit": "oz" },
+    { "name": "Strega", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker with ice. Shake and then strain into the glass. Garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Lemon peel",
+  "tastingNotes": ["Citrusy", "Herbal", "Floral", "Bitter"],
+  "tags": ["Refreshing"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/annas-revenge-a-mezcal-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/annas-revenge/data.json" }
+}

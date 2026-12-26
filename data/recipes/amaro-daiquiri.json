@@ -1,0 +1,24 @@
+{
+  "name": "Amaro Daiquiri",
+  "description": "Winterize a warm-weather classic by dialing down the rum and swapping amaro into the lead role. At Brooklyn bar Echo Lake, co-owner Paul McGee was inspired by his many years in Chicago and an amaro Daiquiri served at Billy Sunday around 2017. “The one we serve at Echo Lake uses an Alpine amaro with notes of eucalyptus, coffee, gentian, and baking spices that is paired with an aged St. Lucian rum with notes of brown sugar, vanilla, and toasted almond,”says McGee. “While this cocktail is enjoyable year-round, all of these flavors work really well in the fall and winter.”",
+  "ingredients": [
+    { "name": "Amaro", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 0.5, "unit": "oz", "note": "Caribbean" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "2:1" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients with ice",
+    "Double strain into a chilled glass"
+  ],
+  "glass": "Coupe",
+  "garnish": "Lime wedge (optional)",
+  "attributions": [
+    { "role": "Created by", "name": "Paul McGee" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/amaro-daiquiri/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amaro-daiquiri/data.json" }
+}

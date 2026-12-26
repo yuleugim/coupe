@@ -1,0 +1,28 @@
+{
+  "name": "Satan's Whiskers",
+  "ingredients": [
+    { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 1, "unit": "dash" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz", "aliases": ["dry curaçao"] },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 0.75, "unit": "oz" },
+    { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Dolin Sweet Vermouth de Chambéry", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake for 8-10 seconds.",
+    "Double strain into a chilled coupe glass.",
+    "Express orange or lemon oil over the top, if desired."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed orange or lemon oil",
+  "attributions": [
+    { "role": "Bar", "name": "Embassy Club", "location": "Hollywood, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=T3GsJVVGCFs&t=379s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/satans-whiskers.json" }
+}

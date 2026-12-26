@@ -1,0 +1,26 @@
+{
+  "name": "Winterized Negroni",
+  "description": "A half-teaspoon of Islay Scotch brings robust and malty flavors to the Negroni for a winterized take on the aperitivo classic.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 22.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 22.5, "unit": "ml" },
+    { "name": "Islay Scotch Whiskey", "amount": 0.5, "unit": "barspoon" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice.",
+    "Stir until chilled.",
+    "Strain into a coupe glass."
+  ],
+  "glass": "Lowball",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Negroni"],
+  "attributions": [
+    { "role": "Created by", "name": "Brian Evans" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/winterized-negroni/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/winterized-negroni/data.json" }
+}

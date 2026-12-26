@@ -1,0 +1,31 @@
+{
+  "name": "Shady Grove",
+  "description": "Jon Mullen’s cocktail recipe is an aperitivo twist on the Paloma, with a brief layover in France—what he dubs a “Palomaperitivo.”",
+  "ingredients": [
+    { "name": "Vermouth Bianco", "amount": 1.33, "unit": "oz", "note": "such as Bordiga Vermouth Bianco" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "amount": 0.75, "unit": "oz", "note": "such as Roger Groult 3" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.33, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" },
+    { "name": "Grapefruit soda", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients except the grapefruit soda in a mixing tin filled with ice.",
+    "Shake until chilled, and fine-strain into a Collins glass filled with ice.",
+    "Top with grapefruit soda."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy", "Bitter", "Herbal"],
+  "tags": ["Refreshing", "Aperitivo"],
+  "attributions": [
+    { "role": "Created by", "name": "Jon Mullen" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/shady-grove-3/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shady-grove/data.json" }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Manta Ray",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Coconut mix", "amount": 0.75, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.25, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 5 Star", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Fords Gin", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 117" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/manta-ray.json", "generatedSteps": true }
+}

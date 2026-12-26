@@ -1,0 +1,27 @@
+{
+  "name": "Sherry Cobbler",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Orange Curaçao", "variant": "Marie Brizard Orange Curaçao", "amount": 1, "unit": "oz" },
+    { "name": "Oloroso", "variant": "Lustau Don Nuño Oloroso Sherry", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Cut an orange wheel into quarters and add it to a shaker tin.",
+    "Muddle the orange quarters.",
+    "Add oloroso sherry, orange curaçao, and crushed ice.",
+    "Shake briefly.",
+    "Pour into a chilled goblet and top with more crushed ice.",
+    "Garnish with fresh raspberries and mint."
+  ],
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Fresh raspberries and mint",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=f7SpTmbMOsQ&t=193s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/sherry-cobbler.json" }
+}

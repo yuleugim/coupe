@@ -1,0 +1,25 @@
+{
+  "name": "Puesta del Sol",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit punch syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Campari", "variant": "Select Aperitivo", "amount": 0.75, "unit": "oz" },
+    { "name": "Rum", "variant": "Uruapan Charanda Blanco Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 214" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/puesta-del-sol.json", "generatedSteps": true }
+}

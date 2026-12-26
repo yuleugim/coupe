@@ -1,0 +1,19 @@
+{
+  "name": "Pear Martini",
+  "ingredients": [
+    { "name": "Pear Brandy", "amount": 30, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Strain into a coupe."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with a lemon peel.",
+  "tastingNotes": ["Fruity"],
+  "references": [
+    { "type": "Website", "title": "alpenz.com", "url": "https://alpenz.com/recipe-xIXbVwK4kA.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pear-martini/data.json" }
+}

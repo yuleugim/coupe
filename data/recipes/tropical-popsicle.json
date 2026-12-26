@@ -1,0 +1,26 @@
+{
+  "name": "Tropical Popsicle",
+  "description": "A Japanese Whisky collins, with acidity, bitter notes and tropical flavors for a pop!",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Aperol", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "amount": 90, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients, except soda water, to a cocktail shaker",
+    "Add ice and shake hard for 10 seconds",
+    "Strain into a highball glass filled with cubed ice",
+    "Top with club soda"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "banana leaf",
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/tropical-popsicle" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tropical-popsicle/data.json" }
+}

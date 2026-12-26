@@ -1,0 +1,23 @@
+{
+  "name": "Isla de Piña",
+  "ingredients": [
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "Hamilton Pimento Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple liqueur", "variant": "Giffard Caribbean Pineapple", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Diplomatico Planas", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "2 to 3 pineapple leaves affixed to the glass with miniature clothespin",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 49" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ulni1E5X0Bo&t=101s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/isla-de-pina.json", "generatedSteps": true }
+}

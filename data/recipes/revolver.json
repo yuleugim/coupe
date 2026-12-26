@@ -1,0 +1,20 @@
+{
+  "name": "Revolver",
+  "description": "A San Francisco original, and an exceptional coffee-laced riff on the Manhattan",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients over ice and stir around 15 seconds",
+    "Strain into a chilled coupe and garnish"
+  ],
+  "glass": "Cocktail",
+  "garnish": "orange peel for garnish",
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/revolver-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/revolver/data.json" }
+}

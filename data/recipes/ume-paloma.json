@@ -1,0 +1,27 @@
+{
+  "name": "Ume Paloma",
+  "description": "The Ume Paloma is a highball cocktail recipe combining blanco tequila, umeshu, pink grapefruit juice, lime juice and club soda.",
+  "ingredients": [
+    { "name": "Club soda", "amount": 3, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz", "note": "such as Olmeca Altos Plata" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Umeshu", "amount": 0.75, "unit": "oz", "note": "such as Choya Excellent" },
+    { "name": "Lime juice", "amount": 1, "unit": "barspoon" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "If using, rim a highball glass with sea salt.",
+    "Fill the glass with ice cubes.",
+    "Add the club soda first, then the other ingredients.",
+    "Stir gently to blend."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "sea salt rim (optional)",
+  "tastingNotes": ["Citrusy", "Fruity"],
+  "tags": ["Refreshing", "Summer", "Aperitivo"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ume-paloma/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ume-paloma/data.json" }
+}

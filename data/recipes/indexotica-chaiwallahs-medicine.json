@@ -1,0 +1,23 @@
+{
+  "name": "Chaiwallah's Medicine",
+  "ingredients": [
+    { "name": "Masala syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz", "note": "Infused with English breakfast tea" },
+    { "name": "Islay Scotch Whiskey", "sourceName": "Whisky (Islay Scotch)", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except the peated Scotch with ice until cold",
+    "Fine strain over fresh ice in an old fashioned glass",
+    "Float the peated Scotch on top",
+    "Garnish with 3 candied ginger pieces"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "3 candied ginger pieces",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=s5Zb1eh-C4Q" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/chaiwallahs-medicine.json" }
+}

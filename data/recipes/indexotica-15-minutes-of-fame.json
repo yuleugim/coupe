@@ -1,0 +1,29 @@
+{
+  "name": "15 Minutes of Fame",
+  "ingredients": [
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 3, "unit": "whole", "note": "Muddled" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Sloe Gin", "variant": "Plymouth Sloe Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tapatio 110 Proof Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Raspberry.",
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "1 raspberry and 1 mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Eryn Reece" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 209" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/15-minutes-of-fame.json", "generatedSteps": true }
+}

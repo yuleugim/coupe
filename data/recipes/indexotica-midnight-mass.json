@@ -1,0 +1,25 @@
+{
+  "name": "Midnight Mass",
+  "ingredients": [
+    { "name": "Bitter Truth Jerry Thomas' Own Decanter Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro", "variant": "Cardamaro", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 178" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/midnight-mass.json", "generatedSteps": true }
+}

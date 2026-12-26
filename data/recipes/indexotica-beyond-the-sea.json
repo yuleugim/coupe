@@ -1,0 +1,29 @@
+{
+  "name": "Beyond the Sea",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 1, "unit": "slice", "note": "Sliced; Muddled" },
+    { "name": "Rose water", "amount": 3, "unit": "drop" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit Cordial", "amount": 0.75, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "Campo de Encanto Pisco", "amount": 1.25, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Cucumber.",
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 178" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/beyond-the-sea.json", "generatedSteps": true }
+}

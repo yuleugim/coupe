@@ -1,0 +1,21 @@
+{
+  "name": "Rum Old Fashioned",
+  "description": "The oldest recipe for this cocktail appeared in cocktail guides around 1860 and called for it to be made with gin. A couple of decades later it was made with bourbon, apparently by James E. Pepper, bartender and esteemed bourbon aristocrat, at the Pendennis Club in Louisville, Kentucky. You'll love how delicious the Old Fashioned tastes when made with Reserva Exclusiva. It almost seems like the foundation of the Old Fashioned was laid out with this rum in mind. An incredible mix of rich, bitter and citrusy makes our version of rum a choice for all fans of the old fashion.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 50, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a stirring glass, fill with ice, stir and strain."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange peel",
+  "tags": ["Old Fashioned"],
+  "references": [
+    { "type": "Website", "title": "rondiplomatico.com", "url": "https://rondiplomatico.com/cocktail-list/old-fashioned/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rum-old-fashioned/data.json" }
+}

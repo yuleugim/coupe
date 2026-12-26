@@ -1,0 +1,25 @@
+{
+  "name": "Red Morning Light",
+  "description": "Smoky scotch and bittersweet Campari combine for the perfect cold-weather sipper from Vegas.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Campari", "amount": 15, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Mole Bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all of the ingredients in a mixing glass with ice until chilled.",
+    "Strain into a glass holding a large ice cube.",
+    "Use an atomizer to spray the drink with a smoky scotch, then garnish. (Alternately, drip several drops of scotch atop the drink, then garnish.)"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange twist",
+  "tastingNotes": ["Smoky"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/scotch-cocktail-red-morning-light/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/red-morning-light/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Obituary",
+  "description": "A drier take on the lesser-known New Orleans Martini cocktail recipe from popular Brooklyn bar Maison Premiere.",
+  "ingredients": [
+    { "name": "Gin", "amount": 82.5, "unit": "ml", "note": "preferably Hayman's London dry or Thomas Dakin Red Cole" },
+    { "name": "Dry Vermouth", "amount": 15, "unit": "ml", "note": "preferably Bordiga Extra Dry" },
+    { "name": "Absinthe", "amount": 6, "unit": "dash", "note": "preferably La Muse Verte" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Add ice and stir to chill.",
+    "Strain into a chilled Martini glass.",
+    "Express and discard the lemon twist."
+  ],
+  "glass": "Cocktail",
+  "garnish": "lemon twist, discarded",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "tags": ["Dry", "Complex", "Classic"],
+  "attributions": [
+    { "role": "Bar", "name": "New Oreleans" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/obituary/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/obituary/data.json" }
+}

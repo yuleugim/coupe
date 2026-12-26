@@ -1,0 +1,21 @@
+{
+  "name": "Truly Scrumptious",
+  "description": "Pear eau de vie and unaged South American grape brandy combine their fragrant forces in this luscious cocktail.",
+  "ingredients": [
+    { "name": "Pisco", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Pineapple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Pear Brandy", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all of the ingredients with ice, then strain into a glass holding a single large ice cube. Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Freshly grated cinnamon",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/truly-scrumptious-pear-eau-de-vie/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/truly-scrumptious/data.json" }
+}

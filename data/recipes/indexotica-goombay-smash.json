@@ -1,0 +1,21 @@
+{
+  "name": "Goombay Smash",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 2, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Coconut Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rum", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=qdcfQFZ6D0M&t=526s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/goombay-smash.json", "generatedSteps": true }
+}

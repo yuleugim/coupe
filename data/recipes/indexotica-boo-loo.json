@@ -1,0 +1,29 @@
+{
+  "name": "Boo Loo",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 6, "unit": "oz", "note": "Chunked" },
+    { "name": "Honey Syrup", "amount": 1.25, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a tiki mug.",
+    "Top with the Club soda."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 249" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/boo-loo.json", "generatedSteps": true }
+}

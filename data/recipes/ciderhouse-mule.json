@@ -1,0 +1,26 @@
+{
+  "name": "Ciderhouse Mule",
+  "description": "Taking the Moscow Mule into spritz territory, Tim Sweeney, head bartender of Pebble Bar in New York City, combines vodka, lime, and ginger syrup with a touch of raspberry liqueur and sparkling rosé.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 30, "unit": "ml" },
+    { "name": "Raspberry liqueur", "variant": "Chambord", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 15, "unit": "ml" },
+    { "name": "Prosecco", "amount": 75, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients, except the sparkling rosé, to a shaker with ice.",
+    "Shake until chilled.",
+    "Add the sparkling rosé to the shaker before straining the cocktail into a glass filled with ice.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Lemon wheel",
+  "tags": ["Mule"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/ciderhouse-mule-from-pebble-bar/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ciderhouse-mule/data.json" }
+}

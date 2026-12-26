@@ -1,0 +1,28 @@
+{
+  "name": "Sister Kay",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Peach syrup", "amount": 1, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avua Amburana", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Mix all ingredients except seltzer with ice in a drink mixer until foamy.",
+    "Add seltzer to a collins glass filled with crushed ice.",
+    "Pour the drink into the glass over the seltzer."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=1LkPtneaVrw&t=148s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/sister-kay.json" }
+}

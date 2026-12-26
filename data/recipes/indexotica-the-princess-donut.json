@@ -1,0 +1,25 @@
+{
+  "name": "The Princess' Donut",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 3, "unit": "oz", "note": "Infused with glazed donuts" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "sourceName": "Brandy (grapes)", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "For the donut milk, cut 2 large glazed donuts into pieces and combine with 500 ml whole milk. Bring gently to a light simmer over medium-low heat without scalding the milk. Let sit for about 5 minutes, blend until smooth, and double strain to remove any large pieces. Measure 3 oz of the prepared milk for one cocktail.",
+    "Shake all ingredients with ice and strain into a Georgian punch glass.",
+    "Garnish with freshly grated nutmeg."
+  ],
+  "glass": "Punch",
+  "servedOn": "Up, without ice",
+  "garnish": "Freshly grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=mJt2VJrZ8FU&t=579s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/the-princess-donut.json" }
+}

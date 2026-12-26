@@ -1,0 +1,27 @@
+{
+  "name": "Puerto Rican Racer",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "oz", "note": "Scant" },
+    { "name": "Brown Rum", "variant": "Ron del Barrilito 3 Star", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 179" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=1ogDWCO-kns&t=199s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/puerto-rican-racer.json", "generatedSteps": true }
+}

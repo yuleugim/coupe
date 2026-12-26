@@ -1,0 +1,26 @@
+{
+  "name": "Donga Punch",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Neisson Élevé Sous Bois", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grapefruit peel, cinnamon stick, edible orchid, and mint",
+  "attributions": [
+    { "role": "Created by", "name": "Paul McGee" },
+    { "role": "Bar", "name": "Lost Lake", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 61" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=rQ8rOp_wS-s&t=114s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/donga-punch.json", "generatedSteps": true }
+}

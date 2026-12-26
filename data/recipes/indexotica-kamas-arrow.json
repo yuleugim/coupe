@@ -1,0 +1,28 @@
+{
+  "name": "Kama's Arrow",
+  "ingredients": [
+    { "name": "Cardamom bitters", "variant": "Scrappy's Cardamom Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 1, "unit": "oz" },
+    { "name": "Mango puree", "amount": 1, "unit": "oz", "aliases": ["mango purée"] },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Crushed pistachio",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 199" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/kamas-arrow.json", "generatedSteps": true }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Grasshopper Blanco",
+  "description": "Liz Kelley, lead bartender at Cure in New Orleans, created this twist on the Grasshopper that uses blanco tequila to help cut through the drink's sweetness. \"I particularly enjoy the bright minerality and citrus notes of a good blanco tequila as a foil to the richer elements of the classic,\" says Kelley. \"Shaking it with fresh mint brings some added freshness as well.\"",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de menthe", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream", "amount": 0.75, "unit": "oz" },
+    { "name": "Mint", "amount": 4, "unit": "leaves" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker.",
+    "Add ice and hard shake to incorporate the cream and chill.",
+    "Double strain into the glass.",
+    "Garnish."
+  ],
+  "glass": "Coupe",
+  "garnish": "Mint leaf",
+  "tastingNotes": ["Herbal"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/tequila-grasshopper-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grasshopper-blanco/data.json" }
+}

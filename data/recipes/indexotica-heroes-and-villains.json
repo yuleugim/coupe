@@ -1,0 +1,29 @@
+{
+  "name": "Heroes and Villains",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Winter melon bitters", "variant": "Bittermens Winter Melon Bitters", "amount": 6, "unit": "drop" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange bell pepper juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Rum", "variant": "Dakabend Oaxacan Pot Still Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "tropical-standard", "detail": "page 67" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/heroes-and-villains.json", "generatedSteps": true }
+}

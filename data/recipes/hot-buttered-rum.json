@@ -1,0 +1,22 @@
+{
+  "name": "Hot Buttered Rum",
+  "description": "At his NOLA bar, Jewel of the South, Chris Hannah relies on a number of flavored batters to kick up the Hot Buttered Rum cocktail recipe.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1.75, "unit": "oz" },
+    { "name": "Batter", "amount": 2, "unit": "tablespoon" },
+    { "name": "Water", "amount": 1, "unit": "topup", "note": "Hot" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "To a tempered mug, add 2 tablespoons of batter.",
+    "Top with hot water and stir in the spirit to incorporate.",
+    "Garnish with a cinnamon stick."
+  ],
+  "glass": "Glass mug",
+  "garnish": "cinnamon stick",
+  "tags": ["Hot"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/chris-hannahs-hot-buttered-rum/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hot-buttered-rum/data.json" }
+}

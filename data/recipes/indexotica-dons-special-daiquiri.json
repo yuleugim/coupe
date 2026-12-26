@@ -1,0 +1,26 @@
+{
+  "name": "Don's Special Daiquiri",
+  "ingredients": [
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Agave Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Planteray Xaymaca", "amount": 0.5, "unit": "oz" },
+    { "name": "Spiced rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Bacardi 8", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Daniele Dalla Pola" },
+    { "role": "Bar", "name": "Esotico", "location": "Miami, FL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 69" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/dons-special-daiquiri.json", "generatedSteps": true }
+}

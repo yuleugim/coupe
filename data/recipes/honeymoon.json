@@ -1,0 +1,21 @@
+{
+  "name": "Honeymoon",
+  "description": "A bright and balanced sour built on apple brandy",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Bénédictine", "amount": 15, "unit": "ml", "substitutes": ["drambuie"] },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients over ice and shake",
+    "Strain into a chilled cocktail glass, serve up"
+  ],
+  "glass": "Nick and Nora",
+  "tags": ["Brandy"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/honeymoon-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/honeymoon/data.json" }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "French Connection",
+  "description": "The cocktail is named for the Gene Hackman film of the same name.",
+  "ingredients": [
+    { "name": "Cognac", "amount": 35, "unit": "ml" },
+    { "name": "Amaretto", "amount": 35, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Pour all ingredients directly into an old fashioned glass filled with ice cubes. Stir gently."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tags": ["Contemporary Classics", "IBA Cocktail", "Brandy"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/french-connection/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-connection/data.json" }
+}

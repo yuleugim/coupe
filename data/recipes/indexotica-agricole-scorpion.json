@@ -1,0 +1,25 @@
+{
+  "name": "Agricole Scorpion",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 2, "unit": "oz" },
+    { "name": "Orange juice", "amount": 3, "unit": "oz" },
+    { "name": "Vanilla liqueur", "variant": "Giffard Vanille de Madagascar", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Trois Rivières Blanc 50%", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 278" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/agricole-scorpion.json", "generatedSteps": true }
+}

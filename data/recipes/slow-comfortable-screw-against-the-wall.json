@@ -1,0 +1,25 @@
+{
+  "name": "Slow Comfortable Screw Against The Wall",
+  "description": "A member of the Slow Screw family combining vodka, Southern-style whisky liqueur, fresh orange juice, and sloe gin, topped with Galliano for herbal peppermint notes. The Galliano addition echoes the Harvey Wallbanger.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 45, "unit": "ml" },
+    { "name": "Southern Comfort", "amount": 15, "unit": "ml", "substitutes": ["drambuie"] },
+    { "name": "Orange juice", "amount": 90, "unit": "ml" },
+    { "name": "Sloe Gin", "amount": 15, "unit": "ml" },
+    { "name": "Galliano", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pre-chill a Collins glass and prepare an orange wheel garnish.",
+    "Stir the vodka, whisky liqueur, and orange juice with ice.",
+    "Strain into the Collins glass filled with ice.",
+    "Drizzle the sloe gin over the surface so it bleeds into the drink.",
+    "Float the Galliano on top.",
+    "Garnish with the orange wheel."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Orange wheel",
+  "tastingNotes": ["Citrusy", "Fruity", "Herbal"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/slow-comfortable-screw-against-the-wall/data.json" }
+}

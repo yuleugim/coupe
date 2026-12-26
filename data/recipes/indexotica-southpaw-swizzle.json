@@ -1,0 +1,27 @@
+{
+  "name": "Southpaw Swizzle",
+  "ingredients": [
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut water", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 0.75, "unit": "oz" },
+    { "name": "Manzanilla sherry", "sourceName": "Sherry (Manzanilla)", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole blanc", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Toasted coconut chips and lime wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Abigail Gullo" },
+    { "role": "Bar", "name": "Ben Paris", "location": "Seattle, WA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 116" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/southpaw-swizzle.json", "generatedSteps": true }
+}

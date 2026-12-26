@@ -1,0 +1,30 @@
+{
+  "name": "On the Avenue",
+  "description": "For a more sophisticated take on the Boulevardier cocktail, Jackson Cannon swaps bourbon for rye whiskey and \"the delicate fruit-forward structure of brandy.\" Campari shares the bitter slot with Cynar, creating \"a more complex and textured platform for the drink.\"",
+  "ingredients": [
+    { "name": "Rye whiskey", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "amount": 0.5, "unit": "oz" },
+    { "name": "Campari", "amount": 0.5, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice and stir to chill.",
+    "Strain into the glass over a large cube.",
+    "Express an orange peel over the cocktail and discard."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Orange oil",
+  "tastingNotes": ["Bitter", "Herbal", "Sweet", "Fruity"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Jackson Cannon" },
+    { "role": "Bar", "name": "Equal Measure" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/on-the-avenue-boulevardier-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/on-the-avenue/data.json" }
+}

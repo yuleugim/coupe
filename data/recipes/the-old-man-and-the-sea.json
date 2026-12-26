@@ -1,0 +1,24 @@
+{
+  "name": "The Old Man and the Sea",
+  "description": "Coconut water and a pinch of salt make Whitney Otawka's Hemingway Daiquiri riff a standout.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 60, "unit": "ml" },
+    { "name": "Coconut water", "amount": 60, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a shaker filled with ice, combine the rum, grapefruit juice, coconut water, and lime juice.",
+    "Shake well to combine and strain into a rocks glass filled with ice.",
+    "Sprinkle the salt over the drink."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Salt, grapefruit",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-old-man-and-the-sea-hemingway-daiquiri/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-old-man-and-the-sea/data.json" }
+}

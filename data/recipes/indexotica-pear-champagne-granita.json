@@ -1,0 +1,23 @@
+{
+  "name": "Pear Champagne Granita",
+  "ingredients": [
+    { "name": "Pear Granita", "amount": 0.25, "unit": "cup" },
+    { "name": "Champagne", "variant": "Baron-Fuenté Grand Reserve Brut Champagne", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add pear granita to a chilled coupe.",
+    "Top with Champagne.",
+    "Garnish with expressed lemon oil and a pear slice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over crushed ice",
+  "garnish": "Expressed lemon oil and pear slice",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=ouRs57kDexU&t=177s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pear-champagne-granita.json" }
+}

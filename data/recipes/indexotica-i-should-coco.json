@@ -1,0 +1,26 @@
+{
+  "name": "I Should Coco",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Four Roses Bourbon", "amount": 1, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 3, "unit": "oz", "note": "Infused with toasted coconut" },
+    { "name": "Sparkling wine", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a snifter over crushed ice.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and cinnamon, orange slice, and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Zac Overman" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 212" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/i-should-coco.json", "generatedSteps": true }
+}

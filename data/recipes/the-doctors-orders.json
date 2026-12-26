@@ -1,0 +1,26 @@
+{
+  "name": "The Doctor’s Orders",
+  "description": "Since summers in the South tend to be quite sultry, Dan Williams of The Darling Oyster Bar in Charleston and Savannah, wanted to create a refreshing tropical rum cocktail that's \"easy to drink but still has the complexity and strength you expect from a great rum cocktail.\" He turned to the Royal Hawaiian Mai Tai for inspiration. The white rum and spiced rum blend is sweetened with fresh pineapple and orange juices and orgeat. For contrast and complexity, a float of dark rum is layered on the finished cocktail.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "amount": 1, "unit": "oz", "note": "to float" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients, except the dark rum, to a shaker with ice. Shake to chill, then strain into a glass over crushed ice. Float with the dark rum. Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "Cocktail umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Dan Williams" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-doctors-orders-a-tropical-rum-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-doctors-orders/data.json" }
+}

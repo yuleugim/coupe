@@ -1,0 +1,32 @@
+{
+  "name": "Yacht Rock",
+  "description": "In this cocktail recipe, the tiki classic Jungle Bird receives a twist that is bitter and light with hints of orange and chocolate.",
+  "ingredients": [
+    { "name": "Jamaican Rum", "amount": 0.75, "unit": "oz", "note": "such as Coruba" },
+    { "name": "Dark Rum", "amount": 0.75, "unit": "oz", "note": "such as Smith & Cross" },
+    { "name": "Campari", "amount": 0.75, "unit": "oz" },
+    { "name": "Vermouth Bianco", "amount": 0.5, "unit": "oz", "note": "such as Dolin Blanc" },
+    { "name": "Crème de Cacao (White)", "amount": 0.5, "unit": "oz", "note": "such as Tempus Fugit" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a shaker tin, combine all ingredients except garnishes and shake with three cubes of ice.",
+    "Strain into a snifter over crushed ice.",
+    "Garnish with a lime boat and an orchid."
+  ],
+  "glass": "Wine",
+  "ice": "crushed",
+  "garnish": "lime boat, orchid",
+  "tastingNotes": ["Citrusy", "Bitter", "Sweet"],
+  "tags": ["Complex", "Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/yacht-rock/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/yacht-rock/data.json" }
+}

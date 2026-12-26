@@ -1,0 +1,24 @@
+{
+  "name": "Caribbean Ember",
+  "description": "Tyler Malone of Zasu New Orleans wanted to create a rum cocktail with depth and warmth, one that bridges the gap between Old Fashioned-style cocktails and tropical drinks—\"two worlds that don't often meet,\" he says. He succeeded by matching rum with the spice of rye whiskey and the richness of dark maple syrup. \"It’s a cocktail that feels both familiar and unexpected. Bold, layered, and easy to drink,” he says.",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Rye whiskey", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 5, "unit": "dash" },
+    { "name": "Ginger beer", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the ingredients, except the ginger beer, with ice in a shaker. Shake and strain over fresh ice in a glass. Top with ginger beer. Garnish."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Mint bouquet",
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/caribbean-ember-from-zasu-new-orleans/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/caribbean-ember/data.json" }
+}

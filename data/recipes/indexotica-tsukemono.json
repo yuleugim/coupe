@@ -1,0 +1,27 @@
+{
+  "name": "Tsukemono",
+  "ingredients": [
+    { "name": "Tsukemono Brine", "amount": 2, "unit": "dash" },
+    { "name": "Yuzu bitters", "variant": "Miracle Mile Yuzu Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
+    { "name": "Manzanilla sherry", "variant": "Lustau Papirusa Manzanilla", "amount": 0.75, "unit": "oz" },
+    { "name": "Sake", "variant": "Musashino Junmai Daiginjo", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Pickled cucumber slice",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 269" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/tsukemono.json", "generatedSteps": true }
+}

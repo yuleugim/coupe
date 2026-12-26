@@ -1,0 +1,27 @@
+{
+  "name": "Sangria",
+  "description": "A punch, sangria traditionally consists of red wine and chopped fruit, often with other ingredients or spirits.\n\nSangria is very popular among foreign tourists in Spain even if locals do not consume the beverage that much. It is commonly served in bars, restaurants, and chiringuitos and at festivities throughout Portugal and Spain.",
+  "ingredients": [
+    { "name": "Red wine", "amount": 1, "unit": "bottle" },
+    { "name": "Orange", "amount": 1, "unit": "whole" },
+    { "name": "Apple", "amount": 1, "unit": "whole" },
+    { "name": "Sugar", "amount": 3, "unit": "tablespoons" },
+    { "name": "Brandy", "amount": 10, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 10, "unit": "ml" },
+    { "name": "Lemon", "amount": 1, "unit": "whole" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Chop the orange (leaving the peel on) and apple into bite-sized chunks, then add them to the bottom of a pitcher. Sprinkle them with sugar and stir. Let them stand for 20 minutes at room temperature.",
+    "After 20 minutes, pour in the red wine, brandy, orange liqueur, and lemon rounds. Stir and refrigerate 1 to 4 hours. (Don’t go beyond 4 hours or the fruit texture starts to degrade.)",
+    "Pour the sangria into ice filled glasses and top with a splash of sparkling water (if desired). Add fruit to each glass, preferably on long skewers for easy snacking."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Drop fruit chunks into a glass",
+  "tags": ["Wine"],
+  "references": [
+    { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/gin-gimlet-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sangria/data.json" }
+}

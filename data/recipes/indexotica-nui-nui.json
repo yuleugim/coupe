@@ -1,0 +1,28 @@
+{
+  "name": "Nui Nui",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Vanilla syrup", "amount": 0.125, "unit": "oz", "note": "66 brix" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.125, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Long orange peel twist",
+  "attributions": [
+    { "role": "Bar", "name": "Don the Beachcomber", "location": "Hollywood, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DLjXocLodV0&t=107s" },
+    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=wmMjJFvb_pU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/nui-nui.json", "generatedSteps": true }
+}

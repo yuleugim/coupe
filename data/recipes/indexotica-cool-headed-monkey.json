@@ -1,0 +1,28 @@
+{
+  "name": "Cool-Headed Monkey",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Watermelon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Van Der Hum Liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Starr African Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass over crushed ice.",
+    "Garnish with a pineapple slice and pineapple leaves."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple slice and pineapple leaves",
+  "attributions": [
+    { "role": "Bar", "name": "Jock Lindsey's Hangar Bar", "location": "Disney Springs, Orlando, FL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=zlsUkL5YDto&t=222s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cool-headed-monkey.json" }
+}

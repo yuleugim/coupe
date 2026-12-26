@@ -1,0 +1,19 @@
+{
+  "name": "Arnaud Martini",
+  "ingredients": [
+    { "name": "Gin", "variant": "Astraea Ocean Gin", "amount": 1, "unit": "oz" },
+    { "name": "Crème de cassis", "variant": "Jules Theuriet Crème de Cassis de Dijon", "amount": 1, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Garnish with expressed lemon oil and a lemon peel"
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil and lemon peel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=FI4wUOzJvUE&t=265s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/arnaud-martini.json" }
+}

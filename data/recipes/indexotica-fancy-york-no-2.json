@@ -1,0 +1,20 @@
+{
+  "name": "Fancy York No. 2",
+  "ingredients": [
+    { "name": "Mole Bitters", "variant": "Chocolate bitters", "amount": 3, "unit": "dash" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro", "variant": "Fernet Menta", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Garnish with a chocolate truffle"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Chocolate truffle",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=w0btcRZuQ4k" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/fancy-york-no-2.json" }
+}

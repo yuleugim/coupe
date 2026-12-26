@@ -1,0 +1,25 @@
+{
+  "name": "Davy Jones",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 3, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Sipsmith Gin", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Bitters, lemon zest twist, and long swizzle stick",
+  "attributions": [
+    { "role": "Created by", "name": "Tiki Lindy" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 206" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/davy-jones.json", "generatedSteps": true }
+}

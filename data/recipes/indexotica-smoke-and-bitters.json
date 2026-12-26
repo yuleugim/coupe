@@ -1,0 +1,22 @@
+{
+  "name": "Smoke and Bitters",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 0.5, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "oz", "aliases": ["fernet-branca"] },
+    { "name": "Tequila", "amount": 1, "unit": "oz" },
+    { "name": "Cynar", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain over a big rock in an old fashioned glass.",
+    "Express a grapefruit twist over the drink and garnish."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grapefruit twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=v_Ut-rBXVxQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/smoke-and-bitters.json" }
+}

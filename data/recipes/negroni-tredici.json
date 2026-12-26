@@ -1,0 +1,31 @@
+{
+  "name": "Negroni Tredici",
+  "description": "Delicious riff. A bit smoother, less bitter, less sweet and more citrusy than the standard version.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" },
+    { "name": "Cynar", "amount": 7.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Saline solution", "amount": 2, "unit": "drops", "optional": true }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add ingredients to mixing glass and stir with ice to chill",
+    "Strain into rocks glass over large cube",
+    "Garnish"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "lemon peel",
+  "tastingNotes": ["Herbal", "Bitter"],
+  "tags": ["Negroni", "Aperitivo"],
+  "attributions": [
+    { "role": "Created by", "name": "Toby Maloney" },
+    { "role": "Bar", "name": "The Violet Hour" }
+  ],
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/1i0s0es/negroni_tredici/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/negroni-tredici/data.json" }
+}

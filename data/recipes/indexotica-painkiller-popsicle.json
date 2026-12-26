@@ -1,0 +1,26 @@
+{
+  "name": "Painkiller Popsicle",
+  "ingredients": [
+    { "name": "Light corn syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 3, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 5.5, "unit": "oz" },
+    { "name": "Pineapple purée", "amount": 9, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Pusser's British Navy Rum", "amount": 3, "unit": "oz" },
+    { "name": "Nutmeg", "amount": 0.25, "unit": "tsp" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" },
+    { "name": "Cinnamon", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients until smooth.",
+    "Pour into popsicle molds.",
+    "Freeze for at least 12 hours."
+  ],
+  "glass": "Punch",
+  "servedOn": "Blended with ice",
+  "servings": 6,
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=KTLIeNgrhiY&t=761s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/painkiller-popsicle.json" }
+}

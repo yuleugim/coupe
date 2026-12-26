@@ -1,0 +1,28 @@
+{
+  "name": "S'no Problem",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Tea", "variant": "black tea", "amount": 2, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 2, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Warm the black tea and milk separately.",
+    "Temper an Irish coffee glass with hot water, then discard the water.",
+    "Build all ingredients in the warmed glass.",
+    "Garnish with grated cinnamon and holiday cookies."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Grated cinnamon and holiday cookies",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=s30L-iu171E&t=375s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/s-no-problem.json" }
+}

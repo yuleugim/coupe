@@ -1,0 +1,28 @@
+{
+  "name": "Hawaii Five-O",
+  "ingredients": [
+    { "name": "Grapefruit bitters", "variant": "Bittermens Hopped Grapefruit Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "variant": "Orgeat Works Ltd macadamia nut syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Macadamia nut liqueur", "variant": "Trader Vic's Macadamia Nut Liqueur", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Rhum JM VSOP", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet; grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 197" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/hawaii-five-o.json", "generatedSteps": true }
+}

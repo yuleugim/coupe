@@ -1,0 +1,21 @@
+{
+  "name": "Willsour",
+  "ingredients": [
+    { "name": "Pear Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Fruity", "Citrusy", "Sweet", "Floral"],
+  "tags": ["Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Karlo Mikuš" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/willsour/data.json" }
+}

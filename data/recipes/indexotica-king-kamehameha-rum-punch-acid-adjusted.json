@@ -1,0 +1,22 @@
+{
+  "name": "King Kamehameha Rum Punch (Acid Adjusted)",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Crème de mûre", "amount": 1, "unit": "tsp" },
+    { "name": "Rum", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ChDhu45kE5U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/king-kamehameha-rum-punch-acid-adjusted.json", "generatedSteps": true }
+}

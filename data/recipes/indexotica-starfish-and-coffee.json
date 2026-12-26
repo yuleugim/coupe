@@ -1,0 +1,27 @@
+{
+  "name": "Starfish and Coffee",
+  "ingredients": [
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
+    { "name": "Punt e Mes", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 1, "unit": "oz" },
+    { "name": "Tonic", "sourceName": "Tonic water", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Tonic with ice.",
+    "Strain into a lowball glass over ice.",
+    "Top with the Tonic."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 190" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/starfish-and-coffee.json", "generatedSteps": true }
+}

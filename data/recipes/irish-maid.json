@@ -1,0 +1,25 @@
+{
+  "name": "Irish Maid",
+  "description": "The Irish Maid is a Whiskey Sour variation featuring Irish whiskey, lemon juice and fresh cucumber. It makes the case for whiskey as a summer drink.",
+  "ingredients": [
+    { "name": "Irish whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Cucumber", "amount": 2, "unit": "slice", "note": "cut into quarter-inch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the cucumber slices in a shaker.",
+    "Add the Irish whiskey, St-Germain, lemon juice and simple syrup into a shaker with ice and shake until well-chilled.",
+    "Fine-strain into a chilled rocks glass over fresh ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with a cucumber slice.",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/irish-maid/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/irish-maid/data.json" }
+}

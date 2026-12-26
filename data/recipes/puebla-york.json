@@ -1,0 +1,24 @@
+{
+  "name": "Puebla York",
+  "description": "Imbibe 75 Person to Watch and Puebla-born bartender Victor Lopez celebrates Mexican flavors through his cocktails at New York City's Mixteca, featuring unique twists on classics. But Lopez's Puebla York, named after a Queens neighborhood that's home to the largest community of Poblanos outside of Mexico, marries his native and adopted homes in this Manhattan-inspired mezcal cocktail.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.25, "unit": "oz", "note": "Reposado" },
+    { "name": "Tequila Reposado", "amount": 0.75, "unit": "oz" },
+    { "name": "Cynar", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de cassis", "amount": 0.5, "unit": "oz" },
+    { "name": "Mole Bitters", "amount": 0.5, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all of the ingredients to a mixing glass with ice.",
+    "Stir to chill and strain into the glass.",
+    "Garnish."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "3 brandy cherries on a pick",
+  "tastingNotes": ["Smoky", "Bitter", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/puebla-york-from-mixteca/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/puebla-york/data.json" }
+}

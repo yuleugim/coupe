@@ -1,0 +1,21 @@
+{
+  "name": "Tequila Sunrise",
+  "description": "The original tequila sunrise contained tequila, creme de cassis, lime juice, and soda water, and was served at the Arizona Biltmore Hotel where it was created by Gene Sulit in the 1930s or 1940s.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
+    { "name": "Orange juice", "amount": 90, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Pour tequila and orange juice directly into highball glass filled with ice cubes. Add the grenadine syrup to create chromatic effect (sunrise), do not stir."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Garnish with half orange slice or an orange zest",
+  "tags": ["Contemporary Classics", "IBA Cocktail"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/tequila-sunrise/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-sunrise/data.json" }
+}

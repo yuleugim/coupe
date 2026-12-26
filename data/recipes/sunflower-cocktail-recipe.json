@@ -1,0 +1,24 @@
+{
+  "name": "Sunflower Cocktail Recipe",
+  "description": "The Sunflower is a creation of well known bartender Sam Ross. A simple variation on the classic Corpse Reviver #2 - substituting Elderflower liqueur in place of the original Lillet or Cocchi Americano.Sam Ross is known for creating numerous modern classic cocktails such as the Penicillin, Paper Plane and the Too Soon?",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "rinse" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "In a cocktail shaker, combine all the ingredients",
+    "Shake with ice for 10-12 seconds",
+    "Double strain into an absinthe-rinsed, chilled coupe"
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Garnish with a lemon twist",
+  "tastingNotes": ["Floral", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/sunflower-gin-elderflower-cocktail-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sunflower-cocktail-recipe/data.json" }
+}

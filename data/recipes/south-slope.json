@@ -1,0 +1,23 @@
+{
+  "name": "South Slope",
+  "description": "The South Slope was created by Michael Madrusan whilst living in the Brooklyn South Slopes area. Michael is a well known bartender, owner of The Everleigh (Melbourne, AU), author of A Spot at the Bar and was also named one of the most influential by Australian Bartender magazine.The cocktail is reminiscent to the Unusual Negroni - with the addition of an orange liqueur and a touch of lemon juice, turning it into a Unusual Negroni Sour, of sorts.",
+  "ingredients": [
+    { "name": "Gin", "amount": 22.5, "unit": "ml" },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Lillet Blanc", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients into your cocktail shaker",
+    "Shake with ice",
+    "Strain into a chilled coupe"
+  ],
+  "glass": "Coupe",
+  "garnish": "Garnish with a twist of lemon",
+  "references": [
+    { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/south-slope-unusual-negroni-sour/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/south-slope/data.json" }
+}

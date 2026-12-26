@@ -1,0 +1,26 @@
+{
+  "name": "The Updated La Louisiane",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 1, "unit": "spray", "note": "To rinse the glass" },
+    { "name": "Peychauds Bitters", "amount": 4, "unit": "dash", "aliases": ["peychaud's bitters"] },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a chilled coupe with absinthe.",
+    "Stir remaining ingredients with ice.",
+    "Strain into the prepared glass.",
+    "Express lemon oil over the drink."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=9XLtsOKT6oY&t=323s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=9V4Jj3bmi90&t=299s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-updated-la-louisiane.json" }
+}

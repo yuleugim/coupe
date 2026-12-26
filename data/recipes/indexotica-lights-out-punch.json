@@ -1,0 +1,28 @@
+{
+  "name": "Lights Out Punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "variant": "Whiskey Barrel-Aged Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 2, "unit": "oz" },
+    { "name": "Apple Juice", "amount": 3, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 3, "unit": "oz", "note": "Infused with cinnamon orange tea" },
+    { "name": "Tequila Reposado", "variant": "Centinela Reposado Tequila", "amount": 6, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 apple slices and some cinnamon grated",
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 237" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/lights-out-punch.json", "generatedSteps": true }
+}

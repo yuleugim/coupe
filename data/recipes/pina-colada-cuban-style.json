@@ -1,0 +1,23 @@
+{
+  "name": "Piña Colada (Cuban Style)",
+  "description": "A coconut-free Cuban-style Piña Colada, essentially a pineapple-flavoured Daiquiri with a smooth, balanced profile. This recipe is based on the December 1922 edition of Travel Magazine, the first known written reference to a Piña Colada.",
+  "ingredients": [
+    { "name": "Demerara Rum", "amount": 60, "unit": "ml" },
+    { "name": "Pineapple juice", "amount": 120, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pre-chill a Collins glass or pineapple shell glass.",
+    "Shake all ingredients with ice.",
+    "Strain into the ice-filled glass.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Lime wedge",
+  "tastingNotes": ["Tropical", "Fruity", "Citrusy", "Sweet"],
+  "tags": ["Refreshing"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pina-colada-cuban-style/data.json" }
+}

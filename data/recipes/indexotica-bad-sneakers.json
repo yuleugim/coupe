@@ -1,0 +1,28 @@
+{
+  "name": "Bad Sneakers",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.33, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.67, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Laphroaig 10", "amount": 1, "unit": "tsp" },
+    { "name": "Coconut liqueur", "variant": "Kalani Coconut Liqueur", "amount": 2, "unit": "tsp" },
+    { "name": "Japanese Whiskey", "variant": "Suntory Toki", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Toasted coconut flakes and grated grapefruit zest",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 273" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bad-sneakers.json", "generatedSteps": true }
+}

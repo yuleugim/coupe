@@ -1,0 +1,21 @@
+{
+  "name": "Water Hazard",
+  "ingredients": [
+    { "name": "Lemonade", "amount": 1, "unit": "oz" },
+    { "name": "Gatorade", "amount": 4, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.67, "unit": "oz" },
+    { "name": "Lemon-lime soda", "variant": "Sprite", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build vodka in a highball glass over ice.",
+    "Add Gatorade and lemonade, then top with Sprite.",
+    "Swap the Gatorade color for the variants: orange for a Sand Trap, red for a Fire Hazard."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=81KLT6v8gNA&t=279s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/water-hazard.json" }
+}

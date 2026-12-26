@@ -1,0 +1,26 @@
+{
+  "name": "You're Not My Real Trinidad",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 2, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1.5, "unit": "oz" },
+    { "name": "Pedro Ximénez", "sourceName": "PX sherry", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple crescent, two pineapple fronds, lime wheel, orchid, and swizzle stick",
+  "attributions": [
+    { "role": "Created by", "name": "Kevin Beary" },
+    { "role": "Bar", "name": "Three Dots and a Dash", "location": "Chicago, IL" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 186" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/you-re-not-my-real-trinidad.json", "generatedSteps": true }
+}

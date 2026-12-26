@@ -1,0 +1,24 @@
+{
+  "name": "Salmoncito",
+  "description": "This bittersweet, citrusy highball made with gin, Campari, grapefruit and tonic is a Mexico City-born modern classic.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Campari", "amount": 10, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 10, "unit": "ml" },
+    { "name": "Tonic", "amount": 120, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the first three ingredients in a highball glass filled with ice.",
+    "Top with tonic water.",
+    "Garnish with a supremed grapefruit wedge and a grapefruit twist; express oil from the grapefruit peel and then discard it."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "A supremed grapefruit wedge and a discarded grapefruit twist",
+  "tags": ["Summer", "Light"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/salmoncito/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/salmoncito/data.json" }
+}

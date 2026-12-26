@@ -1,0 +1,23 @@
+{
+  "name": "Shoot the Moon",
+  "description": "A cocktail recipe for a riff on the Gin Old-Fashioned made with Fords Gin and pear brandy and designed to minimize water waste.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Pear Brandy", "amount": 15, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Grapefruit bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a double Old-Fashioned glass, combine all ingredients with ice.",
+    "Stir until chilled and diluted.",
+    "Garnish with dehydrated pear and dust with cinnamon."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Dehydrated pear, cinnamon powder",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/shoot-the-moon/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shoot-the-moon/data.json" }
+}

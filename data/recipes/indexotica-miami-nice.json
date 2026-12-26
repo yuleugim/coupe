@@ -1,0 +1,25 @@
+{
+  "name": "Miami Nice",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Guava purée", "amount": 0.75, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all ingredients with one cup of ice.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Bar", "name": "The Beehive", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KV95hZJ5skY&t=98s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/miami-nice.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Pisco Punch",
+  "ingredients": [
+    { "name": "Sugar", "variant": "White sugar cube", "amount": 12, "unit": "cube" },
+    { "name": "Lime juice", "amount": 3, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 1.5, "unit": "oz" },
+    { "name": "Pisco", "variant": "Macchu Pisco", "amount": 9, "unit": "oz", "note": "Infused with strawberry and pineapple" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 9, "unit": "oz" }
+  ],
+  "steps": [
+    "Combine all the ingredients.",
+    "Serve in a punch bowl or cups over ice."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "servings": 6,
+  "garnish": "6 strawberry slices and 6 lime wheels",
+  "attributions": [
+    { "role": "Created by", "name": "Phil Ward" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/pisco-punch.json", "generatedSteps": true }
+}

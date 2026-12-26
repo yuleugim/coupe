@@ -1,0 +1,27 @@
+{
+  "name": "The Fat Daq",
+  "ingredients": [
+    { "name": "Fee Brothers Bacon Fat Wash", "amount": 6, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lychee liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a chilled glass.",
+    "Express a lime twist over the drink and garnish with the twist.",
+    "The video build swaps in Fee Brothers Browned Butter Fat Wash for a brown buttered lychee daiquiri."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime twist",
+  "attributions": [
+    { "role": "Created by", "name": "Leandro DiMonriva" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=DpTZIPMHQrQ&t=945s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/the-fat-daq.json" }
+}

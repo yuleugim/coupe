@@ -1,0 +1,28 @@
+{
+  "name": "The Summer Without Prosciutto",
+  "ingredients": [
+    { "name": "Cantaloupe", "amount": 4, "unit": "whole", "note": "Chunked" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Olive oil", "amount": 1, "unit": "tsp" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Mastiha liqueur", "variant": "Skinos Mastiha Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Purity London Dry Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker",
+    "Muddle the cantaloupe chunks",
+    "Dry shake for a few seconds",
+    "Add ice and shake again for about 10 seconds",
+    "Strain over ice into a double rocks glass",
+    "Garnish with a cantaloupe slice"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cantaloupe slice",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=eLpaBMI0Rcg" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/the-summer-without-prosciutto.json" }
+}

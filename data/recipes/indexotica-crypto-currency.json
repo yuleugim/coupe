@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Currency",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Non-alcoholic whiskey", "variant": "Ritual Whiskey Alternative", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with ginger candy on a toothpick resting against the rim."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Ginger candy",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=iWKlsh7Bf94&t=556s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/crypto-currency.json" }
+}

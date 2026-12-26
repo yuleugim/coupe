@@ -1,0 +1,25 @@
+{
+  "name": "Strawberry Basil Smash",
+  "ingredients": [
+    { "name": "Lemon", "amount": 0.5, "unit": "slice", "note": "Sliced" },
+    { "name": "Strawberry", "amount": 2, "unit": "whole" },
+    { "name": "Basil", "sourceName": "Basil leaves", "amount": 9, "unit": "leaves" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle strawberries, lemon slices, and basil leaves in a shaker.",
+    "Add rum and syrup.",
+    "Shake with ice.",
+    "Double strain into an old fashioned glass over crushed ice.",
+    "Garnish with strawberry slices and a basil sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Strawberry slices and basil sprig",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=3i4QnRLlPFc&t=199s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/strawberry-basil-smash.json" }
+}

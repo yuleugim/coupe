@@ -1,0 +1,27 @@
+{
+  "name": "Kill-Devil",
+  "description": "An herbaceous, potent, and singular drink made with rhum agricole; it is not a riff on a classic. The flamed lime garnish is functional, as the caramelized essential oils add flavor and aroma.",
+  "ingredients": [
+    { "name": "Rhum agricole", "amount": 2, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice for 45 seconds.",
+    "Strain into a chilled coupe.",
+    "Cut a disk of lime peel, remove the pith by hand, and dry it with a clean napkin or towel.",
+    "Invert the lime disk into a shallow cup, place it on a bar spoon, and slowly lower it onto the surface of the cocktail.",
+    "Use an eye dropper to add droplets of over-proof rum, then ignite with a match.",
+    "Allow the flame to diminish before sipping."
+  ],
+  "glass": "Coupe",
+  "garnish": "Flamed lime peel disk with over-proof rum",
+  "tastingNotes": ["Herbal", "Bitter", "Citrusy", "Floral", "Spicy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Erin Williams" },
+    { "role": "Bar", "name": "Pegu Club" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kill-devil/data.json" }
+}

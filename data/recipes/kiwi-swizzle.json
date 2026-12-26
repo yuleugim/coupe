@@ -1,0 +1,27 @@
+{
+  "name": "Kiwi Swizzle",
+  "description": "Kiwi is underrated and underused! Tiki is the obvious first cocktail style to work kiwi in to, plus tiki and kiwi are surprisingly similar words... Fun! Chartreuse's herbal explosion is tempered by the unrefined cane character of our Demerara Gum Syrup. This is a stellar and novel tropical cocktail.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 60, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Kiwi", "amount": 1, "unit": "whole" },
+    { "name": "Pineapple juice", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Muddle",
+  "steps": [
+    "Muddle kiwi and syrup in the bottom of highball glass",
+    "Add remaining ingredients and crushed ice until glass is about two-thirds full",
+    "Stir 20 seconds and top with more crushed ice and garnish"
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "pineapple fronds slice of kiwi",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Swizzle"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/kiwi-swizzle" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kiwi-swizzle/data.json" }
+}

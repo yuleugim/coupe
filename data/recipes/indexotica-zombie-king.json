@@ -1,0 +1,32 @@
+{
+  "name": "Zombie King",
+  "ingredients": [
+    { "name": "Black walnut bitters", "variant": "Fee Brothers Black Walnut Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "Hamilton Pimento Dram", "amount": 1, "unit": "oz" },
+    { "name": "Coconut Rum", "variant": "Blue Chair Bay Coconut Rum", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a tiki mug and top with more ice.",
+    "Garnish with pineapple leaves."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple leaves",
+  "attributions": [
+    { "role": "Created by", "name": "Mauro Hernandez" },
+    { "role": "Bar", "name": "Strong Water", "location": "Anaheim, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=zJ882bAWq54" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Awyr9e2KbPA&t=214s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/zombie-king.json" }
+}

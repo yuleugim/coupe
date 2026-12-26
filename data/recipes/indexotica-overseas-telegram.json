@@ -1,0 +1,27 @@
+{
+  "name": "Overseas Telegram",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.75, "unit": "oz" },
+    { "name": "Cognac", "variant": "Landy VS cognac", "amount": 0.75, "unit": "oz" },
+    { "name": "Peychauds Bitters", "note": "Floated on top", "aliases": ["peychaud's bitters"] },
+    { "name": "Beer", "variant": "Reuben's Gose", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Peychauds Bitters and Beer with ice.",
+    "Strain into a pilsner glass over ice.",
+    "Top with the Beer.",
+    "Float the Peychauds Bitters on top."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over ice cubes",
+  "garnish": "Float of aromatic bitters and mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Zac Overman" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 211" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/overseas-telegram.json", "generatedSteps": true }
+}

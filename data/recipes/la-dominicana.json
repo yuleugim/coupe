@@ -1,0 +1,22 @@
+{
+  "name": "La Dominicana",
+  "description": "A rich, complex, rum soaked upgrade on the White Russian",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 45, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 45, "unit": "ml" },
+    { "name": "Cream", "amount": 1, "unit": "hand-whipped" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Whip together a wet cream using a whisk or stand mixer",
+    "Add rum and coffee liqueur to a mixing glass and stir over ice",
+    "Strain into a cocktail glass and float whipped cream on top"
+  ],
+  "glass": "Cocktail",
+  "garnish": "hand-whipped cream",
+  "tastingNotes": ["Coffee", "Sweet"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/la-dominicana-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-dominicana/data.json" }
+}

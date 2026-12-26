@@ -1,0 +1,20 @@
+{
+  "name": "Xeque Match",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Mate tea", "amount": 3, "unit": "oz" },
+    { "name": "Rum", "amount": 2, "unit": "oz" },
+    { "name": "Guarana Antarctica", "amount": 2, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Guarana Antarctica in a highball glass over ice.",
+    "Top with the Guarana Antarctica."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BgjaKkG-u8g&t=118s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/xeque-match.json", "generatedSteps": true }
+}

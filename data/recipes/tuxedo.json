@@ -1,0 +1,22 @@
+{
+  "name": "Tuxedo",
+  "description": "Related to the martini, the Tuxedo has had many variations since its inception in the 1880s. The cocktail is named after the Tuxedo Club in Orange County, New York where it was first mixed. Tuxedo Park, the planned community where the club was built, is itself a derivation of the Lenape word tucseto. The form of menswear by the same name originated at the same country club around the same time.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Dry Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Maraschino", "amount": 1, "unit": "teaspoon" },
+    { "name": "Absinthe", "amount": 2, "unit": "teaspoon" },
+    { "name": "Orange bitters", "amount": 3, "unit": "dashes" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "garnish": "Garnish with cherry and lemon zest",
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/tuxedo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tuxedo/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "8 Amaro Sazerac",
+  "description": "Mayur Subbarao created this recipe for the opening menu at Manhattan's Amor y Amargo in 2011, and it has remained on the list there ever since.",
+  "ingredients": [
+    { "name": "Amaro Meletti", "amount": 7.5, "unit": "ml" },
+    { "name": "Aperol", "amount": 7.5, "unit": "ml" },
+    { "name": "Amaro Lazzaroni", "amount": 7.5, "unit": "ml", "substitutes": ["cynar"] },
+    { "name": "Amaro Ramazzotti", "amount": 7.5, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" },
+    { "name": "Amaro CioCiaro", "amount": 7.5, "unit": "ml" },
+    { "name": "Amaro Montenegro", "amount": 7.5, "unit": "ml", "substitutes": ["amaro averna"] },
+    { "name": "Amaro Sibilla", "amount": 7.5, "unit": "ml", "substitutes": ["fernet branca"] },
+    { "name": "Peychauds Bitters", "amount": 4, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice, strain into a rocks glass pre-rinsed with Green Chartreuse, and garnish with a lemon twist."
+  ],
+  "glass": "Lowball",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "kindredcocktails.com", "url": "https://kindredcocktails.com/cocktail/8-amaro-sazerac" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/8-amaro-sazerac/data.json" }
+}

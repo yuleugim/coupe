@@ -1,0 +1,29 @@
+{
+  "name": "Disgruntled Mai Tai",
+  "description": "The Disgruntled Mai Tai is a spin on the rum tiki drink that adds Aperol and a bottle of bitter Underberg to the cocktail.",
+  "ingredients": [
+    { "name": "Overproof Rum", "amount": 1, "unit": "oz", "note": "preferably Smith & Cross" },
+    { "name": "Aperol", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Underberg", "amount": 1, "unit": "bottle" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients except for the Underberg in a cocktail shaker.",
+    "Briefly dry shake without ice, then add a few small ice cubes and shake until the ice has melted.",
+    "Pour into a chilled rocks glass and top with crushed ice.",
+    "Remove the cap and the top of the paper wrapper on the Underberg bottle and insert it, upside-down, into the crushed ice.",
+    "Garnish with a mint sprig, lime wedge, grated nutmeg and a cocktail umbrella."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "mint sprig, lime wedge, freshly grated nutmeg, cocktail umbrella",
+  "tastingNotes": ["Bitter"],
+  "tags": ["Tiki"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/disgruntled-mai-tai/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/disgruntled-mai-tai/data.json" }
+}

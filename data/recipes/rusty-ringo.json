@@ -1,0 +1,28 @@
+{
+  "name": "Rusty Ringo",
+  "description": "From New York's Bar Goto, a modern interpretation of the Rusty Nail cocktail recipe made with calvados, Scotch and Drambuie liqueur.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 52.5, "unit": "ml" },
+    { "name": "Scotch whiskey", "amount": 7.5, "unit": "ml" },
+    { "name": "Drambuie", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice and stir for 60 rotations.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Garnish with gold leaf."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "gold leaf",
+  "tastingNotes": ["Fruity", "Herbal", "Sweet", "Spicy"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Kenta Goto" },
+    { "role": "Bar", "name": "Goto" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rusty-ringo/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rusty-ringo/data.json" }
+}

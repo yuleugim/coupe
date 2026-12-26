@@ -1,0 +1,27 @@
+{
+  "name": "Anejo highball",
+  "description": "The Anejo highball is a rum-forward long drink that sits in the highball family: bright citrus, a touch of liqueur sweetness, and a lively ginger beer lift. It doesn’t have a widely agreed origin story in the way some famous highballs do, but it fits the modern taste for tall, refreshing serves that keep the base spirit in focus while adding sparkle and spice. You’ll find white rum brings a clean, lightly sweet backbone, while orange liqueur adds a rounded citrus sweetness that softens the edges. Lime juice cuts through with a sharp, zesty snap, keeping the drink crisp rather than cloying. Ginger beer stretches everything out with effervescence and a warming ginger bite, and a dash of aromatic bitters ties the citrus and spice together with a subtle, dry, perfumed finish. Serve it when you want something easy-drinking but not bland: it’s bright enough for sunny afternoons and structured enough for early-evening sipping. If you like citrusy highballs with a gingery kick—and you want rum to stay clearly in the driver’s seat—this is a natural fit for you.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Orange Curaçao", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 60, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "note": "Source amount was 0 dash; treated as unspecified." }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the rum, orange curaçao, lime juice and bitters to a cocktail shaker with ice and shake well",
+    "Strain into a highball glass with ice and half the ginger beer, then top up with the rest of the ginger beer",
+    "Garnish with a couple of slices of orange or lime, and serve"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Spicy", "Citrusy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Dale DeGroff" }
+  ],
+  "references": [
+    { "type": "Website", "title": "makemeacocktail.com", "url": "https://makemeacocktail.com/en/cocktail/8602/anejo-highball" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/anejo-highball/data.json" }
+}

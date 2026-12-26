@@ -1,0 +1,30 @@
+{
+  "name": "Spiced Cranberry-Orange Punch",
+  "description": "For a festive spirit-free option to present at holiday parties, stir up this spiced cranberry-orange punch from Cocktails Illustrated by America's Test Kitchen. Spicy ginger, warm baking spices, the herbaceousness of rosemary, and sparkling seltzer elevate this mix of cranberry and orange juices.",
+  "ingredients": [
+    { "name": "Water", "amount": 7, "unit": "oz" },
+    { "name": "Sugar", "amount": 1, "unit": "cup" },
+    { "name": "Ginger", "amount": 1, "unit": "piece", "note": "3-inch" },
+    { "name": "Rosemary", "amount": 1, "unit": "sprigs", "note": "plus rosemary sprigs for garnishing" },
+    { "name": "Cinnamon", "amount": 1, "unit": "stick", "note": "halved" },
+    { "name": "Star anise", "amount": 2, "unit": "whole" },
+    { "name": "Cranberries", "amount": 12, "unit": "oz" },
+    { "name": "Club soda", "amount": 68, "unit": "oz" },
+    { "name": "Cranberry juice", "amount": 12, "unit": "oz", "note": "chilled" },
+    { "name": "Orange juice", "amount": 12, "unit": "oz", "note": "chilled, plus orange slices for garnishing" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Heat the water, sugar, ginger, rosemary sprig, cinnamon stick, and star anise in large saucepan over medium heat, stirring often, until sugar has dissolved, about 5 minutes; do not boil. Stir in cranberries and cook, stirring often, until cranberries just begin to pop open, about 3 minutes. Off heat, let cranberry mixture cool completely, about 30 minutes. Transfer to bowl or storage container, cover, and refrigerate until well chilled, at least 1 hour or up to 4 days.",
+    "Combine the cranberry mixture, seltzer, cranberry juice, and orange juice in large punch bowl. Add an ice ring and garnish with rosemary sprigs and orange slices. Serve in chilled punch cups.",
+    "NOTEAn ice ring does the best job of keeping the punch chilled for several hours without overdiluting. If necessary, 8 large ice cubes can be used instead."
+  ],
+  "glass": "Punch",
+  "ice": "cubes",
+  "garnish": "Rosemary sprigs and orange slices",
+  "tags": ["Punch"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/spiced-cranberry-orange-punch/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spiced-cranberry-orange-punch/data.json" }
+}

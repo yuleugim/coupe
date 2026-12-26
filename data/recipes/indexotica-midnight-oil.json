@@ -1,0 +1,28 @@
+{
+  "name": "Midnight Oil",
+  "ingredients": [
+    { "name": "Orange", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Red wine", "variant": "Faussé Piste Garde Manger Syrah", "amount": 1.5, "unit": "oz" },
+    { "name": "Amaro Ramazzotti", "sourceName": "Ramazzotti Amaro", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Orange.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Blackberry; grated cinnamon",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 237" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/midnight-oil.json", "generatedSteps": true }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Widow’s Laurel",
+  "description": "Joaquín Simó’s 2009 riff on the Widow’s Kiss, a cocktail dating to 1895, is spicier and less boozy than the original.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 2, "unit": "oz", "note": "Busnel VSOP" },
+    { "name": "Drambuie", "amount": 0.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.5, "unit": "oz", "note": "Carpano Antica Formula" },
+    { "name": "Allspice dram", "amount": 1, "unit": "tsp", "note": "St. Elizabeth" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients over ice.",
+    "Strain into a coupe.",
+    "Garnish with the brandied cherries on a cocktail pick."
+  ],
+  "glass": "Coupe",
+  "garnish": "3 brandied cherries on a cocktail pick",
+  "tastingNotes": ["Fruity", "Herbal", "Spicy", "Sweet"],
+  "attributions": [
+    { "role": "Created by", "name": "Joaquín Simó" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/widows-laurel/data.json" }
+}

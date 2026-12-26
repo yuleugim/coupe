@@ -1,0 +1,21 @@
+{
+  "name": "Shanty Town",
+  "ingredients": [
+    { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 1, "unit": "oz" },
+    { "name": "Dry apple cider", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Dry apple cider in a pilsner glass over ice.",
+    "Top with the Dry apple cider."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Thomas Waugh" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 160" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/shanty-town.json", "generatedSteps": true }
+}

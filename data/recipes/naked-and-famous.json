@@ -1,0 +1,20 @@
+{
+  "name": "Naked and Famous",
+  "description": "The Naked and Famous cocktail is \"the bastard love child of a classic Last Word and a Paper Plane, conceived in the mountains of Oaxaca.\". First created at the well renowned New York City bar, Death & Co. (also featured in the cocktail book of the same name).",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 22.5, "unit": "ml" },
+    { "name": "Yellow Chartreuse", "amount": 22.5, "unit": "ml", "substitutes": ["drambuie"] },
+    { "name": "Aperol", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass."
+  ],
+  "glass": "Nick and Nora",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/naked-and-famous/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/naked-and-famous/data.json" }
+}

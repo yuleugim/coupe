@@ -1,0 +1,25 @@
+{
+  "name": "Apple Kickin'",
+  "description": "A bold, lightly bitter Old Fashioned variant whose flavor profile is an intriguing blend of fresh apple alongside spiced sugarcane.",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 22.5, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Amaro Montenegro", "amount": 7.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a rocks glass with a large format ice cube",
+    "Stir for 20 seconds"
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "apple slice",
+  "tastingNotes": ["Fruity", "Herbal"],
+  "tags": ["Winter"],
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/apple-kickin" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apple-kickin/data.json" }
+}

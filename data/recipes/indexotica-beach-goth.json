@@ -1,0 +1,27 @@
+{
+  "name": "Beach Goth",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "variant": "Giffard Crème de Cacao Blanc", "amount": 1, "unit": "tsp" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaro Ramazzotti", "sourceName": "Ramazzotti Amaro", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Forester 100", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge dashed with Giffard banane du Brésil",
+  "attributions": [
+    { "role": "Created by", "name": "Al Sotack" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 210" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/beach-goth.json", "generatedSteps": true }
+}

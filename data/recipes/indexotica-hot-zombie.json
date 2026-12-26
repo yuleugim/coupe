@@ -1,0 +1,25 @@
+{
+  "name": "Hot Zombie",
+  "ingredients": [
+    { "name": "Butter", "amount": 1, "unit": "whole" },
+    { "name": "Sugar", "variant": "Brown sugar", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Water", "variant": "Boiling water", "amount": 4, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a glass mug."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Book", "name": "Ron Rico Rum Company recipe book" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/hot-zombie.json", "generatedSteps": true }
+}

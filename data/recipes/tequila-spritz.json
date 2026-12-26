@@ -1,0 +1,28 @@
+{
+  "name": "Tequila Spritz",
+  "description": "For those times when it's just too hot to make an effort, Freezer Door Cocktails author J.M. Hirsch shared 75 cocktails that can be built right in the liquor bottle and stored in the freezer. His batched Tequila Spritz is especially perfect for poolside sipping. \"This cocktail lives in a happy place somewhere between sangria and an Aperol Spritz,\" he writes. For those who prefer it without the tonic water, Hirsch suggests serving it in a coupe that's filled halfway with crushed ice.",
+  "ingredients": [
+    { "name": "Tequila Blanco", "amount": 300, "unit": "ml" },
+    { "name": "Aperol", "amount": 202.5, "unit": "ml" },
+    { "name": "Sweet Vermouth", "amount": 202.5, "unit": "ml" },
+    { "name": "Orange bitters", "amount": 0.25, "unit": "barspoon" },
+    { "name": "Tonic", "amount": 1, "unit": "topup", "note": "to serve" }
+  ],
+  "method": "Build",
+  "steps": [
+    "In a 750ml bottle, combine the tequila, Aperol, sweet vermouth and bitters. Cap the bottle securely, then shake well to mix. Store in the freezer.",
+    "To serve, pour into a wine glass filled halfway with ice cubes and an orange slice. Top with tonic water.",
+    "NOTEStarting with a full bottle Pour off 15 oz. (450ml). Makes 5 to 7 cocktails."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Orange slice",
+  "tags": ["Spritz", "Batch"],
+  "attributions": [
+    { "role": "Created by", "name": "J.M. Hirsch" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/tequila-spritz-a-freezer-door-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-spritz/data.json" }
+}

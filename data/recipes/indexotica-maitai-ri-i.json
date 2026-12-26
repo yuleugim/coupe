@@ -1,0 +1,22 @@
+{
+  "name": "Maitai ri'i",
+  "ingredients": [
+    { "name": "Simple Syrup", "variant": "rock candy syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Lazzaroni Amaretto", "amount": 0.5, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Orange liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker",
+    "Add ice and shake until well-chilled",
+    "Double strain into an old fashioned glass filled with crushed ice"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BCt6BLN6n_A" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/maitai-ri-i.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Lovely Lovely",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Sugar", "variant": "Brown sugar", "amount": 2, "unit": "tbsp" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Bacardi 151", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Danny" },
+    { "role": "Bar", "name": "Papeete Bar, Waikikian Hotel", "location": "Honolulu, HI" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/lovely-lovely.json", "generatedSteps": true }
+}

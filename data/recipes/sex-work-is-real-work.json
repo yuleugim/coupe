@@ -1,0 +1,32 @@
+{
+  "name": "Sex Work Is Real Work",
+  "description": "Christine Wiseman's cocktail recipe is a take on the frozen Pornstar Martini with additions of umami-forward umeboshi and Champagne acid.",
+  "ingredients": [
+    { "name": "Gin", "amount": 1.5, "unit": "oz", "note": "preferably Fords" },
+    { "name": "Passion fruit liqueur", "variant": "Chinola (Passionfruit)", "amount": 0.25, "unit": "oz", "substitutes": ["passoã"] },
+    { "name": "Licor 43", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Passionfruit puree", "amount": 0.5, "unit": "oz" },
+    { "name": "Sparkling wine", "amount": 2, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Crushed ice", "amount": 1, "unit": "cup" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients in a blender.",
+    "Blend until smooth and serve in your glass of choice.",
+    "Garnish with edible flower and mint bouquet."
+  ],
+  "glass": "Hurricane",
+  "ice": "blended",
+  "garnish": "edible flower and mint bouquet",
+  "tastingNotes": ["Tropical", "Fruity", "Sweet", "Citrusy"],
+  "tags": ["vanilla", "Refreshing"],
+  "attributions": [
+    { "role": "Created by", "name": "Christine Wiseman" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/sex-work-is-real-work/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sex-work-is-real-work/data.json" }
+}

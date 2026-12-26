@@ -1,0 +1,21 @@
+{
+  "name": "Deep South",
+  "description": "Our peach syrup, with a split base of mezcal and rye whiskey, adds a summer note to this whiskey sour.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 30, "unit": "ml" },
+    { "name": "Rye whiskey", "amount": 30, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Peach syrup", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a cocktail shaker",
+    "Add ice and shake hard for 20 seconds",
+    "Strain into a chilled rocks glass"
+  ],
+  "glass": "Lowball",
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/products/deep-south" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/deep-south/data.json" }
+}

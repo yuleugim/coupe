@@ -1,0 +1,23 @@
+{
+  "name": "Cameron Park Spritz",
+  "description": "Named after a Hispanic neighborhood in Brownsville, Texas, this Spritz incorporates flavors that nod to that heritage, says Christopher Galicia, beverage director and junior partner with Ramblas Hospitality Group. “Coming into summer, we wanted a spritz that was lively, floral, and had a little bit more backbone,” says Galicia. “Mezcal and St-Germain play these roles perfectly and produce a deliciously bold spritz.”",
+  "ingredients": [
+    { "name": "Aperol", "amount": 30, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 22.5, "unit": "ml" },
+    { "name": "Mezcal", "amount": 15, "unit": "ml" },
+    { "name": "Club soda", "note": "Source amount was 0 splash; treated as unspecified." },
+    { "name": "Prosecco", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the Aperol, elderflower liqueur, and mezcal to an ice-filled glass. Add a splash of sparkling water, then top with 2-3 oz. of sparkling wine. Garnish."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Dehydrated half orange wheel",
+  "tags": ["Dessert"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/cameron-park-spritz/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cameron-park-spritz/data.json" }
+}

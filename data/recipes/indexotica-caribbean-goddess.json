@@ -1,0 +1,28 @@
+{
+  "name": "Caribbean Goddess",
+  "ingredients": [
+    { "name": "Ginger", "amount": 2, "unit": "slice", "note": "Sliced; Muddled" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Coconut water", "amount": 2, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 1, "unit": "tsp" },
+    { "name": "Rhum agricole", "variant": "Trois Rivières Cuvée de L'Océan", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Ginger.",
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg, orchid, and two pineapple fronds",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 194" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/caribbean-goddess.json", "generatedSteps": true }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Royal Aviation 2.0",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Violette", "amount": 5, "unit": "ml" },
+    { "name": "Maraschino", "sourceName": "Maraschino liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Gin (New American)", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake the gin, maraschino liqueur, violet liqueur, simple syrup and lemon juice with ice for 10-15 seconds.",
+    "Pour the sparkling wine into a champagne flute, then fine strain the cocktail over it.",
+    "Let the cocktail settle naturally without stirring.",
+    "Garnish with a cocktail cherry."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "garnish": "Cocktail cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Jean-Félix Desfosses" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=iB2a23JbOok" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/royal-aviation-2-0.json" }
+}

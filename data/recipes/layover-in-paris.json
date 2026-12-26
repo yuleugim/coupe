@@ -1,0 +1,28 @@
+{
+  "name": "Layover in Paris",
+  "description": "A simple spritz recipe from San Diego's Alicia Perry suggests a leisurely afternoon in the French capital.",
+  "ingredients": [
+    { "name": "Rosé wine", "amount": 3, "unit": "oz", "note": "Sparkling" },
+    { "name": "Club soda", "amount": 1, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pamplemousse Liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all of the ingredients in an ice-filled wine glass and stir gently to combine, then garnish."
+  ],
+  "glass": "Wine",
+  "ice": "cubes",
+  "garnish": "Grapefruit twist",
+  "tastingNotes": ["Floral", "Citrusy"],
+  "tags": ["Refreshing", "Spritz", "Classic", "Bright"],
+  "attributions": [
+    { "role": "Created by", "name": "Alicia Perry" },
+    { "role": "Bar", "name": "CH Projects" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/layover-in-paris-spritz-by-alicia-perry/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/layover-in-paris/data.json" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Pomegranate Spritz",
+  "ingredients": [
+    { "name": "Pomegranate juice", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 2, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a wine glass with ice cubes.",
+    "Add pomegranate juice, Aperol, and prosecco.",
+    "Top with seltzer.",
+    "Stir and garnish with pomegranate seeds and mint."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "Pomegranate seeds and mint",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=jeZaorUB72A&t=960s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pomegranate-spritz.json" }
+}

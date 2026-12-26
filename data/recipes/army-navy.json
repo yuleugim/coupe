@@ -1,0 +1,24 @@
+{
+  "name": "Army & Navy",
+  "description": "The Army & Navy is a tropical gin cocktail recipe made with gin, lemon juice, orgeat and Angostura bitters.",
+  "ingredients": [
+    { "name": "Gin", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Orgeat Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
+    "Strain into a chilled coupe or cocktail glass."
+  ],
+  "glass": "Coupe",
+  "tastingNotes": ["Nutty", "Citrusy"],
+  "attributions": [
+    { "role": "Created by", "name": "David A. Embury" }
+  ],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/army-navy/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/army-navy/data.json" }
+}

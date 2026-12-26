@@ -1,0 +1,21 @@
+{
+  "name": "Negroni Sbagliato",
+  "description": "The Negroni Sbagliato is said to be the result of a busy bartender mistakenly using sparkling wine instead of gin in a Negroni. Sbagliato means \"messed up\" or \"mistaken\" in Italian.",
+  "ingredients": [
+    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Prosecco", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine vermouth and Campari in an ice-filled glass. Top with sparkling wine, stir to combine and garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Orange wheel",
+  "tags": ["Negroni"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/negroni-sbagliato/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/negroni-sbagliato/data.json" }
+}

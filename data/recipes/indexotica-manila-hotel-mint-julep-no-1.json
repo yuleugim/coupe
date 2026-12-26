@@ -1,0 +1,27 @@
+{
+  "name": "Manila Hotel Mint Julep No. 1",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Sugar", "variant": "superfine sugar", "amount": 0.5, "unit": "tbsp" },
+    { "name": "Water", "amount": 2, "unit": "tbsp" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 3, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 2, "unit": "tsp", "note": "Floated on top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Muddle the sugar, water, and mint lightly, then remove the bruised mint.",
+    "Fill the glass with crushed ice, add bourbon, and slowly distribute the rum over the top.",
+    "Garnish with fresh mint, pineapple sticks, and a cherry."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Fresh mint, pineapple sticks, and cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Monk Antrim" },
+    { "role": "Book", "name": "The Gentleman's Companion" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=lU08yGoILbk&t=120s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/manila-hotel-mint-julep-no-1.json" }
+}

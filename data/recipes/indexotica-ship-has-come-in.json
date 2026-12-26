@@ -1,0 +1,27 @@
+{
+  "name": "Ship Has Come In",
+  "ingredients": [
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 0.5, "unit": "oz" },
+    { "name": "Bigallet China China", "sourceName": "China China Amer", "amount": 0.5, "unit": "oz" },
+    { "name": "Blue Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 12 Year", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Worthy Park Single Estate", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprigs, orange peel rosette, and anything else nautical",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 149" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/ship-has-come-in.json", "generatedSteps": true }
+}

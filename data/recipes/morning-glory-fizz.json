@@ -1,0 +1,28 @@
+{
+  "name": "Morning Glory Fizz",
+  "description": "The Morning Glory Fizz is a classic breakfast cocktail made with whiskey, citrus juice, absinthe, egg white and soda.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Absinthe", "amount": 1, "unit": "barspoon" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine the whiskey, lemon juice, lime juice, sugar syrup, absinthe and egg white in a cocktail shaker and dry shake to combine. Add a scoop of ice and shake very hard for at least 30 second, then strain into an ice-filled glass. Top with 1 or 2 ounces of club soda, to taste."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy", "Herbal", "Creamy"],
+  "tags": ["Fizz", "Classic"],
+  "attributions": [
+    { "role": "Created by", "name": "George Winter" }
+  ],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/morning-glory/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/morning-glory-fizz/data.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Whisky Highball",
+  "description": "Initially, the most common highball was made with Scotch whisky and carbonated water, known simply as a \"Scotch and soda\". New York barman Patrick Duffy claimed the highball was brought to the U.S. in 1894 from England by actor E. J. Ratcliffe. Bartender Tip:Simple and refreshing cocktail with surprising complexity. One part whisky, two parts mixer, garnished with a lemon wedge and served over ice in a highball glass; the whisky highball is as simple as it is delicious",
+  "ingredients": [
+    { "name": "Whiskey", "amount": 60, "unit": "ml" },
+    { "name": "Club soda", "amount": 120, "unit": "topup", "substitutes": ["ginger beer"] },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml", "optional": true }
+  ],
+  "method": "Build",
+  "steps": [
+    "Cut a lemon ready for garnishing and squeezing",
+    "Fill your highball with ice",
+    "Pour all the ingredients into your glass",
+    "Top up with soda water",
+    "Stir the drink gently together, mixing all the ingredients",
+    "Garnish with the lemon wedge"
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "cocktailclub.com", "url": "https://cocktailclub.com/cocktails/whisky-highball-2" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whisky-highball/data.json" }
+}

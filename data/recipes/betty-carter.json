@@ -1,0 +1,24 @@
+{
+  "name": "Betty Carter",
+  "description": "Most whiskey and bourbon-based cocktails are synonymous with the cold time of the year, when one turns to the warming qualities of these spirits. Betty Carter, on the other hand, hits a nice middle ground, possessing enough refreshing qualities making it very suitable for the warm periods as well.\n\nBase of the cocktail is bourbon with strong notes of oak, vanilla and caramel. It is then paired with sweet profile of PX sherry and its signature intense fruity notes like figs and dates, giving the cocktail a little lightness. This bright impression is then further reinforced by a healthy does of tart lemon juice, changing the overall flavour profile closer to a sour cocktail style. Touch of amaro Nonino, gives the cocktail a further complexity with delicate sweet orange notes balanced by the bitterness of gentian root and quinine.\n\nBetty Carter, is a cocktail with a pretty straight forward build, just requiring to source a somewhat harder to get amaro, but once you have it you are good to go. Simple to make, delicious and remarkably refreshing. Suitable to drink all year round, although for the winter period, I would probably add a little bit of simple syrup to reign in the tartness, or look for a slightly sweeter and bolder PX Sherry.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Pedro Ximénez", "amount": 22.5, "unit": "ml" },
+    { "name": "Amaro Nonino", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all of the ingredients in a cocktail shaker.",
+    "Add ice and shake until chilled.",
+    "Double strain into a chilled cocktail glass."
+  ],
+  "glass": "Coupe",
+  "garnish": "Garnish with an orange twist and a sprig of mint.",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Refreshing", "Complex"],
+  "references": [
+    { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/betty-carter" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/betty-carter/data.json" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "VE.N.TO",
+  "description": "The Ve.n.to is one of the new additions to the IBA (International Bartender Association) cocktail list. And it is a truly unusual one, for it is the first-ever Grappa cocktail that made it into one of the lists of the IBA.",
+  "ingredients": [
+    { "name": "Grappa", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Chamomile Liqueur", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into the shaker.",
+    "Shake vigorously with ice.",
+    "Strain into a chilled small tumbler glass filled with ice.",
+    "Notes:",
+    "If desired water can be replaced by chamomile infusion in the honey mix."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Garnish with lemon zest and white grapes.",
+  "tags": ["IBA Cocktail", "New Era Drinks"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/ve-n-to/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/vento/data.json" }
+}

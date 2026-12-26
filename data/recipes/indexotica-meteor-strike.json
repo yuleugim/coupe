@@ -1,0 +1,28 @@
+{
+  "name": "Meteor Strike",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Blue Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Triple Sec", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" },
+    { "name": "Lemon-lime soda", "variant": "Sprite", "amount": 2.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except Sprite with ice",
+    "Strain into a highball glass over fresh ice",
+    "Top with Sprite",
+    "Garnish with edible gold glitter"
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Edible gold glitter",
+  "attributions": [
+    { "role": "Bar", "name": "Bar Zenith", "location": "Universal Epic Universe, Orlando, FL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KDFvH2qmgOQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/meteor-strike.json" }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Jack Rose",
+  "description": "This simple sweet-tart classic delivers full on apple flavor",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 60, "unit": "ml" },
+    { "name": "Grenadine Syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients with ice and shake",
+    "Strain into a coupe, serve up"
+  ],
+  "glass": "Coupe",
+  "tags": ["Brandy"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/jack-rose-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jack-rose/data.json" }
+}

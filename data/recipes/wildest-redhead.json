@@ -1,0 +1,24 @@
+{
+  "name": "Wildest Redhead",
+  "description": "This easy whiskey cocktail recipe combines blended Scotch whisky, allspice or pimento dram, Cherry Heering, lemon and honey syrup.",
+  "ingredients": [
+    { "name": "Scotch whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "3:1, honey to water" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add the first four ingredients to a shaker and shake with ice.",
+    "Strain over a large ice cube into a rocks glass.",
+    "Slowly pour the Cherry Heering over the ice so that it sinks to the bottom of the drink."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/wildest-redhead/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wildest-redhead/data.json" }
+}

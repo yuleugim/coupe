@@ -1,0 +1,26 @@
+{
+  "name": "No-Look Pass",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.5, "unit": "tsp" },
+    { "name": "Basil liqueur", "variant": "Massenez Garden Party", "amount": 1, "unit": "tsp" },
+    { "name": "Chile liqueur", "variant": "Empirical Spirits Habanero", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "variant": "Agave de Cortes Mezcal", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Basil sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Ponche" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 239" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/no-look-pass.json", "generatedSteps": true }
+}

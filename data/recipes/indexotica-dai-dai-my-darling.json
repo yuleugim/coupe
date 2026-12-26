@@ -1,0 +1,28 @@
+{
+  "name": "Dai, Dai My Darling",
+  "ingredients": [
+    { "name": "Acid phosphate", "amount": 0.5, "unit": "tsp" },
+    { "name": "Kirsch", "variant": "Massenez Kirsch Vieux", "amount": 0.5, "unit": "tsp" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Pamplemousse Liqueur", "variant": "Combier Pamplemousse Rose", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Flor de Caña 4 year", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lime wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Jillian Vose" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 261" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/dai-dai-my-darling.json", "generatedSteps": true }
+}

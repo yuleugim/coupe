@@ -1,0 +1,26 @@
+{
+  "name": "Highwayman",
+  "ingredients": [
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 1, "unit": "tsp", "aliases": ["passoã"] },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 2, "unit": "tsp" },
+    { "name": "Islay Scotch Whiskey", "variant": "Bowmore 12 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/highwayman.json", "generatedSteps": true }
+}

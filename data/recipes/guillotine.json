@@ -1,0 +1,19 @@
+{
+  "name": "Guillotine",
+  "description": "The Guillotine is a mezcal cocktail recipe from San Francisco bar Stoa that combines the spirit with Cynar and dry vermouth.",
+  "ingredients": [
+    { "name": "Mezcal", "amount": 1.5, "unit": "oz", "note": "preferably Del Maguey Vida" },
+    { "name": "Cynar", "amount": 1, "unit": "oz" },
+    { "name": "Dry Vermouth", "amount": 0.5, "unit": "oz", "note": "preferably Dolin" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass with ice and stir until chilled and diluted.",
+    "Strain into a chilled cocktail glass."
+  ],
+  "glass": "Coupe",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/guillotine/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/guillotine/data.json" }
+}

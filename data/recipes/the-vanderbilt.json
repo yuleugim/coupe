@@ -1,0 +1,24 @@
+{
+  "name": "The Vanderbilt",
+  "description": "A stirred apple brandy cocktail that pairs pear liqueur with the herbal bitterness of Gran Classico.",
+  "ingredients": [
+    { "name": "Apple Brandy", "amount": 1.5, "unit": "oz", "note": "Laird’s" },
+    { "name": "Gran Classico Bitter", "amount": 1, "unit": "oz", "substitutes": ["campari"] },
+    { "name": "Pear liqueur", "amount": 0.75, "unit": "oz", "note": "Mathilde Poire" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice.",
+    "Strain into a double rocks glass over a large ice cube."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "tastingNotes": ["Fruity", "Bitter", "Herbal"],
+  "attributions": [
+    { "role": "Created by", "name": "Scott Teague" }
+  ],
+  "references": [
+    { "type": "Source", "title": "Death&Co" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-vanderbilt/data.json" }
+}

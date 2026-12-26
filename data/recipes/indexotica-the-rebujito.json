@@ -1,0 +1,18 @@
+{
+  "name": "The Rebujito",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves" },
+    { "name": "Fino", "sourceName": "Sherry (Fino)", "amount": 2.5, "unit": "oz" },
+    { "name": "Lemon-lime soda", "variant": "7 Up", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a collins glass over ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=t8ZNLNtc1rE" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/the-rebujito.json", "generatedSteps": true }
+}

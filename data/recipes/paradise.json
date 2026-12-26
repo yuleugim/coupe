@@ -1,0 +1,19 @@
+{
+  "name": "Paradise",
+  "description": "The earliest known in-print recipe for the Paradise Cocktail was written by Harry Craddock in 1930. This cocktail is prepared using gin, apricot brandy (apricot liqueur), and orange juice in a 2:1:1 ratio, with a splash of lemon juice.",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Apricot Brandy", "amount": 20, "unit": "ml" },
+    { "name": "Orange juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "tags": ["IBA Cocktail", "The Unforgettables"],
+  "references": [
+    { "type": "Website", "title": "IBA", "url": "https://iba-world.com/paradise/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/paradise/data.json" }
+}

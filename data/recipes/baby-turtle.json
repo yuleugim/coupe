@@ -1,0 +1,27 @@
+{
+  "name": "Baby Turtle",
+  "description": "A tequila cocktail recipe that combines reposado tequila, Campari, grapefruit and lime juice, cinnamon syrup and saline.",
+  "ingredients": [
+    { "name": "Tequila Reposado", "amount": 60, "unit": "ml", "note": "preferably Tequila Ocho" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Egg White", "amount": 22.5, "unit": "ml" },
+    { "name": "Grapefruit juice", "amount": 15, "unit": "ml" },
+    { "name": "Cinnamon syrup", "amount": 15, "unit": "ml" },
+    { "name": "Campari", "amount": 7.5, "unit": "ml" },
+    { "name": "Saline solution", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all of the ingredients to a shaker and dry-shake (without ice) to combine.",
+    "Add ice to the shaker and shake until chilled.",
+    "Double-strain into a double Old-Fashioned glass over ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "grated cinnamon",
+  "tastingNotes": ["Citrusy", "Bitter"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/baby-turtle/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/baby-turtle/data.json" }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Kahuna's Atoll",
+  "description": "A bourbon and sweet vermouth cocktail with pineapple, grenadine, passion fruit, and lime, described as a Manhattan crossed with Kahiki's Port Light. Bourbon and passion fruit aromas lead into berry, lime, and pineapple notes.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 1.25, "unit": "oz", "note": "Old Grand Dad Bonded" },
+    { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Grenadine Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Whip shake all ingredients with crushed ice.",
+    "Pour into a Collins glass.",
+    "Garnish with two pineapple wedges and two pineapple leaves, or a paper umbrella."
+  ],
+  "glass": "Tiki",
+  "ice": "crushed",
+  "garnish": "Two pineapple wedges and two pineapple leaves; a paper umbrella is noted as an alternative.",
+  "tastingNotes": ["Sweet", "Fruity", "Citrusy"],
+  "tags": ["Tiki"],
+  "attributions": [
+    { "role": "Created by", "name": "Jeff Zillman" },
+    { "role": "Bar", "name": "Anvil" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/11/kahunas-atoll.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kahunas-atoll/data.json" }
+}

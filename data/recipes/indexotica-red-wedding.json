@@ -1,0 +1,27 @@
+{
+  "name": "Red Wedding",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Hibiscus tea", "amount": 1, "unit": "oz" },
+    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 0.5, "unit": "oz" },
+    { "name": "Mezcal", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds, orchid, and cherry",
+  "attributions": [
+    { "role": "Created by", "name": "Jen Akin" },
+    { "role": "Bar", "name": "Rumba", "location": "Seattle, WA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 253" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/red-wedding.json", "generatedSteps": true }
+}

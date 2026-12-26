@@ -1,0 +1,24 @@
+{
+  "name": "Rum Hot Toddy",
+  "ingredients": [
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 1, "unit": "whole" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Tea", "variant": "black tea", "amount": 4.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build all ingredients in a warmed Irish coffee glass.",
+    "Stir to combine.",
+    "Garnish with expressed lemon oil and a clove-studded lemon peel."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil and clove-studded lemon peel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=DJtBN6yBnsA&t=195s" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=W50W19vwjmk&t=379s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/rum-hot-toddy.json" }
+}

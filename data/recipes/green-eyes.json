@@ -1,0 +1,24 @@
+{
+  "name": "Green Eyes",
+  "description": "Chartreuse ups the herbacousness of this gin cocktail from bartender Andrew Volk. Read more about Portland Hunt & Alpine in our feature on Portland, Maine.",
+  "ingredients": [
+    { "name": "Gin", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Green Chartreuse", "amount": 22.5, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Egg White", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry-shake all ingredients without ice to combine, then add ice and shake again until chilled and foamy.",
+    "Double-strain into a chilled glass with fresh ice; garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "Cherry and slice of lime",
+  "tastingNotes": ["Herbal", "Citrusy"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/green-eyes-gin-cocktail/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/green-eyes/data.json" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Hurricane",
+  "description": "A surprisingly simple and unique tiki drink that’s long been misunderstood",
+  "ingredients": [
+    { "name": "Dark Rum", "amount": 120, "unit": "ml" },
+    { "name": "Passionfruit syrup", "amount": 60, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 60, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice and shake vigorously",
+    "Pour into a tall chilled glass full of crushed ice and garnish"
+  ],
+  "glass": "Hurricane",
+  "ice": "crushed",
+  "tags": ["Summer"],
+  "references": [
+    { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/hurricane-cocktail-recipe" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hurricane/data.json" }
+}

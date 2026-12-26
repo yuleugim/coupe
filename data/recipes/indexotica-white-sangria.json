@@ -1,0 +1,25 @@
+{
+  "name": "White Sangria",
+  "ingredients": [
+    { "name": "Peach", "amount": 0.5, "unit": "slice", "note": "Sliced" },
+    { "name": "Lemon", "amount": 0.5, "unit": "slice", "note": "Sliced" },
+    { "name": "Strawberry", "amount": 5, "unit": "slice", "note": "Sliced" },
+    { "name": "Simple Syrup", "amount": 3, "unit": "oz", "note": "60 brix" },
+    { "name": "Lemon juice", "amount": 4, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 4, "unit": "oz" },
+    { "name": "Fino", "variant": "Valdespino \"Ynocente\" Fino Sherry", "amount": 6, "unit": "oz" },
+    { "name": "White wine", "variant": "Dry white wine", "amount": 1, "unit": "bottle" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine the sliced fruit, simple syrup, lemon juice, apricot liqueur, fino sherry, and dry white wine in a pitcher or punch bowl.",
+    "Serve over ice cubes.",
+    "Optionally top each glass with a splash of seltzer."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=mAxJU3qd8OE&t=343s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/white-sangria.json" }
+}

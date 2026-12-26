@@ -1,0 +1,27 @@
+{
+  "name": "Something Tequila",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Tequila", "variant": "Tequila añejo", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint, citrus wedges or wheels, flowers, and swizzle sticks",
+  "attributions": [
+    { "role": "Created by", "name": "John Bernard" },
+    { "role": "Bar", "name": "Porco Lounge & Tiki Room", "location": "Cleveland, OH" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 112" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/something-tequila.json", "generatedSteps": true }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Barrel-Aged Caipirinha",
+  "ingredients": [
+    { "name": "Lime", "amount": 0.5, "unit": "slice", "note": "Sliced" },
+    { "name": "Sugar", "variant": "cane sugar", "amount": 1, "unit": "tbsp" },
+    { "name": "Cachaça", "variant": "Novo Fogo Gold", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Muddle lime and cane sugar in an old fashioned glass.",
+    "Fill the glass with crushed ice.",
+    "Add cachaça and stir well.",
+    "Top with more crushed ice and garnish with a lime wedge."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wedge",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=i1UHUyWerhg&t=330s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/barrel-aged-caipirinha.json" }
+}

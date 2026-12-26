@@ -1,0 +1,21 @@
+{
+  "name": "Real Charmer’s Daiquiri",
+  "description": "The nuclear Daiquiri cocktail recipe served at Los Angeles bar Real Charmer combines rum, green Chartreuse, coconut syrup and lime juice.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut Syrup", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all ingredients in a shaker and hard shake with ice.",
+    "Double-strain into Nick and Nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "tastingNotes": ["Citrusy"],
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/real-charmers-daiquiri/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/real-charmers-daiquiri/data.json" }
+}

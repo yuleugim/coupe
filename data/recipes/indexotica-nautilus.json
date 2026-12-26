@@ -1,0 +1,27 @@
+{
+  "name": "Nautilus",
+  "ingredients": [
+    { "name": "Lemongrass extract", "variant": "Terra Spice Lemongrass Extract", "amount": 0.5, "unit": "dash" },
+    { "name": "Celery bitters", "variant": "Scrappy's Celery Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc 100", "amount": 0.5, "unit": "oz" },
+    { "name": "Shochu", "variant": "Kintaro Baisen Mugi Shochu", "amount": 1.5, "unit": "oz", "aliases": ["barley shochu"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Shannon Tebay" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 202" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/nautilus.json", "generatedSteps": true }
+}

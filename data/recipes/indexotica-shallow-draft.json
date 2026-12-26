@@ -1,0 +1,24 @@
+{
+  "name": "Shallow Draft",
+  "ingredients": [
+    { "name": "Falernum", "variant": "Anders x Portland Syrups Falernum", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Beer", "variant": "Spotted Cow Farmhouse Ale", "amount": 6, "unit": "oz", "note": "6 to 8; To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Build the falernum and lemon juice in a highball glass with ice.",
+    "Top with beer.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=gu5hZ5Rb8nc&t=636s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/shallow-draft.json" }
+}

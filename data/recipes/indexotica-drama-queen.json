@@ -1,0 +1,30 @@
+{
+  "name": "Drama Queen",
+  "ingredients": [
+    { "name": "Apple", "variant": "green apple", "amount": 2, "unit": "slice", "note": "Sliced; Muddled" },
+    { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Salers Gentian Apéritif", "amount": 0.5, "unit": "oz", "aliases": ["salers"] },
+    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle the Apple.",
+    "Shake everything except the Sparkling wine with ice.",
+    "Strain into a flute.",
+    "Top with the Sparkling wine."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Al Sotack" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 180" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/drama-queen.json", "generatedSteps": true }
+}

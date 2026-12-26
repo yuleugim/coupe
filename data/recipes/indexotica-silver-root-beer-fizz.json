@@ -1,0 +1,26 @@
+{
+  "name": "Silver Root Beer Fizz",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Blended lightly aged rum (Barbados)", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "oz" },
+    { "name": "Root beer", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Root beer with ice.",
+    "Strain into a highball glass.",
+    "Top with the Root beer."
+  ],
+  "glass": "Highball",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Jim Meehan" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=laOctsP6v4U" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/silver-root-beer-fizz.json", "generatedSteps": true }
+}

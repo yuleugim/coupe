@@ -1,0 +1,24 @@
+{
+  "name": "Monte Mule Recipe",
+  "description": "The classic Moscow Mule recipe gets an Italian twist via the addition of Amaro Montenegro.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 30, "unit": "ml" },
+    { "name": "Amaro Montenegro", "amount": 30, "unit": "ml" },
+    { "name": "Ginger beer", "amount": 30, "unit": "ml" },
+    { "name": "Lime juice", "amount": 15, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add the ingredients to a rocks glass, then add crushed ice.",
+    "Stir to chill.",
+    "Garnish."
+  ],
+  "glass": "Lowball",
+  "ice": "crushed",
+  "garnish": "mint sprig",
+  "tags": ["Mule"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/monte-mule-recipe/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/monte-mule-recipe/data.json" }
+}

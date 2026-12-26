@@ -1,0 +1,24 @@
+{
+  "name": "Fancy Free",
+  "description": "The Fancy Free is a variation on the Old-Fashioned. This cocktail recipe combines bourbon whiskey, maraschino liqueur and bitters.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 2, "unit": "oz", "note": "preferably Elijah Craig Small Batch or Old Forester" },
+    { "name": "Maraschino", "amount": 0.5, "unit": "oz", "note": "preferably Caffo" },
+    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Combine all ingredients in a mixing glass.",
+    "Stir with ice until chilled.",
+    "Strain into a chilled double rocks glass over a big cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "orange twist",
+  "references": [
+    { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/fancy-free/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fancy-free/data.json" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Burning Times",
+  "description": "The Burning Times is a gin cocktail created by Chris Amirault in 2010, inspired by the Ott's Special and named for Stregheria and Salem. It combines gin, Strega, Fernet Branca, and aromatic bitters, yielding lemon, vanilla, star anise, licorice, and minty notes with a honey-vanilla finish.",
+  "ingredients": [
+    { "name": "Gin", "amount": 2, "unit": "oz" },
+    { "name": "Strega", "amount": 0.75, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.25, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "variant": "Boker's bitters", "amount": 2, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir the ingredients with ice.",
+    "Strain into a coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Nick and Nora",
+  "garnish": "Lemon twist",
+  "tastingNotes": ["Herbal", "Bitter", "Citrusy"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Chris Amirault" }
+  ],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/10/burning-times.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/burning-times/data.json" }
+}

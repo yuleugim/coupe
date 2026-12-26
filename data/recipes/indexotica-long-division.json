@@ -1,0 +1,29 @@
+{
+  "name": "Long Division",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 0.25, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.25, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Highland Park 12 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 2 Year Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Tonic", "sourceName": "Tonic water", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Tonic with ice.",
+    "Strain into a lowball glass over one large ice cube.",
+    "Top with the Tonic."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Jon Feuersanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 185" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/long-division.json", "generatedSteps": true }
+}

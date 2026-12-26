@@ -1,0 +1,22 @@
+{
+  "name": "Mango Mule",
+  "ingredients": [
+    { "name": "Ginger beer", "amount": 45, "unit": "ml" },
+    { "name": "Cucumber", "amount": 5, "unit": "slices" },
+    { "name": "Honey Syrup", "amount": 30, "unit": "ml" },
+    { "name": "Mango puree", "amount": 45, "unit": "ml" },
+    { "name": "Lime juice", "amount": 45, "unit": "ml" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle cucumber and honey syrup in the bottom of a cocktail shaker. Add the mango puree and lime juice and shake with ice vigorously. Strain into a copper mug. Top with ginger beer and stir."
+  ],
+  "glass": "Julep",
+  "ice": "cubes",
+  "garnish": "Lime slices",
+  "tags": ["Virgin", "Mule"],
+  "references": [
+    { "type": "Website", "title": "againstallgrain.com", "url": "http://againstallgrain.com/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mango-mule/data.json" }
+}

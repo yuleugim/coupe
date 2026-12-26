@@ -1,0 +1,24 @@
+{
+  "name": "APB Melrose Gin & Tonic",
+  "description": "This mesmerizingly azure-topped gin and tonic from Los Angeles' APB (A Plant Bar) Melrose draws inspiration from the state of California. Drink creator Julian Cox selected the Golden State's Gray Whale gin for its Californian ingredients, such as citrus and sea kelp. But he says that a botanical forward new Western gin can also be used in its place. \"The cocktail takes you on a journey of floral and citrus flavors,\" Cox says. \"It starts with a light and effervescent quality that lingers through the finish.\"",
+  "ingredients": [
+    { "name": "Gin", "amount": 30, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lime juice", "amount": 30, "unit": "ml" },
+    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Tonic", "amount": 45, "unit": "ml" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Add the first 4 ingredients to a shaker with ice. Shake until chilled, then strain into a glass over fresh ice. Add the tonic, top with pebble ice, then drizzle the blue Chareau on top. Garnish.",
+    "Blue ChareauAnd 1/8 tsp. of blue spirulina to 1/2 cup Chareau and whisk. Will keep in the refrigerator for 2 weeks."
+  ],
+  "glass": "Highball",
+  "ice": "crushed",
+  "garnish": "Thin lemon wheel; viola flowers (optional)",
+  "tastingNotes": ["Bitter"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/gin-and-tonic-from-apb-melrose/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apb-melrose-gin-tonic/data.json" }
+}

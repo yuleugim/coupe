@@ -1,0 +1,29 @@
+{
+  "name": "When the Levee Breaks",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Fassionola", "amount": 1.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Hampden Estate Rum Fire", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 8 Year", "amount": 1.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Maggie's Farm White Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "oz", "note": "Floated on top", "aliases": ["fernet-branca"] }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Fernet Branca with ice.",
+    "Strain into a hurricane glass over crushed ice.",
+    "Float the Fernet Branca on top."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprigs, orange slice, cherry, and out-turned paper umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Maxwell" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Minimalist Tiki", "detail": "page 270" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/when-the-levee-breaks.json", "generatedSteps": true }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Tea in the Sahara",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "disc", "note": "Disc" },
+    { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Strega", "amount": 1, "unit": "tsp" },
+    { "name": "Blended Scotch Whisky", "variant": "Famous Grouse", "amount": 2, "unit": "oz", "note": "Infused with coconut green tea" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "attributions": [
+    { "role": "Created by", "name": "Brian Miller" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 208" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/09_Whiskey Stirred/tea-in-the-sahara.json", "generatedSteps": true }
+}

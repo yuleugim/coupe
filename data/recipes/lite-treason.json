@@ -1,0 +1,25 @@
+{
+  "name": "Lite Treason",
+  "description": "In this twist on the White Russian, Kask bar manager Beau Burtnick plays off coffee’s chocolatey, earthy notes with the addition of amaro and a mezcal-infused whipped cream.",
+  "ingredients": [
+    { "name": "Vodka", "amount": 45, "unit": "ml" },
+    { "name": "Coffee liqueur", "amount": 15, "unit": "ml" },
+    { "name": "Cynar", "amount": 15, "unit": "ml" },
+    { "name": "Cream", "amount": 1, "unit": "part", "note": "Make Cream Infused with Mezcal" },
+    { "name": "Simple Syrup", "amount": 15, "unit": "ml", "optional": true, "note": "Add to taste" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "In a mixing glass, combine the vodka, coffee liqueur and amaro.",
+    "Stir with ice and strain into a rocks glass with one large ice cube, then top with the whipped cream. Garnish.",
+    "Mezcal Whipped Cream: Whip ½ cup of heavy cream with ½ oz. of mezcal until thick, then add rich simple syrup [2:1] to taste."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Grated coffee bean",
+  "tastingNotes": ["Coffee", "Smoky"],
+  "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/white-russian-riff-lite-treason/" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lite-treason/data.json" }
+}

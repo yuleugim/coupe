@@ -1,0 +1,21 @@
+{
+  "name": "Room Key",
+  "description": "It’s basically a Skeleton Key with white rum instead of whiskey.",
+  "ingredients": [
+    { "name": "Light Rum", "amount": 45, "unit": "ml" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 15, "unit": "ml" },
+    { "name": "Ginger syrup", "amount": 22.5, "unit": "ml" },
+    { "name": "Angostura aromatic bitters", "amount": 8, "unit": "dash" },
+    { "name": "Club soda", "amount": 1, "unit": "topup" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake on ice and pour into a Collins glass over ice. Top with Mineral Water and then add all the angostura dashes to the top. Serve with a straw."
+  ],
+  "glass": "Highball",
+  "ice": "cubes",
+  "tastingNotes": ["Citrusy"],
+  "tags": ["Refreshing"],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/room-key/data.json" }
+}

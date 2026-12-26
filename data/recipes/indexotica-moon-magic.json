@@ -1,0 +1,27 @@
+{
+  "name": "Moon Magic",
+  "ingredients": [
+    { "name": "Birch extract", "variant": "Terra Spice Birch Extract", "amount": 1, "unit": "drop" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Verjus", "variant": "Fusion Verjus Blanc", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum JM VSOP", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineau des Charentes", "variant": "Park Pineau des Charentes", "amount": 1.5, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Cava", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a wine glass over ice."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "1 edible flower",
+  "attributions": [
+    { "role": "Created by", "name": "Alex Jump" },
+    { "role": "Created by", "name": "Alex Day" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 185" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/moon-magic.json", "generatedSteps": true }
+}

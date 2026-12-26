@@ -1,0 +1,26 @@
+{
+  "name": "Alchemystique",
+  "description": "Created by Simon Difford in March 2024 at The Clocktower in Rye, England, this stirred cocktail pairs blended Scotch with licorice-forward amaro and nutty coconut water. Expressed orange zest adds a bright citrus aroma.",
+  "ingredients": [
+    { "name": "Blended Scotch Whisky", "amount": 45, "unit": "ml" },
+    { "name": "Amaro Lucano", "amount": 30, "unit": "ml" },
+    { "name": "Coconut water", "amount": 30, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Pre-chill an Old Fashioned glass and fill it with ice, preferably a large cube or a chunk of block ice.",
+    "Stir the Scotch whisky, amaro, and coconut water with ice.",
+    "Strain into the prepared glass.",
+    "Express an orange zest twist over the drink and discard it. Garnish with dried coconut slices, preferably toasted."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "garnish": "Dried coconut slices, preferably toasted; express an orange zest twist over the drink and discard it.",
+  "tastingNotes": ["Bitter", "Herbal", "Nutty", "Citrusy", "Sweet"],
+  "tags": ["Complex"],
+  "attributions": [
+    { "role": "Created by", "name": "Simon Difford" },
+    { "role": "Bar", "name": "The Clocktower, Rye" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/alchemystique/data.json" }
+}

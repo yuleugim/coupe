@@ -1,0 +1,26 @@
+{
+  "name": "Chartreuse swizzle",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "smugglers-cove", "detail": "page 120" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=qGH2Rv9FuHE" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=NkFmoezXbII" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=QEuxGvLblXw" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/chartreuse-swizzle.json", "generatedSteps": true }
+}

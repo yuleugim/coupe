@@ -1,0 +1,27 @@
+{
+  "name": "Her Name Is Joy",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 1, "unit": "tsp" },
+    { "name": "Bénédictine", "amount": 1, "unit": "tsp" },
+    { "name": "Oloroso", "variant": "Lustau Oloroso Sherry", "amount": 0.25, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Highland Park 12 Year", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 21", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Orange twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Sam Penton" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 233" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/her-name-is-joy.json", "generatedSteps": true }
+}

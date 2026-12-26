@@ -1,0 +1,29 @@
+{
+  "name": "Bum Leg",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 1, "unit": "oz" },
+    { "name": "Oloroso", "variant": "Lustau Oloroso Sherry", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "Plantation Barbados 5 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a tiki mug with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated lime zest and nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Adam Griggs" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 275" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bum-leg.json", "generatedSteps": true }
+}

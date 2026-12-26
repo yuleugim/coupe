@@ -1,0 +1,21 @@
+{
+  "name": "Step Into Liquid",
+  "description": "Two Wednesdays ago, I returned the online recipe flashcards for the Liholiho Yacht Club in San Francisco that I utilized for the Pineapple Dance, and I landed on the Step into Liquid. As for a time estimate, I was able to spot the drink on a 2019 menu on Yelp, and it was perhaps named after the 2003 surfing documentary. While I have had other pineapple rum-Campari drinks in the Negroni ballpark, like the Pineapple Kingston Negroni, Best Fronds, and Jungle Boulevard, they all called for regular sweet vermouth instead of Punt e Mes. Once prepared, the Step into Liquid offered up orange, dark rum, pineapple, and herbal aromas to the nose. Next, grape and caramel notes on the sip gave way to rum, pineapple, bitter orange, and herbal flavors on the swallow.",
+  "ingredients": [
+    { "name": "Pineapple Rum", "amount": 45, "unit": "ml" },
+    { "name": "Campari", "amount": 30, "unit": "ml" },
+    { "name": "Punt e Mes", "amount": 22.5, "unit": "ml" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir with ice, strain into an old fashioned glass with a large ice cube, and garnish with orange oil from a twist."
+  ],
+  "glass": "Lowball",
+  "ice": "large",
+  "tastingNotes": ["Tropical", "Bitter", "Herbal"],
+  "tags": ["Aperitivo"],
+  "references": [
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2025/07/step-into-liquid.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/step-into-liquid/data.json" }
+}

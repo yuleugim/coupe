@@ -1,0 +1,25 @@
+{
+  "name": "Conference Cocktail",
+  "description": "Tiki was jealous of the Old Fashioned build, and the Conference cocktail was born. From Brian Miller at Death & Co.",
+  "ingredients": [
+    { "name": "Bourbon Whiskey", "amount": 15, "unit": "ml" },
+    { "name": "Brandy", "amount": 15, "unit": "ml" },
+    { "name": "Rye whiskey", "amount": 15, "unit": "ml" },
+    { "name": "Apple Brandy", "amount": 15, "unit": "ml" },
+    { "name": "Demerara Syrup", "amount": 1, "unit": "barspoon" },
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Mole Bitters", "amount": 1, "unit": "dash" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Add all ingredients to a mixing glass with ice",
+    "Stir 20 seconds and strain into a chilled rocks glass with ice."
+  ],
+  "glass": "Lowball",
+  "ice": "cubes",
+  "garnish": "orange twist",
+  "references": [
+    { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/conference-cocktail" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/conference-cocktail/data.json" }
+}
