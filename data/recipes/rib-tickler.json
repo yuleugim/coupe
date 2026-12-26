@@ -6,7 +6,7 @@
     { "name": "Gentian Liqueur", "variant": "Suze", "amount": 22.5, "unit": "ml" },
     { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/st-germain-white-negroni-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rib-tickler/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rib-tickler/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

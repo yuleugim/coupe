@@ -6,7 +6,7 @@
     { "name": "Fino", "amount": 1, "unit": "oz", "note": "such as Valdespino Inocente" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/second-serve/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-serve/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-serve/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

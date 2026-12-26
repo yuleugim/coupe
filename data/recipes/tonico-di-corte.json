@@ -5,7 +5,7 @@
     { "name": "Gin", "amount": 60, "unit": "ml" },
     { "name": "Tonic", "amount": 45, "unit": "ml" },
     { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 15, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/tonico-di-corte" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tonico-di-corte/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tonico-di-corte/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

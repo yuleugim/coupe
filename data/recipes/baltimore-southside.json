@@ -6,7 +6,7 @@
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Mint", "amount": 6, "unit": "leaves" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/aaron-josephs-southside/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/baltimore-southside/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/baltimore-southside/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

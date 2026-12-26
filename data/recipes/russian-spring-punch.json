@@ -6,7 +6,7 @@
     { "name": "Lemon juice", "amount": 25, "unit": "ml" },
     { "name": "Crème de cassis", "amount": 15, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 10, "unit": "ml" },
-    { "name": "Champagne", "amount": 1, "unit": "topup" }
+    { "name": "Champagne", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/russian-spring-punch/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/russian-spring-punch/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/russian-spring-punch/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

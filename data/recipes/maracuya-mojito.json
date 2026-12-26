@@ -6,7 +6,7 @@
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Passionfruit syrup", "amount": 30, "unit": "ml" },
     { "name": "Mint", "amount": 4, "unit": "leaves" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [

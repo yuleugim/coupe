@@ -5,7 +5,7 @@
     { "name": "Grand Marnier", "amount": 45, "unit": "ml" },
     { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 1, "unit": "barspoon" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Stir",
   "steps": [
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "cocktailsdistilled.com", "url": "https://cocktailsdistilled.com/recipe/grand-collins/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grand-collins/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grand-collins/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

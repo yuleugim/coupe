@@ -1,6 +1,6 @@
 # Recipe data
 
-Coupe has 3,182 recipes and 732 ingredients. They started as a copy of two open collections in December 2026: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,382 from [Indexotica](https://github.com/sboudrias/cocktails). Coupe now keeps its own version. Changes in the collections never arrive by themselves; see [Changes in the sources](#changes-in-the-sources).
+Coupe has 3,182 recipes and 733 ingredients. They started as a copy of two open collections in December 2026: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,382 from [Indexotica](https://github.com/sboudrias/cocktails). Coupe now keeps its own version. Changes in the collections never arrive by themselves; see [Changes in the sources](#changes-in-the-sources).
 
 ## Files
 
@@ -74,7 +74,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `name` | Written as in `data/ingredients.json` |
 | `variant` | The [type or brand](#ingredients) this recipe asks for. Shown as "Recipe specifies Cointreau" |
 | `sourceName` | What the source calls it, when that is only another name for the same product. Not shown |
-| `amount`, `unit` | Both, or neither when the recipe gives no amount |
+| `amount`, `unit` | Both, or neither when the recipe gives no amount. Soda that fills up the glass has none, and the `note` "To top" |
 | `optional` | `true` when the drink works without it |
 | `note` | Shown with the ingredient, such as "Muddled" |
 | `substitutes` | What else works in this recipe |

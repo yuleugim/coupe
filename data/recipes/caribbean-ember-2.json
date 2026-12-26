@@ -9,7 +9,7 @@
     { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
     { "name": "Maple syrup", "amount": 7.5, "unit": "ml" },
     { "name": "Angostura aromatic bitters", "amount": 5, "unit": "dash" },
-    { "name": "Ginger beer", "amount": 1, "unit": "topup" }
+    { "name": "Ginger beer", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/caribbean-ember" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/caribbean-ember-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/caribbean-ember-2/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

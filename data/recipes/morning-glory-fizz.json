@@ -9,7 +9,7 @@
     { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Absinthe", "amount": 1, "unit": "barspoon" },
     { "name": "Egg White", "amount": 1, "unit": "whole" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/morning-glory/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/morning-glory-fizz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/morning-glory-fizz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -6,7 +6,7 @@
     { "name": "Aperol", "amount": 202.5, "unit": "ml" },
     { "name": "Sweet Vermouth", "amount": 202.5, "unit": "ml" },
     { "name": "Orange bitters", "amount": 0.25, "unit": "barspoon" },
-    { "name": "Tonic", "amount": 1, "unit": "topup", "note": "to serve" }
+    { "name": "Tonic", "note": "To top, when serving" }
   ],
   "method": "Build",
   "steps": [
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/tequila-spritz-a-freezer-door-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-spritz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-spritz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -9,7 +9,7 @@
     { "name": "Cucumber", "amount": 3, "unit": "slice" },
     { "name": "Grapefruit", "amount": 3, "unit": "peel" },
     { "name": "Orange", "amount": 3, "unit": "peel" },
-    { "name": "Bitter soda", "variant": "Sanbitter", "amount": 1, "unit": "topup" }
+    { "name": "Bitter soda", "variant": "Sanbitter", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gunshop-fizz/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gunshop-fizz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gunshop-fizz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -10,7 +10,7 @@
     { "name": "Egg White", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.35, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.35, "unit": "oz" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/trasatlantico-fizz-from-floreria-atlantico/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trasatlantico-fizz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trasatlantico-fizz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

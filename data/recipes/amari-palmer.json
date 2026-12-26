@@ -7,7 +7,7 @@
     { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 1, "unit": "oz" },
     { "name": "Demerara Syrup", "amount": 0.75, "unit": "oz", "note": "2:1" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Stir",
   "steps": [
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/amari-palmer-amaro-highball/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amari-palmer/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amari-palmer/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

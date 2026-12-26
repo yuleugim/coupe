@@ -110,7 +110,8 @@ describe("every recipe", () => {
 
   it("shows its own amounts by default", () => {
     for (const item of cocktails.flatMap((recipe) => recipe.ingredients)) {
-      const written = item.amount === null ? "Amount not specified" : `${item.amount} ${unitFor(item.amount, item.unit!)}`;
+      const missing = item.note ? "" : "Amount not specified";
+      const written = item.amount === null ? missing : `${item.amount} ${unitFor(item.amount, item.unit!)}`;
       expect(showMeasures(item, "original")).toEqual({ amount: written, note: item.note });
     }
   });

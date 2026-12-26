@@ -5,7 +5,7 @@
     { "name": "Lemon juice", "amount": 30, "unit": "ml" },
     { "name": "Passionfruit syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" },
+    { "name": "Club soda", "note": "To top" },
     { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
   ],
   "method": "Shake",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/na-hurricane" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/non-alc-hurricane/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/non-alc-hurricane/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

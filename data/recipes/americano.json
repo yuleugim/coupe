@@ -4,7 +4,7 @@
   "ingredients": [
     { "name": "Campari", "amount": 30, "unit": "ml" },
     { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "A splash" }
   ],
   "method": "Build",
   "steps": [

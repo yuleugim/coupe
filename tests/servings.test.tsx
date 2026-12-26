@@ -51,7 +51,7 @@ describe("scaling amounts", () => {
     [1, "whole", 1, 3, "3 whole"], [6, "whole", 12, 1, "about half"], [25, "whole", 6, 1, "4 whole"],
     [8, "whole", 6, 1, "1 to 2 whole"], [4, "leaves", 6, 1, "less than 1 leaf"],
     [0.25, "whole", 1, 2, "0.5 whole"], [1, "1", 1, 2, "2"],
-    [0.5, "tsp", 12, 1, "less than 0.125 tsp"], [1, "topup", 1, 4, "1 topup each"],
+    [0.5, "tsp", 12, 1, "less than 0.125 tsp"], [1, "splash", 1, 4, "1 splash each"],
   ])("shows %s %s for %s servings, made for %s, as %s", (amount, unit, from, to, shown) => {
     expect(show(ingredient(amount, unit), from, to).amount).toBe(shown);
   });

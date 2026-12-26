@@ -5,7 +5,7 @@
     { "name": "Vermouth Bianco", "amount": 1, "unit": "oz" },
     { "name": "Gentian Liqueur", "variant": "Suze", "amount": 1, "unit": "oz" },
     { "name": "Mezcal", "amount": 0.5, "unit": "oz", "note": "preferably Del Maguey Vida" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/fumata-bianca/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fumata-bianca/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fumata-bianca/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

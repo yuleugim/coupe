@@ -7,7 +7,7 @@
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz", "note": "freshly squeezed" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz", "note": "freshly squeezed" },
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/nz-sauvignon-blanc-punch/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sauvignon-blanc-punch/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sauvignon-blanc-punch/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

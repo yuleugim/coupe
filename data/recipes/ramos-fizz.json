@@ -9,7 +9,7 @@
     { "name": "Cream", "amount": 45, "unit": "ml" },
     { "name": "Egg White", "amount": 15, "unit": "ml" },
     { "name": "Orange Flower Water", "amount": 6, "unit": "dashes" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -29,5 +29,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/ramos-fizz/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ramos-fizz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ramos-fizz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

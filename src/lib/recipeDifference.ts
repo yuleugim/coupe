@@ -49,7 +49,7 @@ const mlPerUnit: Record<string, number> = {
   ml: 1, cl: 10, oz: 30, cup: 240, tsp: 5, teaspoon: 5, teaspoons: 5, barspoon: 5, barspoons: 5,
   tablespoon: 15, tablespoons: 15, tbsp: 15, dash: 1, dashes: 1, drop: 0.05, drops: 0.05, pinch: 0.2, spray: 0.5,
   sprays: 0.5, rinse: 1, leaf: 0.5, leaves: 0.5, disc: 3, discs: 3, cube: 4, cubes: 4, gram: 1, grams: 1, g: 1,
-  part: 30, parts: 30, topup: 60, sprig: 6, sprigs: 6, wedge: 7, wedges: 7, slice: 6, slices: 6,
+  part: 30, parts: 30, sprig: 6, sprigs: 6, wedge: 7, wedges: 7, slice: 6, slices: 6,
   wheel: 6, wheels: 6, whole: 30, strong: 30, shot: 30, scoop: 15, bottle: 750,
 };
 // Counted in pieces, so their amounts are too rough to compare.

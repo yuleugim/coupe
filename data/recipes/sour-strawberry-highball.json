@@ -4,7 +4,7 @@
   "ingredients": [
     { "name": "Tequila", "amount": 2, "unit": "oz" },
     { "name": "Strawberry shrub syrup", "amount": 1, "unit": "oz" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Stir",
   "steps": [
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/sour-strawberry-highball/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sour-strawberry-highball/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sour-strawberry-highball/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

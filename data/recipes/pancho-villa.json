@@ -7,7 +7,7 @@
     { "name": "Apricot Brandy", "amount": 15, "unit": "ml" },
     { "name": "Cherry liqueur", "variant": "Cherry heering", "amount": 15, "unit": "ml" },
     { "name": "Lime juice", "amount": 7.5, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" },
+    { "name": "Club soda", "note": "To top" },
     { "name": "Pineapple juice", "amount": 22.5, "unit": "ml" }
   ],
   "method": "Shake",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pancho-villa/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pancho-villa/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pancho-villa/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

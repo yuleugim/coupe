@@ -6,7 +6,7 @@
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Ginger syrup", "amount": 15, "unit": "ml" },
     { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/washingtons-mule" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/washingtons-mule/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/washingtons-mule/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

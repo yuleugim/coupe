@@ -6,7 +6,7 @@
     { "name": "Campari", "amount": 15, "unit": "ml" },
     { "name": "Ginger syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "top" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/backsliding-presbyterian/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/backsliding-presbyterian/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/backsliding-presbyterian/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

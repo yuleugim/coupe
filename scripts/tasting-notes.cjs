@@ -140,7 +140,7 @@ const millilitersByUnit = {
   ml: 1, oz: 30, part: 30, parts: 30, shot: 30, cup: 240, bottle: 750,
   tbsp: 15, tablespoon: 15, tablespoons: 15, tsp: 5, teaspoon: 5, barspoon: 5,
   dash: 0.8, dashes: 0.8, drop: 0.05, drops: 0.05, pinch: 0.3, spray: 0.3, rinse: 1.5,
-  topup: 90, top: 90, splash: 10, float: 15, scoop: 50, scoops: 50,
+  splash: 10, float: 15, scoop: 50, scoops: 50,
   g: 1, gram: 1, cube: 4,
   leaves: 1.5, leaf: 1.5, sprig: 6, sprigs: 6, slice: 6, slices: 6, wedge: 7, wedges: 7,
   whole: 10, peel: 1, beans: 0.3

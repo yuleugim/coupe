@@ -5,7 +5,7 @@
     { "name": "Gin", "amount": 60, "unit": "ml" },
     { "name": "Campari", "amount": 15, "unit": "ml" },
     { "name": "Sweet Vermouth", "amount": 15, "unit": "ml" },
-    { "name": "Tonic", "amount": 1, "unit": "topup" }
+    { "name": "Tonic", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
@@ -17,5 +17,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/whitechapel-italian-gt/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whitechapel-gt/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whitechapel-gt/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

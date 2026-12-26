@@ -7,7 +7,7 @@
     { "name": "Pineapple juice", "amount": 60, "unit": "ml" },
     { "name": "Orange juice", "amount": 30, "unit": "ml" },
     { "name": "Cream of Coconut", "amount": 45, "unit": "ml" },
-    { "name": "Tonic", "amount": 1, "unit": "topup" }
+    { "name": "Tonic", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -28,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-motherships-spirit-free-painkiller/?utm_source=Tasting+Notes&utm_campaign=6736e886b0-2024-JAN16-Tasting-Notes&utm_medium=email&utm_term=0_34951449a6-6736e886b0-114967543" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/painkiller-na/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/painkiller-na/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

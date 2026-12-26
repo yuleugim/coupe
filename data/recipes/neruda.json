@@ -5,7 +5,7 @@
     { "name": "Grenadine Syrup", "amount": 30, "unit": "ml" },
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Cinnamon syrup", "amount": 15, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/neruda-a-spirit-free-highball/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/neruda/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/neruda/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

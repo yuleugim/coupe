@@ -9,7 +9,7 @@
     { "name": "Triple Sec", "variant": "Cointreau", "amount": 15, "unit": "ml" },
     { "name": "Lemon juice", "amount": 30, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 20, "unit": "ml" },
-    { "name": "Cola", "amount": 1, "unit": "topup" }
+    { "name": "Cola", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/iba-cocktail/long-island-iced-tea/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/long-island-ice-tea/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/long-island-ice-tea/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

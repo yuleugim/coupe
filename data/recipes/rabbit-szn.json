@@ -6,7 +6,7 @@
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Ginger syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Sweet Vermouth", "amount": 15, "unit": "ml", "note": "preferably Fell to Earth" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rabbit-szn/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rabbit-szn/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rabbit-szn/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -7,7 +7,7 @@
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Cucumber", "amount": 3, "unit": "slice" },
     { "name": "Mint", "amount": 8, "unit": "leaves" },
-    { "name": "Ginger beer", "amount": 1, "unit": "topup" }
+    { "name": "Ginger beer", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/go-to-st-germain-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/go-to/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/go-to/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

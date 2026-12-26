@@ -71,7 +71,7 @@ The control above a recipe sets how many servings the amounts are for, from 1 to
 - Poured amounts use the jigger sizes above. Small ones become teaspoons, and many teaspoons become tablespoons, then cups, or millilitres in metric.
 - Dashes are rounded to halves below 3. Drops, pinches, leaves, eggs, and other pieces stay whole. When a whole number would be far off, both neighbors are shown, such as "1 to 2".
 - What is too little to measure shows as "less than" the smallest measure, and half an egg as "about half".
-- Top-ups, rinses, sprays, and floats are for one glass, so they stay the same and say "each". Missing amounts stay missing.
+- Rinses, sprays, splashes, and floats are for one glass, so they stay the same and say "each". Missing amounts stay missing, and nothing is shown for them when a note such as "To top" explains it.
 - Ranges in notes scale too. Other amounts in notes, and numbered garnishes of a punch, say how many servings they are for. Steps don't change, and a line under them says so when they give amounts.
 - Bar Assistant doesn't say how many servings its recipes make. A recipe that pours more than 600 ml without saying so counts **batches** instead, because "1 serving" would be wrong.
 

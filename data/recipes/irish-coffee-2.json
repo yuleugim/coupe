@@ -7,7 +7,7 @@
     { "name": "Irish whiskey", "amount": 1.5, "unit": "oz", "note": "preferably Tullamore Dew" },
     { "name": "Coffee", "amount": 4, "unit": "oz", "note": "hot" },
     { "name": "Sugar", "amount": 2, "unit": "cube", "note": "or 2 teaspoons sugar" },
-    { "name": "Cream", "amount": 1, "unit": "topup" }
+    { "name": "Cream", "note": "Floated on top" }
   ],
   "method": "Build",
   "steps": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/irish-coffee/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/irish-coffee-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/irish-coffee-2/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

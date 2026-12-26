@@ -6,7 +6,7 @@
     { "name": "Dry Vermouth", "amount": 30, "unit": "ml" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rome-with-a-view/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rome-with-a-view/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rome-with-a-view/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

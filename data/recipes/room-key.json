@@ -7,7 +7,7 @@
     { "name": "Lemon juice", "amount": 15, "unit": "ml" },
     { "name": "Ginger syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Angostura aromatic bitters", "amount": 8, "unit": "dash" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -17,5 +17,6 @@
   "ice": "cubes",
   "tastingNotes": ["Citrusy"],
   "tags": ["Refreshing"],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/room-key/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/room-key/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -5,7 +5,7 @@
     { "name": "White wine", "amount": 2, "unit": "oz", "note": "Pinot Grigio" },
     { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 1, "unit": "oz" },
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
-    { "name": "Grapefruit soda", "amount": 1, "unit": "topup" }
+    { "name": "Grapefruit soda", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/your-mothers-spritz-white-wine-spritzer/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/your-mothers-spritz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/your-mothers-spritz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

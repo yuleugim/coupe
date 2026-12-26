@@ -5,7 +5,7 @@
     { "name": "Irish whiskey", "amount": 1.5, "unit": "oz", "note": "preferably Powers Gold Label Irish Whiskey" },
     { "name": "Simple Syrup", "amount": 1, "unit": "oz" },
     { "name": "Espresso", "amount": 45, "unit": "ml" },
-    { "name": "Cream", "amount": 1, "unit": "topup" }
+    { "name": "Cream", "note": "Floated on top" }
   ],
   "method": "Build",
   "steps": [
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/st-john-frizells-irish-coffee/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/st-john-frizells-irish-coffee/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/st-john-frizells-irish-coffee/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

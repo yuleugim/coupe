@@ -6,7 +6,7 @@
     { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Green Hat" },
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Citrus-Basil Syrup", "amount": 22.5, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/andra-aj-johnsons-gin-rickey/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-rickey/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-rickey/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

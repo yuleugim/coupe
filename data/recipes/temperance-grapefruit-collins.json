@@ -5,7 +5,7 @@
     { "name": "Grapefruit juice", "amount": 60, "unit": "ml" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" }
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "barpretending.com", "url": "https://barpretending.com/spirit-free/temperance-grapefruit-collins" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/temperance-grapefruit-collins/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/temperance-grapefruit-collins/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

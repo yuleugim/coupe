@@ -4,7 +4,7 @@
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
     { "name": "Lime juice", "amount": 15, "unit": "ml" },
-    { "name": "Cola", "amount": 1, "unit": "topup" }
+    { "name": "Cola", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/la-batanga-from-ghost-donkey/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/batanga/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/batanga/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

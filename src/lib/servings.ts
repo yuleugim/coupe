@@ -172,7 +172,7 @@ function scale(ingredient: CocktailIngredient, exact: number, measures: Measures
 }
 
 // Goes in or on each glass, however many there are.
-const perGlass = new Set(["topup", "top", "float", "splash", "rinse", "spray"]);
+const perGlass = new Set(["float", "splash", "rinse", "spray"]);
 
 // Notes such as "or 2 teaspoons sugar" give an amount that isn't scaled.
 const amountInNote = /\d\s*(oz|ml|teaspoons?|tablespoons?)\b|\bhandful\b/i;

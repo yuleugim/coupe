@@ -132,7 +132,8 @@ export function showMeasures(
   measures: Measures,
 ): { amount: string; note: string | null } {
   const { amount, unit, note } = ingredient;
-  if (amount === null) return { amount: "Amount not specified", note };
+  // A note such as "To top" says enough.
+  if (amount === null) return { amount: note ? "" : "Amount not specified", note };
 
   const write = measures === "imperial" ? withFraction : String;
   const conversion = conversionFor(ingredient, measures);

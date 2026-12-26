@@ -4,7 +4,7 @@
   "ingredients": [
     { "name": "Prosecco", "amount": 90, "unit": "ml" },
     { "name": "Campari", "amount": 45, "unit": "ml" },
-    { "name": "Club soda", "amount": 1, "unit": "topup" },
+    { "name": "Club soda", "note": "To top" },
     { "name": "Pineapple juice", "amount": 30, "unit": "ml" }
   ],
   "method": "Build",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/jungle-spritz" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jungle-spritz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jungle-spritz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

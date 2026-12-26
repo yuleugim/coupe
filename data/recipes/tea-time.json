@@ -5,7 +5,7 @@
     { "name": "Tea", "amount": 30, "unit": "ml", "note": "Earl grey" },
     { "name": "Lemon juice", "amount": 30, "unit": "ml" },
     { "name": "Peach syrup", "amount": 30, "unit": "ml" },
-    { "name": "Ginger beer", "amount": 1, "unit": "topup" },
+    { "name": "Ginger beer", "note": "To top" },
     { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
   ],
   "method": "Shake",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/products/tea-time" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tea-time/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tea-time/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
