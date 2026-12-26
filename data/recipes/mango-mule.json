@@ -11,12 +11,13 @@
   "steps": [
     "Muddle cucumber and honey syrup in the bottom of a cocktail shaker. Add the mango puree and lime juice and shake with ice vigorously. Strain into a copper mug. Top with ginger beer and stir."
   ],
-  "glass": "Julep",
+  "glass": "Copper mug",
   "ice": "cubes",
   "garnish": "Lime slices",
   "tags": ["Virgin", "Mule"],
   "references": [
     { "type": "Website", "title": "againstallgrain.com", "url": "http://againstallgrain.com/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mango-mule/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mango-mule/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

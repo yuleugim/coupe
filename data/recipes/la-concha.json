@@ -14,7 +14,7 @@
     "Combine all of the ingredients in shaker with ice, then shake to chill.",
     "Strain over crushed ice in a Collins glass."
   ],
-  "glass": "Lowball",
+  "glass": "Collins",
   "ice": "crushed",
   "garnish": "2 pineapple leaves",
   "tastingNotes": ["Tropical", "Fruity", "Citrusy"],
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/la-concha-tropical-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-concha/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-concha/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

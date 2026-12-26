@@ -15,12 +15,13 @@
     "Fill the glass about halfway with ice, then add the lime juice, chili sauce, soy sauce, and Worcestershire sauce. Stir to combine all of the ingredients.",
     "Slowly pour the beer into the glass. Garnish with lime wedge and serve immediately."
   ],
-  "glass": "Highball",
+  "glass": "Glass mug",
   "ice": "cubes",
   "garnish": "Salt the rim of a chilled beer mug by rubbing it with a lime wedge and dipping rim in the coarse salt. Save the lime wedge to squeeze over and drop into finished drink.",
   "tastingNotes": ["Savory"],
   "references": [
     { "type": "Website", "title": "thespruceeats.com", "url": "https://www.thespruceeats.com/michelada-mexican-beer-cocktail-2342595" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/michelada/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/michelada/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

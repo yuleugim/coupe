@@ -9,12 +9,13 @@
   "steps": [
     "Pour the Fernet Branca into a double old fashioned glass with ice, fill the glass up with Cola. Gently stir."
   ],
-  "glass": "Highball",
+  "glass": "Lowball",
   "ice": "cubes",
   "tastingNotes": ["Bitter", "Herbal", "Sweet"],
   "tags": ["IBA Cocktail", "New Era Drinks", "Fizz"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/fernandito/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fernandito/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fernandito/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

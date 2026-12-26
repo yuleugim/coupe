@@ -13,7 +13,7 @@
     "Shake well with ice",
     "Strain into chilled rocks glass with ice."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Lowball",
   "ice": "cubes",
   "garnish": "Garnish with lemon zest and a maraschino cherry.",
   "tastingNotes": ["Citrusy", "Herbal", "Sweet", "Bitter"],
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/casino/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/casino/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/casino/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -16,12 +16,13 @@
     "Strain over ice into a chilled rocks glass.",
     "Garnish with a slice of cucumber, a piece of candied ginger and dust gently with chili powder."
   ],
-  "glass": "Highball",
+  "glass": "Lowball",
   "ice": "cubes",
   "garnish": "1 slice cucumber, candied ginger and chili powder",
   "tastingNotes": ["Fruity"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mezcal-mule/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mezcal-mule/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mezcal-mule/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

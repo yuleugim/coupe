@@ -15,12 +15,13 @@
     "Double strain into a chilled cocktail glass.",
     "Garnish with an orange twist."
   ],
-  "glass": "Highball",
+  "glass": "Cocktail",
   "garnish": "Orange Twist",
   "tastingNotes": ["Citrusy", "Sweet"],
   "tags": ["Classic", "Refreshing", "Complex"],
   "references": [
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/stork-club" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/stork-club/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/stork-club/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

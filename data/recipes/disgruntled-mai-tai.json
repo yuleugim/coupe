@@ -17,7 +17,7 @@
     "Remove the cap and the top of the paper wrapper on the Underberg bottle and insert it, upside-down, into the crushed ice.",
     "Garnish with a mint sprig, lime wedge, grated nutmeg and a cocktail umbrella."
   ],
-  "glass": "Highball",
+  "glass": "Lowball",
   "ice": "crushed",
   "garnish": "mint sprig, lime wedge, freshly grated nutmeg, cocktail umbrella",
   "tastingNotes": ["Bitter"],
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/disgruntled-mai-tai/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/disgruntled-mai-tai/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/disgruntled-mai-tai/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

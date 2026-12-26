@@ -14,12 +14,13 @@
     "Strain into a chilled rocks glass over a large ice cube.",
     "Garnish with ancho chili powder and a pineapple leaf."
   ],
-  "glass": "Highball",
+  "glass": "Lowball",
   "ice": "large",
   "garnish": "ancho chili powder, pineapple leaf",
   "tastingNotes": ["Smoky"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/im-on-fire/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/im-on-fire/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/im-on-fire/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -11,12 +11,13 @@
   "steps": [
     "Fill a highball glass with ice,then add first three ingredients before topping the drink with ginger beer."
   ],
-  "glass": "Lowball",
+  "glass": "Highball",
   "ice": "cubes",
   "garnish": "Lime zest & Marigold flower",
   "tags": ["Mule"],
   "references": [
     { "type": "Website", "title": "patrontequila.com", "url": "https://www.patrontequila.com/global-en/cocktails/patron-silver/marigold-mule.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/marigold-mule/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/marigold-mule/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

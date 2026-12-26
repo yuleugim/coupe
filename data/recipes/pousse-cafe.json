@@ -13,9 +13,10 @@
   "steps": [
     "In a small decorative flute or Pousse Café glass, build the first five ingredients in order. (The ingredients will naturally layer themselves on top of or right under the previous one, depending on density.)"
   ],
-  "glass": "Shot",
+  "glass": "Champagne",
   "garnish": "Express a lemon twist over the drink and discard.",
   "tastingNotes": ["Sweet"],
   "tags": ["Classic"],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pousse-cafe/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pousse-cafe/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

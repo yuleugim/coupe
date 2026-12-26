@@ -13,12 +13,13 @@
     "NOTE:",
     "Add dilution up to taste, it can be given by water, ice or juices."
   ],
-  "glass": "Hurricane",
+  "glass": "Lowball",
   "ice": "cubes",
   "garnish": "Garnish with orange zest.",
   "tags": ["IBA Cocktail", "The Unforgettables", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/planters-punch/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/planters-punch/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/planters-punch/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -12,12 +12,13 @@
     "Add all ingredients into a shaker with ice.",
     "Shake and strain into a chilled goblet glass."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Goblet",
   "garnish": "Few dashes of Amargo or Angostura bitters on top as an aromatic garnish.",
   "tastingNotes": ["Citrusy"],
   "tags": ["Contemporary Classics", "IBA Cocktail"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/pisco-sour/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pisco-sour/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pisco-sour/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

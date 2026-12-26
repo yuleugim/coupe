@@ -13,11 +13,12 @@
     "Add all ingredients to a highball glass.",
     "Add ice, and top with soda."
   ],
-  "glass": "Lowball",
+  "glass": "Highball",
   "ice": "cubes",
   "tastingNotes": ["Smoky", "Citrusy", "Savory"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ol-poets-smoke/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ol-poets-smoke/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ol-poets-smoke/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

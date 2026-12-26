@@ -12,7 +12,7 @@
     "Add a splash of Soda Water.",
     "Stir gently."
   ],
-  "glass": "Highball",
+  "glass": "Lowball",
   "ice": "cubes",
   "garnish": "Garnish with half orange slice and a lemon zest.",
   "tastingNotes": ["Bitter"],
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/americano/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/americano/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/americano/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

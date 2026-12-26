@@ -14,7 +14,7 @@
     "Dump into a large rocks glass (Culebra uses a 17-ounce one) and top with more pebble ice.",
     "Garnish with a mint bouquet."
   ],
-  "glass": "Highball",
+  "glass": "Lowball",
   "ice": "crushed",
   "garnish": "mint bouquet",
   "tastingNotes": ["Nutty", "Citrusy", "Sweet"],
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pinky-gonzales/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pinky-gonzales/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pinky-gonzales/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

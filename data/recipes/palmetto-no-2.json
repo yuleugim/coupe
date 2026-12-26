@@ -10,10 +10,11 @@
   "steps": [
     "Strain into a coupe."
   ],
-  "glass": "Lowball",
+  "glass": "Coupe",
   "garnish": "Garnish with an orange peel.",
   "references": [
     { "type": "Website", "title": "alpenz.com", "url": "https://alpenz.com/recipe-yubeBzov2U.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/palmetto-no-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/palmetto-no-2/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

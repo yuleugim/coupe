@@ -17,7 +17,7 @@
     "Strain into the prepared glass.",
     "Garnish with microplaned nutmeg."
   ],
-  "glass": "Lowball",
+  "glass": "Wine",
   "ice": "crushed",
   "garnish": "apple slices, microplaned nutmeg",
   "tastingNotes": ["Fruity", "Citrusy", "Spicy", "Herbal"],
@@ -28,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/second-line-season/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-line-season/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/second-line-season/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

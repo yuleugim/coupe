@@ -17,12 +17,13 @@
     "Strain into a Hurricane glass filled with crushed ice.",
     "Garnish with tropical fruit."
   ],
-  "glass": "Tiki",
+  "glass": "Hurricane",
   "ice": "crushed",
   "garnish": "tropical fruit",
   "tastingNotes": ["Fruity"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bahama-mama/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bahama-mama/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bahama-mama/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

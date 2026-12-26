@@ -10,11 +10,12 @@
   "steps": [
     "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into a chilled cocktail glass."
   ],
-  "glass": "Lowball",
+  "glass": "Cocktail",
   "garnish": "Garnish with orange zest, optionally a lemon zest.",
   "tags": ["IBA Cocktail", "The Unforgettables", "Negroni"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/boulevardier/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/boulevardier/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/boulevardier/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -17,7 +17,7 @@
     "Strain into a snifter over crushed ice.",
     "Garnish with a lime boat and an orchid."
   ],
-  "glass": "Wine",
+  "glass": "Snifter",
   "ice": "crushed",
   "garnish": "lime boat, orchid",
   "tastingNotes": ["Citrusy", "Bitter", "Sweet"],
@@ -28,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/yacht-rock/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/yacht-rock/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/yacht-rock/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

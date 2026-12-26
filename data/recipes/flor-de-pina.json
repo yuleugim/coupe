@@ -15,7 +15,7 @@
     "Top with pineapple juice and coconut water, then stir.",
     "Garnish with pineapple leaves and edible flowers."
   ],
-  "glass": "Lowball",
+  "glass": "Collins",
   "ice": "cubes",
   "garnish": "Pineapple leaves and edible flowers",
   "tastingNotes": ["Tropical", "Herbal", "Fruity"],
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/flor-de-pina-guelaguetza-los-angeles/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/flor-de-pina/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/flor-de-pina/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

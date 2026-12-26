@@ -15,12 +15,13 @@
     "Strain into chilled highball glass filled with ice",
     "Top up with Prosecco"
   ],
-  "glass": "Coupe",
+  "glass": "Highball",
   "ice": "cubes",
   "garnish": "Pineapple and Cherry, optional mint sprig for additional aroma.",
   "tags": ["IBA Cocktail", "New Era Drinks", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barracuda/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barracuda/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

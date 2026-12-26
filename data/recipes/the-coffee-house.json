@@ -12,12 +12,13 @@
     "Strain into a rocks glass over a large ice cube.",
     "Garnish with a long orange twist."
   ],
-  "glass": "Glass mug",
+  "glass": "Lowball",
   "ice": "large",
   "garnish": "orange twist",
   "tastingNotes": ["Coffee"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-coffee-house/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-coffee-house/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-coffee-house/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

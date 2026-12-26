@@ -13,11 +13,12 @@
     "Strain into a chilled coupe or cocktail glass.",
     "Garnish with a lemon peel."
   ],
-  "glass": "Wine",
+  "glass": "Coupe",
   "garnish": "lemon peel",
   "tastingNotes": ["Bitter"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/archangel/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/archangel/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/archangel/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
