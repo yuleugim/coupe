@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 252" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 252" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/bumboat.json", "generatedSteps": true }
 }

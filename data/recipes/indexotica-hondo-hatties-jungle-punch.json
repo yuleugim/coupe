@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 311" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 311" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/hondo-hatties-jungle-punch.json", "generatedSteps": true }
 }

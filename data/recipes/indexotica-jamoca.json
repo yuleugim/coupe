@@ -18,7 +18,7 @@
     { "role": "Created by", "name": "Mariano Licudine" }
   ],
   "references": [
-    { "type": "Book", "title": "sippin-safari", "detail": "page 144" }
+    { "type": "Book", "title": "Sippin' Safari", "detail": "page 144" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/jamoca.json", "generatedSteps": true }
 }

@@ -27,7 +27,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 246" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 246" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=X52gqUg_EQE" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/17_Restoration - Mariano Licudine and the Mai-Kai/rum-drum.json", "generatedSteps": true }

@@ -22,7 +22,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 209" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 209" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-0erGDQ0-Sc&t=166s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/hearthside-punch.json", "generatedSteps": true }

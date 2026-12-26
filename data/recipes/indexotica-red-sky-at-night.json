@@ -22,7 +22,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 261" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 261" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=eOysgDe_76U&t=242s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/19_Restoration - Victor Bergeron and Trader Vics/red-sky-at-night.json", "generatedSteps": true }

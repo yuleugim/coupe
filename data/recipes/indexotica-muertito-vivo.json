@@ -17,7 +17,7 @@
   "servedOn": "Over crushed ice",
   "garnish": "2 cinnamon sticks and edible flower",
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 109" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 109" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/muertito-vivo.json", "generatedSteps": true }
 }

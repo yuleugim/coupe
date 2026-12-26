@@ -17,7 +17,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 120" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 120" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=qGH2Rv9FuHE" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=NkFmoezXbII" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=QEuxGvLblXw" }

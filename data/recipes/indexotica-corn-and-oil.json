@@ -16,7 +16,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 180" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 180" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Y2AMcTB_kbY&t=653s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/corn-and-oil.json", "generatedSteps": true }

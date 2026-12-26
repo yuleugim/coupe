@@ -17,7 +17,7 @@
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 101" },
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 101" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dkG-C_AtTVM" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/golden-barnacle.json", "generatedSteps": true }

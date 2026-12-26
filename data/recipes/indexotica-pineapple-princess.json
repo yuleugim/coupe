@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 195" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 195" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=F60vThZDHA4" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pineapple-princess.json", "generatedSteps": true }

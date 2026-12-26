@@ -24,7 +24,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 50" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 50" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aQq0eLv4Emo&t=367s" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=270omsGw3zg&t=281s" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=_Mn0Uwp3prc&t=706s" }

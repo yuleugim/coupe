@@ -22,7 +22,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 226" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 226" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/14_Innovation - Cordials/so-danco-samba.json", "generatedSteps": true }
 }

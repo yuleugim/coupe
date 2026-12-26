@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 313" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 313" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/rumbustion-punch.json", "generatedSteps": true }
 }

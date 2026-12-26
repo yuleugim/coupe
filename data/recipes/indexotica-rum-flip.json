@@ -16,7 +16,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 165" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 165" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/rum-flip.json", "generatedSteps": true }
 }

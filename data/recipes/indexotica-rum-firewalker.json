@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "Devil's Reef", "location": "Tacoma, WA" }
   ],
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 119" },
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 119" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dXH6BOSGioE" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/rum-firewalker.json", "generatedSteps": true }

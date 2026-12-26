@@ -24,7 +24,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 155" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 155" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/swamp-fire.json", "generatedSteps": true }
 }

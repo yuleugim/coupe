@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 87" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 87" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/kingston-zing.json", "generatedSteps": true }
 }

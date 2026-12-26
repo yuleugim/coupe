@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 176" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 176" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YPnIDJNlPlA" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/hibiscus-rum-punch.json", "generatedSteps": true }

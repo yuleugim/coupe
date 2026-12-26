@@ -18,7 +18,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 93" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 93" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-DnpmdGBmgs&t=427s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/mundo-perdido.json", "generatedSteps": true }

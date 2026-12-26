@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 74" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 74" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/silver-lake-smash.json", "generatedSteps": true }
 }

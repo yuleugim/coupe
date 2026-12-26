@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 270" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 270" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/wild-sheep-chase.json", "generatedSteps": true }
 }

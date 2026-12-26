@@ -16,7 +16,7 @@
   "servedOn": "Over crushed ice",
   "garnish": "Mint, orange twist, and flaming lime shell",
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 105" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 105" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/headhunter.json", "generatedSteps": true }
 }

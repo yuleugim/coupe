@@ -23,7 +23,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 145" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 145" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/finkelgrog.json", "generatedSteps": true }
 }

@@ -22,7 +22,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 43" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 43" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=QJTbaGcdCh0" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/special-daiquiri-no-1.json", "generatedSteps": true }

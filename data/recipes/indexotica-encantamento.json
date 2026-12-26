@@ -16,7 +16,7 @@
   "servedOn": "Over crushed ice",
   "garnish": "Dehydrated blood orange wheel and freshly grated lime zest",
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 135" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 135" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/encantamento.json", "generatedSteps": true }
 }

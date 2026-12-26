@@ -25,7 +25,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 239" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 239" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/16_Restoration - Ray Buhen and the Tiki-Ti/rays-mystique.json", "generatedSteps": true }
 }

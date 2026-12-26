@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 204" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/short-change-hero.json", "generatedSteps": true }
 }

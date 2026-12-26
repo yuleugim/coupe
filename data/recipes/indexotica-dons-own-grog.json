@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 40" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 40" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=8ocVfDO-Xfk" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=yML1_7_0Htg&t=139s" }
   ],

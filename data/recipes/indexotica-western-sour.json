@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 177" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 177" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/western-sour.json", "generatedSteps": true }
 }

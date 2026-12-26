@@ -17,7 +17,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 175" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 175" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/batida-de-maracuja-e-coco.json", "generatedSteps": true }
 }

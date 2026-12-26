@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 179" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 179" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=RUE2Rz07qtc" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/royal-hawaiian-mai-tai.json", "generatedSteps": true }

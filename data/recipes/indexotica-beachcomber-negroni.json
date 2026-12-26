@@ -23,7 +23,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 149" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 149" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=goHynJhu_N0&t=163s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/beachcomber-negroni.json", "generatedSteps": true }

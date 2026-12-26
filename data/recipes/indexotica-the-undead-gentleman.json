@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 142" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 142" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-undead-gentleman.json", "generatedSteps": true }
 }

@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 94" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 94" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=V48-T0Hw45g" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/lei-lani-volcano-2-0.json", "generatedSteps": true }

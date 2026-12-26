@@ -16,7 +16,7 @@
   "servedOn": "Over crushed ice",
   "garnish": "Edible flower and dehydrated lime wheel",
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 61" },
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 61" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=B0ngXSHev6E" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/tigershark.json", "generatedSteps": true }

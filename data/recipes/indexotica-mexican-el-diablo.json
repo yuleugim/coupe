@@ -19,7 +19,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 43" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 43" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/mexican-el-diablo.json", "generatedSteps": true }
 }

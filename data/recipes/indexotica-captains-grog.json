@@ -25,7 +25,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 65" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 65" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dUajt7tLq1s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/captains-grog.json", "generatedSteps": true }

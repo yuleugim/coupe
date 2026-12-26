@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
   ],
   "references": [
-    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 273" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 273" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bat-country-cold.json", "generatedSteps": true }
 }

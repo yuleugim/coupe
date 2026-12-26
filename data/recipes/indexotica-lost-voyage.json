@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Foundation Tiki Bar", "location": "Milwaukee, WI" }
   ],
   "references": [
-    { "type": "Book", "title": "easy-tiki", "detail": "page 91" }
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 91" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/lost-voyage.json", "generatedSteps": true }
 }

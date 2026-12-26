@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 77" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 77" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/pina-brava.json", "generatedSteps": true }
 }

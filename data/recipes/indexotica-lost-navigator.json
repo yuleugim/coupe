@@ -22,7 +22,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 161" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 161" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/lost-navigator.json", "generatedSteps": true }
 }

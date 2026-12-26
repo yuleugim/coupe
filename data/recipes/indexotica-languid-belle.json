@@ -26,7 +26,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 202" },
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 202" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8CSun3cBjpk" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/languid-belle.json", "generatedSteps": true }

@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 119" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 119" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/field-of-mars.json", "generatedSteps": true }
 }

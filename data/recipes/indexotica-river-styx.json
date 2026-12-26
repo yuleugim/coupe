@@ -22,7 +22,7 @@
     { "role": "Bar", "name": "The Studio at the Freehand New York", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 118" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 118" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/river-styx.json", "generatedSteps": true }
 }

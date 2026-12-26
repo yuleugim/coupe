@@ -23,7 +23,7 @@
     { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
   ],
   "references": [
-    { "type": "Book", "title": "death-co-welcome-home", "detail": "page 277" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 277" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/little-coconut.json", "generatedSteps": true }
 }

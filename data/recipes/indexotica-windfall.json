@@ -23,7 +23,7 @@
     { "role": "Bar", "name": "Yola Mezcal", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 136" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 136" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/windfall.json", "generatedSteps": true }
 }

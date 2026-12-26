@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 120" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 120" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=gIIod50BWDo&t=269s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/roselita.json", "generatedSteps": true }

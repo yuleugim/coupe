@@ -18,7 +18,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 206" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 206" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/donn-day-afternoon.json", "generatedSteps": true }
 }

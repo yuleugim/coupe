@@ -23,7 +23,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 39" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 39" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/tropical-itch.json", "generatedSteps": true }
 }

@@ -24,7 +24,7 @@
     { "role": "Created by", "name": "Don the Beachcomber" }
   ],
   "references": [
-    { "type": "Book", "title": "sippin-safari", "detail": "page 36" },
+    { "type": "Book", "title": "Sippin' Safari", "detail": "page 36" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=laOctsP6v4U" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/caribbean-punch.json", "generatedSteps": true }

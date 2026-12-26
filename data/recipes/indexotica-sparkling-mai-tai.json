@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 136" },
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 136" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=NtoREIn6mos&t=179s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/sparkling-mai-tai.json", "generatedSteps": true }

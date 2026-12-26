@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "tropical-standard", "detail": "page 160" }
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 160" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/bewitched-blossom.json", "generatedSteps": true }
 }

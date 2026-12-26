@@ -21,7 +21,7 @@
     { "role": "Bar", "name": "Paradise Lounge", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "easy-tiki", "detail": "page 92" },
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 92" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rCAnw7qUz7U" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/improved-bajan-rum-punch.json", "generatedSteps": true }

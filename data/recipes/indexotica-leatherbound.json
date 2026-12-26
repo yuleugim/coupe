@@ -18,7 +18,7 @@
   "servedOn": "Over crushed ice",
   "garnish": "Toasted star anise",
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 113" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 113" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/leatherbound.json", "generatedSteps": true }
 }

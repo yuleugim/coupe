@@ -20,7 +20,7 @@
     { "role": "Bar", "name": "The S.O.S. Tiki Bar", "location": "Decatur, GA" }
   ],
   "references": [
-    { "type": "Book", "title": "tiki-modern-tropical-cocktails", "detail": "page 120" },
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 120" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ce8IHqiUVHU" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/s-o-s-mai-tai.json", "generatedSteps": true }

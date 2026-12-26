@@ -18,7 +18,7 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "smugglers-cove", "detail": "page 174" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/parisian-blonde.json", "generatedSteps": true }
 }
