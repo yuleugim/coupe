@@ -10,9 +10,11 @@
     { "name": "Cognac", "amount": 7.5, "unit": "ml" },
     { "name": "Absinthe", "amount": 7.5, "unit": "ml" }
   ],
-  "method": "Build",
+  "method": "Layer",
   "steps": [
-    "In a small decorative flute or Pousse Café glass, build the first five ingredients in order. (The ingredients will naturally layer themselves on top of or right under the previous one, depending on density.)"
+    "Pour the grenadine into a small flute or pousse café glass.",
+    "Add the other ingredients in the order listed. Pour each one slowly over the back of a spoon, so that it floats on the one below.",
+    "Squeeze a lemon twist over the drink and discard it."
   ],
   "glass": "Champagne",
   "garnish": "Express a lemon twist over the drink and discard.",

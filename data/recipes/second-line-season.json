@@ -8,7 +8,7 @@
     { "name": "Maraschino", "amount": 1, "unit": "barspoon" },
     { "name": "Angostura aromatic bitters", "variant": "Boker's bitters", "amount": 2, "unit": "dash" }
   ],
-  "method": "Layer",
+  "method": "Shake",
   "steps": [
     "Using a lemon wedge, coat the rim of a wine glass.",
     "Using the lemon juice, run a fine layer of sugar on half the rim.",

@@ -5,7 +5,8 @@
     { "name": "Gin", "amount": 1, "unit": "oz" },
     { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.75, "unit": "oz" },
     { "name": "Maraschino", "amount": 0.5, "unit": "oz" },
-    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" }
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Champagne", "note": "Dry, to top" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Source", "title": "Death&Co" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mig-royale/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mig-royale/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

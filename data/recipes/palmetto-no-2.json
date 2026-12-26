@@ -1,13 +1,14 @@
 {
   "name": "Palmetto No. 2",
   "ingredients": [
-    { "name": "Brown Rum", "amount": 30, "unit": "ml" },
-    { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" },
+    { "name": "Brown Rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1.5, "unit": "oz" },
     { "name": "Orange bitters", "amount": 1, "unit": "dash" },
     { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" }
   ],
   "method": "Stir",
   "steps": [
+    "Stir all the ingredients with ice.",
     "Strain into a coupe."
   ],
   "glass": "Coupe",

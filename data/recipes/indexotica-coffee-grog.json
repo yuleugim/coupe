@@ -3,17 +3,22 @@
   "ingredients": [
     { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
     { "name": "Gardenia Mix", "amount": 1, "unit": "tsp" },
-    { "name": "Coffee", "amount": 6, "unit": "oz" },
-    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 1, "unit": "tsp" },
+    { "name": "Orange", "amount": 3, "unit": "peel" },
+    { "name": "Grapefruit", "amount": 1, "unit": "peel" },
+    { "name": "Coffee", "amount": 6, "unit": "oz", "note": "Hot" },
     { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 0.5, "unit": "oz" },
-    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "151-proof Demerara rum", "amount": 0.5, "unit": "oz" },
     { "name": "Nutmeg", "amount": 1, "unit": "pinch" },
     { "name": "Clove", "sourceName": "Cloves", "amount": 1, "unit": "pinch" },
     { "name": "Cinnamon", "amount": 1, "unit": "pinch" }
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a glass mug."
+    "Warm a heatproof glass mug.",
+    "Put the sugar cube, Gardenia Mix, spices, and citrus peels in the mug.",
+    "Pour in the hot coffee and stir until the Gardenia Mix melts.",
+    "Stir in the rums. To serve it flaming, put them in a fireproof ladle instead, light them carefully, and pour them in while they burn. Let the flame go out before drinking.",
+    "Garnish with a cinnamon stick."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
@@ -24,5 +29,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/coffee-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/coffee-grog.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -5,7 +5,8 @@
     { "name": "Pisco", "amount": 1.5, "unit": "oz", "note": "Macchu Pisco" },
     { "name": "Maraschino", "amount": 0.25, "unit": "oz", "note": "Luxardo" },
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
-    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" }
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Champagne", "note": "Dry, to top" }
   ],
   "method": "Shake",
   "steps": [
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Source", "title": "Death&Co" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mucho-picchu/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mucho-picchu/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -10,7 +10,7 @@
     { "name": "Coconut Syrup", "amount": 15, "unit": "ml" },
     { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" },
     { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz", "note": "preferably Pierre Ferrand Dry Curacao" },
-    { "name": "Crème de banane", "amount": 7.5, "unit": "barspoon", "note": "preferably Giffard Banane du Bresil" }
+    { "name": "Crème de banane", "amount": 0.25, "unit": "oz", "note": "preferably Giffard Banane du Bresil" }
   ],
   "method": "Shake",
   "steps": [

@@ -5,14 +5,12 @@
   "ingredients": [
     { "name": "Jamaican Rum", "amount": 45, "unit": "ml" },
     { "name": "Lime juice", "amount": 15, "unit": "ml" },
-    { "name": "Simple Syrup", "amount": 30, "unit": "ml" },
-    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
+    { "name": "Sugar cane juice", "amount": 30, "unit": "ml" }
   ],
   "method": "Build",
   "steps": [
-    "Pour all ingredients directly in a small tumbler or a typical terracotta glass.",
-    "NOTE:",
-    "Add dilution up to taste, it can be given by water, ice or juices."
+    "Pour all the ingredients into a small tumbler or a terracotta cup.",
+    "Dilute to taste with water, ice, or fresh juice."
   ],
   "glass": "Lowball",
   "ice": "cubes",

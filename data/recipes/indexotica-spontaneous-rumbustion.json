@@ -7,18 +7,24 @@
     { "name": "Light Rum", "variant": "Pot still lightly aged overproof rum", "amount": 0.5, "unit": "oz" },
     { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 1.5, "unit": "oz" }
   ],
-  "method": "Shake",
+  "method": "Build",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a glass mug."
+    "Stir the lemon juice and honey syrup together in a heatproof glass mug.",
+    "Pour both rums into a metal mug with a handle, then add the boiling water.",
+    "Light it carefully, away from anything that can burn. Pour it into a second metal mug and back a few times.",
+    "As soon as the flame turns orange, pour the drink into the glass mug and set a metal mug on top to put the fire out.",
+    "Squeeze a long strip of lemon peel over the drink and rest it on top.",
+    "To make it without fire, stir the rums and boiling water straight into the lemon and honey."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
+  "garnish": "Lemon peel",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 210" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/spontaneous-rumbustion.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/spontaneous-rumbustion.json" },
+  "changedByCoupe": "2026-12-26"
 }

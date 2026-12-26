@@ -2,18 +2,19 @@
   "name": "Whiskey Smash",
   "description": "A riff on the Mint Julep, the Whiskey Smash cocktail recipe features lemon and mint, making it a potent number dangerously easy to toss back.",
   "ingredients": [
-    { "name": "Whiskey", "amount": 2, "unit": "oz" },
+    { "name": "Whiskey", "amount": 2, "unit": "oz", "note": "Bourbon or rye" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Orange bitters", "amount": 2, "unit": "dash" },
-    { "name": "Mint", "amount": 1, "unit": "sprigs" }
+    { "name": "Mint", "amount": 1, "unit": "sprigs" },
+    { "name": "Lemon", "amount": 2, "unit": "wheels", "note": "Muddled" }
   ],
-  "method": "Shake",
+  "method": "Muddle",
   "steps": [
-    "In a rocks glass, gently muddle mint with simple syrup to release oils.",
-    "Add lemon pieces and muddle to release juice.",
-    "Add crushed ice or small ice cubes and pour bourbon over.",
+    "In a rocks glass, gently muddle the mint with the simple syrup.",
+    "Add the lemon wheels and muddle until they release their juice.",
+    "Fill the glass with crushed ice or small ice cubes, then add the whiskey and bitters.",
     "Swizzle gently to mix.",
-    "Garnish with a mint spring and lemon wheel."
+    "Garnish with a mint sprig and a lemon wheel."
   ],
   "glass": "Lowball",
   "ice": "crushed",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/whiskey-smash/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-smash/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-smash/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

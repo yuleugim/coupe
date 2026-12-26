@@ -9,8 +9,9 @@
     { "name": "Red wine", "variant": "Saint Cosme Crozes-Hermitage", "amount": 3, "unit": "oz" }
   ],
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a glass mug."
+    "Warm all the ingredients in a small saucepan over medium-low heat, stirring now and then. Stop when it steams, before it boils.",
+    "Pour into a glass mug.",
+    "Squeeze an orange twist over the drink and discard it, then grate nutmeg on top."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 233" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/honor-amongst-thieves.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/honor-amongst-thieves.json" },
+  "changedByCoupe": "2026-12-26"
 }
