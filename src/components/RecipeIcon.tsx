@@ -147,6 +147,8 @@ export function CardGlass({ glass, ice }: { glass: string; ice?: Ice }) {
       viewBox={`${x} ${y} ${width} ${height}`}
       width={`${width / 24}em`}
       height={`${height / 24}em`}
+      // Browsers round the size to whole pixels. What is left over goes above the glass, not under it.
+      preserveAspectRatio="xMidYMax meet"
       aria-hidden="true"
     >
       {[

@@ -1,8 +1,10 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { render } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { RecipeArticle } from "../src/components/RecipeArticle";
-import { CardGlass, glassIcons } from "../src/components/RecipeIcon";
+import { angularGlasses, CardGlass, glassIcons } from "../src/components/RecipeIcon";
 import { cocktails, getRecipeById, type Ice } from "../src/lib/recipes";
 
 const kinds: Ice[] = ["cubes", "large", "crushed", "blended"];
@@ -60,6 +62,48 @@ describe("the ice in a card's glass", () => {
 
   it("only knows kinds of ice that can be drawn", () => {
     for (const { id, ice } of cocktails) if (ice) expect(kinds, id).toContain(ice);
+  });
+});
+
+// The lowest point where a line or curve of a drawing ends
+function lowestPoint(path: string) {
+  let [y, start, lowest] = [0, 0, 0];
+  for (const [, command, values] of path.matchAll(/([a-z])([^a-z]*)/gi)) {
+    const numbers = (values.match(/-?(?:\d+\.?\d*|\.\d+)/g) ?? []).map(Number);
+    const kind = command.toUpperCase();
+    const size = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, A: 7, Z: 0 }[kind];
+    if (size === undefined || (size && numbers.length % size)) throw new Error(`Can't read ${command}${values}`);
+    if (kind === "Z") y = start;
+    else if (kind !== "H") {
+      for (let end = size - 1; end < numbers.length; end += size) {
+        y = command === kind ? numbers[end] : y + numbers[end];
+        if (kind === "M" && end === size - 1) start = y;
+        lowest = Math.max(lowest, y);
+      }
+    }
+  }
+  return lowest;
+}
+
+describe("a large glass on its shelf", () => {
+  it("reaches the lower edge of its picture, in both looks", () => {
+    for (const glass of Object.keys(glassIcons)) {
+      const { container, unmount } = render(<CardGlass glass={glass} />);
+      const picture = container.querySelector(".card-glass")!;
+      const [, y, , height] = picture.getAttribute("viewBox")!.split(" ").map(Number);
+      expect(lowestPoint(glassIcons[glass]), glass).toBeCloseTo(y + height);
+      expect(lowestPoint(angularGlasses[glass]), glass).toBeCloseTo(y + height);
+      // Room left by rounding goes above the glass.
+      expect(picture, glass).toHaveAttribute("preserveAspectRatio", "xMidYMax meet");
+      unmount();
+    }
+  });
+
+  it("overlaps the shelf on cards and recipe pages, so no gap can show", () => {
+    const css = readFileSync(resolve(process.cwd(), "src/styles.css"), "utf8");
+    expect(css).toContain("--glass-foot: calc(1em / 48 - 1px);");
+    expect(css).toMatch(/\.suggestion-footer \.card-glass \{[^}]*bottom: calc\(var\(--glass-foot\) - var\(--footer-raise\)\);/);
+    expect(css).toMatch(/\.recipe-header \.card-glass \{[^}]*margin: \S+ \S+ var\(--glass-foot\) auto;/);
   });
 });
 

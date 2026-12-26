@@ -2212,8 +2212,8 @@ button {
 /* Stands on the header's lower edge, beside the text */
 .recipe-header .card-glass {
   flex: none;
-  /* Above is room for a heap of ice, and below for the outline. */
-  margin: 0.16em 0.15em 0.02em auto;
+  /* Above is room for a heap of ice. */
+  margin: 0.16em 0.15em var(--glass-foot) auto;
   font-size: clamp(88px, 14vw, 132px);
 }
 
@@ -2766,7 +2766,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   isolation: isolate;
 }
 
-/* How far the row stays from the card's edges, on the right and below */
+/* How far the row stays from the card's edge on the right, and from the shelf or outline below */
 .suggestion-footer {
   --footer-inset: 0px;
   --footer-raise: 0px;
@@ -2793,6 +2793,9 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
 /* One em is the size of the grid the glasses are drawn on */
 .card-glass {
+  /* Half an outline is below the drawing. It reaches 1px into the shelf, so rounding to whole
+     pixels can't open a gap between them. */
+  --glass-foot: calc(1em / 48 - 1px);
   overflow: visible;
   fill: none;
   stroke: var(--icon);
@@ -2805,7 +2808,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 .suggestion-footer .card-glass {
   position: absolute;
   right: calc(var(--glass-middle) - var(--footer-inset));
-  bottom: calc(1px + 0.02em - var(--footer-raise));
+  bottom: calc(var(--glass-foot) - var(--footer-raise));
   z-index: -1;
   transform: translateX(50%);
   font-size: var(--glass-size);
@@ -2945,7 +2948,7 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 
   .suggestion-footer {
     --footer-inset: 16px;
-    --footer-raise: 6px;
+    --footer-raise: 5px;
   }
 
   /* The line above the status fades out before the glass */
