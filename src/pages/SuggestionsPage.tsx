@@ -5,6 +5,7 @@ import { AddIngredientForm, BarIngredientList, CommonIngredients } from "../comp
 import { ErrorMessage } from "../components/ErrorMessage";
 import { HomeIntro } from "../components/HomeIntro";
 import { OwnNotes } from "../components/OwnNotes";
+import { PickAnotherButton, PickButton, PickNote } from "../components/PickDrink";
 import { RecipeCard } from "../components/RecipeCard";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
 import { RecipePanel } from "../components/RecipePanel";
@@ -16,7 +17,8 @@ import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { rankWithFilters } from "../lib/ingredientFilters";
 import { pages } from "../lib/pages";
-import { getPanelRecipeId, isPlainClick, type PanelState } from "../lib/recipePanel";
+import { getPickPool, pickDrink } from "../lib/pickDrink";
+import { getPanelRecipeId, isPicked, isPlainClick, type PanelState } from "../lib/recipePanel";
 import { cocktailCatalog, getRecipeById, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
@@ -54,6 +56,7 @@ export function SuggestionsPage() {
   }
 
   const panelRecipe = getRecipeById(getPanelRecipeId(location.state));
+  const picked = isPicked(location.state);
 
   // Clicking the page's link again starts over from what the URL says.
   useEffect(() => {
@@ -84,6 +87,19 @@ export function SuggestionsPage() {
     navigate(
       { pathname: location.pathname, search: toSearchString(view) },
       { state: { panelRecipe: recipeId } satisfies PanelState },
+    );
+  }
+
+  // Picking another takes the place of the last one, so Back still closes the panel.
+  function pick() {
+    const match = pickDrink(visibleMatches, marks);
+    if (!match) return;
+    navigate(
+      { pathname: location.pathname, search: toSearchString(view) },
+      {
+        replace: Boolean(panelRecipe),
+        state: { panelRecipe: match.recipe.id, picked: true } satisfies PanelState,
+      },
     );
   }
 
@@ -192,6 +208,7 @@ export function SuggestionsPage() {
               dropdown={filterMenu}
               onChange={updateView}
             />
+            <PickButton disabled={foundCount === 0} onClick={pick} />
           </form>
           <div className="filter-row">
             <PickedFilters
@@ -266,7 +283,8 @@ export function SuggestionsPage() {
       )}
       {panelRecipe && (
         <RecipePanel
-          key={panelRecipe.id}
+          // Stays open while picking, so the button to pick another keeps the focus.
+          key={picked ? "picked" : panelRecipe.id}
           recipe={panelRecipe}
           openedFrom={{
             path: `/suggestions${toSearchString(view)}`,
@@ -286,6 +304,18 @@ export function SuggestionsPage() {
           }
           missing={<MissingIngredients recipe={panelRecipe} bar={bar} />}
           error={marksError}
+          note={
+            picked && (
+              <PickNote
+                recipe={panelRecipe}
+                matches={visibleMatches}
+                barIsEmpty={ingredients.length === 0}
+              />
+            )
+          }
+          pickAnother={
+            picked && getPickPool(visibleMatches).length > 1 && <PickAnotherButton onClick={pick} />
+          }
         />
       )}
     </section>

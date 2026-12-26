@@ -77,6 +77,16 @@ The control above a recipe sets how many servings the amounts are for, from 1 to
 
 The number is not saved. It lasts from the recipe panel to the full page and the mixing view, and starts over once another recipe opens. The recipes' files have no control, so they say what the recipe makes instead.
 
+## Pick for me
+
+**Pick for me** on the suggestions opens a random cocktail that is ready to make. It picks from the list as it is, so the search and the filters count.
+
+- When there are both, three in four picks are cocktails that aren't marked as tried.
+- **Pick another** in the panel opens the next one. None comes back until all have been shown, or Coupe is opened again.
+- When nothing in the list is ready, it picks from those that use something in the bar and miss the least, or one more than that. With an empty bar, it picks from the recipes tagged **IBA Cocktail** or **Classic**, or from the whole list when it has none of those. The panel says that the cocktail isn't ready.
+
+The rules are in `src/lib/pickDrink.ts`.
+
 ## Similar drinks
 
 A recipe's own page shows up to three similar drinks. The panel leaves them out to stay short. AI agents find the same ones.

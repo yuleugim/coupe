@@ -70,14 +70,16 @@ export const notFoundPage: PageInfo = {
 // Most recipes are republished from other collections, which search engines may
 // treat as spam when there are thousands. Only the well-known drinks are listed.
 const listedTags = ["IBA Cocktail", "Classic"];
+export const isWellKnown = ({ tags }: Cocktail) => tags.some((tag) => listedTags.includes(tag));
 
-export function recipePage({ name, ingredients, tags }: Cocktail): PageInfo {
+export function recipePage(recipe: Cocktail): PageInfo {
+  const { name, ingredients } = recipe;
   const names = ingredients.filter(({ required }) => required).map((ingredient) => ingredient.name);
   const shown = names.length > 5 ? [...names.slice(0, 4), `${names.length - 4} more`] : names;
   const list = new Intl.ListFormat("en").format(shown);
   return {
     title: `${name} recipe | Coupe`,
     description: `How to make ${name}${list && ` with ${list}`}. See whether you have what it takes in your home bar.`,
-    listed: tags.some((tag) => listedTags.includes(tag)),
+    listed: isWellKnown(recipe),
   };
 }

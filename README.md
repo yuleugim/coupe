@@ -5,6 +5,7 @@ Coupe finds cocktails that people can make from the ingredients in their home ba
 ![Coupe's suggestions, with cocktails that are ready to make shown as cards with a drawing of each drink](docs/images/coupe.webp)
 
 - It has 2,918 recipes from two open collections.
+- **Pick for me** opens a random cocktail that is ready to make, more often one that isn't marked as tried.
 - Recipe pages show similar drinks, with those you can make first.
 - It works right away without an account, with the bar saved in the browser. Signing in with Google keeps the bar in an account.
 - It can be installed on a phone or computer, where it also opens without a connection.

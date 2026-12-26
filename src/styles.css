@@ -396,6 +396,7 @@ a:hover {
 }
 
 .icon-button svg,
+.pick-button svg,
 .feedback-button svg,
 .install-button svg,
 .install-steps svg {
@@ -1198,6 +1199,13 @@ button {
 .field-grow {
   flex: 1;
   min-width: 0;
+}
+
+/* In line with the boxes, not with their labels */
+.pick-button {
+  align-self: flex-end;
+  gap: 8px;
+  height: 46px;
 }
 
 .result-count {
@@ -2982,6 +2990,11 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
 }
 
 @media (max-width: 960px) {
+  /* Leaves room for the search */
+  .suggestion-controls .field:not(.field-grow) {
+    min-width: 140px;
+  }
+
   .main-nav a {
     padding-inline: 10px;
     white-space: nowrap;
@@ -3048,18 +3061,40 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
     align-items: stretch;
   }
 
-  /* The search, and Sort by and Filters side by side under it */
+  /* The search and Pick for me, and Sort by and Filters side by side under them */
   .suggestion-controls {
     flex-wrap: wrap;
     gap: 14px 12px;
   }
 
-  .suggestion-controls .field {
-    flex: 1;
+  /* Wide enough that neither fits next to the search */
+  .suggestion-controls .field:not(.field-grow) {
+    flex: 1 1 40%;
     min-width: 0;
   }
 
   .suggestion-controls .field-grow {
+    flex-basis: calc(100% - 170px);
+  }
+
+  /* Next to the search */
+  .suggestion-controls .field-grow,
+  .pick-button {
+    order: -1;
+  }
+
+  .pick-button {
+    flex: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .recipe-panel-footer {
+    flex-wrap: wrap;
+  }
+
+  /* On its own line, because the footer has no room for both buttons */
+  .recipe-panel-footer .button.pick-another:not(.icon-button) {
     flex-basis: 100%;
   }
 }

@@ -13,23 +13,41 @@ interface RecipePanelProps {
   ownNotes: ReactNode;
   missing: ReactNode;
   error: string | null;
+  // For a recipe from "Pick for me": why this one, and a button for the next.
+  note?: ReactNode;
+  pickAnother?: ReactNode;
 }
 
 // Shows a recipe over the suggestions. Credits and sources are on the full page.
-export function RecipePanel({ recipe, openedFrom, ...shown }: RecipePanelProps) {
+export function RecipePanel({
+  recipe,
+  openedFrom,
+  note,
+  pickAnother,
+  ...shown
+}: RecipePanelProps) {
   return (
     <SidePanel
       title={recipe.name}
       titleNotes={<TastingNotes notes={recipe.tastingNotes} />}
       closeLabel="Close recipe"
-      footer={<FullRecipeLink recipe={recipe} openedFrom={openedFrom} />}
+      footer={
+        <>
+          {pickAnother}
+          <FullRecipeLink recipe={recipe} openedFrom={openedFrom} />
+        </>
+      }
     >
+      {note}
       <PanelRecipe recipe={recipe} {...shown} />
     </SidePanel>
   );
 }
 
-export function PanelRecipe({ recipe, ...shown }: Omit<RecipePanelProps, "openedFrom">) {
+export function PanelRecipe({
+  recipe,
+  ...shown
+}: Omit<RecipePanelProps, "openedFrom" | "note" | "pickAnother">) {
   const tags = getShownTags(recipe);
   return (
     <>

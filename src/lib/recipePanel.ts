@@ -7,6 +7,8 @@ export interface PanelState {
   panelIngredient?: string;
   // Takes the place of that list, if there is one.
   panelRecipe?: string;
+  // On the suggestions: "Pick for me" chose that recipe.
+  picked?: boolean;
 }
 
 // The mixing view over a recipe, whether that is in a panel or on its own page.
@@ -19,6 +21,7 @@ const readState = (state: unknown) =>
 
 export const getPanelRecipeId = (state: unknown) => readState(state)?.panelRecipe;
 export const getPanelIngredient = (state: unknown) => readState(state)?.panelIngredient;
+export const isPicked = (state: unknown) => Boolean(readState(state)?.picked);
 export const getMixing = (state: unknown) => readState(state)?.mixing;
 export const hasPanel = (state: unknown) =>
   Boolean(getPanelRecipeId(state) ?? getPanelIngredient(state) ?? getMixing(state));
