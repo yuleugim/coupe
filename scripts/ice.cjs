@@ -114,6 +114,8 @@ function deduceIce(recipe) {
   if (recipe.glass === "Not specified" || stemmed.includes(recipe.glass) || servedUp(recipe.steps)) return null;
   const poured = findPouredIce(recipe);
   if (poured?.stated) return poured.ice;
+  const [described] = /ice-filled glass|glass filled with [^.]*\bice\b/i.exec(recipe.description) ?? [];
+  if (described) return iceKind(described.toLowerCase());
   return usualIce.find(({ name }) => name.test(recipe.name))?.ice ?? poured?.ice ?? null;
 }
 

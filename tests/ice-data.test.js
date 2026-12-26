@@ -86,6 +86,13 @@ describe("the ice of a recipe that doesn't say what it is served over", () => {
     expect(ice(steps, glass)).toBeUndefined();
   });
 
+  it("is what the description says is in the glass", () => {
+    const describe = (description) =>
+      addGlassAndIce({ name: "Test", glass: "Lowball", steps: ["Squeeze a lemon slice into the glass."], description }).ice;
+    expect(describe("The liqueur is poured into an ice-filled glass.")).toBe("cubes");
+    expect(describe("It is stirred very briefly with ice.")).toBeUndefined();
+  });
+
   it("is what drinks with that name usually have, but not in a coupe", () => {
     expect(ice("Shake and strain.", "Lowball", "House Mai-Tai")).toBe("crushed");
     expect(ice("Combine all.", "Wine", "Campari Spritz")).toBe("cubes");
