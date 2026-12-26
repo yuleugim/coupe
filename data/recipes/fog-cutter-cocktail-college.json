@@ -1,0 +1,36 @@
+{
+  "name": "Fog Cutter",
+  "version": "Cocktail College",
+  "versionOf": "indexotica-fog-cutter",
+  "ingredients": [
+    { "name": "Almond extract", "amount": 3, "unit": "drop" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Orgeat Syrup", "variant": "Latitude 29 Orgeat", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon punch syrup", "amount": 0.375, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Fords Gin", "amount": 0.25, "unit": "oz" },
+    { "name": "Pisco", "variant": "Capurro Acholado", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 1, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Harvey's Bristol Cream sherry", "amount": 0.375, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Place discarded orange wedge at bottom of glass",
+    "Flash blend ingredients with 8 oz crushed ice",
+    "Pour into glass",
+    "Fill with 4 oz crushed ice",
+    "Top with sherry float",
+    "Garnish with mint sprig, orchid, and orange wedge",
+    "Serve with straw"
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, orchid, and orange wedge",
+  "attributions": [
+    { "role": "Adapted by", "name": "Garret Richard" }
+  ],
+  "references": [
+    { "type": "Podcast", "title": "The Cocktail College Podcast: Fog Cutter", "url": "https://vinepair.com/cocktail-college/the-cocktail-college-podcast-fog-cutter/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/podcast/cocktail-college/fog-cutter.json" }
+}

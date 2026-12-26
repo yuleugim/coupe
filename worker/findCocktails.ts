@@ -6,6 +6,7 @@ import {
   type RecipeMatch,
 } from "../src/lib/matching";
 import { createSimilarSearch, orderSimilar, similarCount } from "../src/lib/similarDrinks";
+import { onePerDrink, pickVersions } from "../src/lib/versions";
 import { recipeUrl } from "./agentRecipe";
 import { readIngredients, type OwnedIngredient } from "./readIngredients";
 import type { IndexedRecipe } from "./recipeIndex";
@@ -104,6 +105,7 @@ function describeMatch(
   return {
     id: recipe.id,
     name: recipe.name,
+    version: recipe.version,
     url: recipeUrl(recipe.id),
     uses: getUses(recipe, bar),
     missing: missingRequired,
@@ -125,7 +127,7 @@ function searchBar(
   const filtered = filters && filterRecipes(recipes, filters);
   const filterNotes = new Map(filtered?.map(({ recipe, notes }) => [recipe.id, notes]));
   const searched = filtered?.map(({ recipe }) => recipe) ?? recipes;
-  const matches = rankCocktails({ recipes: searched }, [...bar.keys()]).filter(
+  const matches = onePerDrink(rankCocktails({ recipes: searched }, [...bar.keys()])).filter(
     ({ missingRequired }) => missingRequired.length <= maxMissing,
   );
   const ready = matches.filter((match) => match.ready);
@@ -151,13 +153,17 @@ export function findCocktails({ ingredients, maxMissing, limit, filters }: Cockt
 
 // For someone who says what they feel like, but not what they have.
 export function findCocktailsByTaste(filters: SearchFilters, limit: number) {
-  const found = rankByTaste(filterRecipes(recipes, filters), filters.tastingNotes);
+  const found = pickVersions(
+    rankByTaste(filterRecipes(recipes, filters), filters.tastingNotes),
+    ({ recipe }) => recipe,
+  );
   return {
     filters: describeFilters(filters),
     found: found.length,
     cocktails: found.slice(0, limit).map(({ recipe, notes }) => ({
       id: recipe.id,
       name: recipe.name,
+      version: recipe.version,
       url: recipeUrl(recipe.id),
       ingredients: listIngredients(recipe),
       notes,
@@ -208,14 +214,19 @@ function searchSimilar(id: string, bar: ReadonlyMap<string, OwnedIngredient> | n
     [...(bar?.keys() ?? [])],
   );
   return {
-    similar_to: { id, name: drink.name, url: recipeUrl(id), ...describeDrink(drink) },
+    similar_to: { id, name: drink.name, version: drink.version, url: recipeUrl(id), ...describeDrink(drink) },
     can_make: bar ? matches.filter(({ ready }) => ready).length : undefined,
     cocktails: orderSimilar(matches, ids)
       .slice(0, limit)
       .map((match) => ({
         ...(bar
           ? describeMatch(match, bar)
-          : { id: match.recipe.id, name: match.recipe.name, url: recipeUrl(match.recipe.id) }),
+          : {
+              id: match.recipe.id,
+              name: match.recipe.name,
+              version: match.recipe.version,
+              url: recipeUrl(match.recipe.id),
+            }),
         ...describeDrink(match.recipe),
       })),
   };

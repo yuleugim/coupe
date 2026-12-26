@@ -1,0 +1,34 @@
+{
+  "name": "Saturn",
+  "version": "Cocktail College",
+  "versionOf": "saturn",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "variant": "Latitude 29 Orgeat", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "Orgeat Works Thai Spice Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "variant": "Orgeat Works Toasted Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Old Tom Gin", "variant": "Hayman's Old Tom Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Bimini Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Combine all ingredients in a shaker tin",
+    "Flash-blend with 8 ounces (1 cup) pebble ice for 5 seconds or until the tin is frosty",
+    "Dump into a double rocks glass with 4 ounces of pebble ice",
+    "Garnish with a lemon wheel, lime wheel, round rosette paper cocktail fan, and alien toys"
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel, lime wheel, round rosette paper cocktail fan, and alien toys",
+  "attributions": [
+    { "role": "Adapted by", "name": "Ray Sakover" }
+  ],
+  "references": [
+    { "type": "Podcast", "title": "The Cocktail College Podcast: The Saturn", "url": "https://vinepair.com/cocktail-college/the-cocktail-college-podcast-the-saturn/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/podcast/cocktail-college/saturn.json" }
+}

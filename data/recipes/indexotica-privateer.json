@@ -1,5 +1,6 @@
 {
   "name": "Privateer",
+  "version": "Easy Tiki",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.75, "unit": "oz" },

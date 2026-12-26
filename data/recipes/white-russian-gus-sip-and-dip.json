@@ -1,5 +1,7 @@
 {
-  "name": "White Russian (Gus’ Sip and Dip)",
+  "name": "White Russian",
+  "version": "Imbibe (Gus’ Sip and Dip)",
+  "versionOf": "white-russian",
   "description": "Fans of the White Russian will love this richer, creamier take on the classic coffee cocktail. Partner Kevin Beary and Bar Manager Scott Kitsmiller of Gus' Sip and Dip in Chicago back up the traditional coffee liqueur with cold-brew coffee and vanilla syrup for balanced depth. And instead of a straight dose of heavy cream, it's shaken with simple syrup to up the decadence even more.",
   "ingredients": [
     { "name": "Vodka", "amount": 1, "unit": "oz" },

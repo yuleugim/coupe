@@ -1,5 +1,6 @@
 {
   "name": "Donga Punch",
+  "version": "Easy Tiki",
   "ingredients": [
     { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

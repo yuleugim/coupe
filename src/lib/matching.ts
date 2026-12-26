@@ -7,7 +7,7 @@ export type MatchableIngredient = Pick<
   CocktailIngredient,
   "normalizedName" | "optional" | "substitutes"
 >;
-export type MatchableRecipe = Pick<Cocktail, "id" | "name"> & {
+export type MatchableRecipe = Pick<Cocktail, "id" | "name" | "version" | "versionOf" | "sameAs"> & {
   ingredients: MatchableIngredient[];
 };
 

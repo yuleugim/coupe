@@ -1,5 +1,6 @@
 {
   "name": "Pendennis Club Cocktail",
+  "version": "Death & Co",
   "ingredients": [
     { "name": "Peychauds Bitters", "variant": "Death & Co Peychaud's Bitters", "amount": 2, "unit": "dash" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

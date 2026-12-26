@@ -1,5 +1,6 @@
 {
   "name": "French Pearl",
+  "sameAs": "french-pearl",
   "description": "This refreshing, elegant libation is a tribute to the Beaux-Arts Neoclassical architectural movement of the late 1800s in France, an era in which sipping pastis was quite fashionable. The “pearl” refers to the visual opacity of the drink, an effect referred to as “louching,” which naturally occurs when any anise-flavored liqueur or spirit meets water.",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },

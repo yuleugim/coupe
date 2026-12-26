@@ -1,0 +1,28 @@
+{
+  "name": "Scorpion",
+  "version": "Sippin' Safari (Kelbo's)",
+  "versionOf": "indexotica-scorpion",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Brandy", "sourceName": "Brandy (grapes)", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a punch bowl or cups."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Kelbo's", "location": "Los Angeles, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/scorpion-kelbos.json", "generatedSteps": true }
+}

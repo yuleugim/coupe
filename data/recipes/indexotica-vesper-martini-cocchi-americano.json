@@ -1,5 +1,7 @@
 {
-  "name": "Vesper Martini (Cocchi Americano)",
+  "name": "Vesper Martini",
+  "version": "Make and Drink (Cocchi Americano)",
+  "versionOf": "vesper",
   "ingredients": [
     { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 1, "unit": "oz" },
     { "name": "Gin", "variant": "London dry gin", "amount": 2, "unit": "oz" }

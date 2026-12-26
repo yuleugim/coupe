@@ -1,5 +1,6 @@
 {
   "name": "Hurricane",
+  "version": "Tuxedo No. 2",
   "description": "A surprisingly simple and unique tiki drink that’s long been misunderstood",
   "ingredients": [
     { "name": "Dark Rum", "amount": 120, "unit": "ml" },

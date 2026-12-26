@@ -1,5 +1,6 @@
 {
   "name": "Daisy de Santiago",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Demerara Syrup", "amount": 1.5, "unit": "tsp", "note": "66 brix" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },

@@ -1,0 +1,27 @@
+{
+  "name": "Mai-Tai",
+  "version": "Death & Co",
+  "versionOf": "mai-tai",
+  "ingredients": [
+    { "name": "Lime", "amount": 1, "unit": "wedge", "note": "Wedged" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Clément Créole Shrubb", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 15 Year", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 144" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mai-tai.json", "generatedSteps": true }
+}

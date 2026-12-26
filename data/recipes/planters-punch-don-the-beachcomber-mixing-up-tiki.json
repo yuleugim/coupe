@@ -1,0 +1,30 @@
+{
+  "name": "Planter’s Punch",
+  "version": "Mixing Up Tiki (Don the Beachcomber)",
+  "versionOf": "planters-punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "tsp", "note": "66 brix" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.5, "unit": "tsp" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Combine all the ingredients in a shaking tin with pebble ice.",
+    "Flash blend for 5 seconds.",
+    "Open pour into a Collins glass and top with more crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Don the Beachcomber" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=mBYpj845_qQ&t=82s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/planters-punch-don-the-beachcomber.json" }
+}

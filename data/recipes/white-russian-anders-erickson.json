@@ -1,0 +1,20 @@
+{
+  "name": "White Russian",
+  "version": "Anders Erickson",
+  "versionOf": "white-russian",
+  "ingredients": [
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "variant": "Finlandia Vodka", "amount": 1, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=z2lAXggbDDY&t=403s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/white-russian.json", "generatedSteps": true }
+}

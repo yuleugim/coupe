@@ -1,0 +1,31 @@
+{
+  "name": "Fog Cutter",
+  "version": "Tiki: Modern Tropical Cocktails (The Brother Cleve Remix)",
+  "versionOf": "indexotica-fog-cutter",
+  "ingredients": [
+    { "name": "Sesame syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Calamansi juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Amaretto", "variant": "Tempus Fugit Crème de Noyaux", "amount": 0.25, "unit": "oz" },
+    { "name": "Navy Strength Gin", "variant": "Hayman's Royal Dock Navy Strength Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Hamilton Jamaican Pot Still Gold", "amount": 1, "unit": "oz" },
+    { "name": "Pisco", "variant": "Macchu Pisco", "amount": 1, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Cream sherry with ice.",
+    "Strain into a snifter over crushed ice.",
+    "Float the Cream sherry on top."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Fresh mint and dehydrated blood orange wheel",
+  "attributions": [
+    { "role": "Adapted by", "name": "Brother Cleve" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 162" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/09_Bonus/fog-cutter-the-brother-cleve-remix.json", "generatedSteps": true }
+}

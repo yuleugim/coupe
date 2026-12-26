@@ -1,0 +1,25 @@
+{
+  "name": "The Bahama Mama",
+  "version": "Make and Drink",
+  "versionOf": "bahama-mama",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Orange liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a hurricane glass over ice."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=P7SBGkkQe7c" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-bahama-mama.json", "generatedSteps": true }
+}

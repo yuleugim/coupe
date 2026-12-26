@@ -1,5 +1,7 @@
 {
-  "name": "Painkiller (NA)",
+  "name": "Painkiller",
+  "version": "Imbibe (NA)",
+  "versionOf": "painkiller",
   "description": "For this spirit-free Painkiller recipe, Mothership owner Ricky Ramirez introduces tonic water to the mix. “It adds a bittering effect where you’d never know it’s nonalcoholic,” he says.",
   "ingredients": [
     { "name": "Pineapple juice", "amount": 60, "unit": "ml" },

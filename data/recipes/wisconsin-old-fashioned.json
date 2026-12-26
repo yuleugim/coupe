@@ -1,5 +1,6 @@
 {
   "name": "Wisconsin Old Fashioned",
+  "version": "Jeffrey Morgenthaler",
   "description": "The Wisconsin Old Fashioned is the state’s variation on the classic Old Fashioned cocktail, with brandy and lemon lime soda. The typical Old Fashioned recipe uses bourbon mixed with a muddled sugar cube and bitters. So where did the brandy Old Fashioned come from?\n\n\nHere’s the theory! (Per Jerry Minnich, at least.) A company of brothers debuted their Korbel brandy at the World’s Fair in 1893 in Chicago, which lots of Wisconsinites attended. A large percentage of Wisconsin at the time was German, and Germans preferred brandy over bourbon. Korbel brandy become a hit, and birthed this state’s funky variation on the classic cocktail. To this day, the drink is often served with Korbel brandy!\n\n\n- Sweet: Lemon lime soda (like 7 Up or Sprite). This is the default option at bars.\n- Sour: Sour mix or grapefruit soda (like Squirt).\n- Press: 50/50 lemon lime soda and soda water (club soda)\n- Soda: Soda water",
   "ingredients": [
     { "name": "Brandy", "amount": 60, "unit": "ml" },

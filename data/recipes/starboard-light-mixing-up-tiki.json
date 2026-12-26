@@ -1,0 +1,29 @@
+{
+  "name": "Starboard Light",
+  "version": "Mixing Up Tiki",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Peychauds Bitters", "variant": "Bitter Truth Creole Bitters", "amount": 3, "unit": "dash" },
+    { "name": "Pandan Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Passion fruit liqueur", "variant": "Giffard crème de fruit de la passion", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients into a shaking tin with pebble ice.",
+    "Shake for 5-8 seconds.",
+    "Open pour into a footed pilsner glass and top with more pebble ice.",
+    "Garnish with a mint sprig and lemon wheel."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=C2Qy6MJphbk" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/starboard-light.json" }
+}

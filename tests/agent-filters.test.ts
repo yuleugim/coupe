@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cocktails, ingredientCatalog, tastingNoteNames } from "../src/lib/recipes";
+import { getDrinkId } from "../src/lib/versions";
 import { findCocktails, findCocktailsByTaste } from "../worker/findCocktails";
 import { filterWords, madeWith, otherThings, toWord } from "../worker/ingredientWords";
 import { readFilters, type FilterRequest, type SearchFilters } from "../worker/searchFilters";
@@ -99,10 +100,12 @@ describe("reading the words of a filter", () => {
 
 describe("searching without a list of ingredients", () => {
   it.each(tastingNoteNames)("finds every %s cocktail", (note) => {
-    const expected = cocktails.filter(({ id }) => notesOf(id).includes(note)).map(({ id }) => id);
+    const drinks = cocktails.filter(({ id }) => notesOf(id).includes(note)).map(getDrinkId);
     const { found, cocktails: results } = search({ tasting_notes: [note] });
-    expect(found).toBe(expected.length);
-    expect(results.map(({ id }) => id).sort()).toEqual(expected.sort());
+    // One version of each.
+    expect(found).toBe(new Set(drinks).size);
+    expect(results.map(({ id }) => getDrinkId(byId.get(id)!)).sort()).toEqual([...new Set(drinks)].sort());
+    expect(results.every(({ id }) => notesOf(id).includes(note))).toBe(true);
   });
 
   it("needs every note and every ingredient", () => {
@@ -179,7 +182,7 @@ describe("filtering what someone can make", () => {
     const answer = findCocktails(base);
     expect(answer).not.toHaveProperty("filters");
     expect(Object.keys(answer.cocktails[0])).toEqual([
-      "id", "name", "url", "uses", "missing", "make_first", "notes",
+      "id", "name", "version", "url", "uses", "missing", "make_first", "notes",
     ]);
   });
 

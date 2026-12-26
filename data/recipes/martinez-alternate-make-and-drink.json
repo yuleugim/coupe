@@ -1,0 +1,22 @@
+{
+  "name": "Martinez",
+  "version": "Make and Drink (Alternate)",
+  "versionOf": "martinez",
+  "ingredients": [
+    { "name": "Orange bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 1.5, "unit": "oz" },
+    { "name": "Old Tom Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=zl5R2qrr-lU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/martinez-alternate.json", "generatedSteps": true }
+}

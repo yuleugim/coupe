@@ -1,5 +1,6 @@
 {
   "name": "Bahama Mama",
+  "version": "Punch",
   "description": "Tiki master Paul McGee’s recalibrated version of this classic cocktail recipe involves dialing down the proportions and sweetness.",
   "ingredients": [
     { "name": "Jamaican Rum", "amount": 1, "unit": "oz", "note": "preferably Plantation Xaymaca" },

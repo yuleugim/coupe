@@ -1,5 +1,6 @@
 {
   "name": "Barracuda",
+  "version": "IBA",
   "description": "The Barracuda cocktail is a bright yellow Rum cocktail. Its origin lies in Italy, where barkeeper Benito Cuppari created the recipe while working on a cruise ship.",
   "ingredients": [
     { "name": "Brown Rum", "amount": 45, "unit": "ml" },

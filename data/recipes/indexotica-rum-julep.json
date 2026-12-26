@@ -1,5 +1,6 @@
 {
   "name": "Rum Julep",
+  "version": "Sippin' Safari",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "tsp" },

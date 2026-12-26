@@ -1,5 +1,7 @@
 {
   "name": "Scorched Earth",
+  "version": "Cocktail Virgin",
+  "versionOf": "scorched-earth",
   "description": "The Scorched Earth is a Cognac-based, spirits-forward cocktail created by Nicholas Hearin at Restaurant Eugene in Atlanta circa 2006. It resembles a brandy Little Italy, with lemon, grape, and rich Cognac aromas, grape and caramel on the sip, and brandy and funky herbal flavors on the swallow.",
   "ingredients": [
     { "name": "Cognac", "amount": 2, "unit": "oz", "note": "Courvoisier VS" },

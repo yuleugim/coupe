@@ -1,0 +1,29 @@
+{
+  "name": "Suffering Bastard",
+  "version": "Mixing Up Tiki",
+  "versionOf": "suffering-bastard",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine everything except the seltzer in a shaker with ice.",
+    "Shake and strain into a collins glass with fresh ice.",
+    "Top with the seltzer.",
+    "Garnish with a mint sprig and an orange wheel."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig and orange wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Joe Scialom" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=iaRuKDCCQ60" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/suffering-bastard.json" }
+}

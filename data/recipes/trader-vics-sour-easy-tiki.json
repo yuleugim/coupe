@@ -1,0 +1,27 @@
+{
+  "name": "Trader Vic's Sour",
+  "version": "Easy Tiki",
+  "versionOf": "trader-vics-sour",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchid and flag",
+  "attributions": [
+    { "role": "Created by", "name": "Jelani Johnson" },
+    { "role": "Bar", "name": "Clover Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 86" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-sour.json", "generatedSteps": true }
+}

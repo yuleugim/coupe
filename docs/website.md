@@ -15,7 +15,7 @@ In a browser, Coupe draws the page itself. A small script in `index.html` hides 
 
 ## Search engines
 
-Search engines are asked to list only the home page, `/agents`, the privacy policy, and the 121 recipes tagged **IBA Cocktail** or **Classic**. The sitemap has the same 124 pages. The other recipes carry `noindex`, because thousands of republished recipes can count as spam. To change the choice, edit `listedTags` in `src/lib/pages.ts`.
+Search engines are asked to list only the home page, `/agents`, the privacy policy, and the 120 recipes tagged **IBA Cocktail** or **Classic**. The sitemap has the same 123 pages. The other recipes carry `noindex`, because thousands of republished recipes can count as spam. To change the choice, edit `listedTags` in `src/lib/pages.ts`.
 
 The `google-site-verification` tag in `index.html` proves to Google Search Console who owns the site. Removing it ends that.
 
@@ -87,6 +87,16 @@ The number is not saved. It lasts from the recipe panel to the full page and the
 
 The rules are in `src/lib/pickDrink.ts`.
 
+## Versions of a drink
+
+Some drinks have [recipes from several sources](recipe-data.md#versions-of-a-drink). They count as one drink in suggestions, filters, **Pick for me**, and what to get next.
+
+- **The card** shows the version that the bar can make, else the one that misses the least, else the drink's first recipe. Search and filters come before this, so the card shows a version that passes them.
+- **The recipe** says which version it is, and lists the others below the steps with what differs. `src/lib/recipeDifference.ts` works that out from the ingredients. Its list `sameThing` has the ingredients that count as one, such as sugar and simple syrup.
+- **Favorites, ratings, and notes** belong to one version.
+
+The rules are in `src/lib/versions.ts`.
+
 ## Similar drinks
 
 A recipe's own page shows up to three similar drinks. The panel leaves them out to stay short. AI agents find the same ones.
@@ -94,7 +104,7 @@ A recipe's own page shows up to three similar drinks. The panel leaves them out 
 - **Ingredients** count for 80%. The same ingredient counts fully, one of the same kind counts for 65%, such as bourbon and rye, and one with the same role for 25%, such as gin and bourbon. Rare ingredients count for more than common ones, and dashes and bar spoons for less than full measures. Optional ingredients, water, and ice don't count.
 - **Tasting notes** count for 20%, the strongest ones most.
 - **Order:** the closest 20 are candidates. Those that the bar can make come first, and each part starts with the closest.
-- **Left out:** drinks that score below 0.3 out of 1, other recipes for a drink with the same name, and all but the closest of several drinks with the same ingredients. A few unusual recipes therefore have no similar drinks.
+- **Left out:** drinks that score below 0.3 out of 1, other versions of the drink, all but the closest version of another, and all but the closest of several drinks with the same ingredients. A few unusual recipes therefore have no similar drinks.
 
 The score is in `src/lib/similarDrinks.ts`. `src/lib/ingredientKinds.ts` sorts ingredients into kinds and roles by their names. An ingredient that fits none only matches itself, and a test fails when one that is in ten recipes or more has no kind.
 

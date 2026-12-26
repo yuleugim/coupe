@@ -1,5 +1,6 @@
 {
   "name": "Hot Buttered Rum",
+  "version": "Punch",
   "description": "At his NOLA bar, Jewel of the South, Chris Hannah relies on a number of flavored batters to kick up the Hot Buttered Rum cocktail recipe.",
   "ingredients": [
     { "name": "Dark Rum", "amount": 1.75, "unit": "oz" },

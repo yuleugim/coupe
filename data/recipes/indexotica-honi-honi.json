@@ -1,5 +1,6 @@
 {
   "name": "Honi Honi",
+  "version": "Mixing Up Tiki",
   "ingredients": [
     { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },

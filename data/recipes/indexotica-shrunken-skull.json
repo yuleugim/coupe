@@ -1,5 +1,6 @@
 {
   "name": "Shrunken Skull",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "oz" },

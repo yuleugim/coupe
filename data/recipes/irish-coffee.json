@@ -1,5 +1,6 @@
 {
   "name": "Irish Coffee",
+  "version": "IBA",
   "description": "Caffeinated alcoholic drink consisting of Irish whiskey, hot coffee, and sugar, stirred, and topped with cream (sometimes cream liqueur) The coffee is drunk through the cream.",
   "ingredients": [
     { "name": "Irish whiskey", "amount": 50, "unit": "ml" },

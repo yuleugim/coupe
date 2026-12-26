@@ -1,0 +1,30 @@
+{
+  "name": "Bird of Paradise",
+  "version": "Tropical Standard",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Cream syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry brandy", "variant": "St. George Raspberry Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Cadenhead's Old Raj Red Label Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Pour into a collins glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 199" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZPkl2DaESZ4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/bird-of-paradise.json", "generatedSteps": true }
+}

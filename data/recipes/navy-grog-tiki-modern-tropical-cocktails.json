@@ -1,0 +1,27 @@
+{
+  "name": "Navy Grog",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "versionOf": "navy-grog",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Hamilton Jamaican Pot Still Black", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Bounty Dark Rum", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a lowball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime shell and miniature British flag",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 32" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/navy-grog.json", "generatedSteps": true }
+}

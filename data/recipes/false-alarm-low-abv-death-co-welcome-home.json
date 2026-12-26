@@ -1,0 +1,30 @@
+{
+  "name": "False Alarm",
+  "version": "Death & Co: Welcome Home (Low ABV)",
+  "versionOf": "indexotica-false-alarm",
+  "ingredients": [
+    { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 2, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Papaya Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Clairin Sajous", "amount": 0.5, "unit": "tsp" },
+    { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 1, "unit": "tsp" },
+    { "name": "Tequila Blanco", "variant": "El Tesoro Blanco", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineau des Charentes", "variant": "Gilles Brisson Pineau des Charentes", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel and piece of dried papaya",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 196" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/false-alarm-low-abv.json", "generatedSteps": true }
+}

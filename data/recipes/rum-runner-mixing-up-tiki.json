@@ -1,0 +1,29 @@
+{
+  "name": "Rum Runner",
+  "version": "Mixing Up Tiki",
+  "versionOf": "indexotica-rum-runner",
+  "ingredients": [
+    { "name": "Blackberries", "sourceName": "Blackberry", "amount": 4, "unit": "whole" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 1, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Combine all ingredients in a blender with crushed ice.",
+    "Blend until smooth.",
+    "Pour into a double old fashioned glass.",
+    "Garnish with a cherry and an orange slice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Cherry and orange slice",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=xXCi2nOokHs" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/rum-runner.json" }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Pimm’s Cup",
+  "version": "Bar Assistant",
   "description": "The Pimm's cup is a cocktail that is popular in England, in the United Kingdom. It is one of numerous fruit cups, a type of cocktail with gin, a soft drink, and fruit. Its primary spirit is Pimm's No. 1 Cup, a gin-based beverage flavoured with fruits and spices invented around 1823 as a health drink. The Pimm's cup is the official cocktail of many summer events in England, including the Chelsea Flower Show, the Henley Royal Regatta and the Royal Ascot.",
   "ingredients": [
     { "name": "Pimm’s #1", "amount": 60, "unit": "ml" },

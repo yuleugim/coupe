@@ -1,5 +1,6 @@
 {
   "name": "Matador",
+  "version": "Punch",
   "description": "One of two historic Matador cocktail recipe that have inspired a number of modern riffs, this is Café Royal's equal parts concoction.",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 22.5, "unit": "ml" },

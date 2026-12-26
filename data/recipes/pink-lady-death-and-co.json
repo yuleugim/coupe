@@ -1,0 +1,25 @@
+{
+  "name": "Pink Lady",
+  "version": "Death & Co",
+  "versionOf": "pink-lady",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Cherries",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 148" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/pink-lady.json", "generatedSteps": true }
+}

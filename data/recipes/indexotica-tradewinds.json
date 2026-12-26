@@ -1,5 +1,6 @@
 {
   "name": "Tradewinds",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },

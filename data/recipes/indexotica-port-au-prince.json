@@ -1,5 +1,6 @@
 {
   "name": "Port au prince",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "dash", "note": "50 brix" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },

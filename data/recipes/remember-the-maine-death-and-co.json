@@ -1,0 +1,26 @@
+{
+  "name": "Remember the Maine",
+  "version": "Death & Co",
+  "versionOf": "remember-the-maine",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 0.25, "unit": "oz", "note": "To rinse the glass" },
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Kirsch", "variant": "Massenez Kirsch Vieux", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Cocchi Vermouth di Torino", "amount": 0.75, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a nick and nora glass with the Absinthe.",
+    "Stir everything except the Absinthe with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 150" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/remember-the-maine.json", "generatedSteps": true }
+}

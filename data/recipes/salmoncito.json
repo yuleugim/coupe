@@ -1,5 +1,6 @@
 {
   "name": "Salmoncito",
+  "version": "Punch",
   "description": "This bittersweet, citrusy highball made with gin, Campari, grapefruit and tonic is a Mexico City-born modern classic.",
   "ingredients": [
     { "name": "Gin", "amount": 45, "unit": "ml" },

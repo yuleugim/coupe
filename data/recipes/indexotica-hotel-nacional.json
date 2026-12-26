@@ -1,5 +1,6 @@
 {
   "name": "Hotel Nacional",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "60 brix" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

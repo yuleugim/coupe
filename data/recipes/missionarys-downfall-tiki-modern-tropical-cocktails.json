@@ -1,0 +1,26 @@
+{
+  "name": "Missionary’s Downfall",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "versionOf": "missionarys-downfall",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 15, "unit": "leaves" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Rothman & Winter Orchard Apricot", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Diplomatico Planas", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a hurricane glass."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Up, without ice",
+  "garnish": "Generous mint bouquet, pineapple wedge, and scored lime wheel",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 30" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/missionarys-downfall.json", "generatedSteps": true }
+}

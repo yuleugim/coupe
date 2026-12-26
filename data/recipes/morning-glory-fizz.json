@@ -1,5 +1,6 @@
 {
   "name": "Morning Glory Fizz",
+  "version": "Imbibe",
   "description": "The Morning Glory Fizz is a classic breakfast cocktail made with whiskey, citrus juice, absinthe, egg white and soda.",
   "ingredients": [
     { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },

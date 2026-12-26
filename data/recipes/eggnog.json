@@ -1,5 +1,6 @@
 {
   "name": "Eggnog",
+  "version": "Punch",
   "description": "An archetypal example of a traditional eggnog recipe with farm-fresh dairy and a blend of whiskey, rum and Cognac.",
   "ingredients": [
     { "name": "Egg", "amount": 12, "unit": "whole" },

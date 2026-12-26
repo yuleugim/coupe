@@ -1,5 +1,6 @@
 {
   "name": "False Alarm",
+  "version": "Death & Co: Welcome Home",
   "ingredients": [
     { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 2, "unit": "dash" },
     { "name": "Papaya Syrup", "amount": 0.75, "unit": "oz" },

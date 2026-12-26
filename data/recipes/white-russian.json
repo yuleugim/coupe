@@ -1,5 +1,6 @@
 {
   "name": "White Russian",
+  "version": "Sainsbury's Magazine",
   "description": "Misleadingly, this sophisticated cocktail is not in fact Russian in origin, but gets its name from vodka being the base spirit. Traditionally a Black Russian, it becomes a White Russian with the addition of cream.",
   "ingredients": [
     { "name": "Vodka", "amount": 60, "unit": "ml" },

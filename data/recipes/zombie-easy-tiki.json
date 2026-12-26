@@ -1,0 +1,28 @@
+{
+  "name": "Zombie",
+  "version": "Easy Tiki",
+  "versionOf": "zombie",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Don Q 151", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass over crushed ice."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Jeff 'Beachbum' Berry" },
+    { "role": "Bar", "name": "Latitude 29", "location": "New Orleans, LA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 62" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/zombie.json", "generatedSteps": true }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Brandy Alexander",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
     { "name": "Crème de Cacao (Dark)", "variant": "Tempus Fugit Crème de Cacao", "amount": 1, "unit": "oz" },

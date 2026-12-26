@@ -1,0 +1,31 @@
+{
+  "name": "London Sour",
+  "version": "Tropical Standard",
+  "versionOf": "indexotica-london-sour",
+  "ingredients": [
+    { "name": "Lemon", "amount": 1, "unit": "wedge", "note": "Wedged" },
+    { "name": "Orange", "amount": 1, "unit": "wedge", "note": "Wedged" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Talisker 10 Year Old Single Malt Scotch Whisky", "amount": 0.25, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "variant": "Compass Box Artist Blend Scotch Whisky", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 73" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/london-sour.json", "generatedSteps": true }
+}

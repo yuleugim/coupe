@@ -1,0 +1,30 @@
+{
+  "name": "Algonquin",
+  "version": "Anders Erickson",
+  "versionOf": "algonquin",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 0.25, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
+    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake until well chilled.",
+    "Strain into a Nick & Nora glass.",
+    "Garnish with pineapple wedges."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Pineapple wedges",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=BarYf4SITZ4&t=486s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/algonquin.json" }
+}

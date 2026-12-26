@@ -1,5 +1,6 @@
 {
   "name": "Canchànchara",
+  "version": "IBA",
   "description": "Known as the forerunner of the Daiquiri, and drunk by Cuban revolutionaries fighting off the Spanish at the end of the nineteenth century, the Canchànchara is a simple mix of honey, citrus and rum (originally aguardiente de caña rather than rum).",
   "ingredients": [
     { "name": "Light Rum", "amount": 60, "unit": "ml" },

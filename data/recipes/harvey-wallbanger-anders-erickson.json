@@ -1,0 +1,27 @@
+{
+  "name": "Harvey Wallbanger",
+  "version": "Anders Erickson",
+  "versionOf": "harvey-wallbanger",
+  "ingredients": [
+    { "name": "Orange", "amount": 2, "unit": "peel", "note": "Peeled" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 3, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake until well chilled.",
+    "Strain into a collins glass filled with ice cubes.",
+    "Garnish with an orange wheel and cocktail cherry."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Orange wheel and cocktail cherry",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=jGQzdzzulmU&t=409s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/harvey-wallbanger.json" }
+}

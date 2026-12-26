@@ -1,5 +1,6 @@
 {
   "name": "Western Sour",
+  "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp", "note": "66 brix" },

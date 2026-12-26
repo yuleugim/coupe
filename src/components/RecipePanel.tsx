@@ -5,9 +5,12 @@ import type { Cocktail } from "../lib/recipes";
 import { RecipeBasics } from "./RecipeBasics";
 import { SidePanel } from "./SidePanel";
 import { TastingNotes } from "./TastingNotes";
+import type { Bar } from "./useBar";
+import { OtherVersions, VersionLine } from "./Versions";
 
 interface RecipePanelProps {
   recipe: Cocktail;
+  bar: Bar;
   openedFrom: RecipePageState["openedFrom"];
   markButtons: ReactNode;
   ownNotes: ReactNode;
@@ -21,6 +24,7 @@ interface RecipePanelProps {
 // Shows a recipe over the suggestions. Credits and sources are on the full page.
 export function RecipePanel({
   recipe,
+  bar,
   openedFrom,
   note,
   pickAnother,
@@ -39,7 +43,9 @@ export function RecipePanel({
       }
     >
       {note}
+      <VersionLine recipe={recipe} />
       <RecipeBasics recipe={recipe} heading="h3" {...shown} />
+      <OtherVersions recipe={recipe} bar={bar} heading="h3" inPanel />
     </SidePanel>
   );
 }

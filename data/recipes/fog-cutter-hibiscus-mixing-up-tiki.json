@@ -1,0 +1,28 @@
+{
+  "name": "Fog Cutter",
+  "version": "Mixing Up Tiki (Hibiscus)",
+  "versionOf": "indexotica-fog-cutter",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 2, "unit": "oz" },
+    { "name": "Brandy", "sourceName": "Brandy (grapes)", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz", "note": "Infused with hibiscus" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake and strain into a collins glass with crushed ice.",
+    "Garnish with a mint sprig and an orange wheel."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and orange wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=C8Q2E2CsAf4" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/fog-cutter-hibiscus.json" }
+}

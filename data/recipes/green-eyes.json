@@ -1,5 +1,6 @@
 {
   "name": "Green Eyes",
+  "version": "Imbibe",
   "description": "Chartreuse ups the herbacousness of this gin cocktail from bartender Andrew Volk. Read more about Portland Hunt & Alpine in our feature on Portland, Maine.",
   "ingredients": [
     { "name": "Gin", "amount": 45, "unit": "ml" },

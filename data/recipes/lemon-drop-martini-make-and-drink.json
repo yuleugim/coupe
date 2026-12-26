@@ -1,0 +1,22 @@
+{
+  "name": "Lemon drop Martini",
+  "version": "Make and Drink",
+  "versionOf": "lemon-drop-martini",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Triple Sec", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Rg-JIhr-sk0" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/lemon-drop-martini.json", "generatedSteps": true }
+}

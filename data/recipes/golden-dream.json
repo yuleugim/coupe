@@ -1,5 +1,6 @@
 {
   "name": "Golden Dream",
+  "version": "IBA",
   "description": "The Golden Dream was popular during the 60s and 70s and originated at the Old King Bar in Miami, mixed by Raimundo Alvarez.\n\nThe cocktail was dedicated to actress Joan Crawford and became quite popular at the end of the 1960s on the east coast of the United States.",
   "ingredients": [
     { "name": "Galliano", "amount": 20, "unit": "ml" },

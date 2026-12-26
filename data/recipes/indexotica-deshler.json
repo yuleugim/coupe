@@ -1,5 +1,6 @@
 {
   "name": "Deshler",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled" },
     { "name": "Orange", "amount": 1, "unit": "peel", "note": "Peeled" },

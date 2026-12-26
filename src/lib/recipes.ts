@@ -1,6 +1,7 @@
 import catalogJson from "../data/cocktails.json";
 import { isAlwaysAvailable } from "./alwaysAvailable";
 import { ingredientCatalog, normalizeIngredientName } from "./ingredients";
+import { getDrinkId, groupVersions } from "./versions";
 
 export { ingredientCatalog, normalizeIngredientName };
 export { tastingNoteNames } from "./tastingNotes";
@@ -70,6 +71,12 @@ export type Ice = "cubes" | "large" | "crushed" | "blended";
 export interface Cocktail {
   id: string;
   name: string;
+  // What tells it apart from others with the same name, mostly the book or site it is from.
+  version?: string;
+  // The first recipe of the drink, when this is another version of it.
+  versionOf?: string;
+  // The same recipe as this one. Only links and saved marks still lead here.
+  sameAs?: string;
   // Only Bar Assistant recipes have one.
   description?: string;
   ingredients: CocktailIngredient[];
@@ -114,6 +121,17 @@ export interface CocktailCatalog {
 
 export const cocktailCatalog = catalogJson as CocktailCatalog;
 export const cocktails = cocktailCatalog.recipes;
+
+const versionsByDrink = groupVersions(cocktails);
+// Every version counts as one drink.
+export const drinkCount = versionsByDrink.size;
+
+// The drink's first recipe comes first.
+export function getOtherVersions(recipe: Cocktail): Cocktail[] {
+  return versionsByDrink
+    .get(getDrinkId(recipe))!
+    .filter(({ id }) => id !== recipe.id && id !== recipe.sameAs);
+}
 
 export const ingredientOptions: IngredientOption[] = ingredientCatalog.ingredients
   .filter(({ normalizedName }) => !isAlwaysAvailable(normalizedName))

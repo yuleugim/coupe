@@ -1,5 +1,6 @@
 {
   "name": "Pago Pago",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Pineapple", "amount": 3, "unit": "whole", "note": "Cubed; Muddled" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

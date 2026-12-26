@@ -1,5 +1,6 @@
 {
   "name": "Voyager",
+  "version": "Death & Co: Welcome Home",
   "ingredients": [
     { "name": "Amaro", "variant": "Forthave Spirits Marseille Amaro", "amount": 0.25, "unit": "oz" },
     { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.25, "unit": "oz" },

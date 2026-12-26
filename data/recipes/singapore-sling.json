@@ -1,5 +1,6 @@
 {
   "name": "Singapore Sling",
+  "version": "IBA",
   "description": "This long drink was developed sometime before 1915 by bartender Ngiam Tong Boon, who was working at the Long Bar in Raffles Hotel, Singapore. It was initially called the gin sling – a sling was originally a North American drink composed of spirit and water, sweetened and flavored.",
   "ingredients": [
     { "name": "Gin", "amount": 30, "unit": "ml" },

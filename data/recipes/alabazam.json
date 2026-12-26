@@ -1,5 +1,6 @@
 {
   "name": "Alabazam",
+  "version": "Tuxedo No. 2",
   "description": "One of the oldest sours, this drink also uses an enormous portion of Angostura bitters",
   "ingredients": [
     { "name": "Cognac", "amount": 60, "unit": "ml" },

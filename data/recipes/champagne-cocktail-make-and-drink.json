@@ -1,0 +1,22 @@
+{
+  "name": "Champagne Cocktail",
+  "version": "Make and Drink",
+  "versionOf": "champagne-cocktail",
+  "ingredients": [
+    { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Sparkling wine", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Place a sugar cube in a flute.",
+    "Dash bitters over the sugar cube.",
+    "Top with champagne."
+  ],
+  "glass": "Champagne",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YfVDJnQjXQg" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/champagne-cocktail.json" }
+}

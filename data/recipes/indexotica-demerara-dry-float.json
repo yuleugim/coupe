@@ -1,5 +1,6 @@
 {
   "name": "Demerara dry float",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Lemon juice", "amount": 1, "unit": "tsp" },
     { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },

@@ -1,5 +1,6 @@
 {
   "name": "Sangria",
+  "version": "A Couple Cooks",
   "description": "A punch, sangria traditionally consists of red wine and chopped fruit, often with other ingredients or spirits.\n\nSangria is very popular among foreign tourists in Spain even if locals do not consume the beverage that much. It is commonly served in bars, restaurants, and chiringuitos and at festivities throughout Portugal and Spain.",
   "ingredients": [
     { "name": "Red wine", "amount": 1, "unit": "bottle" },

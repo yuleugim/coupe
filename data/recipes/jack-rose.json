@@ -1,5 +1,6 @@
 {
   "name": "Jack Rose",
+  "version": "Tuxedo No. 2",
   "description": "This simple sweet-tart classic delivers full on apple flavor",
   "ingredients": [
     { "name": "Apple Brandy", "amount": 60, "unit": "ml" },

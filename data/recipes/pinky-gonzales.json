@@ -1,5 +1,6 @@
 {
   "name": "Pinky Gonzales",
+  "version": "Punch",
   "description": "This deep-cut drink is like a Mai Tai made with tequila.",
   "ingredients": [
     { "name": "Tequila Reposado", "amount": 2, "unit": "oz", "note": "such as Cazadores" },

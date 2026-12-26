@@ -1,5 +1,6 @@
 {
-  "name": "Mexican Firing Squad",
+  "name": "Mexican Firing Squad",
+  "version": "Punch",
   "description": "A classic first illustrated in Charles H. Baker’s The Gentlemen’s Companion, the Mexican Firing Squad is a tequila cocktail that deserves attention. It’s served at Ward III in New York City, where bartender Kenneth McCoy says he added it to his summer menu because “it’s fun and delicious and a bit more under the radar than a Margarita or a Paloma.”",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 60, "unit": "ml" },

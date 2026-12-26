@@ -1,5 +1,6 @@
 {
   "name": "Arrack Punch",
+  "version": "Death & Co",
   "ingredients": [
     { "name": "Sugar", "variant": "Demerara sugar cube", "amount": 16, "unit": "cube" },
     { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 5, "unit": "dash" },

@@ -1,0 +1,20 @@
+{
+  "name": "Old Fashioned",
+  "version": "Make and Drink",
+  "versionOf": "old-fashioned",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 2, "unit": "dash", "note": "2 to 4" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=mscxYXNH_5s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/old-fashioned.json", "generatedSteps": true }
+}

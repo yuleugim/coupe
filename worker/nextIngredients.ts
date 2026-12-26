@@ -3,7 +3,7 @@ import { findNextIngredients } from "../src/lib/nextIngredients";
 import { readIngredients } from "./readIngredients";
 import { makeSimpleSyrup } from "./simpleSyrup";
 
-const namesById = new Map(recipes.map(({ id, name }) => [id, name]));
+const recipesById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
 
 // Enough for an agent to say what an ingredient is good for.
 const examples = 5;
@@ -18,7 +18,10 @@ function suggestNext(bar: string[], limit: number) {
       .map(({ value, label, recipeIds }) => ({
         ingredient: label,
         unlocks: recipeIds.size,
-        such_as: [...recipeIds].slice(0, examples).map((id) => ({ id, name: namesById.get(id) })),
+        such_as: [...recipeIds].slice(0, examples).map((id) => {
+          const { name, version } = recipesById.get(id)!;
+          return { id, name, version };
+        }),
         make_instead: value === "simple syrup" && hasSugar ? makeSimpleSyrup : undefined,
       })),
   };

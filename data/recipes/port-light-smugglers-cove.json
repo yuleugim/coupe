@@ -1,0 +1,27 @@
+{
+  "name": "Port Light",
+  "version": "Smuggler's Cove",
+  "versionOf": "port-light",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz", "note": "50 brix" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2, "unit": "oz" },
+    { "name": "Egg White", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a pilsner glass."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 44" },
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=eOysgDe_76U&t=162s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/port-light.json", "generatedSteps": true }
+}

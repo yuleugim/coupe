@@ -1,5 +1,6 @@
 {
   "name": "Pearl Diver",
+  "version": "Punch",
   "description": "The legendary Donn Beach’s cocktail recipe is a tiki take on the Hot Buttered Rum, featuring the honey and butter-based Gardenia Mix.",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

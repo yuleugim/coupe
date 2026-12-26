@@ -1,5 +1,6 @@
 {
   "name": "Trader Vic's Sour",
+  "version": "Steve the Bartender",
   "description": "Trader Vic created countless variations on the sour. This interpretation calls for Scotch as the choice of spirit and orgeat as the sweetener, bringing it closer to the tiki realm.",
   "ingredients": [
     { "name": "Scotch whiskey", "amount": 60, "unit": "ml" },

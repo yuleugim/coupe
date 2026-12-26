@@ -1,0 +1,25 @@
+{
+  "name": "Ramos Gin Fizz",
+  "version": "Make and Drink",
+  "versionOf": "indexotica-ramos-gin-fizz",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Orange Flower Water", "amount": 2, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jUHZoRY6prc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ramos-gin-fizz.json", "generatedSteps": true }
+}

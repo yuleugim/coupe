@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { rankCocktails, type MatchableRecipe } from "../src/lib/matching";
 import { findNextIngredients } from "../src/lib/nextIngredients";
 import { cocktailCatalog, cocktails, ingredientOptions } from "../src/lib/recipes";
+import { getDrinkId } from "../src/lib/versions";
 
 const mostUsed = (() => {
   const counts = new Map<string, number>();
@@ -13,8 +14,13 @@ const mostUsed = (() => {
   return [...counts].sort((a, b) => b[1] - a[1]).map(([name]) => name);
 })();
 
-const readyIds = (bar: string[]) =>
-  rankCocktails(cocktailCatalog, bar).filter(({ ready }) => ready).map(({ recipe }) => recipe.id);
+// A drink is ready when one of its versions is.
+const readyDrinks = (bar: string[]) => [
+  ...new Set(
+    rankCocktails(cocktailCatalog, bar).filter(({ ready }) => ready).map(({ recipe }) => getDrinkId(recipe)),
+  ),
+];
+const drinkOf = (id: string) => getDrinkId(cocktailCatalog.recipes.find((recipe) => recipe.id === id)!);
 
 const need = (name: string, substitutes?: string[], optional = false) => ({
   normalizedName: name,
@@ -30,6 +36,13 @@ const find = (recipes: MatchableRecipe[], bar: string[]) =>
   findNextIngredients({ recipes }, bar).map(({ value, recipeIds }) => [value, [...recipeIds]]);
 
 describe("what to get next", () => {
+  it("counts a drink once, and not when another version is ready", () => {
+    const first = recipe("first", need("gin"), need("campari"));
+    const second = { ...recipe("second", need("gin"), need("campari"), need("salt", [], true)), versionOf: "first" };
+    expect(find([second, first], ["gin"])).toEqual([["campari", ["first"]]]);
+    expect(find([first, { ...recipe("easy", need("gin")), versionOf: "first" }], ["gin"])).toEqual([]);
+  });
+
   it.each([
     ["one ingredient", ["gin"]],
     ["a brand saved before it was merged", ["cointreau", "tequila blanco"]],
@@ -37,21 +50,21 @@ describe("what to get next", () => {
     ["a medium bar", mostUsed.slice(0, 20)],
     ["a large bar", mostUsed.slice(0, 150)],
   ])("promises exactly what becomes ready after adding it, for %s", (_name, bar) => {
-    const before = new Set(readyIds(bar));
+    const before = new Set(readyDrinks(bar));
     const next = findNextIngredients(cocktailCatalog, bar);
     expect(next.length).toBeGreaterThan(0);
     for (const { value, recipeIds } of next.slice(0, 12)) {
-      const gained = readyIds([...bar, value]).filter((id) => !before.has(id));
-      expect([...recipeIds].sort()).toEqual(gained.sort());
+      const gained = readyDrinks([...bar, value]).filter((id) => !before.has(id));
+      expect([...recipeIds].map(drinkOf).sort()).toEqual(gained.sort());
     }
   });
 
   it("doesn't miss an ingredient that would do better", () => {
     const bar = mostUsed.slice(0, 20);
-    const before = readyIds(bar).length;
+    const before = readyDrinks(bar).length;
     const best = findNextIngredients(cocktailCatalog, bar)[0].recipeIds.size;
     for (const name of mostUsed.slice(20, 100)) {
-      expect(readyIds([...bar, name]).length - before).toBeLessThanOrEqual(best);
+      expect(readyDrinks([...bar, name]).length - before).toBeLessThanOrEqual(best);
     }
   });
 

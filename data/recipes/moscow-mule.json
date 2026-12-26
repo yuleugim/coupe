@@ -1,5 +1,6 @@
 {
   "name": "Moscow Mule",
+  "version": "IBA",
   "description": "The Moscow Mule is a classic cocktail that gained popularity in the mid-20th century. It is known for its distinctive presentation in a copper mug and its refreshing combination of flavors.",
   "ingredients": [
     { "name": "Vodka", "amount": 60, "unit": "ml" },

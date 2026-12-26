@@ -1,5 +1,6 @@
 {
   "name": "Test Pilot",
+  "version": "Jason Miller",
   "ingredients": [
     { "name": "Absinthe", "amount": 6, "unit": "drop" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },

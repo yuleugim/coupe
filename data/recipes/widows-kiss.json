@@ -1,5 +1,6 @@
 {
   "name": "Widow’s Kiss",
+  "version": "Punch",
   "description": "Apple brandy, Cognac, Bénédictine, yellow Chartreuse and Angostura bitters come together in this reimagined classic cocktail recipe.",
   "ingredients": [
     { "name": "Apple Brandy", "amount": 1, "unit": "oz", "note": "preferably Republic Restoratives Chapman's Apple Brandy" },

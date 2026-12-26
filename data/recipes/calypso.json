@@ -1,5 +1,6 @@
 {
   "name": "Calypso",
+  "version": "Imbibe",
   "description": "Named for the ship belonging to French ocean explorer Jacques Cousteau, this tropical port cocktail—combining rum from Barbados, tawny Port from Portugal, and bergamot liqueur from Italy—showcases the fortified wine's summery side.",
   "ingredients": [
     { "name": "Barbados Rum", "amount": 1.5, "unit": "oz", "note": "Armani/Ristorante 5th Avenue uses Mount Gay Eclipse" },

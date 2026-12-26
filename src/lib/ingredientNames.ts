@@ -36,3 +36,21 @@ export function toShownName(name: string): string {
     return everydayWords.has(lowercase) ? before + lowercase : match;
   });
 }
+
+// More words that need no capital, but only matter where a name isn't at the start.
+const everydayFirstWords = new Set(
+  `amontillado absinthe allspice almond amaretto aquafaba aquavit banana birch blackberries blended blueberries blueberry bourbon butterscotch cachaça carbonated cardamom celery citrus-basil club cochineal cocktail cold coffee cognac cola
+  crème cranberry crushed elderflower espresso evaporated falernum fassionola fino frozen gardenia genever gentian grenadine guava hazelnut heavy horseradish hot ice kirsch lemon lemon-lime madeira
+  maple maraschino mezcal milk mint oloroso orgeat passionfruit passion pastis pisco poppy port prosecco rhum rich rooibos ruby rye sake saline salt scotch sesame sloe
+  sparkling tangerine tawny tequila tomato triple unaged watermelon xanthan`.split(/\s+/),
+);
+
+// "orange curaçao" and "Amaro Montenegro", for in the middle of a sentence.
+export function toNameInSentence(name: string): string {
+  const shown = toShownName(name);
+  if (productNames.some((product) => name.startsWith(product))) return shown;
+  return shown.replace(/^[\p{L}-]+/u, (word) => {
+    const lowercase = word.toLowerCase();
+    return everydayWords.has(lowercase) || everydayFirstWords.has(lowercase) ? lowercase : word;
+  });
+}

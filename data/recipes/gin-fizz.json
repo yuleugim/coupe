@@ -1,5 +1,6 @@
 {
   "name": "Gin Fizz",
+  "version": "IBA",
   "description": "A gin fizz is the best-known cocktail in the fizz family. The drink is similar to a Tom Collins, with a possible distinction being a Tom Collins historically used \"Old Tom Gin\" (a slightly sweeter precursor to London Dry Gin), whereas the kind of gin historically used in a gin fizz is unknown.",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },

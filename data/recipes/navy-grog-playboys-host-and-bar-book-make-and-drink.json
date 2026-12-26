@@ -1,0 +1,28 @@
+{
+  "name": "Navy Grog",
+  "version": "Make and Drink (Playboy's Host and Bar Book)",
+  "versionOf": "navy-grog",
+  "ingredients": [
+    { "name": "Guava syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with crushed ice.",
+    "Pour into an old fashioned glass over fresh crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Book", "name": "Playboy's Host and Bar Book" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BuzjX8w1feA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/navy-grog-playboys-host-and-bar-book.json" }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Old Salt",
+  "version": "Punch",
   "description": "A cross between the Paloma and Salty Dog cocktails, this gin or tequila drink recipe calls for fluffy grapefruit juice and saline solution.",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 45, "unit": "ml", "substitutes": ["gin"] },

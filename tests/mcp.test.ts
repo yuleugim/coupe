@@ -82,8 +82,8 @@ describe("endpoint for AI agents", () => {
     expect(byId.cocktails).toHaveLength(3);
     expect(byId.cocktails[0]).toMatchObject({ id: "boulevardier", missing: [] });
 
-    const unclear = await callTool("find_similar_cocktails", { name: "Irish Coffee" });
-    expect(unclear.data.several_match).toBe("Irish Coffee");
+    const unclear = await callTool("find_similar_cocktails", { name: "Corpse Reviver" });
+    expect(unclear.data.several_match).toBe("Corpse Reviver");
     expect((await callTool("find_similar_cocktails", { name: "Purple Unicorn Fizz" })).isError).toBe(true);
     expect((await callTool("find_similar_cocktails", {})).isError).toBe(true);
   });
@@ -164,12 +164,9 @@ describe("endpoint for AI agents", () => {
   });
 
   it("offers a choice instead of guessing which drink is meant", async () => {
-    const several = await callTool("get_recipe", { name: "Irish Coffee" });
-    expect(several.data).toMatchObject({
-      several_match: "Irish Coffee",
-      total: 2,
-      cocktails: [{ id: "irish-coffee" }, { id: "irish-coffee-2" }],
-    });
+    const several = await callTool("get_recipe", { name: "Corpse Reviver" });
+    expect(several.data).toMatchObject({ several_match: "Corpse Reviver", total: 10 });
+    expect(several.data.cocktails).toHaveLength(8);
     const similar = await callTool("get_recipe", { name: "Godmother" });
     expect(similar.data).toMatchObject({ not_found: "Godmother", similar: [{ id: "godfather" }] });
     const none = await callTool("get_recipe", { name: "Purple Unicorn Fizz" });

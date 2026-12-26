@@ -1,0 +1,25 @@
+{
+  "name": "Floradora",
+  "version": "The Educated Barfly",
+  "versionOf": "floradora",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Raspberry Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 2, "unit": "oz" },
+    { "name": "Ginger beer", "amount": 1, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except ginger beer with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with ginger beer and garnish with a lime twist."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=URCwbDD2vLM" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/floradora.json" }
+}

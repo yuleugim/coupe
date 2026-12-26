@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { cocktails } from "../src/lib/recipes";
+import { cocktails, getRecipeById } from "../src/lib/recipes";
+import { getDrinkId } from "../src/lib/versions";
 import { countMistakes, findByName, toNameWords } from "../worker/findByName";
 
 const names = new Map(cocktails.map(({ id, name }) => [id, name]));
@@ -64,11 +65,21 @@ describe("finding a drink by name", () => {
   });
 
   it("finds every drink by its own name", () => {
-    for (const { id, name } of cocktails) {
-      const result = findByName(name);
-      if (result.kind === "found") expect(result).toEqual({ kind: "found", id, misspelled: false });
-      else expect(result.kind === "several" && result.recipes.map((recipe) => recipe.id)).toContain(id);
+    for (const recipe of cocktails) {
+      const id = getDrinkId(recipe);
+      const result = findByName(recipe.name);
+      if (result.kind === "found") expect(result.misspelled).toBe(false);
+      const found = result.kind === "found" ? [result.id] : result.kind === "several" ? result.recipes.map((one) => one.id) : [];
+      // A version with another spelling, such as "Vesper Martini", is found by itself.
+      expect(found.map((one) => getDrinkId(getRecipeById(one)!))).toContain(id);
     }
+  });
+
+  it("finds a version by its name and source", () => {
+    const smugglers = { kind: "found", id: "mai-tai-smugglers-cove", misspelled: false };
+    expect(findByName("Mai Tai")).toEqual({ kind: "found", id: "mai-tai", misspelled: false });
+    expect(findByName("Mai-Tai, Smuggler's Cove")).toEqual(smugglers);
+    expect(findByName("smugglers cove mai tai")).toEqual(smugglers);
   });
 
   it("has room for the words of every name", () => {

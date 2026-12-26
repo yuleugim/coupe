@@ -1,5 +1,6 @@
 {
   "name": "Martinez",
+  "version": "IBA",
   "description": "The Martinez is a classic cocktail that is widely regarded as the direct precursor to the Martini.\nIt serves as the basis for many modern cocktails, and several different versions of the original exist.\nThese are generally distinguished by the accompaniment of either Maraschino or Curacao, as well as differences in gin or bitters.",
   "ingredients": [
     { "name": "Gin", "amount": 45, "unit": "ml" },

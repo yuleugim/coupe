@@ -1,5 +1,6 @@
 {
   "name": "Halekulani",
+  "version": "Tuxedo No. 2",
   "description": "A cross between a classic bourbon sour and a tiki drink",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },

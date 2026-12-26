@@ -1,5 +1,7 @@
 {
-  "name": "Amaretto Sour (Jeffrey Morgenthaler)",
+  "name": "Amaretto Sour",
+  "version": "Jeffrey Morgenthaler",
+  "versionOf": "amaretto-sour",
   "description": "There are two things that impede all other Amaretto Sours from challenging mine. First off, the obvious: they’re too sweet. One does not simply use an everyday sour recipe to make a world-class Amaretto Sour, it must be adjusted for this particular liqueur.\n\nSecond, and this is a big one: amaretto isn’t strong enough on its own to stand up to a bunch of other ingredients. It’s weak. It needs help. And for this, I enlist the assistance of an old friend. One that knows amaretto’s strengths and weaknesses. Or, mainly, its weaknesses. One that works with amaretto, to complete it like Jerry Maguire completes Rene Zellwiger’s character, whatever her name was. And that, my friends, is cask-proof bourbon.",
   "ingredients": [
     { "name": "Amaretto", "amount": 45, "unit": "ml" },

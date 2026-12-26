@@ -1,5 +1,6 @@
 {
   "name": "Tortuga",
+  "version": "Minimalist Tiki",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Orange juice", "amount": 0.5, "unit": "oz" },

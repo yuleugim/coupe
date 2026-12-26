@@ -1,0 +1,20 @@
+{
+  "name": "Caipirinha",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "versionOf": "caipirinha",
+  "ingredients": [
+    { "name": "Lime", "amount": 2, "unit": "wedge", "note": "Wedged" },
+    { "name": "Sugar", "amount": 1, "unit": "tsp" },
+    { "name": "Cachaça", "variant": "Yaguara Cachaça Branca", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 10" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/caipirinha.json", "generatedSteps": true }
+}

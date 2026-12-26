@@ -1,5 +1,6 @@
 {
   "name": "London Sour",
+  "version": "Easy Tiki",
   "ingredients": [
     { "name": "Orange", "amount": 1, "unit": "wedge", "note": "Wedged; Muddled" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },

@@ -1,5 +1,6 @@
 {
   "name": "Bloody Mary",
+  "version": "IBA",
   "ingredients": [
     { "name": "Vodka", "amount": 45, "unit": "ml" },
     { "name": "Tomato juice", "amount": 90, "unit": "ml" },

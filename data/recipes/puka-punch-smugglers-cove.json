@@ -1,0 +1,32 @@
+{
+  "name": "Puka Punch",
+  "version": "Smuggler's Cove",
+  "versionOf": "puka-punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Orange juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "oz", "note": "50 brix" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 318" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/puka-punch.json", "generatedSteps": true }
+}

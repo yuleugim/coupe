@@ -1,5 +1,6 @@
 {
   "name": "Bourbon Special",
+  "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },

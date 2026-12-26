@@ -1,5 +1,6 @@
 {
   "name": "Planter’s Punch",
+  "version": "IBA",
   "description": "The cocktail has been said to have originated at the Planters Hotel in Charleston, South Carolina, but actually originated in Jamaica.",
   "ingredients": [
     { "name": "Jamaican Rum", "amount": 45, "unit": "ml" },

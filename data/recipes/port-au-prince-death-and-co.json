@@ -1,0 +1,28 @@
+{
+  "name": "Port au prince",
+  "version": "Death & Co",
+  "versionOf": "indexotica-port-au-prince",
+  "ingredients": [
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 6, "unit": "drop" },
+    { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum agricole vieux", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple and cherry flag",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 149" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/port-au-prince.json", "generatedSteps": true }
+}

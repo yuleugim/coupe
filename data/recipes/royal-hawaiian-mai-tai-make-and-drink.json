@@ -1,0 +1,24 @@
+{
+  "name": "Royal Hawaiian Mai Tai",
+  "version": "Make and Drink",
+  "versionOf": "indexotica-royal-hawaiian-mai-tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 2, "unit": "oz" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "amount": 1, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Black blended rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=z1a3SCguPKU" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/royal-hawaiian-mai-tai.json", "generatedSteps": true }
+}

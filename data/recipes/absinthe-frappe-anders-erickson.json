@@ -1,0 +1,26 @@
+{
+  "name": "Absinthe Frappé",
+  "version": "Anders Erickson",
+  "versionOf": "absinthe-frappe",
+  "ingredients": [
+    { "name": "Lemon", "amount": 2, "unit": "wedge", "note": "Wedged; Muddled" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Muddle lemon wedges and simple syrup in a shaker.",
+    "Add absinthe and ice, then shake.",
+    "Fine strain into an old fashioned glass over crushed ice.",
+    "Top with sparkling mineral water.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=g4_hKcbMLL4&t=270s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/absinthe-frappe.json" }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Arsenic and Old Lace",
+  "version": "Punch",
   "description": "The Arsenic and Old Lace is a Martini cocktail recipe made with gin, absinthe, dry vermouth, crème de violette and Angostura bitters.",
   "ingredients": [
     { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Citadelle Gin Original 88" },

@@ -1,5 +1,6 @@
 {
   "name": "Cobra's Fang",
+  "version": "Death & Co",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 2, "unit": "dash" },

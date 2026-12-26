@@ -1,0 +1,26 @@
+{
+  "name": "Zombie Punch",
+  "version": "Death & Co",
+  "versionOf": "indexotica-zombie-punch",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Donn's Mix", "amount": 0.5, "unit": "oz" },
+    { "name": "Death & Co's Zombie Mix", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Ron del Barrilito 3 Star", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 153" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/zombie-punch.json", "generatedSteps": true }
+}

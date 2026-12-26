@@ -1,0 +1,25 @@
+{
+  "name": "Gin Fizz",
+  "version": "Death & Co",
+  "versionOf": "gin-fizz",
+  "ingredients": [
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 143" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/gin-fizz.json", "generatedSteps": true }
+}

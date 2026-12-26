@@ -1,0 +1,34 @@
+{
+  "name": "Blue Hawaii",
+  "version": "Cocktail College",
+  "versionOf": "blue-hawaii",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Simple Syrup", "variant": "gum syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime punch syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Blue Curaçao", "variant": "Giffard Blue Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 0.75, "unit": "oz" },
+    { "name": "Vodka", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 0.75, "unit": "oz", "optional": true, "note": "Fat-washed with coconut oil" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Combine lemon juice and lime punch syrup (sour mix), pineapple juice, rum, vodka (or the coconut-oil-washed gin), blue curaçao, gum syrup, saline, and 8 ounces of crushed ice in a large tin",
+    "Flash blend for 3 to 5 seconds",
+    "Put the remaining 4 ounces of crushed ice into a Hurricane glass",
+    "Pour the blended mixture into the glass",
+    "Garnish with a pineapple leaf, pineapple wedge, orchid, and blue cocktail umbrella"
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple leaf, pineapple wedge, orchid, and blue cocktail umbrella",
+  "attributions": [
+    { "role": "Adapted by", "name": "Garret Richard" }
+  ],
+  "references": [
+    { "type": "Podcast", "title": "The Cocktail College Podcast: How to Make the Perfect Blue Hawaii", "url": "https://vinepair.com/cocktail-college/blue-hawaii/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/podcast/cocktail-college/blue-hawaii.json" }
+}

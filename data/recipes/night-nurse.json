@@ -1,5 +1,6 @@
 {
   "name": "Night Nurse",
+  "version": "Imbibe",
   "description": "A layered, tropical Negroni, the Night Nurse builds on a base of Jamaican rum, dials up the bitterness with a splash of Cynar, and adds complementary hints of coffee and banana.",
   "ingredients": [
     { "name": "Jamaican Rum", "amount": 1, "unit": "oz", "note": "Aged" },

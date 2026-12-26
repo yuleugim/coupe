@@ -7,6 +7,7 @@ import App from "../src/App";
 import { HomePlaceholder } from "../src/components/HomeIntro";
 import { readGuestRecord, updateGuestRecord, type GuestRecord } from "../src/lib/guestStorage";
 import { cocktails } from "../src/lib/recipes";
+import { getDrinkId } from "../src/lib/versions";
 import {
   createMockSupabase,
   makeBarRow,
@@ -143,14 +144,17 @@ describe("the home page", () => {
     await addIngredient("Tea");
 
     expect(await findBarItems()).toEqual(["Tea"]);
-    const teaCount = cocktails.filter(({ ingredients }) =>
-      ingredients.some(({ normalizedName }) => normalizedName === "tea"),
-    ).length;
+    const teaCount = new Set(
+      cocktails
+        .filter(({ ingredients }) => ingredients.some(({ normalizedName }) => normalizedName === "tea"))
+        .map(getDrinkId),
+    ).size;
     expect(teaCount).toBeGreaterThan(0);
     const list = screen.getByRole("list", { name: "Cocktail suggestions" });
-    const names = within(list).getAllByRole("heading").slice(0, teaCount);
-    for (const { textContent } of names) {
-      const recipe = cocktails.find(({ name }) => name === textContent)!;
+    const headings = within(list).getAllByRole("heading").slice(0, teaCount);
+    for (const heading of headings) {
+      const address = within(heading).getByRole("link").getAttribute("href");
+      const recipe = cocktails.find(({ id }) => `/recipes/${id}` === address)!;
       expect(recipe.ingredients.map(({ normalizedName }) => normalizedName)).toContain("tea");
     }
   });

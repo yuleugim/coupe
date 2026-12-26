@@ -1,5 +1,6 @@
 {
   "name": "Queens Park Swizzle",
+  "version": "Tuxedo No. 2",
   "description": "An old school island drink with a beautiful presentation",
   "ingredients": [
     { "name": "Dark Rum", "amount": 60, "unit": "ml" },

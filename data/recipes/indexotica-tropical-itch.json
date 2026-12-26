@@ -1,5 +1,6 @@
 {
   "name": "Tropical Itch",
+  "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Almond extract", "amount": 6, "unit": "drop" },

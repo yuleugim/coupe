@@ -1908,6 +1908,71 @@ button {
   color: var(--text);
 }
 
+.suggestion-card .card-version {
+  margin: -4px 0 8px;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.card-version span {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.version-line {
+  margin: 0;
+}
+
+.version-line a {
+  white-space: nowrap;
+}
+
+/* Clear of the panel's header, which stays in view */
+.versions {
+  scroll-margin-top: 90px;
+}
+
+.versions:focus {
+  outline: none;
+}
+
+.versions ul {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.versions li {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.versions li a {
+  font-weight: 700;
+}
+
+/* Stretches over the whole row */
+.versions li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.versions li p {
+  margin: 2px 0 0;
+  color: var(--muted);
+}
+
+.versions .card-status {
+  flex: none;
+}
+
 .card-details {
   display: flex;
   flex-wrap: wrap;

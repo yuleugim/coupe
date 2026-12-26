@@ -5,6 +5,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadEnv, runnerImport, type Plugin } from "vite";
 import { isAlwaysAvailable } from "../src/lib/alwaysAvailable.ts";
+import { getDrinkId, groupVersions } from "../src/lib/versions.ts";
 import { readVisitsToken } from "../src/lib/visitsToken.ts";
 import type { CocktailCatalog, IngredientCatalog } from "../src/lib/recipes";
 import { toAgentRecipe } from "./agentRecipe.ts";
@@ -170,11 +171,12 @@ export function recipeFiles(): Plugin {
     generateBundle() {
       if (!isSiteBuild) return;
       const { recipes } = readData("cocktails.json") as CocktailCatalog;
+      const drinks = groupVersions(recipes);
       for (const recipe of recipes) {
         this.emitFile({
           type: "asset",
           fileName: `recipe-data/${recipe.id}.json`,
-          source: JSON.stringify(toAgentRecipe(recipe)),
+          source: JSON.stringify(toAgentRecipe(recipe, drinks.get(getDrinkId(recipe)))),
         });
       }
     },

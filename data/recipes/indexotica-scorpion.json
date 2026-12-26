@@ -1,5 +1,6 @@
 {
   "name": "Scorpion",
+  "version": "Easy Tiki",
   "ingredients": [
     { "name": "Lime juice", "amount": 2.25, "unit": "oz" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 2.25, "unit": "oz" },

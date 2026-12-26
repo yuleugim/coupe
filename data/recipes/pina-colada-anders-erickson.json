@@ -1,0 +1,30 @@
+{
+  "name": "Piña Colada",
+  "version": "Anders Erickson",
+  "versionOf": "pina-colada",
+  "ingredients": [
+    { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 6, "unit": "oz" },
+    { "name": "Barbados Rum", "variant": "The Real McCoy 3 Year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all ingredients to a tin with 8-10 oz crushed ice.",
+    "Blend with an immersion blender until frothy and fluffy.",
+    "Pour into a chilled pineapple-shaped glass.",
+    "Garnish with pineapple wedges, pineapple fronds, a cocktail cherry, and a straw."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Blended with ice",
+  "garnish": "Pineapple wedges, pineapple fronds, cocktail cherry, and straw",
+  "attributions": [
+    { "role": "Created by", "name": "Ramón Marrero" },
+    { "role": "Bar", "name": "Caribe Hilton Hotel", "location": "San Juan, Puerto Rico" },
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=eH9yt9JpXXk&t=210s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pina-colada.json" }
+}

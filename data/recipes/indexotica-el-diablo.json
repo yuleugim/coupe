@@ -1,5 +1,6 @@
 {
   "name": "El Diablo",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Crème de cassis", "variant": "Jules Theuriet Crème de Cassis de Dijon", "amount": 0.5, "unit": "oz" },

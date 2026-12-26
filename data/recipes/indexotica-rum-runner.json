@@ -1,5 +1,6 @@
 {
   "name": "Rum Runner",
+  "version": "Make and Drink",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },

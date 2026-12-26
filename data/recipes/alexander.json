@@ -1,5 +1,6 @@
 {
   "name": "Alexander",
+  "version": "IBA",
   "description": "The Alexander cocktail was born in London in 1922 by Hery Mc Elhone, at Ciro’s Club in honor of a famous bride, at the beginning it was called Panama, Gin was used instead of Cognac and light cocoa cream instead of dark.\n\nThroughout its history, Alexander has given rise to many other variations:\n\nGrasshopper: This variant is also part of the Iba list and involves the use of crème de menthe verde instead of cognac.\n\nAlexandra: Use the light cocoa cream instead of the dark one and replace the nutmeg with cocoa.\n\nAlexander’s Sister: Use crème de menthe instead of crème de cacao\n\nAlejandro: Replace cognac with rum",
   "ingredients": [
     { "name": "Cognac", "amount": 30, "unit": "ml" },

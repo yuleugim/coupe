@@ -1,5 +1,6 @@
 {
-  "name": "Gin Daisy (New School)",
+  "name": "Gin Daisy",
+  "version": "Punch (New School)",
   "description": "This cocktail recipe is a variation on the basic Daisy formula: a sour kicked up with the addition of seltzer or soda water.",
   "ingredients": [
     { "name": "Gin", "amount": 1.5, "unit": "oz" },

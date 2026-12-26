@@ -1,5 +1,6 @@
 {
   "name": "Harvey Wallbanger",
+  "version": "Wikipedia",
   "description": "The Harvey Wallbanger was created in 1969 as a marketing campaign by McKesson Imports Company, importer of Galliano, as a means of driving sales of Galliano. The campaign was headed by George Bednar, marketing director of McKesson, and a cartoon character was commissioned from graphic artist William J. \"Bill\" Young in Lima, New York, with the tagline that Bednar claimed to have penned: \"Harvey Wallbanger is the name. And I can be made!\". The Harvey Wallbanger character was a surfer, appearing in various ads during the campaign, and was mentioned in print as early as 1969, continuing into the 1970s.",
   "ingredients": [
     { "name": "Vodka", "amount": 45, "unit": "ml" },

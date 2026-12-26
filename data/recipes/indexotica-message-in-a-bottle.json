@@ -1,5 +1,6 @@
 {
   "name": "Message in a Bottle",
+  "version": "Minimalist Tiki",
   "ingredients": [
     { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
     { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },

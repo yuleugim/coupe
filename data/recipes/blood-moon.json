@@ -1,5 +1,6 @@
 {
   "name": "Blood Moon",
+  "version": "Punch",
   "description": "The Blood Moon cocktail recipe is just one example of Joe Campanale's ode to aperitivo, on the menu at Alta Linea.",
   "ingredients": [
     { "name": "Amaro", "amount": 2, "unit": "oz" },

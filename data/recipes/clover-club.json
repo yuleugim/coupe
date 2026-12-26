@@ -1,5 +1,6 @@
 {
   "name": "Clover Club",
+  "version": "IBA",
   "description": "The Clover Club Cocktail is a drink that pre-dates Prohibition in the United States, and is named for the Philadelphia men's club of the same name, which met in the Bellevue-Stratford Hotel at South Broad and Walnut Streets in Center City. The Clover Club was chartered in 1882.",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },

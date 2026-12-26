@@ -1,5 +1,6 @@
 {
   "name": "Scorched Earth",
+  "version": "Tuxedo No. 2",
   "description": "A wild and daring twist on the Negroni",
   "ingredients": [
     { "name": "Mezcal", "amount": 30, "unit": "ml" },

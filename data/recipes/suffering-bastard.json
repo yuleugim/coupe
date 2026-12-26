@@ -1,5 +1,6 @@
 {
   "name": "Suffering Bastard",
+  "version": "IBA",
   "description": "When ordered in Tiki bars the Suffering Bastard is often served in the uniquely shaped and eponymously named \"Suffering Bastard Tiki mug\", made to look like a squat fellow with a hangover holding his hands over the top of his head in pain.",
   "ingredients": [
     { "name": "Cognac", "amount": 30, "unit": "ml" },

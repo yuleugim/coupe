@@ -1,0 +1,30 @@
+{
+  "name": "Missionary’s Downfall",
+  "version": "Easy Tiki",
+  "versionOf": "missionarys-downfall",
+  "ingredients": [
+    { "name": "Pineapple", "amount": 5, "unit": "whole", "note": "Chunked" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Merlet Crème de Pêche de Vigne", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a snifter."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Blended with ice",
+  "garnish": "Pineapple wedge, mint bouquet, dusting of confectioners' sugar, and edible orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Don the Beachcomber" },
+    { "role": "Adapted by", "name": "Scotty Schuder" },
+    { "role": "Bar", "name": "Dirty Dick", "location": "Paris, France" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 64" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/missionarys-downfall.json", "generatedSteps": true }
+}

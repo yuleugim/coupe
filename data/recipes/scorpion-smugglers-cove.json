@@ -1,0 +1,28 @@
+{
+  "name": "Scorpion",
+  "version": "Smuggler's Cove",
+  "versionOf": "indexotica-scorpion",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 1.5, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 2, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 2, "unit": "oz", "note": "50 brix" },
+    { "name": "Orange juice", "amount": 4, "unit": "oz" },
+    { "name": "Cognac", "amount": 2, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 4, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a punch bowl or cups."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 272" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/scorpion.json", "generatedSteps": true }
+}

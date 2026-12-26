@@ -1,5 +1,6 @@
 {
   "name": "Clarified New York Sour",
+  "version": "Imbibe",
   "description": "This clarified take on the New York Sour achieves a silky mouthfeel and a softened acidity, making for an easy-drinking sipper. \"I’m always looking for ways to use fun techniques to make twists on classic cocktails,\" says Prohibition bar manager Jim McCourt. \"I also like the presentation of the contrasting colors.\"",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml" },

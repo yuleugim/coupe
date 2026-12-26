@@ -22,6 +22,7 @@ import { SidePanel } from "./SidePanel";
 import { TastingNotes } from "./TastingNotes";
 import type { Bar } from "./useBar";
 import { useRecipeMarks } from "./useRecipeMarks";
+import { OtherVersions, VersionLine } from "./Versions";
 
 const suggestedCount = 3;
 
@@ -144,6 +145,7 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
           />
         }
       >
+        <VersionLine recipe={recipe} />
         <RecipeBasics
           recipe={recipe}
           heading="h3"
@@ -161,6 +163,7 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
           missing={<MissingIngredients recipe={recipe} bar={bar} />}
           error={error}
         />
+        <OtherVersions recipe={recipe} bar={bar} heading="h3" inPanel />
       </SidePanel>
     );
   }

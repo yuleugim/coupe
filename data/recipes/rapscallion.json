@@ -1,5 +1,6 @@
 {
   "name": "Rapscallion",
+  "version": "Punch",
   "description": "The Rapscallion is a riff on the Manhattan. This cocktail recipe combines single malt Scotch, Pedro Ximénez sherry and pastis.",
   "ingredients": [
     { "name": "Scotch whiskey", "amount": 1.25, "unit": "oz", "note": "preferably Talisker 10" },

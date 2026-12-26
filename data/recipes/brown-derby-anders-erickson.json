@@ -1,0 +1,26 @@
+{
+  "name": "Brown Derby",
+  "version": "Anders Erickson",
+  "versionOf": "brown-derby",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon honey syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Still Austin 'The Musician' Bourbon", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake until well chilled.",
+    "Express grapefruit oil over the glass.",
+    "Strain into a coupe glass.",
+    "Garnish with grapefruit peel."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed grapefruit oil; grapefruit peel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=79htbyQ8nDY&t=454s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/brown-derby.json" }
+}

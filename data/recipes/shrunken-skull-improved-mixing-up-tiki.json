@@ -1,0 +1,25 @@
+{
+  "name": "Shrunken Skull",
+  "version": "Mixing Up Tiki (Improved)",
+  "versionOf": "indexotica-shrunken-skull",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake well and strain into a tiki glass filled with crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=L0CE6PBkKO8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/shrunken-skull-improved.json" }
+}

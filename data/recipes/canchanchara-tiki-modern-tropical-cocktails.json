@@ -1,0 +1,20 @@
+{
+  "name": "Canchànchara",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "versionOf": "canchanchara",
+  "ingredients": [
+    { "name": "Lemon", "amount": 3, "unit": "wedge", "note": "Wedged" },
+    { "name": "Honey", "amount": 3, "unit": "tsp" },
+    { "name": "Light Rum", "variant": "Diplomatico Planas", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 12" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/canchanchara.json", "generatedSteps": true }
+}

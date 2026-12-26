@@ -1,0 +1,27 @@
+{
+  "name": "Donga Punch",
+  "version": "Tropical Standard",
+  "versionOf": "indexotica-donga-punch",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Don's Remix", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Trois Rivières Cuvée de L'Océan", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 151" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Cxp9bigA1UA" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/donga-punch.json", "generatedSteps": true }
+}

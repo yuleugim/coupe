@@ -1,5 +1,6 @@
 {
   "name": "Yacht Rock",
+  "version": "Punch",
   "description": "In this cocktail recipe, the tiki classic Jungle Bird receives a twist that is bitter and light with hints of orange and chocolate.",
   "ingredients": [
     { "name": "Jamaican Rum", "amount": 0.75, "unit": "oz", "note": "such as Coruba" },

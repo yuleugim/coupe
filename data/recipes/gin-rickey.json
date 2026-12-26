@@ -1,5 +1,6 @@
 {
   "name": "Gin Rickey",
+  "version": "Punch",
   "description": "Andra \"AJ\" Johnson created this juicy, aromatic Gin Rickey cocktail recipe while consulting for a Mediterranean restaurant.",
   "ingredients": [
     { "name": "Gin", "amount": 2, "unit": "oz", "note": "such as Green Hat" },

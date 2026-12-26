@@ -1,5 +1,6 @@
 {
   "name": "Spicy Paloma",
+  "version": "Death & Co",
   "ingredients": [
     { "name": "Salt", "variant": "Kosher salt", "amount": 1, "unit": "whole" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },

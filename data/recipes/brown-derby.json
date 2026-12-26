@@ -1,5 +1,6 @@
 {
   "name": "Brown Derby",
+  "version": "Bar Assistant",
   "description": "The Brown Derby cocktail, a classic bourbon drink, was named for the famous Los Angeles diner and is both sweet and sour.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },

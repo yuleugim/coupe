@@ -1,5 +1,6 @@
 {
   "name": "Señor Diablo",
+  "version": "Minimalist Tiki",
   "ingredients": [
     { "name": "Peychauds Bitters", "amount": 1, "unit": "dash", "aliases": ["peychaud's bitters"] },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

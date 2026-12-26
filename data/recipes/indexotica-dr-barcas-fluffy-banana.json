@@ -1,5 +1,6 @@
 {
   "name": "Dr Barca's Fluffy Banana",
+  "version": "Make and Drink",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },

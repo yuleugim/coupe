@@ -1,0 +1,26 @@
+{
+  "name": "Mai Sha Roa Na",
+  "version": "Make and Drink",
+  "versionOf": "indexotica-mai-sha-roa-na",
+  "ingredients": [
+    { "name": "Vanilla Mac Nut Cordial", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Madeira wine", "amount": 1, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Jamaican overproof rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "False Idol", "location": "San Diego, CA" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=k3YgI7ULs-o&t=156s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-sha-roa-na.json", "generatedSteps": true }
+}

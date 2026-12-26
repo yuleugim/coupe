@@ -1,0 +1,26 @@
+{
+  "name": "Morning Glory Fizz",
+  "version": "The Educated Barfly",
+  "versionOf": "morning-glory-fizz",
+  "ingredients": [
+    { "name": "Absinthe", "note": "To rinse the glass" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "amount": 2, "unit": "oz" },
+    { "name": "Aquafaba", "amount": 0.75, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Dry-shake all ingredients except the absinthe and seltzer, then shake again with ice.",
+    "Rinse a chilled highball glass with absinthe and double-strain the drink into it without ice.",
+    "Top with seltzer and garnish with a lemon twist."
+  ],
+  "glass": "Highball",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=93Zgdb0SuQw&t=226s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/morning-glory-fizz.json" }
+}

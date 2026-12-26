@@ -1,0 +1,23 @@
+{
+  "name": "Alabazam",
+  "version": "Anders Erickson",
+  "versionOf": "alabazam",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "tsp" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with ice.",
+    "Strain into a coupe glass."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=nXED2nkfEEQ&t=627s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/alabazam.json" }
+}

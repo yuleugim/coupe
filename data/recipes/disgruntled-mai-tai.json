@@ -1,5 +1,6 @@
 {
   "name": "Disgruntled Mai Tai",
+  "version": "Punch",
   "description": "The Disgruntled Mai Tai is a spin on the rum tiki drink that adds Aperol and a bottle of bitter Underberg to the cocktail.",
   "ingredients": [
     { "name": "Overproof Rum", "amount": 1, "unit": "oz", "note": "preferably Smith & Cross" },

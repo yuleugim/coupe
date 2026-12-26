@@ -1,4 +1,5 @@
 import { siteAddress } from "../src/lib/pages.ts";
+import { describeDifference } from "../src/lib/recipeDifference.ts";
 import type { Cocktail, CocktailIngredient } from "../src/lib/recipes";
 import { makeSimpleSyrup } from "./simpleSyrup.ts";
 
@@ -25,12 +26,15 @@ function toAgentIngredient(ingredient: CocktailIngredient) {
   };
 }
 
-// The full recipe as agents receive it. JSON leaves out undefined values.
-export function toAgentRecipe(recipe: Cocktail) {
+// The full recipe as agents receive it, with every version of the drink to compare it to.
+// JSON leaves out undefined values.
+export function toAgentRecipe(recipe: Cocktail, versions: Cocktail[] = []) {
+  const others = versions.filter(({ id }) => id !== recipe.id && id !== recipe.sameAs);
   const usesSyrup = recipe.ingredients.some(({ normalizedName }) => normalizedName === "simple syrup");
   return {
     id: recipe.id,
     name: recipe.name,
+    version: recipe.version,
     url: recipeUrl(recipe.id),
     description: recipe.description,
     // The tool doesn't know what the person has, so this is a condition.
@@ -45,5 +49,12 @@ export function toAgentRecipe(recipe: Cocktail) {
     created_by: recipe.attributions,
     published_in: recipe.references,
     source: recipe.source,
+    other_versions: others.length
+      ? others.map((other) => ({
+          id: other.id,
+          version: other.version,
+          difference: describeDifference(recipe, other),
+        }))
+      : undefined,
   };
 }

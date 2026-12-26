@@ -1,0 +1,30 @@
+{
+  "name": "Navy Grog",
+  "version": "Make and Drink (Disney Polynesian Resort)",
+  "versionOf": "navy-grog",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Honey", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Aged rum", "amount": 1.25, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 0.5, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except seltzer with ice.",
+    "Strain into an old fashioned glass with fresh ice.",
+    "Top with seltzer."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Bar", "name": "Disney's Polynesian Village Resort", "location": "Orlando, FL" },
+    { "role": "Book", "name": "Cooking With Mickey Around the World" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=NQm22EIrjiU&t=71s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/navy-grog-disney-polynesian-resort.json" }
+}

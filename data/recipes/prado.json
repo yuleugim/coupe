@@ -1,5 +1,6 @@
 {
   "name": "Prado",
+  "version": "Grouchy Bartender",
   "description": "The Prado is a sophisticated tequila sour that redefines the classic egg white cocktail. With its base of smooth tequila blanco, vibrant lime juice, and a touch of maraschino liqueur, this drink balances sharp acidity with rich, nutty sweetness. The crowning touch is a velvety foam of egg whites, adding a luxurious texture that makes every sip feel indulgent. Perfect for tequila enthusiasts seeking a refreshing yet complex twist on a timeless classic.",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },

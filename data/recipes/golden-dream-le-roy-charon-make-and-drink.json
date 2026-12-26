@@ -1,0 +1,25 @@
+{
+  "name": "Golden Dream",
+  "version": "Make and Drink (LeRoy Charon)",
+  "versionOf": "golden-dream",
+  "ingredients": [
+    { "name": "Orange juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "LeRoy Charon" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ktkpk0P-k_8&t=95s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/golden-dream-le-roy-charon.json", "generatedSteps": true }
+}

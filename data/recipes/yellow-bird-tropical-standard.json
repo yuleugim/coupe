@@ -1,0 +1,30 @@
+{
+  "name": "Yellow Bird",
+  "version": "Tropical Standard",
+  "versionOf": "yellow-bird",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Lime cordial", "amount": 1, "unit": "tsp" },
+    { "name": "Lime juice", "amount": 0.625, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.375, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 0.375, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 61" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=VH105KbRFbQ&t=420s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/yellow-bird.json", "generatedSteps": true }
+}

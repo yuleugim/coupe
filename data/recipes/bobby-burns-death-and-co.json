@@ -1,0 +1,23 @@
+{
+  "name": "Bobby Burns",
+  "version": "Death & Co",
+  "versionOf": "bobby-burns",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Drambuie", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Death & Co Sweet Vermouth", "amount": 0.75, "unit": "oz" },
+    { "name": "Scotch whiskey", "variant": "Springbank 10 Year", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a cocktail glass."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 140" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/bobby-burns.json", "generatedSteps": true }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Kiwito",
+  "sameAs": "kiwito",
   "description": "This extra-fruity riff on the classic Mojito recipe swaps out the traditional white rum for a split base of Brazilian cachaça and rhum agricole.",
   "ingredients": [
     { "name": "Cachaça", "amount": 1, "unit": "oz" },

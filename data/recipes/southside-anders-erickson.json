@@ -1,0 +1,27 @@
+{
+  "name": "Southside",
+  "version": "Anders Erickson",
+  "versionOf": "southside",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 8, "unit": "leaves" },
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "60 brix" },
+    { "name": "Gin", "variant": "The Botanist Islay Dry Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Gently muddle the mint in a shaker.",
+    "Add the other ingredients and shake with ice.",
+    "Strain into a lowball glass.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-yxFAGMuM2I&t=505s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/southside.json" },
+  "changedByCoupe": "2026-12-26"
+}

@@ -1,5 +1,6 @@
 {
   "name": "Sea Breeze",
+  "version": "IBA",
   "description": "The cocktail is usually consumed during summer months. The drink may be shaken in order to create a foamy surface.",
   "ingredients": [
     { "name": "Vodka", "amount": 40, "unit": "ml" },

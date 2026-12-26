@@ -1,0 +1,24 @@
+{
+  "name": "Vesper",
+  "version": "Anders Erickson",
+  "versionOf": "vesper",
+  "ingredients": [
+    { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Union Horse Distilling Co. Rider Vodka", "amount": 1, "unit": "oz" },
+    { "name": "Gin", "variant": "The Botanist Islay Dry Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a martini glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Cocktail",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VBSjE-P_C58" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=PIen6ladAjI&t=433s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/vesper.json" }
+}

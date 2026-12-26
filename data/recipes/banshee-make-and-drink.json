@@ -1,0 +1,23 @@
+{
+  "name": "Banshee",
+  "version": "Make and Drink",
+  "ingredients": [
+    { "name": "Banana", "amount": 0.5, "unit": "whole" },
+    { "name": "Mole Bitters", "variant": "Chocolate bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 1.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Blended with ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=TnYC72GRkQQ" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banshee.json", "generatedSteps": true }
+}

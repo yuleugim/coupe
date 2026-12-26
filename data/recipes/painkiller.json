@@ -1,5 +1,6 @@
 {
   "name": "Painkiller",
+  "version": "Food & Wine",
   "description": "The Painkiller combines dark rum, pineapple juice, cream of coconut, and orange juice to create a refreshing drink perfect for the beach.",
   "ingredients": [
     { "name": "Dark Rum", "amount": 2, "unit": "oz", "note": "such as Pusser's rum" },

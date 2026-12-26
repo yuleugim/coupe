@@ -1,0 +1,28 @@
+{
+  "name": "Calypso",
+  "version": "Death & Co: Welcome Home",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Madeira wine", "variant": "Rare Wine Co. Charleston Sercial Madeira", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Sake", "variant": "Junmai Sake", "amount": 2, "unit": "oz" },
+    { "name": "Aquafaba", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 banana leaf",
+  "attributions": [
+    { "role": "Created by", "name": "Jonnie Long" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 211" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/calypso.json", "generatedSteps": true }
+}

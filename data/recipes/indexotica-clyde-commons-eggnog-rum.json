@@ -1,5 +1,6 @@
 {
-  "name": "Clyde Commons Eggnog (Rum)",
+  "name": "Clyde Commons Eggnog",
+  "version": "Make and Drink (Rum)",
   "ingredients": [
     { "name": "Egg", "sourceName": "Whole egg", "amount": 2, "unit": "whole" },
     { "name": "Sugar", "amount": 3, "unit": "oz" },

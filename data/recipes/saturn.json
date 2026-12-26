@@ -1,5 +1,6 @@
 {
   "name": "Saturn",
+  "version": "Liber & Co.",
   "description": "Winner of 1967's International Bartender's Association World Cocktail Championship - The Saturn is ready for its comeback!",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },

@@ -25,12 +25,15 @@ function isSmall({ normalizedName, amount, unit }: CocktailIngredient): boolean 
   );
 }
 
-export function toIndexedRecipe({ id, name, ingredients, tastingNotes }: Cocktail): IndexedRecipe {
+export function toIndexedRecipe({ id, name, version, versionOf, sameAs, ingredients, tastingNotes }: Cocktail): IndexedRecipe {
   const notes = tastingNotes.filter((note) => !note.estimated).map((note) => note.name);
   const estimatedNotes = tastingNotes.filter((note) => note.estimated).map((note) => note.name);
   return {
     id,
     name,
+    ...(version && { version }),
+    ...(versionOf && { versionOf }),
+    ...(sameAs && { sameAs }),
     ingredients: ingredients.map((ingredient) => ({
       normalizedName: ingredient.normalizedName,
       optional: ingredient.optional,

@@ -1,0 +1,23 @@
+{
+  "name": "Frozen Daiquiri",
+  "version": "Make and Drink (7 Up)",
+  "versionOf": "indexotica-frozen-daiquiri",
+  "ingredients": [
+    { "name": "Frozen concentrated lemonade", "amount": 1, "unit": "whole" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "whole" },
+    { "name": "Lemon-lime soda", "variant": "7 Up", "amount": 3, "unit": "whole" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend everything except the 7 Up with ice until smooth.",
+    "Pour into a coupe.",
+    "Top with the 7 Up."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Blended with ice",
+  "servings": 8,
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-daiquiri-7-up.json", "generatedSteps": true }
+}

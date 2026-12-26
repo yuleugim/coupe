@@ -1,0 +1,29 @@
+{
+  "name": "Hot Buttered Rum",
+  "version": "Anders Erickson",
+  "versionOf": "hot-buttered-rum",
+  "ingredients": [
+    { "name": "Vanilla Extract", "amount": 0.25, "unit": "tsp" },
+    { "name": "Sugar", "variant": "Brown sugar", "amount": 1, "unit": "tbsp" },
+    { "name": "Butter", "amount": 1, "unit": "tbsp" },
+    { "name": "Water", "variant": "Hot water", "amount": 4, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 2, "unit": "oz" },
+    { "name": "Cinnamon", "amount": 0.25, "unit": "tsp" },
+    { "name": "Allspice", "amount": 1, "unit": "pinch" },
+    { "name": "Clove", "sourceName": "Cloves", "amount": 1, "unit": "pinch" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Temper a heat-safe glass with hot water, then discard the water.",
+    "Add butter, brown sugar, cinnamon, clove, allspice, vanilla extract, rum, and hot water.",
+    "Stir to combine.",
+    "Garnish with a cinnamon stick."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Warm",
+  "garnish": "Cinnamon stick",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=mBGgu3qRztY&t=388s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/hot-buttered-rum.json" }
+}

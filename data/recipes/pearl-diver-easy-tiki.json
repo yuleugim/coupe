@@ -1,0 +1,29 @@
+{
+  "name": "Pearl Diver",
+  "version": "Easy Tiki",
+  "versionOf": "pearl-diver",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Gardenia Mix", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 1, "unit": "tsp" },
+    { "name": "Mango brandy", "variant": "Rhine Hall Mango Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mango leaf, edible orchid, and freshly grated nutmeg",
+  "attributions": [
+    { "role": "Created by", "name": "Gaby Mlynarczyk" },
+    { "role": "Bar", "name": "Accomplice Bar", "location": "Mar Vista, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 71" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/pearl-diver.json", "generatedSteps": true }
+}

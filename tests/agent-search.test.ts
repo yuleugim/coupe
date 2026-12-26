@@ -107,6 +107,7 @@ describe("finding cocktails for agents", () => {
     expect(findIn(mojitoBar, "mojito")).toEqual({
       id: "mojito",
       name: "Mojito",
+      version: "IBA",
       url: "https://coupe.migueluy.workers.dev/recipes/mojito",
       uses: ["rum", "limes", "mint", "sugar", "soda water"],
       missing: [],
@@ -316,6 +317,6 @@ describe("recipe data for the Worker", () => {
     const output = await buildFile("worker/mcp.ts", true);
     const code = output.map((file) => (file.type === "chunk" ? file.code : "")).join("");
     expect(code.length).toBeGreaterThan(100_000);
-    expect(code.length).toBeLessThan(2_000_000);
+    expect(code.length).toBeLessThan(2_500_000);
   });
 });

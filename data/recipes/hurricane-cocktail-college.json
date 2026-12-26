@@ -1,0 +1,28 @@
+{
+  "name": "Hurricane",
+  "version": "Cocktail College",
+  "versionOf": "hurricane",
+  "ingredients": [
+    { "name": "Fassionola", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Don Q Cristal Rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice",
+    "Shake until well chilled",
+    "Strain into a chilled Hurricane glass filled with crushed ice",
+    "Garnish with a cocktail umbrella"
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Cocktail umbrella",
+  "attributions": [
+    { "role": "Adapted by", "name": "Neal Bodenheimer" }
+  ],
+  "references": [
+    { "type": "Podcast", "title": "The Cocktail College Podcast: How to Make the Perfect Hurricane", "url": "https://vinepair.com/cocktail-college/hurricane/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/podcast/cocktail-college/hurricane.json" }
+}

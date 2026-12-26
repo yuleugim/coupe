@@ -1,0 +1,32 @@
+{
+  "name": "Missionary’s Downfall",
+  "version": "Cocktail College (Modern)",
+  "versionOf": "missionarys-downfall",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 12, "unit": "leaves" },
+    { "name": "Pineapple", "amount": 60, "unit": "gram", "note": "Chunked" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz", "note": "Acid-adjusted" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Peach liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Peach aperitif", "variant": "RinQuinQuin Peach Aperitif", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Probitas Rum", "amount": 1, "unit": "oz" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Add all ingredients to a blender",
+    "Add 170 grams of crushed ice",
+    "Blend until smooth",
+    "Pour into a chilled coupe glass"
+  ],
+  "glass": "Coupe",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jEHxVunOS1o" },
+    { "type": "Podcast", "title": "The Cocktail College Podcast: The (Re)Missionary's Downfall", "url": "https://vinepair.com/cocktail-college/re-missionarys-downfall/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/podcast/cocktail-college/missionarys-downfall-modern.json" }
+}

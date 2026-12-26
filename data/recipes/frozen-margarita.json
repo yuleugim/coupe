@@ -1,5 +1,6 @@
 {
   "name": "Frozen Margarita",
+  "version": "Punch",
   "description": "A frozen Margarita cocktail recipe made with tequila, Cointreau, fresh lime and orange juices and raw agave.",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 1.5, "unit": "oz", "note": "preferably Milagro Silver" },

@@ -1,0 +1,31 @@
+{
+  "name": "Navy Grog",
+  "version": "Jason Miller",
+  "versionOf": "navy-grog",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Mount Gay Eclipse", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all the ingredients to a shaker with ice.",
+    "Shake until well-chilled.",
+    "Pour everything into a mai tai glass filled with ice.",
+    "Garnish as desired."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Created by", "name": "Donn Beach" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=DnwGtbWMcew" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/navy-grog.json" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Moscow Mule",
+  "version": "Death & Co",
+  "versionOf": "moscow-mule",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Ginger syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Vodka", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Club soda with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Club soda."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lime wheel and candied ginger flag",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 147" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/moscow-mule.json", "generatedSteps": true }
+}

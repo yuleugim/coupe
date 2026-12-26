@@ -1,0 +1,31 @@
+{
+  "name": "Don's own grog",
+  "version": "Anders Erickson",
+  "versionOf": "indexotica-dons-own-grog",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Crème de mûre", "variant": "Combier Crème de Mûre", "amount": 0.25, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Clément Canne Bleue", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 12", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all ingredients with crushed ice.",
+    "Pour into an old fashioned glass.",
+    "Garnish with grated nutmeg, pineapple fronds, and a cocktail umbrella."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg, pineapple fronds, and cocktail umbrella",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anders Erickson" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=pG7mU5eenRA&t=1228s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/dons-own-grog.json" }
+}

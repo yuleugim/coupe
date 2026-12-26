@@ -1,0 +1,24 @@
+{
+  "name": "Planter’s Punch",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "versionOf": "planters-punch",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.75, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 2, "unit": "oz" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Angostura aromatic bitters with ice.",
+    "Strain into a collins glass over ice.",
+    "Float the Angostura aromatic bitters on top."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over ice cubes",
+  "garnish": "Maraschino cherries",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 19" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/planters-punch.json", "generatedSteps": true }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Witchdoctor",
+  "version": "Death & Co: Welcome Home",
   "ingredients": [
     { "name": "Blueberries", "amount": 10, "unit": "whole", "note": "Muddled" },
     { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 1, "unit": "dash" },

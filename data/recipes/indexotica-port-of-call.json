@@ -1,5 +1,6 @@
 {
   "name": "Port of Call",
+  "version": "Tiki: Modern Tropical Cocktails",
   "ingredients": [
     { "name": "Tangerine juice", "amount": 6.75, "unit": "oz" },
     { "name": "Lime juice", "amount": 10, "unit": "oz" },

@@ -1,0 +1,31 @@
+{
+  "name": "Tradewinds",
+  "version": "Death & Co: Welcome Home (Low ABV)",
+  "versionOf": "tradewinds-death-co-welcome-home",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 1, "unit": "tsp" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 2, "unit": "tsp" },
+    { "name": "Brandy", "variant": "Glasshouse Trade Winds", "amount": 2, "unit": "tsp" },
+    { "name": "Tequila Reposado", "variant": "Cimarron Reposado Tequila", "amount": 0.5, "unit": "oz" },
+    { "name": "Oloroso", "variant": "Lustau Oloroso Sherry", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "1 lemon wheel",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 225" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/tradewinds-low-abv.json", "generatedSteps": true }
+}

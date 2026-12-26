@@ -1,0 +1,24 @@
+{
+  "name": "Mexican Firing Squad",
+  "version": "Death & Co",
+  "versionOf": "mexican-firing-squad",
+  "ingredients": [
+    { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 2, "unit": "dash" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Tapatio 110 Proof Blanco", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over crushed ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel and cherry flag",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 146" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mexican-firing-squad.json", "generatedSteps": true }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Brooklyn",
+  "version": "Death & Co",
   "description": "A rye-forward cocktail with dry vermouth, bittersweet amaro, and a touch of maraschino liqueur.",
   "ingredients": [
     { "name": "Rye whiskey", "amount": 2, "unit": "oz", "note": "Rittenhouse 100" },

@@ -1,0 +1,27 @@
+{
+  "name": "Cool-Headed Monkey",
+  "version": "Make and Drink (Derek Cole)",
+  "versionOf": "indexotica-cool-headed-monkey",
+  "ingredients": [
+    { "name": "Watermelon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Triple Sec", "variant": "Van Der Hum Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Starr African Rum", "amount": 2.5, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Jock Lindsey's Hangar Bar", "location": "Disney Springs, Orlando, FL" },
+    { "role": "Adapted by", "name": "Derek Cole" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DOWzKPe4h78" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cool-headed-monkey-make-and-drink.json", "generatedSteps": true }
+}

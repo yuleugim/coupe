@@ -1,0 +1,23 @@
+{
+  "name": "White Negroni",
+  "version": "Anders Erickson",
+  "versionOf": "white-negroni",
+  "ingredients": [
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.75, "unit": "oz" },
+    { "name": "Lillet Blanc", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into an old fashioned glass over a large ice cube.",
+    "Garnish with grapefruit zest."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Grapefruit zest",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=fBax4HODqyA&t=198s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/white-negroni.json" }
+}

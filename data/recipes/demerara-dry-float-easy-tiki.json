@@ -1,0 +1,29 @@
+{
+  "name": "Demerara dry float",
+  "version": "Easy Tiki",
+  "versionOf": "indexotica-demerara-dry-float",
+  "ingredients": [
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.375, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 0.75, "unit": "oz" },
+    { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Overproof Rum with ice.",
+    "Strain into a lowball glass over crushed ice.",
+    "Float the Overproof Rum on top."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Rum-soaked lime shell",
+  "attributions": [
+    { "role": "Created by", "name": "Jane Danger" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 67" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/demerara-dry-float.json", "generatedSteps": true }
+}

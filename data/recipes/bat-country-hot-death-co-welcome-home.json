@@ -1,0 +1,26 @@
+{
+  "name": "Bat Country",
+  "version": "Death & Co: Welcome Home (Hot)",
+  "versionOf": "indexotica-bat-country-cold",
+  "ingredients": [
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Coffee", "amount": 3, "unit": "oz", "note": "Hot" },
+    { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 0.25, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a glass mug."
+  ],
+  "glass": "Glass mug",
+  "servedOn": "Warm",
+  "attributions": [
+    { "role": "Created by", "name": "Jonnie Long" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 273" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bat-country-hot.json", "generatedSteps": true }
+}

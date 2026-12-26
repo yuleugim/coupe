@@ -1,0 +1,31 @@
+{
+  "name": "Clover Club",
+  "version": "Anders Erickson",
+  "versionOf": "clover-club",
+  "ingredients": [
+    { "name": "Raspberry", "sourceName": "raspberries", "amount": 5, "unit": "whole" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1, "unit": "oz" },
+    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" },
+    { "name": "Egg White", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add raspberries and simple syrup to shaker tin",
+    "Muddle raspberries",
+    "Add remaining ingredients",
+    "Dry shake without ice",
+    "Add ice and shake again until well chilled",
+    "Double strain into a chilled coupe glass",
+    "Express lemon oil over the drink",
+    "Garnish with a raspberry"
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil; raspberry",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=MkLZovhDN_k" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/clover-club.json" }
+}

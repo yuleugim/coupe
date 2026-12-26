@@ -1,0 +1,24 @@
+{
+  "name": "Message in a Bottle",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "ingredients": [
+    { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lychee Juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Marie Brizard Orange Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Diplomatico Planas", "amount": 1, "unit": "oz", "note": "Infused with kaffir lime leaf" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a snifter over crushed ice."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Banana leaf, pineapple spear, or kaffir lime leaf",
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 53" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/message-in-a-bottle.json", "generatedSteps": true }
+}

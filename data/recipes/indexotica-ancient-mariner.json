@@ -1,5 +1,6 @@
 {
   "name": "Ancient Mariner",
+  "version": "Mixing Up Tiki",
   "ingredients": [
     { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },

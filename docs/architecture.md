@@ -94,6 +94,7 @@ The parts that pages share are in `src/components/`:
 | `RecipeCard.tsx` | A cocktail's card, on the suggestions page, in the panel of `NextIngredients.tsx`, and in `SimilarDrinks.tsx` |
 | `RecipeIcon.tsx`, `GlassIce.tsx` | An icon for each preparation and glass, the glass on cards and recipe pages, and the ice in it. A test fails when the catalog has one without an icon |
 | `SimilarDrinks.tsx` | The similar drinks on a recipe's page |
+| `Versions.tsx` | Which version of a drink a card or recipe is, and the list of the others |
 | `SidePanel.tsx`, `RecipePanel.tsx` | The panel itself, and the recipe in it |
 | `RecipeArticle.tsx`, `RecipeBasics.tsx` | A recipe's text on its own page and in the page's file, and the part it shares with the panel |
 | `ServingsControl.tsx`, `useMeasures.ts` | The number of servings, and the chosen measurements |
@@ -115,6 +116,7 @@ The Worker uses some of these too. Those must not load the recipe catalog, which
 | `alwaysAvailable.ts` | Water and ice, from `always-available.json`, which the validation script also reads |
 | `matching.ts`, `nextIngredients.ts` | Ranking and missing ingredients, and what to get next |
 | `similarDrinks.ts`, `ingredientKinds.ts` | Finding [similar drinks](website.md#similar-drinks), and which ingredients are alike |
+| `versions.ts`, `recipeDifference.ts` | Which [version of a drink](website.md#versions-of-a-drink) to show, and what sets two apart |
 | `ingredientFilters.ts` | The ingredients and groups to filter by, and the ranking with them |
 | `suggestions.ts`, `tastingNotes.ts` | Search, filters, and sorting, and the names of the tasting notes |
 | `pickDrink.ts` | Which cocktail [Pick for me](website.md#pick-for-me) opens |

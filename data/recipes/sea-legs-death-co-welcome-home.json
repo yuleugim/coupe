@@ -1,0 +1,28 @@
+{
+  "name": "Sea Legs",
+  "version": "Death & Co: Welcome Home",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "variant": "Whiskey Barrel-Aged Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Hazelnut brandy", "variant": "Reisetbauer Hazelnut Eau-de-Vie", "amount": 1, "unit": "tsp" },
+    { "name": "Overproof Rum", "variant": "Lost Spirits Navy Style", "amount": 0.25, "unit": "oz" },
+    { "name": "Coconut liqueur", "variant": "Kalani Coconut Liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Scarlet Ibis Trinidad Rum", "amount": 0.75, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Barbancourt 8 Year", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist (expressed, then discarded)",
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/sea-legs.json", "generatedSteps": true }
+}

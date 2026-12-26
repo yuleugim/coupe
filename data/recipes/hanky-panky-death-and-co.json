@@ -1,0 +1,23 @@
+{
+  "name": "Hanky Panky",
+  "version": "Death & Co",
+  "versionOf": "hanky-panky",
+  "ingredients": [
+    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "Fords Gin", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all the ingredients with ice until cold.",
+    "Strain into a nick and nora glass."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 144" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/hanky-panky.json", "generatedSteps": true }
+}

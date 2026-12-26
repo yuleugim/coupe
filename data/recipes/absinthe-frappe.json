@@ -1,5 +1,6 @@
 {
   "name": "Absinthe Frappé",
+  "version": "Liber & Co.",
   "description": "A dreamy classic that makes absinthe approachable and surprisingly refreshing.",
   "ingredients": [
     { "name": "Absinthe", "amount": 45, "unit": "ml" },

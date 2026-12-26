@@ -1,0 +1,29 @@
+{
+  "name": "Poet’s Dream",
+  "version": "The Educated Barfly",
+  "versionOf": "poets-dream",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 1, "unit": "dash" },
+    { "name": "Bénédictine", "amount": 0.125, "unit": "oz" },
+    { "name": "Pear liqueur", "amount": 0.125, "unit": "oz" },
+    { "name": "Pisco", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Stir all ingredients with ice.",
+    "Strain into a coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist",
+  "attributions": [
+    { "role": "Bar", "name": "Vandell's", "location": "Los Angeles, CA" },
+    { "role": "Book", "name": "Old Waldorf Bar Days" }
+  ],
+  "references": [
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=eQPcf_CbWig&t=322s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/poets-dream.json" }
+}

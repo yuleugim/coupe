@@ -1,5 +1,6 @@
 {
   "name": "Missionary’s Downfall",
+  "version": "Punch",
   "description": "Adapted from a recipe created in the late 1930s by Donn Beach at his Don The Beachcomber restaurant in Hollywood, California, USA.",
   "ingredients": [
     { "name": "Light Rum", "amount": 30, "unit": "ml" },

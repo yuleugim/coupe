@@ -1,5 +1,6 @@
 {
   "name": "Banshee",
+  "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Mole Bitters", "variant": "Dave Arnold's chocolate bitters", "amount": 1, "unit": "dash" },

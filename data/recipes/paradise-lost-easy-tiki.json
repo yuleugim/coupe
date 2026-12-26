@@ -1,0 +1,27 @@
+{
+  "name": "Paradise Lost",
+  "version": "Easy Tiki",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut water", "amount": 1, "unit": "oz" },
+    { "name": "Vodka", "amount": 1, "unit": "oz" },
+    { "name": "Fino", "sourceName": "Sherry (Fino)", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a pilsner glass over crushed ice."
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "2 dashes aromatic bitters and mint bouquet",
+  "attributions": [
+    { "role": "Created by", "name": "Kirk Estopinal" },
+    { "role": "Bar", "name": "Cane & Table", "location": "New Orleans, LA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 96" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/paradise-lost.json", "generatedSteps": true }
+}

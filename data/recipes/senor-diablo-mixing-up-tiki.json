@@ -1,0 +1,32 @@
+{
+  "name": "Señor Diablo",
+  "version": "Mixing Up Tiki",
+  "versionOf": "indexotica-senor-diablo",
+  "ingredients": [
+    { "name": "Peychauds Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 1, "unit": "tsp", "note": "Infused with red pepper flake" },
+    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Blueberry syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Mezcal", "amount": 0.25, "unit": "oz" },
+    { "name": "Tequila Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all ingredients except the seltzer in a shaker with crushed ice.",
+    "Shake and open pour into a tiki glass.",
+    "Top with the seltzer and fresh crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "attributions": [
+    { "role": "Created by", "name": "Oriol Elias" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=7EYranM-28k" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/senor-diablo.json" }
+}

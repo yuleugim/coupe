@@ -1,5 +1,6 @@
 {
   "name": "Sloe Gin Fizz",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },

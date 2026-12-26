@@ -1,5 +1,6 @@
 {
   "name": "Pan American Clipper",
+  "version": "Bar Assistant",
   "description": "First published in Charles H. Baker's The Gentleman's Companion in 1939, this vintage cocktail resembles a Jack Rose accented with absinthe. St. John Frizell helped popularize it in modern times at Fort Defiance in Brooklyn.",
   "ingredients": [
     { "name": "Apple Brandy", "amount": 60, "unit": "ml" },

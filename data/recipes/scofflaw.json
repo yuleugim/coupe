@@ -1,5 +1,6 @@
 {
   "name": "Scofflaw",
+  "version": "Liquor.com",
   "description": "The creatively named Scofflaw combines whiskey, dry vermouth, lemon juice and grenadine. It was invented in Paris during U.S. Prohibition.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml", "substitutes": ["rye whiskey"] },

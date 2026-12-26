@@ -1,5 +1,6 @@
 {
   "name": "Navy Grog",
+  "version": "Imbibe",
   "description": "In the March/April 2024 issue, Jeff \"Beachbum\" Berry shares the cocktail that \"upended and uprooted [his life], giving it an unexpected—but entirely welcome—second act\": the Navy Grog. While his recipe for his New Orleans bar Latitude 29 is top secret, he shared a \"general public\" version for home bartenders to shake up.",
   "ingredients": [
     { "name": "Brown Rum", "amount": 1, "unit": "oz" },

@@ -1,5 +1,6 @@
 {
   "name": "Bombo",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
     { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 2, "unit": "oz" }

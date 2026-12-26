@@ -1,5 +1,5 @@
 {
-  "name": "Gin Basil Smash",
+  "name": "Gin Basil Smash",
   "description": "At Le Lion where the drink was created in 2008, 300 to 500 have been sold every week since its debut—22,000 a year—and the bar goes through more than 3,100 bottles of gin every twelve months. The drink is served at bars all across Germany—so much so that one bartender, griping about the amount of basil-muddling required to make it, once called it “Meyer’s curse.”",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },

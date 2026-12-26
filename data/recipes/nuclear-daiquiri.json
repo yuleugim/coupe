@@ -1,5 +1,6 @@
 {
   "name": "Nuclear Daiquiri",
+  "version": "Punch",
   "description": "The Nuclear Daiquiri combines green Chartreuse, overproof rum, lime juice and falernum. This cocktail recipe is a cult favorite online.",
   "ingredients": [
     { "name": "Overproof Rum", "amount": 1, "unit": "oz", "note": "preferably Wray & Nephew" },

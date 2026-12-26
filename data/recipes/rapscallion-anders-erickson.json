@@ -1,0 +1,29 @@
+{
+  "name": "Rapscallion",
+  "version": "Anders Erickson",
+  "versionOf": "rapscallion",
+  "ingredients": [
+    { "name": "Pastis", "variant": "Ricard Pastis de Marseille", "note": "To rinse the glass" },
+    { "name": "Pedro Ximénez", "variant": "Lustau Pedro Ximénez Sherry", "amount": 0.75, "unit": "oz" },
+    { "name": "Islay Scotch Whiskey", "variant": "Talisker 10 Year Old Single Malt Scotch Whisky", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a chilled Nick & Nora glass with the pastis and discard the excess.",
+    "Stir the whisky and sherry with ice.",
+    "Strain into the prepared glass.",
+    "Express lemon oil over the drink and garnish with the lemon peel."
+  ],
+  "glass": "Nick and Nora",
+  "servedOn": "Up, without ice",
+  "garnish": "Expressed lemon oil; lemon peel",
+  "attributions": [
+    { "role": "Created by", "name": "Craig Harper" },
+    { "role": "Created by", "name": "Adeline Shepherd" },
+    { "role": "Bar", "name": "Ruby Bar", "location": "Copenhagen, Denmark" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=qlVWR9XDCXA&t=384s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/rapscallion.json" }
+}

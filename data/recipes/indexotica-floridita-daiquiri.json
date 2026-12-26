@@ -1,5 +1,6 @@
 {
   "name": "Floridita Daiquiri",
+  "version": "Tiki: Modern Tropical Cocktails",
   "ingredients": [
     { "name": "Sugar", "amount": 1, "unit": "tsp" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

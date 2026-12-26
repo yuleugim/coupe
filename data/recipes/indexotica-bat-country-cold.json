@@ -1,5 +1,6 @@
 {
-  "name": "Bat Country (Cold)",
+  "name": "Bat Country",
+  "version": "Death & Co: Welcome Home (Cold)",
   "ingredients": [
     { "name": "Milk syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },

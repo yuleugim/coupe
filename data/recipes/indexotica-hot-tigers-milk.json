@@ -1,5 +1,6 @@
 {
   "name": "Hot Tiger's Milk",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Tiger's Milk Batter", "amount": 1, "unit": "oz" },
     { "name": "Evaporated milk", "amount": 1.5, "unit": "oz" },

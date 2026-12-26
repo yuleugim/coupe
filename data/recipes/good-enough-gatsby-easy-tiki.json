@@ -1,0 +1,29 @@
+{
+  "name": "Good Enough Gatsby",
+  "version": "Easy Tiki",
+  "versionOf": "indexotica-good-enough-gatsby",
+  "ingredients": [
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Fernet", "variant": "Fernet Branca", "amount": 1, "unit": "tsp" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Wild Turkey 101", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a lowball glass over crushed ice."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds and grated cinnamon",
+  "attributions": [
+    { "role": "Created by", "name": "Sean Quinn" },
+    { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Easy Tiki", "detail": "page 151" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/good-enough-gatsby.json", "generatedSteps": true }
+}

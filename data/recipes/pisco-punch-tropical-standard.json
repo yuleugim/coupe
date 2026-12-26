@@ -1,0 +1,29 @@
+{
+  "name": "Pisco Punch",
+  "version": "Tropical Standard",
+  "versionOf": "indexotica-pisco-punch",
+  "ingredients": [
+    { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 2, "unit": "spray" },
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Makrut lime leaf tincture", "amount": 1, "unit": "dash" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Pisco", "variant": "Macchu Pisco", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a coupe over ice."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Garret Richard" },
+    { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Tropical Standard", "detail": "page 198" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pisco-punch.json", "generatedSteps": true }
+}

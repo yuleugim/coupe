@@ -5,6 +5,7 @@ import type { RecipePageState } from "../lib/recipePanel";
 import { unspecified, type Cocktail } from "../lib/recipes";
 import { CardGlass, preparationIcons, RecipeIcon } from "./RecipeIcon";
 import { CardTastingNotes } from "./TastingNotes";
+import { CardVersion } from "./Versions";
 
 function CardDetails({ recipe }: { recipe: Cocktail }) {
   const details = [
@@ -65,6 +66,7 @@ export function RecipeCard({
           {recipe.name}
         </Link>
       </Heading>
+      <CardVersion recipe={recipe} />
       <CardTastingNotes notes={recipe.tastingNotes} picked={pickedNotes} />
       <CardDetails recipe={recipe} />
       {missingRequired.length > 0 && (

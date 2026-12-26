@@ -1,5 +1,6 @@
 {
   "name": "Caribeño",
+  "version": "Cocktail Party",
   "description": "The Caribeño is often attributed to Martin Cate, though his book presents it as an older Caribbean recipe. Light rum and gin are both traditional choices, paired with mildly sweet coconut water and tart lime juice.",
   "ingredients": [
     { "name": "Light Rum", "amount": 2, "unit": "part" },

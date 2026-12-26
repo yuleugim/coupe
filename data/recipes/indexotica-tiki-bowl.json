@@ -1,5 +1,6 @@
 {
   "name": "Tiki bowl",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Herbstura", "amount": 2, "unit": "dash" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

@@ -1,5 +1,6 @@
 {
   "name": "Mojito",
+  "version": "IBA",
   "description": "The combination of mint, lime, and rum creates a delightful balance of sweetness, acidity, and herbal freshness. Mojitos are popular in bars and restaurants and are often associated with a laid-back and tropical vibe. They are a favorite cocktail for summer gatherings and outdoor events.",
   "ingredients": [
     { "name": "Light Rum", "amount": 45, "unit": "ml" },

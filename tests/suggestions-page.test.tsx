@@ -3,7 +3,7 @@ import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import { glassIcons, preparationIcons } from "../src/components/RecipeIcon";
-import { cocktails, unspecified } from "../src/lib/recipes";
+import { cocktails, drinkCount, unspecified } from "../src/lib/recipes";
 import {
   createMockSupabase,
   makeBarRow,
@@ -144,7 +144,7 @@ describe("suggestion filters", () => {
     expect(await findFilter("Favorites")).toBeChecked();
 
     await user.click(await findFilter("Favorites"));
-    expect(screen.getByText(`${cocktails.length - 1} cocktails`)).toBeInTheDocument();
+    expect(screen.getByText(`${drinkCount - 1} cocktails`)).toBeInTheDocument();
   });
 
   it("works together with search", async () => {

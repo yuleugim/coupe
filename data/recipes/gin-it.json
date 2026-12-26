@@ -1,5 +1,6 @@
 {
   "name": "Gin & It",
+  "version": "Punch",
   "description": "The Gin & It is a classic cocktail recipe made with London dry gin, sweet vermouth, Angostura bitters. Here's how to make it.",
   "ingredients": [
     { "name": "Gin", "amount": 2, "unit": "oz" },

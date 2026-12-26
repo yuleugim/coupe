@@ -1,4 +1,5 @@
 import { recipes } from "virtual:recipe-index";
+import { pickVersions } from "../src/lib/versions";
 import { recipeUrl } from "./agentRecipe";
 import type { IndexedRecipe } from "./recipeIndex";
 
@@ -49,12 +50,17 @@ function add<K, V>(map: Map<K, V[]>, key: K, value: V) {
 
 // Prepared once when the Worker starts, so that a request only has to search.
 const byKey = new Map<string, NamedRecipe[]>();
+// "Mai Tai, Smuggler's Cove" and "Smuggler's Cove Mai Tai", for that version only.
+const byVersion = new Map<string, NamedRecipe[]>();
 const byAnyOrder = new Map<string, NamedRecipe[]>();
 const byWord = new Map<string, NamedRecipe[]>();
 const byFirstLetter = new Map<string, string[]>();
 for (const recipe of recipes) {
   const words = toNameWords(recipe.name);
   const named = { recipe, words };
+  if (recipe.version && !recipe.sameAs) {
+    add(byVersion, toAnyOrder([...words, ...toNameWords(recipe.version)]), named);
+  }
   add(byKey, toKey(words), named);
   add(byAnyOrder, toAnyOrder(words), named);
   for (const word of new Set(words)) add(byWord, word, named);
@@ -154,11 +160,17 @@ function findByWords(words: readonly string[]) {
     );
 }
 
-const toList = (kind: "several" | "similar", named: readonly NamedRecipe[]): NameSearch => ({
-  kind,
-  total: named.length,
-  recipes: named.slice(0, maxListed).map(({ recipe }) => recipe),
-});
+// A drink's first recipe stands for all its versions.
+const pickDrinks = (named: NamedRecipe[]) => pickVersions(named, ({ recipe }) => recipe);
+
+function toList(kind: "several" | "similar", named: NamedRecipe[]): NameSearch {
+  const drinks = pickDrinks(named);
+  return {
+    kind,
+    total: drinks.length,
+    recipes: drinks.slice(0, maxListed).map(({ recipe }) => recipe),
+  };
+}
 
 // Finds the drink that a person means. Only the same name, or the same name with a
 // small spelling mistake, counts as found. Everything else is a list to choose from.
@@ -166,6 +178,10 @@ export function findByName(name: string): NameSearch {
   let words = toNameWords(name).slice(0, maxWords);
   const find = () => byKey.get(toKey(words)) ?? byAnyOrder.get(toAnyOrder(words));
   let same = find();
+  if (!same) {
+    const versions = byVersion.get(toAnyOrder(words));
+    if (versions?.length === 1) return { kind: "found", id: versions[0].recipe.id, misspelled: false };
+  }
   // "Negroni cocktail", but not "Champagne Cocktail", which is a name.
   if (!same && words.length > 1 && /^(cocktail|drink|recipe)s?$/.test(words.at(-1)!)) {
     words = words.slice(0, -1);
@@ -173,23 +189,28 @@ export function findByName(name: string): NameSearch {
   }
   if (words.length === 0) return { kind: "none" };
   if (same) {
+    same = pickDrinks(same);
     return same.length === 1
       ? { kind: "found", id: same[0].recipe.id, misspelled: false }
       : toList("several", same);
   }
 
   const closest = findClosest(words);
-  const misspelled = closest.filter(
-    (named) =>
-      named.words.length === words.length &&
-      named.words.every((word, index) => word === words[index] || isMisspelled(words[index], word)),
+  const misspelled = pickDrinks(
+    closest.filter(
+      (named) =>
+        named.words.length === words.length &&
+        named.words.every((word, index) => word === words[index] || isMisspelled(words[index], word)),
+    ),
   );
   if (misspelled.length === 1) {
     return { kind: "found", id: misspelled[0].recipe.id, misspelled: true };
   }
 
   const matches = findByWords(words);
-  const complete = matches.filter(({ fits }) => fits >= almostTheWord).map(({ named }) => named);
+  const complete = pickDrinks(
+    matches.filter(({ fits }) => fits >= almostTheWord).map(({ named }) => named),
+  );
   if (complete.length > 0) return toList(complete.length > 1 ? "several" : "similar", complete);
   const similar = matches.filter(({ fits }) => fits >= 0.5).map(({ named }) => named);
   const all = [...new Set([...closest, ...similar])];
@@ -197,9 +218,10 @@ export function findByName(name: string): NameSearch {
 }
 
 // Enough to tell most drinks apart, including some with the same name.
-export const describeChoice = ({ id, name, ingredients }: IndexedRecipe) => ({
+export const describeChoice = ({ id, name, version, ingredients }: IndexedRecipe) => ({
   id,
   name,
+  version,
   url: recipeUrl(id),
   ingredients: ingredients.map(({ normalizedName }) => normalizedName),
 });

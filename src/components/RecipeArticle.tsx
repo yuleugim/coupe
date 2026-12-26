@@ -4,10 +4,13 @@ import { recipeHistoryUrl } from "../lib/sourceCode";
 import { RecipeBasics } from "./RecipeBasics";
 import { CardGlass } from "./RecipeIcon";
 import { TastingNotes } from "./TastingNotes";
+import type { Bar } from "./useBar";
+import { OtherVersions, VersionLine } from "./Versions";
 
 interface RecipeArticleProps {
   recipe: Cocktail;
   // What only works once Coupe has loaded. The recipe files leave these out.
+  bar?: Bar;
   backLink?: ReactNode;
   markButtons?: ReactNode;
   ownNotes?: ReactNode;
@@ -22,6 +25,7 @@ const formatDay = (date: string) =>
 
 export function RecipeArticle({
   recipe,
+  bar,
   backLink,
   similar,
   ...shown
@@ -43,7 +47,9 @@ export function RecipeArticle({
         <CardGlass glass={recipe.glass} ice={recipe.ice} />
       </header>
 
+      <VersionLine recipe={recipe} />
       <RecipeBasics recipe={recipe} heading="h2" {...shown} />
+      <OtherVersions recipe={recipe} bar={bar} heading="h2" />
 
       {similar}
 

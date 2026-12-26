@@ -1,5 +1,6 @@
 {
   "name": "Yellowjacket",
+  "version": "Death & Co: Welcome Home",
   "ingredients": [
     { "name": "Green chile brandy", "variant": "St. George Green Chile Vodka", "amount": 0.5, "unit": "oz" },
     { "name": "Birch brandy", "variant": "Clear Creek Douglas Fir Eau-de-Vie", "amount": 0.5, "unit": "oz" },

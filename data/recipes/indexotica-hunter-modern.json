@@ -1,5 +1,6 @@
 {
-  "name": "Hunter (Modern)",
+  "name": "Hunter",
+  "version": "Anders Erickson (Modern)",
   "ingredients": [
     { "name": "Orange bitters", "variant": "Regan's Orange Bitters No. 6", "amount": 3, "unit": "dash" },
     { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.25, "unit": "oz" },

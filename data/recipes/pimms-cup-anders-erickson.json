@@ -1,0 +1,26 @@
+{
+  "name": "Pimm’s Cup",
+  "version": "Anders Erickson",
+  "versionOf": "pimms-cup",
+  "ingredients": [
+    { "name": "Cucumber", "amount": 1, "unit": "slice", "note": "Sliced" },
+    { "name": "Strawberry", "amount": 3, "unit": "slice", "note": "Sliced" },
+    { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
+    { "name": "Pimm’s #1", "sourceName": "Pimm's No.1", "amount": 2, "unit": "oz" },
+    { "name": "Ginger ale", "amount": 4, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Shake Pimm's and lemon juice with ice. Pour over ice.",
+    "Build in a highball glass over ice.",
+    "Garnish with cucumber, strawberries, and mint."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "garnish": "Cucumber, strawberries, and mint",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VBSjE-P_C58" },
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=CGq0rFP_Jl0&t=470s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pimms-cup.json" }
+}

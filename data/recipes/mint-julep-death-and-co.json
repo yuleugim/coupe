@@ -1,0 +1,20 @@
+{
+  "name": "Mint Julep",
+  "version": "Death & Co",
+  "versionOf": "mint-julep",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a julep cup over crushed ice."
+  ],
+  "glass": "Julep",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint bouquet",
+  "references": [
+    { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 147" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mint-julep.json", "generatedSteps": true }
+}

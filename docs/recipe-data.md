@@ -1,6 +1,6 @@
 # Recipe data
 
-Coupe has 2,918 recipes and 719 ingredients. They started as a copy of two open collections in December 2026: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,118 from [Indexotica](https://github.com/sboudrias/cocktails). Coupe now keeps its own version. Changes in the collections never arrive by themselves; see [Changes in the sources](#changes-in-the-sources).
+Coupe has 3,182 recipes and 732 ingredients. They started as a copy of two open collections in December 2026: 800 recipes from [Bar Assistant](https://github.com/bar-assistant/data/tree/v5/data/cocktails) and 2,382 from [Indexotica](https://github.com/sboudrias/cocktails). Coupe now keeps its own version. Changes in the collections never arrive by themselves; see [Changes in the sources](#changes-in-the-sources).
 
 ## Files
 
@@ -50,6 +50,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 
 | Field | Meaning |
 | --- | --- |
+| `version`, `versionOf`, `sameAs` | For a drink with several recipes. See [Versions of a drink](#versions-of-a-drink) |
 | `description` | Text above the recipe. `\n\n` starts a paragraph |
 | `method` | Shake, Stir, Build, Blend, Flash blend, Swizzle, Muddle, or Layer |
 | `glass` | A glass from `glassIcons` in `src/components/RecipeIcon.tsx`. Without one, nothing is drawn |
@@ -78,6 +79,17 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `note` | Shown with the ingredient, such as "Muddled" |
 | `substitutes` | What else works in this recipe |
 | `aliases` | More names that a search finds this recipe by. Rarely needed: `variant` and `sourceName` already count |
+
+### Versions of a drink
+
+When several sources have a recipe for the same drink, each keeps its own file and follows its own source. The site shows them as one drink, with the others under **Other versions**.
+
+- `version` tells them apart, such as "Smuggler's Cove". Every version needs one, the first too, and no two versions of a drink can have the same. Add what else sets it apart in parentheses: "Make and Drink (Beginner)".
+- `versionOf` is the id of the drink's first recipe. The first recipe itself has none.
+- `sameAs` is for a recipe that is a copy of another. Its address and what people saved about it still work, but nothing lists it.
+- Different drinks that share a name have a `version` without `versionOf`, so their cards can be told apart.
+
+A recipe is only worth adding as a version when it really differs: it adds, leaves out, or swaps an ingredient, or at least 15% of the drink is something else. Rinses, seasoning, garnishes, and another style of the same spirit don't count. In December 2026, 264 of the 562 Indexotica recipes that were first left out for their name came back by this rule.
 
 ### Add or remove a recipe
 

@@ -1,5 +1,6 @@
 {
   "name": "Dark ‘n’ stormy",
+  "version": "IBA",
   "description": "This drink is very similar to the Moscow mule except that the Dark 'n' Stormy has dark rum instead of vodka. The original Dark 'n' Stormy was made with Gosling Black Seal rum and Barritt's Ginger Beer, but after the partnership between the two failed and the companies parted ways, Gosling Brothers created its own ginger beer.\n\nGosling Brothers claims that the drink was invented in Bermuda just after World War I.",
   "ingredients": [
     { "name": "Dark Rum", "amount": 60, "unit": "ml" },

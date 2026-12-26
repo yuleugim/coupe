@@ -1,0 +1,26 @@
+{
+  "name": "Derby Daiquiri",
+  "version": "Sippin' Safari",
+  "versionOf": "indexotica-derby-daiquiri",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Blended with ice",
+  "attributions": [
+    { "role": "Created by", "name": "Mariano Licudine" },
+    { "role": "Bar", "name": "Mai-Kai", "location": "Fort Lauderdale, FL" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZcYY2Advi7k" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/derby-daiquiri.json", "generatedSteps": true }
+}

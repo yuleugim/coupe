@@ -1,5 +1,6 @@
 {
   "name": "The Long Shot",
+  "version": "Make and Drink",
   "ingredients": [
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },

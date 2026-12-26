@@ -1,0 +1,30 @@
+{
+  "name": "Royal Hawaiian Mai Tai",
+  "version": "Mixing Up Tiki",
+  "versionOf": "indexotica-royal-hawaiian-mai-tai",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake and strain into an old fashioned glass with crushed ice.",
+    "Garnish with a mint sprig and an orchid."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and orchid",
+  "attributions": [
+    { "role": "Created by", "name": "Trader Vic" },
+    { "role": "Bar", "name": "Surf Bar at the Royal Hawaiian Hotel", "location": "Waikiki, Honolulu, HI" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=ig6ycSIwwC8" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/royal-hawaiian-mai-tai.json" }
+}

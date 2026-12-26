@@ -1,5 +1,6 @@
 {
   "name": "Frozen Daiquiri",
+  "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Sugar mix", "amount": 1.5, "unit": "tbsp" },

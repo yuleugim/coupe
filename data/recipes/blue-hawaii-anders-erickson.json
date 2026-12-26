@@ -1,0 +1,27 @@
+{
+  "name": "Blue Hawaii",
+  "version": "Anders Erickson",
+  "versionOf": "blue-hawaii",
+  "ingredients": [
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz", "note": "60 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Clément Canne Bleue", "amount": 0.5, "unit": "oz" },
+    { "name": "Blue Curaçao", "variant": "Giffard Blue Curaçao", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Kōloa Kauaʻi White Rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake until well chilled.",
+    "Strain into a hurricane glass filled with crushed ice.",
+    "Garnish with pineapple slices, pineapple fronds, and a cocktail umbrella."
+  ],
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple slices, pineapple fronds, and cocktail umbrella",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=6bGqiC9qyQ8&t=406s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blue-hawaii.json" }
+}

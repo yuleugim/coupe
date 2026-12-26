@@ -1,5 +1,6 @@
 {
   "name": "Paloma",
+  "version": "Epicurious",
   "description": "The Paloma is a refreshing, easy-to-make cooler that combines tequila, lime juice and grapefruit soda. Its origin story is nebulous, but most reports peg its creation to the 1950s. Blanco tequila is the traditional choice, but lightly aged reposado also makes a fine drink. In this case, it’s best to keep the añejo capped, as the well-aged expression’s oaky profile disrupts that clean, refreshing taste you want in a Paloma.",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },

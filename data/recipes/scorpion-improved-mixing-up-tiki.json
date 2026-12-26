@@ -1,0 +1,29 @@
+{
+  "name": "Scorpion",
+  "version": "Mixing Up Tiki (Improved)",
+  "versionOf": "indexotica-scorpion",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 3, "unit": "dash" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Cognac", "amount": 1, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 2, "unit": "oz" },
+    { "name": "Overproof Rum", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Whip shake everything except the overproof rum with about 8 ounces of pebble ice for 5-8 seconds.",
+    "Open pour into a chilled snifter glass filled with pebble ice.",
+    "Float the overproof rum on top.",
+    "Garnish with a mint sprig and a 151-soaked dehydrated lime wheel, flame it, and serve with a straw. Blow out the flame before drinking."
+  ],
+  "glass": "Snifter",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and 151-soaked dehydrated lime wheel",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=lWEREmcG4Mk&t=151s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/scorpion-improved.json" }
+}

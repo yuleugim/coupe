@@ -1,5 +1,6 @@
 {
   "name": "Second Serve",
+  "sameAs": "second-serve",
   "description": "As a lower-alcohol, softer-hitting cocktail recipe, this combination of Amaro Montenegro and fino sherry is a Spain vs. Italy matchup.",
   "ingredients": [
     { "name": "Amaro Montenegro", "amount": 1, "unit": "oz" },

@@ -1,0 +1,20 @@
+{
+  "name": "Bombo",
+  "version": "Tiki: Modern Tropical Cocktails",
+  "versionOf": "indexotica-bombo",
+  "ingredients": [
+    { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
+    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine all the ingredients in a lowball glass over one large ice cube."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Freshly grated nutmeg",
+  "references": [
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 9" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/bombo.json", "generatedSteps": true }
+}

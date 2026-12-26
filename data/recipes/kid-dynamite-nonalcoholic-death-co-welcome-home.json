@@ -1,0 +1,26 @@
+{
+  "name": "Kid Dynamite",
+  "version": "Death & Co: Welcome Home (Nonalcoholic)",
+  "versionOf": "indexotica-kid-dynamite",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Seedlip Grove 42 Citrus", "amount": 2, "unit": "oz" },
+    { "name": "Grapefruit soda", "amount": 4, "unit": "oz", "note": "To top" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Combine everything except the Grapefruit soda in a lowball glass over one large ice cube.",
+    "Top with the Grapefruit soda."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lime wedge",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kid-dynamite-nonalcoholic.json", "generatedSteps": true }
+}

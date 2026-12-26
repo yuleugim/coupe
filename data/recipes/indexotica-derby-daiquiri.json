@@ -1,5 +1,6 @@
 {
   "name": "Derby Daiquiri",
+  "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "dash" },

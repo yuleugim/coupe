@@ -1,5 +1,6 @@
 {
   "name": "Doctor funk",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz", "note": "50 brix" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },

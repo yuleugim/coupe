@@ -1,5 +1,6 @@
 {
   "name": "Monk’s Respite",
+  "sameAs": "monks-respite",
   "description": "Some drink coconut water to stay hydrated—others because it mixes great with booze. Our 2017 Bartender of the Year, Steven Liles from Smuggler's Cove, is among the latter with this original recipe.",
   "ingredients": [
     { "name": "Coconut water", "amount": 3, "unit": "oz" },

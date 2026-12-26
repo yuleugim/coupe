@@ -18,7 +18,7 @@ export interface WantedMarks extends Partial<RecipeMarks> {
 
 const markNames = ["tried", "favorite", "rating", "note"] as const;
 
-const recipeNames = new Map(recipes.map(({ id, name }) => [id, name]));
+const recipesById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
 
 const isShown: Record<MarkFilter, (row: MarksRow) => boolean> = {
   all: ({ tried, favorite, rating, note }) => tried || favorite || rating !== null || note !== "",
@@ -61,7 +61,7 @@ export class SavedMarks {
     );
     // A recipe can leave the catalog. The site doesn't show its marks either.
     const rows = ((await response.json()) as MarksRow[]).filter(({ recipe_id }) =>
-      recipeNames.has(recipe_id),
+      recipesById.has(recipe_id),
     );
     return new SavedMarks(rows, token, config);
   }
@@ -72,7 +72,8 @@ export class SavedMarks {
       total: shown.length,
       cocktails: shown.slice(0, limit).map(({ recipe_id, tried, favorite, rating, note }) => ({
         id: recipe_id,
-        name: recipeNames.get(recipe_id),
+        name: recipesById.get(recipe_id)!.name,
+        version: recipesById.get(recipe_id)!.version,
         url: recipeUrl(recipe_id),
         tried,
         favorite,
@@ -127,7 +128,8 @@ export class SavedMarks {
     }
     return {
       id: recipeId,
-      name: recipeNames.get(recipeId),
+      name: recipesById.get(recipeId)?.name,
+      version: recipesById.get(recipeId)?.version,
       ...after,
       note: after.note || null,
       changed,

@@ -1,5 +1,6 @@
 {
   "name": "Star",
+  "version": "Tuxedo No. 2",
   "description": "A humble riff on the famous Manhattan yields excellent fall flavors",
   "ingredients": [
     { "name": "Apple Brandy", "amount": 60, "unit": "ml" },

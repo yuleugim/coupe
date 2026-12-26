@@ -1,5 +1,6 @@
 {
   "name": "Sea Legs",
+  "version": "Elevated Craft",
   "description": "The Sea Legs cocktail encapsulates \"a nautical feel without the kitsch\", says its creator Alejandro Olivares. Big smoke flavor from the scotch and mezcal is lightened up with fresh lime and almond orgeat... and don't skip the celery bitters on this one.",
   "ingredients": [
     { "name": "Islay Scotch Whiskey", "amount": 1, "unit": "oz" },

@@ -1,0 +1,29 @@
+{
+  "name": "Sazerac",
+  "version": "Death & Co: Welcome Home (Standing Room)",
+  "versionOf": "sazerac",
+  "ingredients": [
+    { "name": "Absinthe", "amount": 0.25, "unit": "oz", "note": "To rinse the glass" },
+    { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 1, "unit": "dash" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad 114 Proof Bourbon", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhubarb liqueur", "variant": "Giffard Rhubarb", "amount": 0.5, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Busnel VSOP Calvados", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Stir",
+  "steps": [
+    "Rinse a lowball glass with the Absinthe.",
+    "Stir everything except the Absinthe with ice until cold.",
+    "Strain into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Up, without ice",
+  "attributions": [
+    { "role": "Created by", "name": "Matthew Belanger" },
+    { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 241" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/sazerac-standing-room.json", "generatedSteps": true }
+}

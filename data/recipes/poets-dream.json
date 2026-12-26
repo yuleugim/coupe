@@ -1,5 +1,6 @@
 {
   "name": "Poet’s Dream",
+  "version": "Imbibe",
   "description": "Manhattan’s Lantern’s Keep adapted this poetic sipper from a 1930s English bar guide. 2 oz. gin 3/4 oz. dry vermouth 1/4 oz. Bénédictine 2 dash orange bitters Tools: mixing glass, barspoon, strainer Glass: coupe Garnish: lemon twist Combine all ingredients in a mixing glass and stir with ice. Strain into a chilled coupe and garnish. […]",
   "ingredients": [
     { "name": "Gin", "amount": 22.5, "unit": "ml" },

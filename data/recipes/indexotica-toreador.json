@@ -1,5 +1,6 @@
 {
   "name": "Toreador",
+  "version": "The Educated Barfly",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

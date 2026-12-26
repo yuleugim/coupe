@@ -1,0 +1,28 @@
+{
+  "name": "Tropical Itch",
+  "version": "Sippin' Safari",
+  "versionOf": "indexotica-tropical-itch",
+  "ingredients": [
+    { "name": "Almond extract", "amount": 2, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Mango Juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Gin", "variant": "London dry gin", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a tiki mug over crushed ice."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Fresh mango slice speared",
+  "attributions": [
+    { "role": "Bar", "name": "Bali Hai", "location": "San Diego, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/tropical-itch.json", "generatedSteps": true }
+}

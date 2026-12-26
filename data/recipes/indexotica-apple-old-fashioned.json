@@ -1,5 +1,6 @@
 {
   "name": "Apple Old Fashioned",
+  "version": "Anders Erickson",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Black walnut bitters", "variant": "Fee Brothers Black Walnut Bitters", "amount": 1, "unit": "dash" },

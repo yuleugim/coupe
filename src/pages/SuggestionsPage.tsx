@@ -19,7 +19,7 @@ import { rankWithFilters } from "../lib/ingredientFilters";
 import { pages } from "../lib/pages";
 import { getPickPool, pickDrink } from "../lib/pickDrink";
 import { getPanelRecipeId, isPicked, isPlainClick, type PanelState } from "../lib/recipePanel";
-import { cocktailCatalog, getRecipeById, type Cocktail } from "../lib/recipes";
+import { drinkCount, getRecipeById, type Cocktail } from "../lib/recipes";
 import {
   filterMatches,
   noFilters,
@@ -32,6 +32,7 @@ import {
   toSearchString,
   type SuggestionView,
 } from "../lib/suggestions";
+import { onePerDrink } from "../lib/versions";
 
 export function SuggestionsPage() {
   const { isGuest } = useAuth();
@@ -131,13 +132,14 @@ export function SuggestionsPage() {
         untriedOnly: untriedOnly && marksReady,
         notes,
       });
-      return sortMatches(filtered, sort);
+      // After filtering, so a card shows a version that has what they asked for.
+      return sortMatches(onePerDrink(filtered), sort);
     },
     [matches, deferredQuery, sort, marks, marksReady, readyOnly, favoritesOnly, untriedOnly, notes],
   );
 
   const foundCount = visibleMatches.length;
-  const showsAll = foundCount === cocktailCatalog.recipes.length;
+  const showsAll = foundCount === drinkCount;
   const needsBar = readyOnly && ingredients.length === 0 && !error;
 
   return (
@@ -286,6 +288,7 @@ export function SuggestionsPage() {
           // Stays open while picking, so the button to pick another keeps the focus.
           key={picked ? "picked" : panelRecipe.id}
           recipe={panelRecipe}
+          bar={bar}
           openedFrom={{
             path: `/suggestions${toSearchString(view)}`,
             name: "suggestions",

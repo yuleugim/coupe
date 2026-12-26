@@ -1,0 +1,35 @@
+{
+  "name": "Three Dots and a Dash",
+  "version": "Cocktail College",
+  "versionOf": "three-dots-and-a-dash",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Falernum", "variant": "Maggie's Farm Falernum", "amount": 0.25, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 1.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Add Angostura bitters and honey syrup to a shaker tin",
+    "Add allspice dram, falernum, lime juice, orange juice, and all three rums, in that order, to the tin",
+    "Add pebble ice and shake until cold",
+    "Dirty dump the contents into a chilled pilsner glass, ice and all",
+    "Garnish with a pineapple frond, three maraschino cherries, and a straw"
+  ],
+  "glass": "Pilsner",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple frond, three maraschino cherries, and straw",
+  "attributions": [
+    { "role": "Adapted by", "name": "Anton Kinloch" }
+  ],
+  "references": [
+    { "type": "Podcast", "title": "The Cocktail College Podcast: How to Make the Perfect Three Dots and a Dash", "url": "https://vinepair.com/cocktail-college/three-dots-and-a-dash/" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/podcast/cocktail-college/three-dots-and-a-dash.json" }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Mint Julep",
+  "version": "IBA",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 60, "unit": "ml", "note": "preferably Bonded" },
     { "name": "Mint", "amount": 4, "unit": "sprigs" },

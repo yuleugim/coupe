@@ -1,0 +1,28 @@
+{
+  "name": "Blue Hawaii",
+  "version": "Sippin' Safari",
+  "versionOf": "blue-hawaii",
+  "ingredients": [
+    { "name": "Sweet & Sour Cordial", "amount": 1, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Blue Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "amount": 0.75, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 0.75, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over crushed ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge and paper umbrella",
+  "attributions": [
+    { "role": "Created by", "name": "Harry Yee" },
+    { "role": "Bar", "name": "Hilton Hawaiian Village", "location": "Waikiki, Honolulu, HI" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Sippin' Safari" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/blue-hawaii.json", "generatedSteps": true }
+}

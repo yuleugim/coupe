@@ -1,5 +1,6 @@
 {
   "name": "Ohana",
+  "version": "Make and Drink",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Guava purée", "amount": 0.5, "unit": "oz" },

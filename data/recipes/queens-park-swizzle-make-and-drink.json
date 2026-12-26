@@ -1,0 +1,24 @@
+{
+  "name": "Queens Park Swizzle",
+  "version": "Make and Drink",
+  "versionOf": "queens-park-swizzle",
+  "ingredients": [
+    { "name": "Lime", "amount": 0.5, "unit": "whole" },
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 1, "unit": "leaves" },
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 3, "unit": "oz" }
+  ],
+  "method": "Swizzle",
+  "steps": [
+    "Add all the ingredients to a collins glass with crushed ice.",
+    "Swizzle until the outside is frosty."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oNPRn-uLAR8" },
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=VhwLm7dkp20&t=568s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/queens-park-swizzle.json", "generatedSteps": true }
+}

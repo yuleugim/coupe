@@ -1,5 +1,6 @@
 {
   "name": "Millionaire cocktail no. 1",
+  "version": "Smuggler's Cove",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "dash", "note": "50 brix" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

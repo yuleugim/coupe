@@ -57,13 +57,17 @@ function buildSource({ source, garnish, changedByCoupe }, sources) {
   };
 }
 
-function buildRecipe(recipe, sources) {
-  const { id, name, description, method, steps, glass, servedOn, servings, garnish, tags = [] } = recipe;
+function buildRecipe(recipe, sources, byId) {
+  const { id, name, version, sameAs, description, method, steps, glass, servedOn, servings, garnish, tags = [] } = recipe;
+  const versionOf = sameAs ? (byId.get(sameAs).versionOf ?? sameAs) : recipe.versionOf;
   const ice = servedOn ? iceByServing[servedOn] : recipe.ice;
   const ingredients = recipe.ingredients.map((entry) => buildIngredient(entry, recipe.source.id));
   return {
     id,
     name,
+    ...(version && { version }),
+    ...(versionOf && { versionOf }),
+    ...(sameAs && { sameAs }),
     ...(description && { description }),
     ingredients,
     method: method ?? unspecified,
@@ -131,8 +135,9 @@ function buildIngredientCatalog(listed, recipes) {
 
 function buildCatalogs({ ingredientRecipes, ingredients, recipes, sources }) {
   const sourceOrder = new Map(sources.map(({ id }, index) => [id, index]));
+  const byId = new Map(recipes.map((recipe) => [recipe.id, recipe]));
   const built = recipes
-    .map((recipe) => buildRecipe(recipe, sources))
+    .map((recipe) => buildRecipe(recipe, sources, byId))
     .sort(
       (a, b) =>
         sourceOrder.get(a.source.id) - sourceOrder.get(b.source.id) || compareText(a.id, b.id)

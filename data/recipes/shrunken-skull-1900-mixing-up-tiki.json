@@ -1,0 +1,27 @@
+{
+  "name": "Shrunken Skull",
+  "version": "Mixing Up Tiki (1900)",
+  "versionOf": "indexotica-shrunken-skull",
+  "ingredients": [
+    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
+    { "name": "Cochineal tincture", "amount": 4, "unit": "drop" },
+    { "name": "Grenadine essence", "amount": 12, "unit": "drop" },
+    { "name": "Lime juice", "amount": 1, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 1, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Combine all the ingredients in a shaker with ice.",
+    "Shake well and strain into a tiki glass filled with crushed ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "Tiki",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
+  "references": [
+    { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=wA2YspaqqHI" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/shrunken-skull-1900.json" }
+}

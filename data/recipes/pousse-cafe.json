@@ -1,5 +1,6 @@
 {
   "name": "Pousse Café",
+  "version": "Bar Assistant",
   "description": "A pousse-café is now a term for any multi-layered cocktail. The term originally seems to have been a general term for a mixture of liqueurs and/or spirits served after dinner, and most probably originated in France.",
   "ingredients": [
     { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" },

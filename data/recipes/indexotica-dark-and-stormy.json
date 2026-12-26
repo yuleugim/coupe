@@ -1,5 +1,7 @@
 {
   "name": "Dark and Stormy",
+  "version": "Death & Co",
+  "versionOf": "dark-n-stormy",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Ginger syrup", "amount": 1, "unit": "oz" },

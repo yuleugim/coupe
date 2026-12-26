@@ -1,0 +1,24 @@
+{
+  "name": "Gin Daisy",
+  "version": "Anders Erickson",
+  "versionOf": "gin-daisy-new-school",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Bénédictine", "sourceName": "Bénédictine D.O.M.", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "variant": "Plymouth Gin", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients except seltzer with ice.",
+    "Strain into a glass over fresh ice.",
+    "Top with seltzer."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=EyB4Ymian3Q&t=489s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/gin-daisy.json" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Hugo Spritz",
+  "version": "Anders Erickson",
+  "versionOf": "hugo-spritz",
+  "ingredients": [
+    { "name": "Mint", "sourceName": "Mint leaves", "amount": 6, "unit": "leaves" },
+    { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 3, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+  ],
+  "method": "Build",
+  "steps": [
+    "Fill a wine glass with ice cubes.",
+    "Add St-Germain, prosecco, seltzer, and mint leaves.",
+    "Stir gently.",
+    "Garnish with a mint sprig and lime wheel."
+  ],
+  "glass": "Wine",
+  "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig and lime wheel",
+  "references": [
+    { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=BUb54paVf0s&t=272s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/hugo-spritz.json" }
+}

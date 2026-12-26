@@ -2,6 +2,7 @@ import type { IndexedRecipe } from "../../worker/recipeIndex";
 import { isAlwaysAvailable } from "./alwaysAvailable";
 import { findKind, getRoleWeight } from "./ingredientKinds";
 import type { RecipeMatch } from "./matching";
+import { getDrinkId } from "./versions";
 
 // How much two ingredients count as the same: the same one, two of one kind,
 // and two with the same role.
@@ -34,6 +35,7 @@ interface Part {
 
 interface Profile {
   id: string;
+  drink: string;
   name: string;
   parts: Part[];
   total: number;
@@ -80,7 +82,8 @@ function createProfiles(recipes: IndexedRecipe[]): Profile[] {
     }),
   );
 
-  return recipes.map(({ id, name, notes = [], estimatedNotes = [] }, index) => {
+  return recipes.map((recipe, index) => {
+    const { id, name, notes = [], estimatedNotes = [] } = recipe;
     // A recipe can list one ingredient twice, such as two brands of rum.
     const parts = new Map<number, Part>();
     for (const { normalizedName, small } of required[index]) {
@@ -90,6 +93,7 @@ function createProfiles(recipes: IndexedRecipe[]): Profile[] {
     }
     return {
       id,
+      drink: getDrinkId(recipe),
       name,
       parts: [...parts.values()],
       total: [...parts.values()].reduce((sum, { weight }) => sum + weight, 0),
@@ -157,8 +161,8 @@ export function createSimilarSearch(recipes: IndexedRecipe[]): (id: string) => s
     if (!drink) return [];
     const scored = profiles
       .flatMap((profile) => {
-        // Two recipes for one drink aren't similar drinks.
-        if (profile.name.toLowerCase() === drink.name.toLowerCase()) return [];
+        // Two versions of one drink aren't similar drinks.
+        if (profile.drink === drink.drink) return [];
         const fromIngredients = ingredientShare * compareIngredients(drink, profile);
         // Not even the same tasting notes would be enough.
         if (fromIngredients + 1 - ingredientShare < leastSimilar) return [];
@@ -167,10 +171,14 @@ export function createSimilarSearch(recipes: IndexedRecipe[]): (id: string) => s
       })
       .sort((a, b) => b.score - a.score || compareText(a.profile.name, b.profile.name));
 
-    // Seven bartenders' Daiquiris have the same ingredients. One is enough.
+    // Seven bartenders' Daiquiris have the same ingredients. One is enough, and so is
+    // the closest version of each drink.
     const closest = new Map<string, string>();
+    const drinks = new Set<string>();
     for (const { profile } of scored) {
-      if (!closest.has(profile.key)) closest.set(profile.key, profile.id);
+      if (drinks.has(profile.drink) || closest.has(profile.key)) continue;
+      drinks.add(profile.drink);
+      closest.set(profile.key, profile.id);
       if (closest.size === closestCount) break;
     }
     return [...closest.values()];

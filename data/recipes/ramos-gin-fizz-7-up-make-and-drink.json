@@ -1,0 +1,26 @@
+{
+  "name": "Ramos Gin Fizz",
+  "version": "Make and Drink (7 Up)",
+  "versionOf": "indexotica-ramos-gin-fizz",
+  "ingredients": [
+    { "name": "Sugar", "variant": "superfine sugar", "amount": 1, "unit": "tbsp" },
+    { "name": "Lime juice", "amount": 2, "unit": "tbsp" },
+    { "name": "Lemon juice", "amount": 2, "unit": "tbsp" },
+    { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
+    { "name": "Orange Flower Water", "amount": 0.5, "unit": "tsp" },
+    { "name": "Gin", "amount": 3, "unit": "oz" },
+    { "name": "Lemon-lime soda", "variant": "7 Up", "note": "To top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the 7 Up with ice.",
+    "Strain into a collins glass.",
+    "Top with the 7 Up."
+  ],
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ramos-gin-fizz-7-up.json", "generatedSteps": true }
+}

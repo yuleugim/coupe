@@ -32,6 +32,9 @@ const isDate = (value) =>
 // What each part of a file may have. A field that says nothing is left out.
 const recipeFields = {
   name: isText,
+  version: isText,
+  versionOf: isText,
+  sameAs: isText,
   description: isText,
   ingredients: (value) => Array.isArray(value) && value.length > 0,
   method: (value) => methods.includes(value),
@@ -144,6 +147,30 @@ function checkRecipe(recipe, ingredientList, sources, report) {
   }
 }
 
+// Recipes of one drink point to its first recipe, and each needs its own name to tell it apart.
+function checkVersions(recipes, problems) {
+  const byId = new Map(recipes.map((recipe) => [recipe.id, recipe]));
+  const names = new Map();
+  for (const { id, version, versionOf, sameAs } of recipes) {
+    const report = (problem) => problems.push(`recipes/${id}.json: ${problem}`);
+    if (sameAs) {
+      if (version || versionOf) report(`can't have "sameAs" with "version" or "versionOf"`);
+      if (!byId.has(sameAs) || byId.get(sameAs).sameAs) report(`"sameAs" must be the id of the recipe to show instead`);
+      continue;
+    }
+    if (versionOf) {
+      const first = byId.get(versionOf);
+      if (!first || first.versionOf || first.sameAs) report(`"versionOf" must be the id of the drink's first recipe`);
+      else if (!first.version) report(`"${versionOf}" needs a "version" too`);
+      if (!version) report(`needs a "version", such as the book it is from`);
+    }
+    if (!version) continue;
+    const key = `${versionOf ?? id} ${version.toLowerCase()}`;
+    if (names.has(key)) report(`has the same "version" as ${names.get(key)}`);
+    names.set(key, id);
+  }
+}
+
 // Throws one error that lists every mistake, so they can be fixed in one go.
 function readData(dataDir = defaultDataDir) {
   const problems = [];
@@ -180,6 +207,7 @@ function readData(dataDir = defaultDataDir) {
     recipes.push({ id, ...recipe });
     for (const ingredient of recipe.ingredients ?? []) usedNames.add(ingredient?.name);
   }
+  checkVersions(recipes, problems);
   for (const { name } of ingredientList.byName.values()) {
     if (!usedNames.has(name)) problems.push(`ingredients.json: no recipe uses "${name}"`);
   }

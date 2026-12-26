@@ -1,5 +1,6 @@
 {
   "name": "Black Magic",
+  "version": "Make and Drink",
   "ingredients": [
     { "name": "Pastis", "variant": "Pernod", "amount": 1, "unit": "drop" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },

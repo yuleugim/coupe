@@ -1,5 +1,6 @@
 {
   "name": "Yellow Bird",
+  "version": "IBA",
   "ingredients": [
     { "name": "Light Rum", "amount": 30, "unit": "ml" },
     { "name": "Galliano", "amount": 15, "unit": "ml", "substitutes": ["drambuie"] },

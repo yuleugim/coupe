@@ -1,0 +1,29 @@
+{
+  "name": "Bahama Mama",
+  "version": "Make and Drink (Bob Gill)",
+  "versionOf": "bahama-mama",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 4, "unit": "oz" },
+    { "name": "Coffee liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Coconut liqueur", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Overproof Rum", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake everything except the Overproof Rum with ice.",
+    "Strain into a highball glass over ice.",
+    "Float the Overproof Rum on top."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "attributions": [
+    { "role": "Created by", "name": "Bob Gill" },
+    { "role": "Bar", "name": "Colonial Hotel", "location": "Nassau, Bahamas" }
+  ],
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=bjeAW1ZkVd4&t=220s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bahama-mama-bob-gill.json", "generatedSteps": true }
+}

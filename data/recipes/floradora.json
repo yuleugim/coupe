@@ -1,5 +1,6 @@
 {
   "name": "Floradora",
+  "version": "Liber & Co.",
   "description": "A little spice and a burst of berry flavor - this highball is perfect for a sunny afternoon.",
   "ingredients": [
     { "name": "Gin", "amount": 45, "unit": "ml" },

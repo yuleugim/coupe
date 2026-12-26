@@ -1,0 +1,23 @@
+{
+  "name": "Yellow Bird",
+  "version": "Make and Drink (Bahamas)",
+  "versionOf": "yellow-bird",
+  "ingredients": [
+    { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
+    { "name": "Orange juice", "amount": 2, "unit": "oz" },
+    { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 0.5, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all ingredients with crushed ice.",
+    "Pour into a lowball glass."
+  ],
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=qdcfQFZ6D0M&t=473s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/yellow-bird-bahamas.json" },
+  "changedByCoupe": "2026-12-26"
+}

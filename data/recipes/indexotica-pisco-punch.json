@@ -1,5 +1,6 @@
 {
   "name": "Pisco Punch",
+  "version": "Death & Co",
   "ingredients": [
     { "name": "Sugar", "variant": "White sugar cube", "amount": 12, "unit": "cube" },
     { "name": "Lime juice", "amount": 3, "unit": "oz" },

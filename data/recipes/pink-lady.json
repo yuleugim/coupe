@@ -1,5 +1,6 @@
 {
   "name": "Pink Lady",
+  "version": "Liber & Co.",
   "description": "A tart, silken drink from the 1930s.",
   "ingredients": [
     { "name": "Gin", "amount": 45, "unit": "ml" },

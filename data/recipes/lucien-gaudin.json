@@ -1,5 +1,6 @@
 {
   "name": "Lucien Gaudin",
+  "version": "Serious Eats",
   "description": "Introducing the Lucien Gaudin. Named for an early 20th century French Olympic fencer, the Lucien Gaudin starts off in the manner of a Negroni by combining gin with Campari. With the addition of Cointreau and dry vermouth the result is a pleasantly bitter drink that is simultaneously rich and dry--a challenging flavor to create which is all the more enjoyable because of its rarity.",
   "ingredients": [
     { "name": "Gin", "amount": 30, "unit": "ml" },

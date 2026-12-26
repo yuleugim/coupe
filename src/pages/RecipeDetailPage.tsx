@@ -52,6 +52,7 @@ export function RecipeDetailPage() {
   return (
     <RecipeArticle
       recipe={recipe}
+      bar={bar}
       backLink={
         <Link
           to={backPath}

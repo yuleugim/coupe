@@ -1,0 +1,28 @@
+{
+  "name": "Arrack Punch",
+  "version": "Smuggler's Cove",
+  "versionOf": "indexotica-arrack-punch",
+  "ingredients": [
+    { "name": "Lemon juice", "amount": 2, "unit": "oz" },
+    { "name": "Lime juice", "amount": 2, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 3, "unit": "oz", "note": "66 brix" },
+    { "name": "Light Rum", "variant": "Pot still lightly aged overproof rum", "amount": 2, "unit": "oz" },
+    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 6, "unit": "oz" },
+    { "name": "Carbonated chai tea", "amount": 6, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend everything except the Carbonated chai tea with crushed ice for a few seconds.",
+    "Pour into a punch bowl or cups.",
+    "Top with the Carbonated chai tea."
+  ],
+  "glass": "Punch",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/arrack-punch.json", "generatedSteps": true }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Ramos Gin Fizz",
+  "version": "Death & Co",
   "ingredients": [
     { "name": "Egg White", "amount": 1, "unit": "whole" },
     { "name": "Orange Flower Water", "amount": 6, "unit": "drop" },

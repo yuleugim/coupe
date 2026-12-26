@@ -1,5 +1,6 @@
 {
   "name": "Oaxacan Dead",
+  "version": "Jason Miller",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },
     { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },

@@ -1,5 +1,6 @@
 {
   "name": "Frostbite",
+  "version": "Death & Co: Welcome Home",
   "ingredients": [
     { "name": "Absinthe", "amount": 2, "unit": "dash" },
     { "name": "Crème de menthe", "variant": "Giffard Menthe-Pastille", "amount": 0.5, "unit": "oz" },

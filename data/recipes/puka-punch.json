@@ -1,5 +1,6 @@
 {
   "name": "Puka Punch",
+  "version": "Saveur",
   "description": "Created by Ray Buhen at the Tiki-Ti in Los Angeles around the 1960s, Puka Punch is a blended tiki drink with citrus, pineapple, passion fruit, honey, and an overproof Demerara rum float.",
   "ingredients": [
     { "name": "Lime juice", "amount": 30, "unit": "ml", "note": "Fresh" },

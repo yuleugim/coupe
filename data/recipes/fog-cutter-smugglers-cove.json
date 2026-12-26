@@ -1,0 +1,28 @@
+{
+  "name": "Fog Cutter",
+  "version": "Smuggler's Cove",
+  "versionOf": "indexotica-fog-cutter",
+  "ingredients": [
+    { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz", "note": "50 brix" },
+    { "name": "Lemon juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Orange juice", "amount": 1.5, "unit": "oz" },
+    { "name": "Gin", "amount": 0.5, "unit": "oz" },
+    { "name": "Oloroso", "sourceName": "Sherry (Oloroso)", "amount": 0.5, "unit": "oz" },
+    { "name": "Pisco", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Flash blend",
+  "steps": [
+    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Pour into a collins glass."
+  ],
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
+  "attributions": [
+    { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
+  ],
+  "references": [
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 275" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/fog-cutter.json", "generatedSteps": true }
+}

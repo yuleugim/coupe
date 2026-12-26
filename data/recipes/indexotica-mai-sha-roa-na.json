@@ -1,5 +1,6 @@
 {
   "name": "Mai Sha Roa Na",
+  "version": "Easy Tiki",
   "ingredients": [
     { "name": "Orgeat Syrup", "variant": "Orgeat Works Ltd macadamia nut syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

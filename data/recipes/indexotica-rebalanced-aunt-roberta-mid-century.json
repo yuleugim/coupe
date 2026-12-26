@@ -1,5 +1,6 @@
 {
-  "name": "Rebalanced Aunt Roberta (Mid-Century)",
+  "name": "Rebalanced Aunt Roberta",
+  "version": "Anders Erickson (Mid-Century)",
   "ingredients": [
     { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 3, "unit": "dash" },
     { "name": "Crème de mûre", "variant": "Combier Crème de Mûre", "amount": 0.25, "unit": "oz" },

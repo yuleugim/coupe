@@ -1,0 +1,22 @@
+{
+  "name": "Bahama Mama",
+  "version": "Make and Drink (Nassau Royale)",
+  "versionOf": "bahama-mama",
+  "ingredients": [
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 3, "unit": "dash" },
+    { "name": "Pineapple juice", "amount": 3, "unit": "oz" },
+    { "name": "Vanilla liqueur", "variant": "Nassau Royale", "amount": 0.5, "unit": "oz" },
+    { "name": "Rum", "amount": 1.25, "unit": "oz" }
+  ],
+  "method": "Shake",
+  "steps": [
+    "Shake all the ingredients with ice.",
+    "Strain into a highball glass over ice."
+  ],
+  "glass": "Highball",
+  "servedOn": "Over ice cubes",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=qdcfQFZ6D0M&t=571s" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bahama-mama-nassau-royale.json", "generatedSteps": true }
+}

@@ -1,5 +1,6 @@
 {
   "name": "Bobby Burns",
+  "version": "Bar Assistant",
   "description": "Simon Difford's 2017 Bobby Burns variation combines Scotch whisky, rosso vermouth and Bénédictine with Creole-style bitters and absinthe. It draws on recipes by Harry Craddock, David Embury and Albert Stevens Crockett.",
   "ingredients": [
     { "name": "Blended Scotch Whisky", "amount": 37.5, "unit": "ml" },

@@ -1,5 +1,6 @@
 {
   "name": "El Presidente",
+  "version": "Liquor.com",
   "description": "The El Presidente earned its acclaim in Havana during the 1920s through the 1940s during the American Prohibition. It quickly became the preferred drink of the Cuban upper class.",
   "ingredients": [
     { "name": "Light Rum", "amount": 45, "unit": "ml" },

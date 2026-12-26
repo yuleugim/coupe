@@ -1,0 +1,24 @@
+{
+  "name": "Dr Barca's Fluffy Banana",
+  "version": "Make and Drink (Cachaça)",
+  "versionOf": "indexotica-dr-barcas-fluffy-banana",
+  "ingredients": [
+    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Coconut milk", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "sourceName": "Banana liqueur", "amount": 1, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Unaged cachaça", "amount": 2, "unit": "oz" }
+  ],
+  "method": "Blend",
+  "steps": [
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a coupe."
+  ],
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "references": [
+    { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=nMdlwgm8yXc" }
+  ],
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/dr-barcas-fluffy-banana-cachaca.json", "generatedSteps": true }
+}

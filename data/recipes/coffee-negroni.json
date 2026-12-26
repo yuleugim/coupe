@@ -1,5 +1,6 @@
 {
   "name": "Coffee Negroni",
+  "version": "Cocktails Distilled",
   "description": "It’s commonly been said that the only thing better than a Negroni is a Coffee Negroni. And considering the drink is an equal part mix of Coffee Liqueur, Campari & Gin, we’ve got to agree.",
   "ingredients": [
     { "name": "Gin", "amount": 30, "unit": "ml" },

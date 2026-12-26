@@ -1,5 +1,6 @@
 {
   "name": "Snakecharmer",
+  "version": "Death & Co: Welcome Home",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Raspberry Syrup", "amount": 0.75, "unit": "oz" },

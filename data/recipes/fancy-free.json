@@ -1,5 +1,6 @@
 {
   "name": "Fancy Free",
+  "version": "Punch",
   "description": "The Fancy Free is a variation on the Old-Fashioned. This cocktail recipe combines bourbon whiskey, maraschino liqueur and bitters.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 2, "unit": "oz", "note": "preferably Elijah Craig Small Batch or Old Forester" },

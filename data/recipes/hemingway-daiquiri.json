@@ -1,5 +1,6 @@
 {
   "name": "Hemingway Daiquiri",
+  "version": "Tuxedo No. 2",
   "description": "A bittersweet twist on the rum classic, with a storied past",
   "ingredients": [
     { "name": "Light Rum", "amount": 1.5, "unit": "oz" },

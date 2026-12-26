@@ -1,5 +1,6 @@
 {
   "name": "Godfather",
+  "version": "A Couple Cooks",
   "description": "The Godfather cocktail is a simple Scotch and amaretto drink that’s full of flavor! It pairs nutty sweetness with a spicy whiskey finish.",
   "ingredients": [
     { "name": "Scotch whiskey", "amount": 45, "unit": "ml" },

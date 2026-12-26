@@ -1,5 +1,6 @@
 {
   "name": "Pisco Sour",
+  "version": "IBA",
   "description": "A pisco sour is an alcoholic cocktail of Peruvian origin that is typical of the cuisines from Peru. The drink's name comes from pisco, which is its base liquor, and the cocktail term sour, in reference to sour citrus juice and sweetener components.\nThe Peruvian pisco sour uses Peruvian pisco as the base liquor and adds freshly squeezed lemon juice, simple syrup, ice, egg white, and Angostura bitters.\nThe Chilean version is similar, but uses Chilean pisco and Pica lime, and excludes the bitters and egg white.\nOther variants of the cocktail include those created with fruits like pineapple or plants such as coca leaves.",
   "ingredients": [
     { "name": "Pisco", "amount": 60, "unit": "ml" },

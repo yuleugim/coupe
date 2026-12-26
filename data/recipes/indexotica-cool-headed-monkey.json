@@ -1,5 +1,6 @@
 {
   "name": "Cool-Headed Monkey",
+  "version": "Make and Drink",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Watermelon syrup", "amount": 0.5, "unit": "oz" },
