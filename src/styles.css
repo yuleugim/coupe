@@ -2217,11 +2217,6 @@ button {
   font-size: clamp(88px, 14vw, 132px);
 }
 
-.tag-list {
-  margin-top: 8px;
-  color: var(--muted);
-}
-
 .recipe-description {
   max-width: 70ch;
   margin: 0;
@@ -2479,7 +2474,6 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   font-size: 20px;
 }
 
-.recipe-panel-body .tag-list,
 .recipe-panel-body .message {
   margin: 0;
 }

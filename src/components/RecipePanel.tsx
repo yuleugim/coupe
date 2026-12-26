@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { RecipePageState } from "../lib/recipePanel";
-import { getShownTags, type Cocktail } from "../lib/recipes";
+import type { Cocktail } from "../lib/recipes";
 import { RecipeBasics } from "./RecipeBasics";
 import { SidePanel } from "./SidePanel";
 import { TastingNotes } from "./TastingNotes";
@@ -39,21 +39,8 @@ export function RecipePanel({
       }
     >
       {note}
-      <PanelRecipe recipe={recipe} {...shown} />
-    </SidePanel>
-  );
-}
-
-export function PanelRecipe({
-  recipe,
-  ...shown
-}: Omit<RecipePanelProps, "openedFrom" | "note" | "pickAnother">) {
-  const tags = getShownTags(recipe);
-  return (
-    <>
-      {tags.length > 0 && <p className="tag-list">{tags.join(" · ")}</p>}
       <RecipeBasics recipe={recipe} heading="h3" {...shown} />
-    </>
+    </SidePanel>
   );
 }
 

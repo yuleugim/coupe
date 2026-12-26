@@ -15,7 +15,8 @@ import { MakeYourOwn } from "./MakeYourOwn";
 import { OwnNotes } from "./OwnNotes";
 import { RecipeCard } from "./RecipeCard";
 import { RecipeMarkButtons } from "./RecipeMarkButtons";
-import { FullRecipeLink, PanelRecipe } from "./RecipePanel";
+import { RecipeBasics } from "./RecipeBasics";
+import { FullRecipeLink } from "./RecipePanel";
 import { AddToShoppingList, MissingIngredients } from "./ShoppingList";
 import { SidePanel } from "./SidePanel";
 import { TastingNotes } from "./TastingNotes";
@@ -143,8 +144,9 @@ function NextIngredientPanel({ ingredient, bar, barNames }: {
           />
         }
       >
-        <PanelRecipe
+        <RecipeBasics
           recipe={recipe}
+          heading="h3"
           markButtons={markButtons(recipe)}
           ownNotes={
             <OwnNotes

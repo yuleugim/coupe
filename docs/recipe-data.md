@@ -58,7 +58,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `servings` | How many drinks the amounts make, when it is more than one |
 | `garnish` | "None" when the recipe says so. Left out when it doesn't say |
 | `tastingNotes` | Only notes that someone gave. The build [estimates the rest](#tasting-notes) |
-| `tags` | Other labels. Search pages depend on "IBA Cocktail" |
+| `tags` | Other labels from the source. The site doesn't show them, but "IBA Cocktail" and "Classic" decide which recipes search engines may list |
 | `attributions` | Who made the drink: `role` and `name`, with optional `location` and `url` |
 | `references` | Where it was published: `type` and `title`, with optional `detail` and `url` |
 | `source` | The collection and the file it was copied from. `generatedSteps` marks steps that Coupe wrote from the method and glass, because a book's wording isn't copied |
@@ -105,7 +105,7 @@ Every recipe has up to three tasting notes, or more when its file gives more. Th
 
 ## IBA cocktails
 
-89 recipes have the tag "IBA Cocktail", a category such as The Unforgettables, and a link to the International Bartenders Association. Coupe credits the IBA with that link, under **References**. It doesn't show the tag or the categories. Where the IBA removed a page, the reference has no `url`.
+89 recipes have the tag "IBA Cocktail", a category such as The Unforgettables, and a link to the International Bartenders Association. Coupe credits the IBA with that link, under **References**. Where the IBA removed a page, the reference has no `url`.
 
 ## Ingredients to make at home
 

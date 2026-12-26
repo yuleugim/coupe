@@ -93,6 +93,13 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(screen.getByText("Recipe data from Bar Assistant (MIT).")).toBeInTheDocument();
   });
 
+  it("doesn't show the source's tags", async () => {
+    setup();
+    renderAt("/recipes/jungle-bird");
+    const title = await screen.findByRole("heading", { level: 1, name: "Jungle Bird" });
+    expect(title.closest("header")).not.toHaveTextContent(/Tiki|Summer/);
+  });
+
   it("shows how a drink is served and separates attributions from references", async () => {
     setup();
     renderAt("/recipes/indexotica-alexs-daiquiri");

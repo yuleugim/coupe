@@ -83,7 +83,7 @@ export interface Cocktail {
   // How many drinks the amounts make, when it is more than one.
   servings?: number;
   garnish: string;
-  // Other than tasting notes, such as "IBA Cocktail".
+  // Not shown. Search pages use "IBA Cocktail" and "Classic".
   tags: string[];
   // The source's own notes come first.
   tastingNotes: TastingNote[];
@@ -110,13 +110,6 @@ export interface CocktailCatalog {
   version: number;
   recipes: Cocktail[];
   sources: CatalogSource[];
-}
-
-// The references credit the IBA, so its tag and categories aren't shown.
-const ibaTags = ["IBA Cocktail", "The Unforgettables", "Contemporary Classics", "New Era Drinks"];
-
-export function getShownTags({ tags }: Pick<Cocktail, "tags">): string[] {
-  return tags.filter((tag) => !ibaTags.includes(tag));
 }
 
 export const cocktailCatalog = catalogJson as CocktailCatalog;
