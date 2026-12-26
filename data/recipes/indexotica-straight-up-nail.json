@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Drambuie", "amount": 0.75, "unit": "oz" },
-    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 2, "unit": "oz" }
+    { "name": "Scotch whiskey", "sourceName": "Scotch", "amount": 2, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [

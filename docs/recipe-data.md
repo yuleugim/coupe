@@ -54,7 +54,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `method` | Shake, Stir, Build, Blend, Flash blend, Swizzle, Muddle, or Layer |
 | `glass` | A glass from `glassIcons` in `src/components/RecipeIcon.tsx`. Without one, nothing is drawn |
 | `ice` | Ice in the finished drink, for the drawing: `cubes`, `large`, `crushed`, or `blended`. Ice that is only for shaking or stirring doesn't count |
-| `servedOn` | Used instead of `ice` by Indexotica recipes, and shown as text: "Up, without ice", "Over ice cubes", "Over one large ice cube", "Over crushed ice", or "Blended with ice" |
+| `servedOn` | Used instead of `ice` by Indexotica recipes, and shown as text: "Up, without ice", "Warm" for a hot drink, "Over ice cubes", "Over one large ice cube", "Over crushed ice", or "Blended with ice" |
 | `servings` | How many drinks the amounts make, when it is more than one |
 | `garnish` | "None" when the recipe says so. Left out when it doesn't say |
 | `tastingNotes` | Only notes that someone gave. The build [estimates the rest](#tasting-notes) |
@@ -64,7 +64,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `source` | The collection and the file it was copied from. `generatedSteps` marks steps that Coupe wrote from the method and glass, because a book's wording isn't copied |
 | `changedByCoupe` | The day Coupe last changed what it copied, as `2026-12-26`. The recipe page shows it with a link to the file's history on GitHub, and agents get the date |
 
-**Set `changedByCoupe` to today's date** whenever you change what a recipe says, and describe the change in the commit message, which the history shows. Indexotica's license asks for a notice that a recipe was modified, with a date.
+**Set `changedByCoupe` to today's date** whenever you change what a recipe says, and describe the change in the commit message, which the history shows. Don't set it when you only copy a newer value from the source, because the recipe then says what its source says. Indexotica's license asks for a notice that a recipe was modified, with a date.
 
 ### Ingredients in a recipe
 
@@ -123,8 +123,8 @@ AI agents don't get these recipes. They only get instructions for simple syrup; 
 
 `npm run check:upstream` compares each collection's newest commit with `reviewedUpTo` in `data/sources.json`. It lists changed recipes that Coupe has, with the old and new values, and new, moved, and removed ones. It also says when a license changed. It never edits `data/`.
 
-1. Copy what is worth having into the recipe files by hand, and translate it to Coupe's names. Don't copy a book's wording.
-2. Set `reviewedUpTo` to the commit that the command printed, so the same changes aren't listed again. Leave `forkedFrom` as it is.
+1. Copy what is worth having into the recipe files by hand, and translate it to Coupe's names. Don't copy a book's wording. Keep what Coupe changed or filled in on purpose, such as a glass or ice.
+2. Set `reviewedUpTo` to the commit that the command printed, so the same changes aren't listed again. If a new recipe is still waiting for a decision, open a GitHub issue that links to it first, because it won't be listed again either. Leave `forkedFrom` as it is.
 
 ## Credits and licenses
 

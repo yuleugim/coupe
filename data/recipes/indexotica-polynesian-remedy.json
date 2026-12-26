@@ -1,7 +1,7 @@
 {
   "name": "Polynesian Remedy",
   "ingredients": [
-    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 4, "unit": "dash" },
+    { "name": "Scotch whiskey", "sourceName": "Scotch", "amount": 4, "unit": "dash" },
     { "name": "Ginger syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },

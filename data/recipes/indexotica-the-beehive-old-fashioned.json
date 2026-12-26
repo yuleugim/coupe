@@ -5,7 +5,7 @@
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 16, "unit": "dash" },
     { "name": "Cinnamon syrup", "amount": 2.5, "unit": "oz" },
     { "name": "Old Tom Gin", "amount": 8, "unit": "oz" },
-    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 8, "unit": "oz" }
+    { "name": "Scotch whiskey", "sourceName": "Scotch", "amount": 8, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [

@@ -16,7 +16,7 @@
     "Combine all the ingredients in a glass mug."
   ],
   "glass": "Glass mug",
-  "servedOn": "Up, without ice",
+  "servedOn": "Warm",
   "garnish": "Cinnamon stick",
   "attributions": [
     { "role": "Bar", "name": "Don the Beachcomber", "location": "Hollywood, CA" }

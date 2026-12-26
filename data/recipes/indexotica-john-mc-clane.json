@@ -4,7 +4,7 @@
     { "name": "Sugar", "variant": "Sugar cube", "amount": 1, "unit": "cube" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 8, "unit": "dash" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "dash" },
-    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 2, "unit": "oz" }
+    { "name": "Scotch whiskey", "sourceName": "Scotch", "amount": 2, "unit": "oz" }
   ],
   "method": "Build",
   "steps": [

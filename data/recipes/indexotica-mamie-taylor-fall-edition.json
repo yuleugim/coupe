@@ -2,7 +2,7 @@
   "name": "Mamie Taylor - Fall Edition",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 4, "unit": "dash" },
-    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz" },
+    { "name": "Blended Scotch Whisky", "sourceName": "Scotch (blended)", "amount": 2, "unit": "oz" },
     { "name": "Ginger ale", "amount": 3, "unit": "oz" }
   ],
   "method": "Build",

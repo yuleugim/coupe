@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.75, "unit": "oz" },
-    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz" }
+    { "name": "Blended Scotch Whisky", "sourceName": "Scotch (blended)", "amount": 2, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [

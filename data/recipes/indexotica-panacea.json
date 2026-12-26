@@ -5,7 +5,7 @@
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Blueberry lavender shrub", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },
-    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz" }
+    { "name": "Blended Scotch Whisky", "sourceName": "Scotch (blended)", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [

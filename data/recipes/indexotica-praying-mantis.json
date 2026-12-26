@@ -4,7 +4,7 @@
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Sweetened ginger juice", "amount": 0.75, "unit": "oz" },
     { "name": "Gran Classico Bitter", "amount": 0.75, "unit": "oz" },
-    { "name": "Islay Scotch Whiskey", "sourceName": "Whisky (Islay Scotch)", "amount": 0.75, "unit": "oz" }
+    { "name": "Islay Scotch Whiskey", "sourceName": "Scotch (Islay)", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [

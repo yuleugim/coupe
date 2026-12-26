@@ -12,6 +12,7 @@ const methods = [
 // How Indexotica says a drink is served, and the ice that is for its drawing.
 const iceByServing = {
   "Up, without ice": null,
+  Warm: null,
   "Over ice cubes": "cubes",
   "Over one large ice cube": "large",
   "Over crushed ice": "crushed",

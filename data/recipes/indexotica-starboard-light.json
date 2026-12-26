@@ -5,7 +5,7 @@
     { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Passionfruit puree", "variant": "passion fruit juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },
-    { "name": "Scotch whiskey", "sourceName": "Whisky (Scotch)", "amount": 2, "unit": "oz" }
+    { "name": "Scotch whiskey", "sourceName": "Scotch", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [

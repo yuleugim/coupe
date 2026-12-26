@@ -3,8 +3,8 @@
   "ingredients": [
     { "name": "Masala syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Blended Scotch Whisky", "sourceName": "Whisky (blended Scotch)", "amount": 2, "unit": "oz", "note": "Infused with English breakfast tea" },
-    { "name": "Islay Scotch Whiskey", "sourceName": "Whisky (Islay Scotch)", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
+    { "name": "Blended Scotch Whisky", "sourceName": "Scotch (blended)", "amount": 2, "unit": "oz", "note": "Infused with English breakfast tea" },
+    { "name": "Islay Scotch Whiskey", "sourceName": "Scotch (Islay)", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
   ],
   "method": "Shake",
   "steps": [

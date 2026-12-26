@@ -64,6 +64,12 @@ describe("building the recipe data", () => {
     expect(recipe.references).toEqual([{ type: "Book", title: "Test Book", detail: "page 12", url: null }]);
   });
 
+  it("draws no ice in a warm drink", () => {
+    const recipe = buildFolder({ recipes: { "indexotica-test-fizz": { ...fizz, servedOn: "Warm" } } }).cocktails.recipes[1];
+    expect(recipe.servedOn).toBe("Warm");
+    expect(recipe.ice).toBeUndefined();
+  });
+
   it("keeps the tasting notes in the file first, and estimates the rest", () => {
     const { tastingNotes } = buildFolder().cocktails.recipes[0];
     expect(tastingNotes[0]).toEqual({ name: "Savory", estimated: false });
