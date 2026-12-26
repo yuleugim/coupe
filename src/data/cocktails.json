@@ -4903,6 +4903,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -16711,6 +16712,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -21368,6 +21370,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Nutty",
@@ -25166,6 +25169,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "large",
       "tastingNotes": [
         {
           "name": "Fruity",
@@ -27217,6 +27221,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "large",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -47021,6 +47026,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "blended",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -83391,6 +83397,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Fruity",

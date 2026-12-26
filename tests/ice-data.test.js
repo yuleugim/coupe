@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { addGlassAndIce, findIce, usualIce } from "../scripts/ice.cjs";
+import { addGlassAndIce, findIce, iceKinds, usualIce } from "../scripts/ice.cjs";
+import checkedIce from "../scripts/checked-ice.json";
 import cocktailsFile from "../src/data/cocktails.json";
 
 describe("the ice a recipe's steps give the finished drink", () => {
@@ -46,6 +47,13 @@ describe("the ice a recipe's steps give the finished drink", () => {
     expect(add("Over one large ice cube")).toMatchObject({ ice: "large" });
     expect(add("Up, without ice")).not.toHaveProperty("ice");
     expect(() => add("In a shoe")).toThrow("Unknown serving style");
+  });
+
+  it.each(Object.entries(checkedIce))("uses what a person checked for %s: %s", (id, ice) => {
+    expect([null, ...iceKinds]).toContain(ice);
+    const recipe = cocktailsFile.recipes.find((candidate) => candidate.id === id);
+    expect(recipe).toBeDefined();
+    expect(recipe.ice ?? null).toBe(ice);
   });
 
   it("leaves ice out of a hot drink, even where the source lists some", () => {

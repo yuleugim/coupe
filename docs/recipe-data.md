@@ -49,6 +49,7 @@ Every Indexotica recipe has a glass and a serving style, which says what ice is 
 
 - **Glass** (`scripts/glass.cjs`): the one the steps name for the drink, such as "rocks glass" for Lowball. When they offer two, it is the first, unless the drink has ice and only the other is a glass for ice. When they name none, it is what similar recipes have: Collins for a swizzled drink, for example, or Lowball for one with a large ice cube. Without such a clue, the glass stays "Not specified" and nothing is drawn.
 - **Ice** (`scripts/ice.cjs`): read from the steps, without ice that is only for shaking or stirring. When they don't say, it is the ice from the shaker if nothing strains it out, the ice that the description says is in the glass, or what drinks with that name usually have, such as crushed ice in a Mai Tai. Otherwise there is none, because no ice is better than the wrong ice. A hot drink has none either, even where Indexotica lists some; its serving style then becomes "Up, without ice", like that of Indexotica's other hot drinks.
+- **Checked by a person** (`scripts/checked-ice.json`): the ice for recipes whose data was unclear, by recipe id, with `null` for no ice. It comes before everything above.
 - **Deduced values aren't marked** in `cocktails.json`, on the site, or for agents. Tests check that at least 7 in 10 similar recipes agree with each deduction, except ice from the shaker or the description.
 
 To change either, edit the lists in the script and run `npm run build:data`.

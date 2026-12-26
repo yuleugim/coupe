@@ -65,7 +65,7 @@ Coupe saves a person's home bar and finds cocktails they can make from it. The r
 | `indexotica-garnish.cjs` | Finds the garnish in Indexotica's written instructions |
 | `merge-ingredients.cjs` | Turns brands and other names into one ingredient, from `ingredient-merges.json` and `ingredient-other-names.json` |
 | `glass.cjs` | Finds the glass of a recipe whose source gives none |
-| `ice.cjs` | Works out the ice in the finished drink |
+| `ice.cjs` | Works out the ice in the finished drink. `checked-ice.json` has what a person checked |
 | `tasting-notes.cjs` | Gives each recipe its tasting notes |
 | `iba-pages.json` | Corrects links to the International Bartenders Association |
 | `build-ingredient-recipes.cjs` | Generates the recipes for homemade ingredients, from `homemade-ingredients.json` and both sources |

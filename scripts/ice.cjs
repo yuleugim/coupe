@@ -2,6 +2,8 @@
 // shaking or stirring doesn't count, and a recipe that doesn't say clearly gets none:
 // a glass drawn without ice is better than one with the wrong ice.
 const { addGlass, drinkSteps, stemmed } = require("./glass.cjs");
+// What a person found at the source of a recipe whose data doesn't say. null is no ice.
+const checkedIce = require("./checked-ice.json");
 
 const kinds = ["cubes", "large", "crushed", "blended"];
 
@@ -125,6 +127,10 @@ const servedHot = ({ steps }) => /\b(?:build|top|serve) (?:with )?hot\b/i.test(s
 // Each depends on the other: ice decides between two glasses that a recipe offers, and
 // what is poured from a shaker into a coupe has no ice.
 function addGlassAndIce(recipe) {
+  if (Object.hasOwn(checkedIce, recipe.id ?? "")) {
+    const ice = checkedIce[recipe.id];
+    return addGlass(ice ? { ...recipe, ice } : recipe);
+  }
   if (recipe.servedOn) {
     // A hot drink has no ice, even where the source lists some.
     if (servedHot(recipe)) return addGlass({ ...recipe, servedOn: "Up, without ice" });
