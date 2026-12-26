@@ -42,7 +42,7 @@ The file is the only place to change a recipe. Its name is the recipe's id, whic
   "ice": "cubes",
   "garnish": "Lemon wedge",
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/example-sour/data.json" },
-  "changes": [{ "date": "2026-12-26", "what": "Added the ice that the steps left out." }]
+  "changedByCoupe": "2026-12-26"
 }
 ```
 
@@ -62,9 +62,9 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `attributions` | Who made the drink: `role` and `name`, with optional `location` and `url` |
 | `references` | Where it was published: `type` and `title`, with optional `detail` and `url` |
 | `source` | The collection and the file it was copied from. `generatedSteps` marks steps that Coupe wrote from the method and glass, because a book's wording isn't copied |
-| `changes` | What Coupe changed since the copy, with the date. The recipe page and agents show it |
+| `changedByCoupe` | The day Coupe last changed what it copied, as `2026-12-26`. The recipe page shows it with a link to the file's history on GitHub, and agents get the date |
 
-**Add an entry to `changes`** whenever you change what a recipe says. Indexotica's license requires it, and it tells reviewers that a difference from the source is on purpose.
+**Set `changedByCoupe` to today's date** whenever you change what a recipe says, and describe the change in the commit message, which the history shows. Indexotica's license asks for a notice that a recipe was modified, with a date.
 
 ### Ingredients in a recipe
 
@@ -132,10 +132,10 @@ Bar Assistant's data is under the MIT license. Indexotica's is under the AGPL-3.
 
 - `LICENSE`, which is also Indexotica's license;
 - the [Bar Assistant MIT license](https://github.com/bar-assistant/data/blob/v5/LICENSE) in `data/bar-assistant-LICENSE.txt`, including the copyright and permission notice;
-- the licenses and credits in `data/sources.json`, and each recipe's `source`, `attributions`, `references`, and `changes`;
+- the licenses and credits in `data/sources.json`, and each recipe's `source`, `attributions`, `references`, and `changedByCoupe`;
 - the source review in `data/source-review.json`;
 - `VITE_SOURCE_CODE_URL` in the live site's build, so Coupe links to its own code.
 
-The copy itself changed some things that `changes` doesn't list: ingredients were matched to Coupe's names, steps were written for recipes from books, and missing glasses and ice were filled in.
+The copy itself changed some things that `changedByCoupe` doesn't mark: ingredients were matched to Coupe's names, steps were written for recipes from books, and missing glasses and ice were filled in.
 
 Images are left out. Bar Assistant's descriptions are included, and many come from the page each recipe references. Mixel's proprietary recipes, descriptions, and images were not copied.

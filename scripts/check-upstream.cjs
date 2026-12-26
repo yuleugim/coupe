@@ -102,7 +102,7 @@ function compareUpstream(before, after, ours, layout) {
     if (own && oldFile !== file) result.moved.push({ id: own.id, from: oldFile, to: file });
     if (isDeepStrictEqual(old, recipe)) continue;
     if (own) {
-      result.changed.push({ id: own.id, file, edited: Boolean(own.changes), lines: describeChanges(old, recipe) });
+      result.changed.push({ id: own.id, file, edited: Boolean(own.changedByCoupe), lines: describeChanges(old, recipe) });
     } else {
       result.notInCoupe += 1;
     }

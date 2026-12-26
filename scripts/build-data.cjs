@@ -39,7 +39,7 @@ function buildIngredient(ingredient, sourceId) {
   };
 }
 
-function buildSource({ source, garnish, changes }, sources) {
+function buildSource({ source, garnish, changedByCoupe }, sources) {
   const { id, name, fileUrl, recipeAttribution, recipeReuseNote } = sources.find(
     (candidate) => candidate.id === source.id
   );
@@ -53,7 +53,7 @@ function buildSource({ source, garnish, changes }, sources) {
           garnish ? "" : " The source doesn't name a garnish."
         }`
       : recipeReuseNote,
-    ...(changes && { changes })
+    ...(changedByCoupe && { changedByCoupe })
   };
 }
 

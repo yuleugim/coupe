@@ -25,6 +25,9 @@ const isTrue = (value) => value === true;
 const isWebUrl = (value) =>
   isText(value) && URL.canParse(value) && /^https?:$/.test(new URL(value).protocol);
 
+const isDate = (value) =>
+  /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
+
 // What each part of a file may have. A field that says nothing is left out.
 const recipeFields = {
   name: isText,
@@ -45,7 +48,7 @@ const recipeFields = {
   attributions: Array.isArray,
   references: Array.isArray,
   source: (value) => typeof value === "object" && value !== null,
-  changes: (value) => Array.isArray(value) && value.length > 0
+  changedByCoupe: isDate
 };
 const ingredientFields = {
   name: isText,
@@ -61,10 +64,6 @@ const ingredientFields = {
 const attributionFields = { role: isText, name: isText, location: isText, url: isWebUrl };
 const referenceFields = { type: isText, title: isText, detail: isText, url: isWebUrl };
 const sourceFields = { id: isText, file: isText, generatedSteps: isTrue };
-const changeFields = {
-  date: (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)),
-  what: isText
-};
 const listedIngredientFields = { name: isText, otherNames: isTextList, formerNames: isTextList };
 
 function checkFields(value, fields, required, report) {
@@ -137,7 +136,6 @@ function checkRecipe(recipe, ingredientList, sources, report) {
   each("ingredients", (entry, say) => checkIngredient(entry, ingredientList, say));
   each("attributions", (entry, say) => checkFields(entry, attributionFields, ["role", "name"], say));
   each("references", (entry, say) => checkFields(entry, referenceFields, ["type", "title"], say));
-  each("changes", (entry, say) => checkFields(entry, changeFields, ["date", "what"], say));
 
   checkFields(recipe.source, sourceFields, ["id", "file"], (problem) => report(`source ${problem}`));
   if (!sources.some(({ id }) => id === recipe.source?.id)) {

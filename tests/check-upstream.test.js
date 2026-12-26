@@ -11,7 +11,7 @@ describe("changes in the sources", () => {
   it("lists only the parts of a recipe that differ, and whether Coupe changed it too", () => {
     const old = { name: "Fizz", glass: "coupe", steps: ["Shake.", "Strain."] };
     const recipe = { ...old, steps: ["Shake.", "Fine strain."] };
-    const ours = [own("fizz", { changes: [{ date: "2026-12-26", what: "x" }] })];
+    const ours = [own("fizz", { changedByCoupe: "2026-12-26" })];
     const { changed } = compare({ [file("fizz")]: old }, { [file("fizz")]: recipe }, ours);
     expect(changed).toEqual([
       {

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { getShownTags, type Cocktail } from "../lib/recipes";
+import { recipeHistoryUrl } from "../lib/sourceCode";
 import { RecipeBasics } from "./RecipeBasics";
 import { CardGlass } from "./RecipeIcon";
 import { TastingNotes } from "./TastingNotes";
@@ -15,6 +16,10 @@ interface RecipeArticleProps {
   similar?: ReactNode;
 }
 
+// The date has no time, so it must not shift with the visitor's time zone.
+const formatDay = (date: string) =>
+  new Date(date).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
+
 export function RecipeArticle({
   recipe,
   backLink,
@@ -23,6 +28,7 @@ export function RecipeArticle({
 }: RecipeArticleProps) {
   const { source, attributions, references } = recipe;
   const tags = getShownTags(recipe);
+  const historyUrl = recipeHistoryUrl(recipe.id);
 
   return (
     <article className="recipe-detail" aria-labelledby="recipe-title">
@@ -82,9 +88,12 @@ export function RecipeArticle({
         <p>{source.attribution}</p>
         {/* Bar Assistant's only says how Coupe got the data, which its license doesn't ask for. */}
         {source.id !== "bar-assistant-data" && <p>{source.reuseNote}</p>}
-        {source.changes?.map(({ date, what }, index) => (
-          <p key={index}>Changed by Coupe on {date}: {what}</p>
-        ))}
+        {source.changedByCoupe && (
+          <p>
+            Changed by Coupe, {formatDay(source.changedByCoupe)}.
+            {historyUrl && <>{" "}<a href={historyUrl} target="_blank" rel="noreferrer">See changes</a></>}
+          </p>
+        )}
       </section>
     </article>
   );

@@ -3,3 +3,7 @@
 const configuredUrl: string | undefined = import.meta.env.VITE_SOURCE_CODE_URL;
 
 export const sourceCodeUrl = configuredUrl?.startsWith("https://") ? configuredUrl : null;
+
+// Every change to a recipe's file, on GitHub.
+export const recipeHistoryUrl = (id: string) =>
+  sourceCodeUrl && `${sourceCodeUrl.replace(/\/$/, "")}/commits/main/data/recipes/${id}.json`;

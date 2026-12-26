@@ -70,11 +70,11 @@ describe("building the recipe data", () => {
     expect(tastingNotes.slice(1).every(({ estimated }) => estimated)).toBe(true);
   });
 
-  it("says what Coupe changed", () => {
-    const changes = [{ date: "2026-12-26", what: "Added the ice." }];
-    const [recipe, other] = buildFolder({ recipes: { "test-sour": { ...sour, changes } } }).cocktails.recipes;
-    expect(recipe.source.changes).toEqual(changes);
-    expect(other.source).not.toHaveProperty("changes");
+  it("says when Coupe changed a recipe", () => {
+    const changedByCoupe = "2026-12-26";
+    const [recipe, other] = buildFolder({ recipes: { "test-sour": { ...sour, changedByCoupe } } }).cocktails.recipes;
+    expect(recipe.source.changedByCoupe).toBe(changedByCoupe);
+    expect(other.source).not.toHaveProperty("changedByCoupe");
   });
 
   it("lists every name an ingredient is found by, apart from its substitutes", () => {
@@ -139,7 +139,7 @@ describe("the mistakes it finds in a recipe file", () => {
     ["ice given twice", { ...sour, servedOn: "Over ice cubes" }, 'both "servedOn" and "ice"'],
     ["an unknown tasting note", { ...sour, tastingNotes: ["Sour"] }, 'has an invalid "tastingNotes"'],
     ["a source that isn't listed", { ...sour, source: { id: "blog", file: "x" } }, 'source "blog" isn\'t in data/sources.json'],
-    ["a change without a date", { ...sour, changes: [{ what: "Added ice." }] }, 'changes 1 has no "date"'],
+    ["a date written another way", { ...sour, changedByCoupe: "December 26, 2026" }, 'has an invalid "changedByCoupe"'],
     ["a link that isn't one", { ...sour, references: [{ type: "Website", title: "x", url: "x" }] }, 'references 1 has an invalid "url"'],
     ["a new ingredient", withIngredient({ name: "Lime jiuce" }), "ingredients 4 (Lime jiuce) isn't in data/ingredients.json"],
     ["other capitals", withIngredient({ name: "gin" }), 'is written "Gin"'],
