@@ -31,7 +31,7 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 | `check_off_my_shopping_list` | Moves up to 10 bought ingredients to the bar | Yes |
 | `remove_from_my_shopping_list` | Removes up to 5 ingredients without adding them to the bar | Yes |
 | `get_my_recipe_marks` | Lists tried, favorite, and rated cocktails and those with a note, up to 200 at a time | Yes |
-| `mark_recipe` | Sets or removes the tried and favorite marks of one recipe | Yes |
+| `mark_recipe` | Sets or removes the tried and favorite marks, the rating, and the note of one recipe, all in one call | Yes |
 
 The tools are in `worker/mcp.ts`. Every answer links to `VITE_SOURCE_CODE_URL`, as the AGPL asks.
 
@@ -64,14 +64,14 @@ Both searches take `tasting_notes`, `must_include`, and `leave_out`, and a cockt
 
 ## Agents and accounts
 
-A person can let an agent use their account: see and change the bar, the shopping list, and the tried and favorite marks, and read ratings and notes. When an agent first uses one of those tools, the endpoint answers 401 and points to Supabase's OAuth server, which sends the person to `/connect` (`src/pages/ConnectPage.tsx`) to allow or refuse it. **Connected agents** in settings lists who has access and what they changed, with buttons to disconnect and undo.
+A person can let an agent use their account: see and change the bar, the shopping list, the tried and favorite marks, and ratings and notes. When an agent first uses one of those tools, the endpoint answers 401 and points to Supabase's OAuth server, which sends the person to `/connect` (`src/pages/ConnectPage.tsx`) to allow or refuse it. **Connected agents** in settings lists who has access and what they changed, with buttons to disconnect and undo.
 
 - **Which agents:** `src/lib/agents.ts` lists the addresses that may receive a login: Claude, ChatGPT, and apps on the person's own computer, such as Claude Code. Coupe goes by the address, because an app can register under any name.
 - **What they can reach:** Supabase gives a connected agent the person's own access, so the database rules limit it. An agent can use `bar_ingredients`, `shopping_items`, and `recipe_marks` only through this endpoint and only while it is connected, and can't use other tables. It can also see the person's name, email address, and profile picture.
 - **Adding data:** a new table with personal data needs such a rule too; a test fails without one. Before giving agents access to more kinds of data, decide how people agree to it, because Supabase doesn't show `/connect` again to someone who approved an agent before.
-- **Ratings and notes:** agents can read them, since they help with suggestions, but not change them. There is no tool for it, and a database trigger refuses it. Agents can't delete rows of `recipe_marks` either, because that would remove a note.
+- **Ratings and notes:** a new note goes on a new line below the old one, unless the agent says that the person wants to replace it. A note that would get longer than 500 characters is refused with everything else in that call. Agents can't delete rows of `recipe_marks`, because that would remove a rating and note without a way to undo it.
 - **Changes:** only ingredients in the catalog can be added, and there is no tool to clear a bar. When a word such as "rum" could mean several ingredients, nothing changes for that word, and the agent gets the choices and is told to ask.
-- **Undo:** database triggers note each change by an agent in `agent_changes`. Something that an agent moves from the shopping list to the bar is one change, and undoing it puts it back on the list. A nightly `pg_cron` job deletes notes after 30 days.
+- **Undo:** database triggers record each change by an agent in `agent_changes`. Saving a mark, a rating, and a note together counts as three changes, which can be undone separately. For a rating or note, the record holds the old and the new one, and undoing does nothing if it was changed again since. Something that an agent moves from the shopping list to the bar is one change, and undoing it puts it back on the list. A nightly `pg_cron` job deletes changes from the record after 30 days.
 
 ## Setting up accounts for agents in Supabase
 

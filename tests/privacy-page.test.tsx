@@ -44,7 +44,8 @@ describe("privacy policy", () => {
     const items = (await screen.findAllByRole("listitem")).map((item) => item.textContent);
     const item = items.find((text) => text?.startsWith("Agents you connect."));
     expect(item).toMatch(/see and change your bar, your shopping list/);
-    expect(item).toMatch(/read your ratings and the notes you wrote, but not change them/);
+    expect(item).toMatch(/and your ratings and notes/);
+    expect(item).toMatch(/the record holds the old and the new\s+one/);
   });
 
   it("says what is noted when something breaks, and mentions visits only when they are counted", async () => {

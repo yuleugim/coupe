@@ -55,10 +55,12 @@ export function PrivacyPage() {
           </li>
           <li>
             <strong>Agents you connect.</strong> If you allow an AI agent to use your account, it
-            can see and change your bar, your shopping list, and which cocktails you marked as tried
-            or favorite. It can read your ratings and the notes you wrote, but not change them. It
-            can also see your name, email address, and profile picture. Coupe stores
-            which agents you connected, and keeps a record of what they change so you can undo it. That record is deleted after 30 days.
+            can see and change your bar, your shopping list, which cocktails you marked as tried or
+            favorite, and your ratings and notes. It can also see your name, email address, and
+            profile picture. Coupe stores which agents you connected, and keeps a record of what they
+            change so you can undo it. For a rating or note, the record holds the old and the new
+            one, even if you delete it yourself. Each change is deleted from the record after 30
+            days.
           </li>
           <li>
             <strong>In backups.</strong> A copy of the database is made every week and kept on GitHub

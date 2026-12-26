@@ -81,7 +81,7 @@ describe("page about AI agents", () => {
   it("explains accounts and what to do when signing in fails", async () => {
     renderAt("/agents");
     expect(await screen.findByRole("heading", { name: "Use your Coupe account" })).toBeInTheDocument();
-    expect(screen.getByText(/Read your ratings and notes/)).toHaveTextContent("It can't change those.");
+    expect(screen.getByText(/Read your ratings and notes/)).toHaveTextContent("save new ones when you tell it how a drink was.");
     expect(screen.getByText(/remove Coupe\s+under Connectors, add it again/)).toBeInTheDocument();
     expect(screen.getByText("Coupe accounts haven't been tried with ChatGPT yet.")).toBeInTheDocument();
   });

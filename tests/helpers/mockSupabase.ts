@@ -35,8 +35,10 @@ export interface ChangeRow {
   id: string;
   user_id: string;
   client_name: string;
-  kind: "bar" | "list" | "tried" | "favorite";
+  kind: "bar" | "list" | "tried" | "favorite" | "rating" | "note";
   was_on_list: boolean;
+  old_value: string | null;
+  new_value: string | null;
   action: "added" | "removed";
   name: string;
   normalized_name: string;
@@ -206,7 +208,9 @@ function writeToDatabase(
         if (action === "removed") state.shopping.push(row);
       } else {
         const marks = state.marks.find(({ recipe_id }) => recipe_id === normalized_name);
-        if (marks) marks[kind] = action === "removed";
+        if (marks && kind === "rating") marks.rating = change.old_value ? Number(change.old_value) : null;
+        else if (marks && kind === "note") marks.note = change.old_value ?? "";
+        else if (marks && (kind === "tried" || kind === "favorite")) marks[kind] = action === "removed";
       }
     }
     return new Response(null, { status: 204 });

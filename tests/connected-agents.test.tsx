@@ -88,7 +88,8 @@ describe("approval page", () => {
     expect(screen.getByText("Add and remove ingredients in both")).toBeInTheDocument();
     expect(screen.getByText(/Mark cocktails as tried or favorite/)).toBeInTheDocument();
     expect(screen.getByText("Read your ratings and the notes you wrote")).toBeInTheDocument();
-    expect(screen.getByText("Change your ratings or notes")).toBeInTheDocument();
+    expect(screen.getByText(/Rate cocktails and write notes, and change or remove yours/)).toBeInTheDocument();
+    expect(screen.queryByText("Change your ratings or notes")).not.toBeInTheDocument();
     expect(screen.getByText(/name, email address/)).toBeInTheDocument();
     expect(screen.getByText(/go back to claude\.ai/)).toBeInTheDocument();
     expect(client.auth.oauth.approveAuthorization).not.toHaveBeenCalled();
@@ -176,6 +177,8 @@ function makeChange(overrides: Partial<ChangeRow>): ChangeRow {
     client_name: "Claude",
     kind: "bar",
     was_on_list: false,
+    old_value: null,
+    new_value: null,
     action: "added",
     name: "Campari",
     normalized_name: "campari",
@@ -200,7 +203,7 @@ describe("connected agents page", () => {
     await user.click(await screen.findByRole("button", { name: "Settings" }));
     await user.click(screen.getByRole("link", { name: "Connected agents" }));
 
-    expect(await screen.findByText(/They can also read your ratings and the notes/)).toBeInTheDocument();
+    expect(await screen.findByText(/see and change your bar.+and your ratings and notes/)).toBeInTheDocument();
     await user.click(await screen.findByRole("button", { name: /^Disconnect Claude/ }));
     expect(await screen.findByText("No agents are connected.")).toBeInTheDocument();
     expect(client.auth.oauth.revokeGrant).toHaveBeenCalledWith({ clientId });
@@ -251,6 +254,53 @@ describe("connected agents page", () => {
     expect(state.rows).toEqual([]);
     expect(state.shopping.map(({ name }) => name)).toEqual(["Campari"]);
     expect(state.marks).toMatchObject([{ tried: false, favorite: true, note: "Mine" }]);
+  });
+
+  it("undoes ratings and notes, and shows what they were", async () => {
+    const user = userEvent.setup();
+    const about = (recipe: string) => ({ name: recipe, normalized_name: recipe });
+    const { state } = open("/connected-agents", {
+      marks: [
+        { user_id: mockUser.id, recipe_id: "negroni", tried: true, favorite: false, rating: 4, note: "Less ice" },
+        { user_id: mockUser.id, recipe_id: "mojito", tried: true, favorite: false },
+      ],
+      changes: [
+        makeChange({ kind: "rating", ...about("negroni"), old_value: "2", new_value: "4" }),
+        makeChange({ kind: "note", ...about("negroni"), new_value: "Less ice" }),
+        makeChange({ kind: "rating", action: "removed", ...about("mojito"), old_value: "1" }),
+        makeChange({ kind: "note", action: "removed", ...about("mojito"), old_value: "Too sweet" }),
+      ],
+    });
+
+    let undone = 0;
+    for (const change of [
+      "Changed your rating of Negroni from 2 to 4 stars",
+      "Wrote a note on Negroni: “Less ice”",
+      "Removed your rating of Mojito, which was 1 star",
+      "Removed your note on Mojito: “Too sweet”",
+    ]) {
+      await user.click(await screen.findByRole("button", { name: `Undo: ${change}` }));
+      undone += 1;
+      await waitFor(() => expect(screen.queryAllByText("Undone")).toHaveLength(undone));
+    }
+    expect(state.marks).toMatchObject([
+      { recipe_id: "negroni", tried: true, rating: 2, note: "" },
+      { recipe_id: "mojito", tried: true, rating: 1, note: "Too sweet" },
+    ]);
+  });
+
+  it("offers no undo for a rating or note that was changed again since", async () => {
+    open("/connected-agents", {
+      marks: [
+        { user_id: mockUser.id, recipe_id: "negroni", tried: true, favorite: false, rating: 5, note: "Mine" },
+      ],
+      changes: [
+        makeChange({ kind: "rating", name: "negroni", normalized_name: "negroni", new_value: "4" }),
+        makeChange({ kind: "note", name: "negroni", normalized_name: "negroni", new_value: "Agent" }),
+      ],
+    });
+    expect(await screen.findByText("Rated Negroni 4 stars")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /^Undo/ })).not.toBeInTheDocument();
   });
 
   it("doesn't offer to put back on the list what was bought since", async () => {

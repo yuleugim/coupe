@@ -71,12 +71,14 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
         <li>See your shopping list, add to it, and check things off, which moves them to your bar.</li>
         <li>See which cocktails you tried and which are your favorites, and mark them for you.</li>
         <li>
-          Read your ratings and notes, to suggest what you might like. It can't change those.
+          Read your ratings and notes, to suggest what you might like, and save new ones when you
+          tell it how a drink was.
         </li>
       </ul>
       <blockquote>
         What can I make from my Coupe bar? And add Campari, I just bought some.
       </blockquote>
+      <blockquote>I made the Mosquito, 4 stars, less ginger next time. Save that in Coupe.</blockquote>
       <blockquote>
         Look at my favorites in Coupe and suggest something similar that I haven't tried. Put what
         I'm missing on my shopping list.

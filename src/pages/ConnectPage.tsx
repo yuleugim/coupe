@@ -111,11 +111,11 @@ export function ConnectPage() {
               <li>See the cocktails you tried and your favorites</li>
               <li><strong>Mark cocktails as tried or favorite, and remove those marks</strong></li>
               <li><strong>Read your ratings and the notes you wrote</strong></li>
+              <li><strong>Rate cocktails and write notes, and change or remove yours</strong></li>
               <li>See your name, email address, and profile picture</li>
             </ul>
             <h2>It won't be able to</h2>
             <ul>
-              <li>Change your ratings or notes</li>
               <li>Change your account</li>
             </ul>
             {error && <ErrorMessage>{error}</ErrorMessage>}

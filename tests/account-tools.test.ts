@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { handleMcp } from "../worker/mcp";
+import { SavedMarks } from "../worker/savedMarks";
 
 // The agent's tools for the shopping list and the recipe marks. The database's
 // own rules are in database-access.test.ts.
@@ -329,8 +330,78 @@ describe("recipe marks", () => {
     expect(writes()).toEqual([]);
   });
 
-  it("never sends a rating or a note", async () => {
-    await call("mark_recipe", { id: "gimlet", tried: true, rating: 1, note: "Agent" });
-    expect(writes().map(({ body }) => body)).toEqual([{ recipe_id: "gimlet", tried: true }]);
+  it("saves a mark, a rating, and a note in one go", async () => {
+    expect(
+      await call("mark_recipe", { id: "gimlet", tried: true, rating: 4, note: " Less ginger " }),
+    ).toMatchObject({
+      name: "Gimlet",
+      tried: true,
+      favorite: false,
+      rating: 4,
+      note: "Less ginger",
+      changed: ["tried", "rating", "note"],
+      before: { tried: false, rating: null, note: "" },
+    });
+    expect(writes().map(({ body }) => body)).toEqual([
+      { recipe_id: "gimlet", tried: true, rating: 4, note: "Less ginger" },
+    ]);
+  });
+
+  it("adds to a note, once, and replaces it only when told to", async () => {
+    expect(await call("mark_recipe", { id: "negroni", note: "More ice" })).toMatchObject({
+      note: "Less syrup\nMore ice",
+      changed: ["note"],
+      before: { note: "Less syrup" },
+    });
+    expect(await call("mark_recipe", { id: "negroni", note: "Less syrup" })).toMatchObject({ changed: [] });
+    expect(await call("mark_recipe", { id: "negroni", note: "Bitter", replace_note: true })).toMatchObject({
+      note: "Bitter",
+      before: { note: "Less syrup" },
+    });
+    expect(writes().map(({ body }) => body.note)).toEqual(["Less syrup\nMore ice", "Bitter"]);
+  });
+
+  it("removes a rating and a note", async () => {
+    expect(
+      await call("mark_recipe", { id: "negroni", rating: null, note: "", replace_note: true }),
+    ).toMatchObject({ rating: null, note: null, before: { rating: 5, note: "Less syrup" } });
+    expect(writes().map(({ body }) => body)).toEqual([{ recipe_id: "negroni", rating: null, note: "" }]);
+  });
+
+  it("keeps every note when one request writes several about the same drink", async () => {
+    const saved = await SavedMarks.load(agentToken, config);
+    await Promise.all(["One", "Two"].map((note) => saved.set("gimlet", { note })));
+    expect(writes().map(({ body }) => body.note)).toEqual(["One", "One\nTwo"]);
+  });
+
+  it("saves nothing when a rating or note isn't allowed", async () => {
+    for (const refused of [
+      { rating: 0 },
+      { rating: 6 },
+      { rating: 4.5 },
+      { note: "x".repeat(501) },
+      { note: "null\0" },
+      { note: "" },
+    ]) {
+      expect(await call("mark_recipe", { id: "negroni", tried: true, ...refused })).toHaveProperty("error");
+    }
+    // Together with the note that is there, this is one too many.
+    expect(await call("mark_recipe", { id: "negroni", tried: true, note: "x".repeat(490) })).toMatchObject({
+      nothing_changed: expect.stringContaining("501 characters"),
+      note: "Less syrup",
+    });
+    expect(writes()).toEqual([]);
+  });
+
+  it("never logs what someone wrote", async () => {
+    const log = vi.spyOn(console, "error").mockImplementation(() => {});
+    database.mockImplementation(async (_input, init) =>
+      init?.method === "GET"
+        ? Response.json(marks)
+        : Response.json({ code: "23514", message: "Secret note" }, { status: 400 }),
+    );
+    expect((await call("mark_recipe", { id: "negroni", note: "Secret note" })).error).toContain("could not finish");
+    expect(log).toHaveBeenCalled();
+    expect(JSON.stringify(log.mock.calls)).not.toContain("Secret note");
   });
 });

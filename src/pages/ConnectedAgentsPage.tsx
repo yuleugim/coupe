@@ -47,18 +47,19 @@ async function load(): Promise<Loaded> {
   };
 }
 
-const isMark = ({ kind }: AgentChange) => kind === "tried" || kind === "favorite";
+const isAboutRecipe = ({ kind }: AgentChange) => kind !== "bar" && kind !== "list";
+const countStars = (rating: string | null) => `${rating} ${rating === "1" ? "star" : "stars"}`;
 
 // The recipes are several MB, so they load only when a change is about one.
 async function findRecipeNames(changes: AgentChange[]): Promise<Map<string, string>> {
-  const ids = new Set(changes.filter(isMark).map(({ name }) => name));
+  const ids = new Set(changes.filter(isAboutRecipe).map(({ name }) => name));
   if (ids.size === 0) return new Map();
   const { getRecipeById } = await import("../lib/recipes");
   return new Map([...ids].map((id) => [id, getRecipeById(id)?.name ?? id]));
 }
 
 function describe(change: AgentChange, recipeNames: Map<string, string>) {
-  const { kind, action, was_on_list } = change;
+  const { kind, action, was_on_list, old_value, new_value } = change;
   const added = action === "added";
   const recipe = recipeNames.get(change.name) ?? change.name;
   const name = toShownName(change.name);
@@ -72,12 +73,23 @@ function describe(change: AgentChange, recipeNames: Map<string, string>) {
       return added ? `Marked ${recipe} as tried` : `Marked ${recipe} as not tried`;
     case "favorite":
       return added ? `Added ${recipe} to your favorites` : `Removed ${recipe} from your favorites`;
+    case "rating":
+      if (!added) return `Removed your rating of ${recipe}, which was ${countStars(old_value)}`;
+      return old_value
+        ? `Changed your rating of ${recipe} from ${old_value} to ${countStars(new_value)}`
+        : `Rated ${recipe} ${countStars(new_value)}`;
+    case "note":
+      if (!added) return `Removed your note on ${recipe}: “${old_value}”`;
+      return old_value
+        ? `Changed your note on ${recipe} from “${old_value}” to “${new_value}”`
+        : `Wrote a note on ${recipe}: “${new_value}”`;
   }
 }
 
 // Whether things are still as the agent left them. Someone may have changed
 // them back or again since.
-function isAsLeft({ kind, action, normalized_name }: AgentChange, { bar, list, marks }: Loaded) {
+function isAsLeft(change: AgentChange, { bar, list, marks }: Loaded) {
+  const { kind, action, normalized_name, new_value } = change;
   const added = action === "added";
   switch (kind) {
     case "bar":
@@ -85,6 +97,10 @@ function isAsLeft({ kind, action, normalized_name }: AgentChange, { bar, list, m
     case "list":
       // What was bought since doesn't need to go back on the list.
       return list.has(normalized_name) === added && (added || !bar.has(normalized_name));
+    case "rating":
+      return (marks.get(normalized_name)?.rating ?? null) === (new_value && Number(new_value));
+    case "note":
+      return (marks.get(normalized_name)?.note ?? "") === (new_value ?? "");
     default:
       return (marks.get(normalized_name)?.[kind] ?? false) === added;
   }
@@ -160,8 +176,8 @@ export function ConnectedAgentsPage() {
           ) : (
             <>
               <p>
-                These can see and change your bar, your shopping list, and your tried and favorite
-                cocktails. They can also read your ratings and the notes you wrote.
+                These can see and change your bar, your shopping list, your tried and favorite
+                cocktails, and your ratings and notes.
               </p>
               <ul className="ingredient-list agent-list" aria-label="Connected agents">
                 {loaded.agents.map((grant) => (

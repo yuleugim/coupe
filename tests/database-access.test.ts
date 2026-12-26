@@ -314,14 +314,80 @@ describe("connected agents in the database", () => {
     expect(await changes()).toHaveLength(2);
   });
 
-  it.each([
-    ["change a rating", "update recipe_marks set rating = 1"],
-    ["remove a rating", "update recipe_marks set rating = null"],
-    ["change a note", "update recipe_marks set note = 'Agent'"],
-    ["add a note", "insert into recipe_marks (recipe_id, note) values ('gimlet', 'Agent')"],
-    ["add a rating", "insert into recipe_marks (recipe_id, rating) values ('gimlet', 5)"],
-  ])("can't %s", async (_name, sql) => {
-    await expect(asAgent(sql)).rejects.toThrow("Agents can't change ratings or notes.");
+  it("can change ratings and notes, which can be undone one by one", async () => {
+    await asAgent("update recipe_marks set rating = 2, note = 'Agent'");
+    expect(await marks()).toMatchObject([{ rating: 2, note: "Agent" }]);
+    const values = "select id, kind, action, old_value, new_value from agent_changes order by kind";
+    const { rows } = await as(ana, values);
+    expect(rows).toMatchObject([
+      { kind: "note", action: "added", old_value: "Mine", new_value: "Agent" },
+      { kind: "rating", action: "added", old_value: "4", new_value: "2" },
+    ]);
+    await as(ana, `select undo_agent_change('${rows[0].id}')`);
+    expect(await marks()).toMatchObject([{ rating: 2, note: "Mine" }]);
+    await as(ana, `select undo_agent_change('${rows[1].id}')`);
+    expect(await marks()).toMatchObject([{ rating: 4, note: "Mine" }]);
+  });
+
+  it("can remove a rating and a note, which can be undone", async () => {
+    for (const change of ["rating = null", "note = ''"]) {
+      await asAgent(`update recipe_marks set ${change}`);
+      expect(await changes()).toMatchObject([{ action: "removed", name: "negroni" }]);
+      await undoLast();
+      expect(await marks()).toMatchObject([{ rating: 4, note: "Mine" }]);
+    }
+  });
+
+  it("can log a new drink, which can be undone", async () => {
+    await asAgent("insert into recipe_marks (recipe_id, tried, rating, note) values ('gimlet', true, 5, 'Agent')");
+    expect((await changes()).map(({ kind }) => kind).sort()).toEqual(["note", "rating", "tried"]);
+    for (let left = 3; left > 0; left--) await undoLast();
+    expect((await marks())[0]).toEqual({
+      recipe_id: "gimlet",
+      tried: false,
+      favorite: false,
+      rating: null,
+      note: "",
+    });
+  });
+
+  it("never lose a newer rating or note to an undo", async () => {
+    for (const [agents, own] of [
+      ["note = 'Agent'", "note = 'Newer'"],
+      ["rating = 1", "rating = 5"],
+    ]) {
+      await asAgent(`update recipe_marks set ${agents}`);
+      await as(ana, `update recipe_marks set ${own}`);
+      await undoLast();
+      // It isn't marked as undone either.
+      expect(await changes()).not.toEqual([]);
+    }
+    expect(await marks()).toMatchObject([{ rating: 5, note: "Newer" }]);
+  });
+
+  it("can't undo or see changes in another account", async () => {
+    await asAgent("update recipe_marks set note = 'Agent'");
+    const [{ id }] = await changes();
+    await as(ben, `select undo_agent_change('${id}')`);
+    expect((await as(ben, "select * from agent_changes")).rows).toEqual([]);
+    await expect(asAgent(`select undo_agent_change('${id}')`)).resolves.toBeDefined();
+    expect(await marks()).toMatchObject([{ note: "Agent" }]);
+  });
+
+  it("can change ratings and notes in a project that didn't allow it before", async () => {
+    // As the schema was before.
+    await database.exec(`
+      alter table agent_changes drop column old_value, drop column new_value;
+      alter table agent_changes drop constraint agent_changes_kind_check;
+      alter table agent_changes add constraint agent_changes_kind_check
+        check (kind in ('bar', 'list', 'tried', 'favorite'));
+      create function private.protect_ratings_and_notes() returns trigger language plpgsql as
+        $$ begin raise exception 'Not allowed'; end $$;
+      create trigger protect_ratings_and_notes before insert or update on recipe_marks
+        for each row execute function private.protect_ratings_and_notes();`);
+    await database.exec(schema);
+    await asAgent("update recipe_marks set rating = 1");
+    await undoLast();
     expect(await marks()).toMatchObject([{ rating: 4, note: "Mine" }]);
   });
 
@@ -381,12 +447,14 @@ describe("connected agents in the database", () => {
         add("shopping_items", "campari"),
         "delete from shopping_items",
         mark("tried", true),
+        "update recipe_marks set rating = 1",
+        "update recipe_marks set note = 'Agent'",
       ]) {
         await expect(asAgent(sql)).rejects.toMatchObject({ code: "PT429" });
       }
       expect(await names("bar_ingredients")).toEqual(["rum", "vodka"]);
       expect(await names("shopping_items")).toEqual(["gin"]);
-      expect(await marks()).toMatchObject([{ tried: false }]);
+      expect(await marks()).toMatchObject([{ tried: false, rating: 4, note: "Mine" }]);
       // Every earlier change is still there to undo.
       expect(await countChanges()).toBe(1_000);
     });

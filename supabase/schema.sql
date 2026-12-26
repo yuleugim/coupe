@@ -245,31 +245,16 @@ create policy "Agents need Coupe's tools and a connection"
   using ((select private.allow_connected_agent()))
   with check ((select private.allow_connected_agent()));
 
--- Agents can mark recipes, but ratings and notes are the person's own words.
--- Removing a row would remove those too.
+-- Agents change marks, ratings, and notes one by one, so that each change can be
+-- undone. Deleting a row would remove them all without a trace.
 drop policy if exists "Agents can't delete recipe marks" on public.recipe_marks;
 create policy "Agents can't delete recipe marks"
   on public.recipe_marks as restrictive for delete to authenticated
   using (not (select private.is_agent()));
 
-create or replace function private.protect_ratings_and_notes()
-returns trigger language plpgsql set search_path = '' as $$
-begin
-  -- For a new row, old is empty.
-  if private.is_agent() and (
-    new.rating is distinct from old.rating or new.note is distinct from coalesce(old.note, '')
-  ) then
-    raise insufficient_privilege using message = 'Agents can''t change ratings or notes.';
-  end if;
-  return new;
-end;
-$$;
-revoke all on function private.protect_ratings_and_notes() from public, anon, authenticated;
-
+-- Agents could once only read ratings and notes. This stopped them from more.
 drop trigger if exists protect_ratings_and_notes on public.recipe_marks;
-create trigger protect_ratings_and_notes
-  before insert or update on public.recipe_marks
-  for each row execute function private.protect_ratings_and_notes();
+drop function if exists private.protect_ratings_and_notes();
 
 -- What agents changed for each person, so they can check it and undo it.
 create table if not exists public.agent_changes (
@@ -286,9 +271,17 @@ create table if not exists public.agent_changes (
 -- Added later. For a mark, both names hold the recipe's id.
 alter table public.agent_changes
   add column if not exists kind text not null default 'bar'
-    check (kind in ('bar', 'list', 'tried', 'favorite')),
+    check (kind in ('bar', 'list', 'tried', 'favorite', 'rating', 'note')),
   -- Whether adding this to the bar took it off the shopping list.
-  add column if not exists was_on_list boolean not null default false;
+  add column if not exists was_on_list boolean not null default false,
+  -- The rating or note before and after the change, or null without one.
+  add column if not exists old_value text,
+  add column if not exists new_value text;
+
+-- Existing projects have this rule without ratings and notes.
+alter table public.agent_changes drop constraint if exists agent_changes_kind_check;
+alter table public.agent_changes add constraint agent_changes_kind_check
+  check (kind in ('bar', 'list', 'tried', 'favorite', 'rating', 'note'));
 
 create index if not exists agent_changes_user_id_idx
   on public.agent_changes (user_id, created_at desc);
@@ -321,8 +314,10 @@ create policy "Agents can't use agent changes"
 -- The triggers below note every change that comes from an agent, in the same
 -- transaction, so none can be saved without a note. Agents can make up to 1,000
 -- changes a day to one account. PT429 makes the API answer 429.
+drop function if exists private.save_agent_change(uuid, text, boolean, text, text, boolean);
 create or replace function private.save_agent_change(
-  person uuid, kind text, is_added boolean, name text, normalized_name text, was_on_list boolean
+  person uuid, kind text, is_added boolean, name text, normalized_name text, was_on_list boolean,
+  old_value text default null, new_value text default null
 )
 returns void language plpgsql security definer set search_path = '' as $$
 begin
@@ -336,7 +331,7 @@ begin
   end if;
 
   insert into public.agent_changes
-    (user_id, client_name, kind, action, name, normalized_name, was_on_list)
+    (user_id, client_name, kind, action, name, normalized_name, was_on_list, old_value, new_value)
   values (
     person,
     coalesce(
@@ -348,11 +343,14 @@ begin
     case when is_added then 'added' else 'removed' end,
     name,
     normalized_name,
-    was_on_list
+    was_on_list,
+    old_value,
+    new_value
   );
 end;
 $$;
-revoke all on function private.save_agent_change(uuid, text, boolean, text, text, boolean)
+revoke all on function
+  private.save_agent_change(uuid, text, boolean, text, text, boolean, text, text)
   from public, anon, authenticated;
 
 create or replace function private.note_agent_change()
@@ -407,6 +405,18 @@ begin
         new.user_id, 'favorite', new.favorite, new.recipe_id, new.recipe_id, false
       );
     end if;
+    if new.rating is distinct from old.rating then
+      perform private.save_agent_change(
+        new.user_id, 'rating', new.rating is not null, new.recipe_id, new.recipe_id, false,
+        old.rating::text, new.rating::text
+      );
+    end if;
+    if new.note <> coalesce(old.note, '') then
+      perform private.save_agent_change(
+        new.user_id, 'note', new.note <> '', new.recipe_id, new.recipe_id, false,
+        nullif(old.note, ''), nullif(new.note, '')
+      );
+    end if;
   end if;
   return null;
 end;
@@ -425,8 +435,16 @@ returns void language plpgsql set search_path = '' as $$
 declare
   change public.agent_changes;
 begin
-  update public.agent_changes set undone_at = now()
-  where id = change_id and undone_at is null
+  -- A rating or note that was changed again since stays, so nothing newer is lost.
+  update public.agent_changes as changed set undone_at = now()
+  where id = change_id and undone_at is null and (
+    kind not in ('rating', 'note') or exists (
+      select 1 from public.recipe_marks as marks
+      where marks.user_id = auth.uid() and marks.recipe_id = changed.normalized_name
+        and changed.new_value is not distinct from
+          case changed.kind when 'rating' then marks.rating::text else nullif(marks.note, '') end
+    )
+  )
   returning * into change;
 
   if change.kind = 'bar' and change.action = 'added' then
@@ -447,6 +465,12 @@ begin
     insert into public.recipe_marks (recipe_id, favorite)
     values (change.normalized_name, change.action = 'removed')
     on conflict (user_id, recipe_id) do update set favorite = excluded.favorite;
+  elsif change.kind = 'rating' then
+    update public.recipe_marks set rating = change.old_value::smallint
+    where user_id = auth.uid() and recipe_id = change.normalized_name;
+  elsif change.kind = 'note' then
+    update public.recipe_marks set note = coalesce(change.old_value, '')
+    where user_id = auth.uid() and recipe_id = change.normalized_name;
   end if;
 
   if change.was_on_list or (change.kind = 'list' and change.action = 'removed') then
@@ -469,7 +493,7 @@ begin
 end;
 $$;
 
--- Deletes the notes after 30 days, every night.
+-- Deletes what agents changed from the record after 30 days, every night.
 create extension if not exists pg_cron;
 select cron.schedule(
   'delete-old-agent-changes',
