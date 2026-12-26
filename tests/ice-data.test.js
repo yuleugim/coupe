@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { addIce, findIce } from "../scripts/ice.cjs";
+import { addGlassAndIce, findIce, usualIce } from "../scripts/ice.cjs";
 import cocktailsFile from "../src/data/cocktails.json";
 
 describe("the ice a recipe's steps give the finished drink", () => {
@@ -14,6 +14,9 @@ describe("the ice a recipe's steps give the finished drink", () => {
     ["Shake with ice. Strain into a glass filled with crushed ice.", "crushed"],
     ["Muddle in a julep cup. Fill with pebble ice.", "crushed"],
     ["Add everything to a glass, add ice, and stir.", "cubes"],
+    ["Chill a rocks glass and fill it with ice, preferably a large cube. Stir the rest with ice. Strain into the glass.", "large"],
+    ["Stir with ice. Turn the rocks glass upright, add a large ice cube, and strain the drink into the glass.", "large"],
+    ["Shake with ice, then add the wine to the shaker before straining it into a glass filled with ice.", "cubes"],
   ])("reads %j as %s", (steps, ice) => {
     expect(read(steps)).toBe(ice);
   });
@@ -24,6 +27,8 @@ describe("the ice a recipe's steps give the finished drink", () => {
     ["serves without it", "Shake with ice. Pour into a tall glass. Serve without ice."],
     ["takes it out again", "Add crushed ice to a glass. Stir the rest with ice in a mixing glass. Discard the ice from the prepared glass. Strain into the glass."],
     ["has sugar cubes and ice cream", "Drop a sugar cube into a glass. Top with ice cream."],
+    ["has it only for another way to serve", "Strain into any glass. If serving in a lowball glass, add one large ice cube."],
+    ["fills a stirring glass with it", "Add all ingredients to a stirring glass, fill with ice, stir and strain."],
     ["doesn't say", "Shake."],
   ])("finds none when a recipe %s", (_, steps) => {
     expect(read(steps)).toBeNull();
@@ -36,10 +41,16 @@ describe("the ice a recipe's steps give the finished drink", () => {
   });
 
   it("uses the serving style where the source gives one", () => {
-    const add = (servedOn) => addIce({ servedOn, steps: ["Serve over crushed ice."] });
+    const add = (servedOn) => addGlassAndIce({ servedOn, glass: "Lowball", steps: ["Serve over crushed ice."] });
     expect(add("Over one large ice cube")).toMatchObject({ ice: "large" });
     expect(add("Up, without ice")).not.toHaveProperty("ice");
     expect(() => add("In a shoe")).toThrow("Unknown serving style");
+  });
+
+  it("knows a drink blended with ice from its ingredients", () => {
+    const steps = ["Blend until smooth.", "Pour into a glass."];
+    expect(findIce({ steps, method: "Blend", ingredients: [{ name: "Crushed ice" }] })).toBe("blended");
+    expect(findIce({ steps, method: "Blend", ingredients: [{ name: "Ice cream" }] })).toBeNull();
   });
 
   it("is in the catalog for well-known drinks", () => {
@@ -53,5 +64,36 @@ describe("the ice a recipe's steps give the finished drink", () => {
       bramble: "crushed",
       sazerac: undefined,
     });
+  });
+});
+
+describe("the ice of a recipe that doesn't say what it is served over", () => {
+  const ice = (steps, glass = "Lowball", name = "Test") =>
+    addGlassAndIce({ name, glass, steps: [steps], method: "Shake" }).ice;
+
+  it("comes along from the shaker when nothing strains it out", () => {
+    expect(ice("Shake with ice. Pour unstrained into the glass.")).toBe("cubes");
+    expect(ice("Whip shake with crushed ice. Pour into the glass.")).toBe("crushed");
+  });
+
+  it.each([
+    ["Shake with ice. Strain into the glass.", "Lowball"],
+    ["Shake with ice. Pour into the glass. Serve without ice.", "Highball"],
+    ["Shake until you no longer hear the ice. Pour into the glass.", "Highball"],
+    ["Stir gently with ice and pour.", "Champagne"],
+    ["Stir in a mixing glass with ice. Pour the drink into the glass.", "Not specified"],
+  ])("is left out for %j in the glass %s", (steps, glass) => {
+    expect(ice(steps, glass)).toBeUndefined();
+  });
+
+  it("is what drinks with that name usually have, but not in a coupe", () => {
+    expect(ice("Shake and strain.", "Lowball", "House Mai-Tai")).toBe("crushed");
+    expect(ice("Combine all.", "Wine", "Campari Spritz")).toBe("cubes");
+    expect(ice("Shake and strain.", "Coupe", "House Mai-Tai")).toBeUndefined();
+  });
+
+  it.each(usualIce)("agrees with at least 7 in 10 other recipes: $name", ({ name, ice: usual }) => {
+    const known = cocktailsFile.recipes.filter((recipe) => name.test(recipe.name) && (recipe.ice || recipe.servedOn));
+    expect(known.filter((recipe) => recipe.ice === usual).length / known.length).toBeGreaterThanOrEqual(0.7);
   });
 });

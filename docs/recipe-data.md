@@ -37,11 +37,21 @@ After an update, read the report and `git diff`, run `npm test`, and then commit
 - Indexotica often lists bottles. The builder turns each into the kind of ingredient people keep, using Indexotica's own categories and the name list in `scripts/indexotica-names.json`. The recipe still shows the bottle, as described under [Brands](#brands), and searching for the bottle finds the ingredient.
 - An ingredient that matches nothing in Coupe becomes a new ingredient.
 - Steps for Indexotica's book recipes, and for its recipes without any, are generated from the method, glass, and ice. The books' own wording is not copied.
-- `scripts/ice.cjs` adds the ice in the finished drink, for the drawing of its glass. Indexotica gives it with the serving style. For Bar Assistant it is read from the steps, without ice that is only for shaking or stirring. A recipe that doesn't say clearly gets none, because no ice is better than the wrong ice.
+- The glass and ice for a recipe's drawing are described under [Glass and ice](#glass-and-ice).
 - Indexotica has no garnish field, so `scripts/indexotica-garnish.cjs` takes the garnish from the written instructions, when they name one.
 - Both sources give attributions (who made a drink) and references (where it was published), which are stored apart. Only Bar Assistant has descriptions, and only Indexotica says how a drink is served and how many servings a recipe makes.
 
 To change how a name is matched, edit `scripts/indexotica-names.json` and run `npm run build:data`.
+
+## Glass and ice
+
+Every Indexotica recipe has a glass and a serving style, which says what ice is in the finished drink. Bar Assistant has no field for ice, and gives no glass for 52 recipes. The build fills those in, and never replaces a glass that a source gives.
+
+- **Glass** (`scripts/glass.cjs`): the one the steps name for the drink, such as "rocks glass" for Lowball. When they offer two, it is the first, unless the drink has ice and only the other is a glass for ice. When they name none, it is what similar recipes have: Collins for a swizzled drink, for example, or Lowball for one with a large ice cube. Without such a clue, the glass stays "Not specified" and nothing is drawn.
+- **Ice** (`scripts/ice.cjs`): read from the steps, without ice that is only for shaking or stirring. When they don't say, it is the ice from the shaker if nothing strains it out, or what drinks with that name usually have, such as crushed ice in a Mai Tai. Otherwise there is none, because no ice is better than the wrong ice.
+- **Deduced values aren't marked** in `cocktails.json`, on the site, or for agents. Tests check that at least 7 in 10 similar recipes agree with each deduction, except ice from the shaker.
+
+To change either, edit the lists in the script and run `npm run build:data`.
 
 ## IBA cocktails
 

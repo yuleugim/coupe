@@ -1033,7 +1033,7 @@
         "Strain into rocks glass.",
         "Garnish with orange twist."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "orange twist",
       "tags": [
         "Complex"
@@ -2513,6 +2513,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "large",
       "tastingNotes": [
         {
           "name": "Bitter",
@@ -3261,7 +3262,7 @@
         "Shake all of the ingredients with ice",
         "Double strain into a chilled glass"
       ],
-      "glass": "Not specified",
+      "glass": "Coupe",
       "garnish": "Lime wedge (optional)",
       "tags": [],
       "attributions": [
@@ -3992,7 +3993,7 @@
         "Strain into a highball glass with ice and half the ginger beer, then top up with the rest of the ginger beer",
         "Garnish with a couple of slices of orange or lime, and serve"
       ],
-      "glass": "Not specified",
+      "glass": "Highball",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [
@@ -7743,7 +7744,7 @@
         "Put all of the ingredients into a blender and blend until smooth.",
         "Pour into the chilled glass, and garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Coupe",
       "garnish": "Three pieces of banana-shaped hard candy (optional)",
       "tags": [
         "Tiki"
@@ -7764,6 +7765,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "blended",
       "tastingNotes": [
         {
           "name": "Tropical",
@@ -7881,6 +7883,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Savory",
@@ -8216,7 +8219,7 @@
         "Pour into a chilled cocktail glass.",
         "Garnish with a lemon twist."
       ],
-      "glass": "Not specified",
+      "glass": "Cocktail",
       "garnish": "Lemon twist",
       "tags": [
         "Batch"
@@ -11237,7 +11240,7 @@
         "Strain into the prepared glass.",
         "Garnish with a celery stalk, cucumber spear and lime wedge."
       ],
-      "glass": "Not specified",
+      "glass": "Highball",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [],
@@ -11256,6 +11259,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Savory",
@@ -11381,6 +11385,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Savory",
@@ -11618,7 +11623,7 @@
         "Pour into a hurricane glass over 8 ounces of crushed ice.",
         "Garnish with sliced pineapple, pineapple fronds and an orchid."
       ],
-      "glass": "Not specified",
+      "glass": "Hurricane",
       "garnish": "sliced pineapple, pineapple fronds, orchid",
       "tags": [
         "Tiki"
@@ -15222,6 +15227,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Bitter",
@@ -15443,6 +15449,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Fruity",
@@ -16790,7 +16797,7 @@
       "steps": [
         "Add all of the ingredients to a shaker with ice. Shake to chill and dump into a glass over a large ice cube. Garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Torched bay leaf",
       "tags": [
         "Refreshing"
@@ -17126,7 +17133,7 @@
         "Pour the Cognac and rum into the bowl. Use a long-handled barspoon to remove a spoonful of the rum-cognac mixture. Light the spoonful on fire with a match and hold it just above the surface of the bowl in order to ignite the rest of the liquid. Stir with the barspoon or a heatproof ladle to help dissolve the sugar. Let the mixture burn for 2 or 3 minutes, occasionally lifting out one of the lemon peels with the ladle or spoon to show the flames running down it.",
         "Cover the bowl with a large heatproof dish or tray to extinguish the flames. Add the lemon juice and the hot water. (For cold punch, replace the hot water with 3 cups of cold water and add a 1-quart block of ice, made by freezing a quart bowl of water for 24 hours.) Stir. Grate fresh nutmeg over the top and ladle out in 3-ounce servings."
       ],
-      "glass": "Not specified",
+      "glass": "Punch",
       "garnish": "Grated nutmeg",
       "tags": [
         "Punch"
@@ -17147,7 +17154,6 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
-      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -17684,6 +17690,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Fruity",
@@ -19950,7 +19957,7 @@
         "Combine all ingredients in a chilled, petite glass with one large ice cube.",
         "Stir briefly, then express a lemon coin over the drink and discard."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "expressed and discarded lemon peel",
       "tags": [
         "Dry",
@@ -21254,7 +21261,7 @@
         "Add the rest of the ingredients and ice, and stir gently until well-chilled.",
         "Garnish with an orange slice and a black cherry."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "orange slice, black cherry",
       "tags": [],
       "attributions": [],
@@ -21438,7 +21445,7 @@
         "Top with the ginger beer and stir briefly and gently to combine.",
         "Garnish with the mint sprig and 2 skewered pieces of candied ginger."
       ],
-      "glass": "Not specified",
+      "glass": "Collins",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [],
@@ -23474,7 +23481,7 @@
         "Bottle and store in the refrigerator until chilled, the longer the better.",
         "When ready to serve, pour into a chilled Nick & Nora glass and top with freshly grated nutmeg."
       ],
-      "glass": "Not specified",
+      "glass": "Nick and Nora",
       "garnish": "freshly grated nutmeg",
       "tags": [
         "Batch"
@@ -23590,7 +23597,7 @@
         "Strain over a large ice cube into the glass.",
         "Garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Sprig of thyme and an orange swath",
       "tags": [],
       "attributions": [],
@@ -24168,7 +24175,7 @@
         "Throw all ingredients with ice, pouring back and forth between two tins.",
         "Strain into the chilled coupe and garnish with the lime zest twist."
       ],
-      "glass": "Not specified",
+      "glass": "Coupe",
       "garnish": "Coconut dust on the side of the glass and a lime zest twist",
       "tags": [],
       "attributions": [
@@ -24366,7 +24373,7 @@
         "Reserve the egg yolk, taking care not to puncture it. Season the yolk with a pinch of salt, black pepper and Worcestershire sauce and Tabasco to taste (start with one dash of each). Serve in a shot glass alongside the drink.",
         "Note: The appeal of the Prairie Oyster lies in the seasoned yolk bursting during the shot, so take care not to puncture it."
       ],
-      "glass": "Not specified",
+      "glass": "Highball",
       "garnish": "Prairie Oyster in a shot glass",
       "tags": [],
       "attributions": [
@@ -24750,7 +24757,7 @@
         "Add all ingredients to a shaker, and add ice.",
         "Shake until chilled and strain into ice-filled tumbler glass."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Not specified",
       "tags": [
         "Margarita"
@@ -26593,7 +26600,7 @@
         "Strain into a chilled coupe or rocks glass over a large ice cube.",
         "Garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Sprig of fresh dill",
       "tags": [
         "Earthy",
@@ -26836,7 +26843,7 @@
         "Strain into the glass filled with ice.",
         "Garnish with the lemon wheel."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Lemon wheel",
       "tags": [],
       "attributions": [
@@ -31346,7 +31353,7 @@
         "Strain into a short glass over ice, preferably a single large cube or sphere.",
         "Top with sparkling water and garnish with grated lime zest."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Grated lime zest",
       "tags": [
         "Tiki"
@@ -33202,7 +33209,7 @@
         "Strain into a coupe.",
         "Express a grapefruit peel over the surface of the drink and discard."
       ],
-      "glass": "Not specified",
+      "glass": "Coupe",
       "garnish": "Not specified",
       "tags": [
         "Complex",
@@ -34236,7 +34243,7 @@
         "Strain over ice into an old fashioned glass.",
         "Garnish with a lemon twist."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Lemon twist",
       "tags": [],
       "attributions": [
@@ -34675,7 +34682,7 @@
         "Pour over a large cube.",
         "Garnish with an orange twist."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "orange twist",
       "tags": [
         "Batch"
@@ -35371,7 +35378,7 @@
         "Top with hot water and stir in the spirit to incorporate.",
         "Garnish with a cinnamon stick."
       ],
-      "glass": "Not specified",
+      "glass": "Glass mug",
       "garnish": "cinnamon stick",
       "tags": [
         "Hot"
@@ -37460,7 +37467,7 @@
       "steps": [
         "Stir all of the ingredients in a mixing glass with ice, then strain into a rocks glass over a large ice cube and garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Lime twist",
       "tags": [
         "Tiki"
@@ -39273,6 +39280,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Sweet",
@@ -39857,7 +39865,7 @@
         "Express the lemon zest over the cocktail and place it as garnish.",
         "Add drops of cranberry bitters or grenadine to the lemon twist for a bloody shark-attack effect."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Shark-fin-shaped lemon zest twist with drops of cranberry bitters or grenadine",
       "tags": [],
       "attributions": [
@@ -43376,6 +43384,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Sweet",
@@ -43773,6 +43782,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Spicy",
@@ -43991,6 +44001,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -44108,6 +44119,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Tropical",
@@ -44298,6 +44310,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -44341,7 +44354,7 @@
         "Strain into your desired glass. If using a cocktail glass, chill it beforehand; if serving in a lowball glass, add one large ice cube.",
         "Finish with an orange twist."
       ],
-      "glass": "Not specified",
+      "glass": "Cocktail",
       "garnish": "orange twist",
       "tags": [],
       "attributions": [
@@ -44373,7 +44386,6 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
-      "ice": "large",
       "tastingNotes": [
         {
           "name": "Herbal",
@@ -48547,6 +48559,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Spicy",
@@ -50711,6 +50724,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -51061,7 +51075,7 @@
         "Combine all ingredients in a cocktail shaker with ice and shake until chilled.",
         "Strain into a coupe or cocktail glass."
       ],
-      "glass": "Not specified",
+      "glass": "Coupe",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [],
@@ -54934,7 +54948,7 @@
         "Strain into the rocks glass over one big rock or strain into a glass.",
         "Garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Apple slices, shaved nutmeg",
       "tags": [
         "Dry"
@@ -54968,6 +54982,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "large",
       "tastingNotes": [
         {
           "name": "Smoky",
@@ -56736,6 +56751,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Tropical",
@@ -56924,7 +56940,7 @@
         "Strain into a rocks glass over ice.",
         "Garnish with a lemon peel and olive on a pick."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "lemon peel, olive",
       "tags": [],
       "attributions": [],
@@ -57880,7 +57896,7 @@
         "Float the reserved Demerara rum on top.",
         "Garnish with a cocktail cherry skewered with pineapple and orange slices."
       ],
-      "glass": "Not specified",
+      "glass": "Highball",
       "garnish": "Cocktail cherry skewered with pineapple and orange slices",
       "tags": [
         "Tiki"
@@ -57914,6 +57930,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "blended",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -57991,7 +58008,7 @@
         "Add ice and stir until well-chilled.",
         "Strain into a Martini glass and garnish with a lemon twist."
       ],
-      "glass": "Not specified",
+      "glass": "Cocktail",
       "garnish": "lemon twist",
       "tags": [],
       "attributions": [],
@@ -58829,7 +58846,7 @@
       "steps": [
         "Add all of the ingredients to a glass, add ice, and stir to chill. Garnish."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Orange twist",
       "tags": [
         "Negroni",
@@ -59090,7 +59107,7 @@
         "Strain into an ice-filled rocks glass.",
         "Garnish with a lime wedge."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "lime wedge",
       "tags": [
         "Dry"
@@ -59524,7 +59541,7 @@
         "Add all ingredients in a shaker and hard shake with ice.",
         "Double-strain into Nick and Nora glass."
       ],
-      "glass": "Not specified",
+      "glass": "Nick and Nora",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [],
@@ -61571,7 +61588,7 @@
         "Strain into a cocktail glass over fresh pebble ice.",
         "Garnish with a few lime wheels, skewered cherry and pineapple spears."
       ],
-      "glass": "Not specified",
+      "glass": "Cocktail",
       "garnish": "Lime wheel, cherry, pineapple spears",
       "tags": [],
       "attributions": [
@@ -61687,6 +61704,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "large",
       "tastingNotes": [
         {
           "name": "Boozy",
@@ -63459,7 +63477,7 @@
         "Add ice and shake.",
         "Strain into a chilled rocks glass."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [],
@@ -63845,7 +63863,7 @@
         "Strain into a coupe glass.",
         "Garnish with a lemon twist."
       ],
-      "glass": "Not specified",
+      "glass": "Coupe",
       "garnish": "Lemon twist",
       "tags": [],
       "attributions": [
@@ -64005,6 +64023,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "blended",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -64128,7 +64147,7 @@
         "Swizzle until glass is frosted",
         "Finish with Angostura bitters and five spice"
       ],
-      "glass": "Not specified",
+      "glass": "Collins",
       "garnish": "Not specified",
       "tags": [],
       "attributions": [],
@@ -65872,6 +65891,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "blended",
       "tastingNotes": [
         {
           "name": "Tropical",
@@ -67313,6 +67333,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Tropical",
@@ -68198,6 +68219,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "large",
       "tastingNotes": [
         {
           "name": "Smoky",
@@ -68842,6 +68864,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Fruity",
@@ -69533,7 +69556,7 @@
         "Combine the cranberry mixture, seltzer, cranberry juice, and orange juice in large punch bowl. Add an ice ring and garnish with rosemary sprigs and orange slices. Serve in chilled punch cups.",
         "NOTEAn ice ring does the best job of keeping the punch chilled for several hours without overdiluting. If necessary, 8 large ice cubes can be used instead."
       ],
-      "glass": "Not specified",
+      "glass": "Punch",
       "garnish": "Rosemary sprigs and orange slices",
       "tags": [
         "Punch"
@@ -70226,6 +70249,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Herbal",
@@ -71251,6 +71275,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Spicy",
@@ -71487,7 +71512,7 @@
         "Strain into a double rocks glass over a large block of ice.",
         "Garnish with freshly grated nutmeg."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "freshly grated nutmeg",
       "tags": [
         "Tiki"
@@ -74859,7 +74884,7 @@
         "Rinse a glass with the Nocino, then pour the chilled cocktail over a large cube.",
         "Garnish with an orange twist."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Orange twist",
       "tags": [
         "Chocolatey",
@@ -75948,6 +75973,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "crushed",
       "tastingNotes": [
         {
           "name": "Bitter",
@@ -76824,6 +76850,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Smoky",
@@ -77449,7 +77476,7 @@
         "Pour into a Collins glass.",
         "Garnish with an orange half slice and mint sprig."
       ],
-      "glass": "Not specified",
+      "glass": "Collins",
       "garnish": "orange half slice, mint sprig",
       "tags": [
         "Complex"
@@ -77477,6 +77504,7 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
+      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Tropical",
@@ -79437,7 +79465,7 @@
         "### Basil-Infused Dolin Blanc Vermouth:",
         "Add 4 to 6 basil leaves to a half bottle, or 8 to 10 leaves to a full 750 ml bottle of Dolin Blanc vermouth. Let infuse for 2 hours, strain, and rebottle. If you don&rsquo;t have time for infusing, gently muddle 4 to 6 basil leaves into the simple syrup."
       ],
-      "glass": "Not specified",
+      "glass": "Collins",
       "garnish": "basil and lime wheel",
       "tags": [
         "Refreshing"
@@ -80223,7 +80251,7 @@
         "Add the club soda first, then the other ingredients.",
         "Stir gently to blend."
       ],
-      "glass": "Not specified",
+      "glass": "Highball",
       "garnish": "sea salt rim (optional)",
       "tags": [
         "Refreshing",
@@ -82799,7 +82827,7 @@
         "Fill the chilled glass with large ice cubes. Add the foam cream to the bottom of the glass over ice, filling a 1/3 of the glass. Carefully pour the prepared cocktail base over the foam cream for a rich, layered presentation.",
         "Foam CreamCombine 8 parts of heavy cream with 1 part of simple syrup (1:1)  in a shaker. Shake until thickened but still pourable."
       ],
-      "glass": "Not specified",
+      "glass": "Lowball",
       "garnish": "Not specified",
       "tags": [
         "Dessert"
