@@ -11,7 +11,7 @@
   "method": "Shake",
   "steps": [
     "Add all ingredients except club soda to a cocktail shaker with ice",
-    "Shake for 15 seconds and strain into glass",
+    "Shake for 15 seconds and strain into glass over fresh ice",
     "Top with club soda and garnish with mint"
   ],
   "glass": "Highball",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "liberandcompany.com", "url": "https://www.liberandcompany.com/collections/recipes/products/maracuya-mojito" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/maracuya-mojito/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/maracuya-mojito/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

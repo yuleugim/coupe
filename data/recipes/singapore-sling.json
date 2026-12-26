@@ -13,7 +13,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Pour all ingredients into a cocktail shaker filled with ice cubes. Shake well. Strain into Hurricane glass."
+    "Pour all ingredients into a cocktail shaker filled with ice cubes. Shake well. Strain into Hurricane glass over fresh ice cubes."
   ],
   "glass": "Hurricane",
   "ice": "cubes",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/singapore-sling/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/singapore-sling/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/singapore-sling/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

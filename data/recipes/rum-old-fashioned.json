@@ -8,7 +8,7 @@
   ],
   "method": "Stir",
   "steps": [
-    "Add all ingredients to a stirring glass, fill with ice, stir and strain."
+    "Add all ingredients to a stirring glass, fill with ice, stir and strain over a large ice cube."
   ],
   "glass": "Lowball",
   "ice": "large",
@@ -17,5 +17,6 @@
   "references": [
     { "type": "Website", "title": "rondiplomatico.com", "url": "https://rondiplomatico.com/cocktail-list/old-fashioned/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rum-old-fashioned/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rum-old-fashioned/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
