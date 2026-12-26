@@ -50,7 +50,7 @@ function splitSteps(steps) {
   );
   return drinkSteps(steps)
     // Ice for another way to serve the drink.
-    .replace(/\(for [^)]*\)|if serving in [^.;]*/g, " ")
+    .replace(/\(for [^)]*\)|if serv(?:ing in|ed) [^.;]*/g, " ")
     .replace(/before straining/g, ". strain")
     .replace(/julep tin/g, "julep cup")
     .replace(/\([^)]*without ice[^)]*\)|without( any)? ice|with no ice|no ice/g, " ")
@@ -119,10 +119,15 @@ function deduceIce(recipe) {
   return usualIce.find(({ name }) => name.test(recipe.name))?.ice ?? poured?.ice ?? null;
 }
 
+// Such as "build with hot 7 Up". Hot water for a syrup or tea that cools doesn't count.
+const servedHot = ({ steps }) => /\b(?:build|top|serve) (?:with )?hot\b/i.test(steps.join(" . "));
+
 // Each depends on the other: ice decides between two glasses that a recipe offers, and
 // what is poured from a shaker into a coupe has no ice.
 function addGlassAndIce(recipe) {
   if (recipe.servedOn) {
+    // A hot drink has no ice, even where the source lists some.
+    if (servedHot(recipe)) return addGlass({ ...recipe, servedOn: "Up, without ice" });
     const ice = served[recipe.servedOn];
     if (ice === undefined) throw new Error(`Unknown serving style: ${recipe.servedOn}`);
     return addGlass(ice ? { ...recipe, ice } : recipe);

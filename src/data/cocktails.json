@@ -82139,7 +82139,6 @@
         "attribution": "Recipe data from Bar Assistant (MIT).",
         "reuseNote": "Seeded from the v5 data; images omitted."
       },
-      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",
@@ -186877,7 +186876,7 @@
         "Build with hot 7 Up and garnish with the cinnamon stick and lemon slice."
       ],
       "glass": "Highball",
-      "servedOn": "Over ice cubes",
+      "servedOn": "Up, without ice",
       "garnish": "Cinnamon stick and lemon slice",
       "tags": [],
       "attributions": [],
@@ -186896,7 +186895,6 @@
         "attribution": "Recipe data from Indexotica (AGPL-3.0).",
         "reuseNote": "Ingredient names were matched to Coupe's."
       },
-      "ice": "cubes",
       "tastingNotes": [
         {
           "name": "Citrusy",

@@ -28,6 +28,7 @@ describe("the ice a recipe's steps give the finished drink", () => {
     ["takes it out again", "Add crushed ice to a glass. Stir the rest with ice in a mixing glass. Discard the ice from the prepared glass. Strain into the glass."],
     ["has sugar cubes and ice cream", "Drop a sugar cube into a glass. Top with ice cream."],
     ["has it only for another way to serve", "Strain into any glass. If serving in a lowball glass, add one large ice cube."],
+    ["has it only when served on the rocks", "Shake with ice. Strain into a cobbler glass. If served “On the rocks”, strain into an old fashioned glass filled with ice."],
     ["fills a stirring glass with it", "Add all ingredients to a stirring glass, fill with ice, stir and strain."],
     ["doesn't say", "Shake."],
   ])("finds none when a recipe %s", (_, steps) => {
@@ -45,6 +46,11 @@ describe("the ice a recipe's steps give the finished drink", () => {
     expect(add("Over one large ice cube")).toMatchObject({ ice: "large" });
     expect(add("Up, without ice")).not.toHaveProperty("ice");
     expect(() => add("In a shoe")).toThrow("Unknown serving style");
+  });
+
+  it("leaves ice out of a hot drink, even where the source lists some", () => {
+    const hot = addGlassAndIce({ servedOn: "Over ice cubes", glass: "Highball", steps: ["Build with hot 7 Up."] });
+    expect(hot).toEqual({ servedOn: "Up, without ice", glass: "Highball", steps: ["Build with hot 7 Up."] });
   });
 
   it("knows a drink blended with ice from its ingredients", () => {
