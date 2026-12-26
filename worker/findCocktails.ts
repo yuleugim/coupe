@@ -1,5 +1,11 @@
 import { recipes } from "virtual:recipe-index";
-import { rankCocktails, toCanonicalName, type MatchableIngredient } from "../src/lib/matching";
+import {
+  rankCocktails,
+  toCanonicalName,
+  type MatchableIngredient,
+  type RecipeMatch,
+} from "../src/lib/matching";
+import { createSimilarSearch, orderSimilar, similarCount } from "../src/lib/similarDrinks";
 import { recipeUrl } from "./agentRecipe";
 import { readIngredients, type OwnedIngredient } from "./readIngredients";
 import type { IndexedRecipe } from "./recipeIndex";
@@ -88,6 +94,28 @@ const describeTaste = ({ notes = [], estimatedNotes = [] }: IndexedRecipe) => ({
   estimated_notes: estimatedNotes,
 });
 
+// A cocktail as a search with a bar lists it.
+function describeMatch(
+  { recipe, missingRequired }: RecipeMatch<IndexedRecipe>,
+  bar: ReadonlyMap<string, OwnedIngredient>,
+  moreNotes: string[] = [],
+) {
+  const looseMatches = findLooseMatches(recipe, bar);
+  return {
+    id: recipe.id,
+    name: recipe.name,
+    url: recipeUrl(recipe.id),
+    uses: getUses(recipe, bar),
+    missing: missingRequired,
+    make_first: getMakeFirst(looseMatches),
+    notes: [...getNotes(looseMatches), ...moreNotes],
+  };
+}
+
+const listIngredients = (recipe: IndexedRecipe) => [
+  ...new Set(recipe.ingredients.map(({ normalizedName }) => normalizedName)),
+];
+
 function searchBar(
   bar: ReadonlyMap<string, OwnedIngredient>,
   maxMissing: number,
@@ -109,19 +137,10 @@ function searchBar(
       findLooseMatches(recipe, bar).some(needsSyrup),
     ).length,
     nearly: matches.length - ready.length,
-    cocktails: matches.slice(0, limit).map(({ recipe, missingRequired }) => {
-      const looseMatches = findLooseMatches(recipe, bar);
-      return {
-        id: recipe.id,
-        name: recipe.name,
-        url: recipeUrl(recipe.id),
-        uses: getUses(recipe, bar),
-        missing: missingRequired,
-        make_first: getMakeFirst(looseMatches),
-        notes: [...getNotes(looseMatches), ...(filterNotes.get(recipe.id) ?? [])],
-        ...(filters && describeTaste(recipe)),
-      };
-    }),
+    cocktails: matches.slice(0, limit).map((match) => ({
+      ...describeMatch(match, bar, filterNotes.get(match.recipe.id)),
+      ...(filters && describeTaste(match.recipe)),
+    })),
   };
 }
 
@@ -140,7 +159,7 @@ export function findCocktailsByTaste(filters: SearchFilters, limit: number) {
       id: recipe.id,
       name: recipe.name,
       url: recipeUrl(recipe.id),
-      ingredients: [...new Set(recipe.ingredients.map(({ normalizedName }) => normalizedName))],
+      ingredients: listIngredients(recipe),
       notes,
       ...describeTaste(recipe),
     })),
@@ -149,12 +168,7 @@ export function findCocktailsByTaste(filters: SearchFilters, limit: number) {
 
 // Saved ingredients are exact, so they match as they do on the site. The one
 // addition is that sugar can become simple syrup.
-export function findCocktailsForBar(
-  saved: SavedName[],
-  maxMissing: number,
-  limit: number,
-  filters?: SearchFilters,
-) {
+function readSavedBar(saved: SavedName[]): Map<string, OwnedIngredient> {
   const bar = new Map(
     saved.map(({ name, normalized_name }) => [
       // A bar can hold a brand that has since been merged.
@@ -165,5 +179,54 @@ export function findCocktailsForBar(
   if (bar.has("sugar") && !bar.has("simple syrup")) {
     bar.set("simple syrup", { said: bar.get("sugar")!.said, exact: false });
   }
-  return searchBar(bar, maxMissing, limit, filters);
+  return bar;
+}
+
+export function findCocktailsForBar(
+  saved: SavedName[],
+  maxMissing: number,
+  limit: number,
+  filters?: SearchFilters,
+) {
+  return searchBar(readSavedBar(saved), maxMissing, limit, filters);
+}
+
+// Prepared when the Worker starts, so that a request only has to compare.
+const recipesById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
+const findSimilarIds = createSimilarSearch(recipes);
+
+const describeDrink = (recipe: IndexedRecipe) => ({
+  ingredients: listIngredients(recipe),
+  ...describeTaste(recipe),
+});
+
+function searchSimilar(id: string, bar: ReadonlyMap<string, OwnedIngredient> | null, limit: number) {
+  const drink = recipesById.get(id)!;
+  const ids = findSimilarIds(id);
+  const matches = rankCocktails(
+    { recipes: ids.map((similarId) => recipesById.get(similarId)!) },
+    [...(bar?.keys() ?? [])],
+  );
+  return {
+    similar_to: { id, name: drink.name, url: recipeUrl(id), ...describeDrink(drink) },
+    can_make: bar ? matches.filter(({ ready }) => ready).length : undefined,
+    cocktails: orderSimilar(matches, ids)
+      .slice(0, limit)
+      .map((match) => ({
+        ...(bar
+          ? describeMatch(match, bar)
+          : { id: match.recipe.id, name: match.recipe.name, url: recipeUrl(match.recipe.id) }),
+        ...describeDrink(match.recipe),
+      })),
+  };
+}
+
+export function findSimilar(id: string, ingredients?: string[], limit = similarCount) {
+  if (!ingredients) return searchSimilar(id, null, limit);
+  const { bar, ...reading } = readIngredients(ingredients);
+  return { ...reading, ...searchSimilar(id, bar, limit) };
+}
+
+export function findSimilarForBar(id: string, saved: SavedName[], limit = similarCount) {
+  return searchSimilar(id, readSavedBar(saved), limit);
 }

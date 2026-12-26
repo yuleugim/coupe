@@ -12,11 +12,13 @@ interface RecipeArticleProps {
   ownNotes?: ReactNode;
   missing?: ReactNode;
   error?: string | null;
+  similar?: ReactNode;
 }
 
 export function RecipeArticle({
   recipe,
   backLink,
+  similar,
   ...shown
 }: RecipeArticleProps) {
   const { source, attributions, references } = recipe;
@@ -38,6 +40,8 @@ export function RecipeArticle({
       </header>
 
       <RecipeBasics recipe={recipe} heading="h2" {...shown} />
+
+      {similar}
 
       {attributions.length > 0 && (
         <section aria-labelledby="attributions-title">

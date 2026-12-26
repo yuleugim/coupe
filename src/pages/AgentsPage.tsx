@@ -13,8 +13,8 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       <p>
         Connect Claude, ChatGPT, or another AI agent to Coupe, then tell it what you have at home.
         It can find the cocktails you can make, say what you're missing for others, suggest what to
-        get next, and walk you through any recipe you name. It can also find a drink by taste, or without
-        something you don't want in it. It's free, and you don't need a Coupe account. If you
+        get next, and walk you through any recipe you name. It can also find a drink by taste, without
+        something you don't want in it, or like one you name. It's free, and you don't need a Coupe account. If you
         have one, Claude can also use your bar, your shopping list, and the cocktails you marked.
       </p>
 
@@ -32,6 +32,7 @@ export function AgentsPage({ signedIn = false }: { signedIn?: boolean }) {
       </blockquote>
       <blockquote>How do I make a Last Word?</blockquote>
       <blockquote>Find me a smoky sour without egg white.</blockquote>
+      <blockquote>I have bourbon, Campari, and sweet vermouth. Can I make something like a Negroni?</blockquote>
       <blockquote>Which one ingredient should I get next to make more cocktails?</blockquote>
 
       <h2>Coupe's address for agents</h2>

@@ -20,9 +20,11 @@ The page at `/agents` (`src/pages/AgentsPage.tsx`) explains this to visitors, so
 | --- | --- | --- |
 | `find_cocktails` | Takes a list of ingredients and returns cocktails: ready to make first, then those that use something from the list, fewest missing first. Can also filter by tasting note and by what a cocktail must or must not include, with or without a list | No |
 | `get_recipe` | Takes the name of a drink or a recipe id and returns the full recipe with its credits, or a list to choose from when the name isn't clear | No |
+| `find_similar_cocktails` | Takes a drink's name or id and returns the ones most like it. With a list of ingredients, those that are ready to make come first | No |
 | `suggest_next_ingredients` | Takes a list of ingredients and returns those that would each make the most new cocktails ready | No |
 | `get_my_bar` | Lists the bar saved in the person's account | Yes |
 | `find_cocktails_for_my_bar` | Like `find_cocktails`, with the saved bar and the same filters | Yes |
+| `find_similar_cocktails_for_my_bar` | Like `find_similar_cocktails`, with the saved bar | Yes |
 | `suggest_next_ingredients_for_my_bar` | Like `suggest_next_ingredients`, with the saved bar | Yes |
 | `add_to_my_bar` | Adds up to 10 ingredients | Yes |
 | `remove_from_my_bar` | Removes up to 5 ingredients | Yes |
@@ -44,7 +46,11 @@ The tools are in `worker/mcp.ts`. Every answer links to `VITE_SOURCE_CODE_URL`, 
 
 ### Finding a drink by name
 
-`get_recipe` ignores capitals, accents, punctuation, spaces, and small words such as "the". A small spelling mistake is forgiven: "Negorni" returns the Negroni, with a note that it was spelled differently. When several drinks fit, such as "Corpse Reviver", the agent gets up to 8 to choose from. A different name, such as "Godmother" for the Godfather, only gives suggestions. The code is in `worker/findByName.ts`.
+`get_recipe` and the tools for similar drinks ignore capitals, accents, punctuation, spaces, and small words such as "the". A small spelling mistake is forgiven: "Negorni" finds the Negroni, with a note that it was spelled differently. When several drinks fit, such as "Corpse Reviver", the agent gets up to 8 to choose from. A different name, such as "Godmother" for the Godfather, only gives suggestions. The code is in `worker/findByName.ts`.
+
+### Similar drinks
+
+An agent gets up to three drinks, the same ones as on the drink's [recipe page](website.md#similar-drinks), which explains how they are chosen.
 
 ### Searching by taste
 

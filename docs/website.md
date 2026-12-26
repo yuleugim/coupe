@@ -77,6 +77,17 @@ The control above a recipe sets how many servings the amounts are for, from 1 to
 
 The number is not saved. It lasts from the recipe panel to the full page and the mixing view, and starts over once another recipe opens. The recipes' files have no control, so they say what the recipe makes instead.
 
+## Similar drinks
+
+A recipe's own page shows up to three similar drinks. The panel leaves them out to stay short. AI agents find the same ones.
+
+- **Ingredients** count for 80%. The same ingredient counts fully, one of the same kind counts for 65%, such as bourbon and rye, and one with the same role for 25%, such as gin and bourbon. Rare ingredients count for more than common ones, and dashes and bar spoons for less than full measures. Optional ingredients, water, and ice don't count.
+- **Tasting notes** count for 20%, the strongest ones most.
+- **Order:** the closest 20 are candidates. Those that the bar can make come first, and each part starts with the closest.
+- **Left out:** drinks that score below 0.3 out of 1, other recipes for a drink with the same name, and all but the closest of several drinks with the same ingredients. A few unusual recipes therefore have no similar drinks.
+
+The score is in `src/lib/similarDrinks.ts`. `src/lib/ingredientKinds.ts` sorts ingredients into kinds and roles by their names. An ingredient that fits none only matches itself, and a test fails when one that is in ten recipes or more has no kind.
+
 ## Mixing view
 
 **Start mixing** fills the screen with one page in large text: the ingredients, the glass, the garnish, and the steps, for the chosen servings and measurements.

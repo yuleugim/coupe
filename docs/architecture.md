@@ -95,8 +95,9 @@ The parts that pages share are in `src/components/`:
 | `NextIngredients.tsx` | What to get next, and the panel with what an ingredient unlocks |
 | `useRecipeMarks.ts` | Loads and saves marks, ratings, and notes, for `RecipeMarkButtons.tsx` and `OwnNotes.tsx` |
 | `SuggestionFilters.tsx` | The menu of filters, and the ones that are on |
-| `RecipeCard.tsx` | A cocktail's card, on the suggestions page and in the panel of `NextIngredients.tsx` |
+| `RecipeCard.tsx` | A cocktail's card, on the suggestions page, in the panel of `NextIngredients.tsx`, and in `SimilarDrinks.tsx` |
 | `RecipeIcon.tsx`, `GlassIce.tsx` | An icon for each preparation and glass, the glass on cards and recipe pages, and the ice in it. A test fails when the catalog has one without an icon |
+| `SimilarDrinks.tsx` | The similar drinks on a recipe's page |
 | `SidePanel.tsx`, `RecipePanel.tsx` | The panel itself, and the recipe in it |
 | `RecipeArticle.tsx`, `RecipeBasics.tsx` | A recipe's text on its own page and in the page's file, and the part it shares with the panel |
 | `ServingsControl.tsx`, `useMeasures.ts` | The number of servings, and the chosen measurements |
@@ -117,6 +118,7 @@ The Worker uses some of these too. Those must not load the recipe catalog, which
 | `ingredients.ts`, `ingredientNames.ts` | The ingredient catalog with name normalization, and how names are [shown](website.md#ingredient-names) |
 | `alwaysAvailable.ts` | Water and ice, from `always-available.json`, which the validation script also reads |
 | `matching.ts`, `nextIngredients.ts` | Ranking and missing ingredients, and what to get next |
+| `similarDrinks.ts`, `ingredientKinds.ts` | Finding [similar drinks](website.md#similar-drinks), and which ingredients are alike |
 | `ingredientFilters.ts` | The ingredients and groups to filter by, and the ranking with them |
 | `suggestions.ts`, `tastingNotes.ts` | Search, filters, and sorting, and the names of the tasting notes |
 | `ingredientRecipes.ts` | How to make an ingredient at home |
@@ -142,7 +144,7 @@ The Worker uses some of these too. Those must not load the recipe catalog, which
 | `index.ts` | Sends each request to the right endpoint |
 | `handleRequest.ts` | The save endpoint |
 | `mcp.ts` | The endpoint for AI agents and its tools |
-| `findCocktails.ts`, `searchFilters.ts` | An agent's search, and its filters by tasting note and ingredient |
+| `findCocktails.ts`, `searchFilters.ts` | An agent's searches, similar drinks included, and the filters by tasting note and ingredient |
 | `nextIngredients.ts` | What to get next, for agents |
 | `readIngredients.ts`, `ingredientWords.ts`, `simpleSyrup.ts` | Reading loose wording, what each word covers, and how to make syrup |
 | `savedBar.ts`, `savedShoppingList.ts`, `savedMarks.ts` | A connected agent's access to what the person saved |

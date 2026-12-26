@@ -92,6 +92,7 @@ describe("connecting an agent to a saved bar", () => {
   it.each([
     "get_my_bar",
     "find_cocktails_for_my_bar",
+    "find_similar_cocktails_for_my_bar",
     "suggest_next_ingredients_for_my_bar",
     "add_to_my_bar",
     "remove_from_my_bar",
@@ -200,6 +201,16 @@ describe("reading a saved bar", () => {
     const { cocktails } = await call("find_cocktails_for_my_bar", { max_missing: 1, limit: 25 });
     const margarita = cocktails.find(({ id }: { id: string }) => id === "margarita");
     expect([...margarita.uses].sort()).toEqual(["Cointreau", "Lime juice", "Tequila Blanco"]);
+  });
+
+  it("finds drinks like one that is named, those the bar can make first", async () => {
+    fillBar("bourbon whiskey", "campari", "sweet vermouth");
+    const { similar_to, can_make, cocktails } = await call("find_similar_cocktails_for_my_bar", { name: "Negroni" });
+    expect(similar_to.id).toBe("negroni");
+    expect(can_make).toBeGreaterThan(0);
+    expect(cocktails).toHaveLength(3);
+    expect(cocktails[0]).toMatchObject({ id: "boulevardier", missing: [] });
+    expect(await call("find_similar_cocktails_for_my_bar", { name: "Purple Unicorn Fizz" })).toEqual({ isError: true });
   });
 
   it("suggests the same ingredients to get next as the site", async () => {

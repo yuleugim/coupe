@@ -2,13 +2,14 @@ import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { OwnNotes } from "../components/OwnNotes";
 import { RecipeArticle } from "../components/RecipeArticle";
 import { RecipeMarkButtons } from "../components/RecipeMarkButtons";
+import { SimilarDrinks } from "../components/SimilarDrinks";
 import { MissingIngredients } from "../components/ShoppingList";
 import { useBar } from "../components/useBar";
 import { usePageTitle } from "../components/usePageTitle";
 import { useRecipeMarks } from "../components/useRecipeMarks";
 import { notFoundPage, recipePage } from "../lib/pages";
 import { getOpenedFrom, isPlainClick } from "../lib/recipePanel";
-import { getRecipeById } from "../lib/recipes";
+import { getRecipeById, type Cocktail } from "../lib/recipes";
 
 export function RecipeDetailPage() {
   const { recipeId } = useParams();
@@ -34,6 +35,20 @@ export function RecipeDetailPage() {
     );
   }
 
+  function markButtons({ id, name }: Cocktail, iconsOnly = false) {
+    return (
+      <RecipeMarkButtons
+        recipeId={id}
+        recipeName={name}
+        tried={marks.get(id)?.tried ?? false}
+        favorite={marks.get(id)?.favorite ?? false}
+        disabled={!marksReady || readOnly}
+        iconsOnly={iconsOnly}
+        onToggle={setMark}
+      />
+    );
+  }
+
   return (
     <RecipeArticle
       recipe={recipe}
@@ -51,16 +66,7 @@ export function RecipeDetailPage() {
           ← Back to {backName}
         </Link>
       }
-      markButtons={
-        <RecipeMarkButtons
-          recipeId={recipe.id}
-          recipeName={recipe.name}
-          tried={marks.get(recipe.id)?.tried ?? false}
-          favorite={marks.get(recipe.id)?.favorite ?? false}
-          disabled={!marksReady || readOnly}
-          onToggle={setMark}
-        />
-      }
+      markButtons={markButtons(recipe)}
       ownNotes={
         <OwnNotes
           key={recipe.id}
@@ -73,6 +79,14 @@ export function RecipeDetailPage() {
       }
       missing={<MissingIngredients recipe={recipe} bar={bar} />}
       error={marksError}
+      similar={
+        <SimilarDrinks
+          recipe={recipe}
+          bar={bar}
+          openedFrom={openedFrom}
+          markButtons={(similar) => markButtons(similar, true)}
+        />
+      }
     />
   );
 }

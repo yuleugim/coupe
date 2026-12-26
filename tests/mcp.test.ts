@@ -42,13 +42,14 @@ async function callTool(name: string, args: object) {
 }
 
 describe("endpoint for AI agents", () => {
-  it("offers three tools that need no account and only read", async () => {
+  it("offers four tools that need no account and only read", async () => {
     const { result } = await request("tools/list");
     const isOpen = ({ _meta }: { _meta: { securitySchemes: { type: string }[] } }) =>
       _meta.securitySchemes.some(({ type }) => type === "noauth");
     expect(result.tools.filter(isOpen)).toMatchObject([
       { name: "find_cocktails", annotations: { readOnlyHint: true } },
       { name: "get_recipe", annotations: { readOnlyHint: true } },
+      { name: "find_similar_cocktails", annotations: { readOnlyHint: true } },
       { name: "suggest_next_ingredients", annotations: { readOnlyHint: true } },
     ]);
   });
@@ -64,6 +65,27 @@ describe("endpoint for AI agents", () => {
     for (const args of [{ ingredients: [] }, { ingredients: ["gin"], limit: 11 }]) {
       expect((await callTool("suggest_next_ingredients", args)).isError).toBe(true);
     }
+  });
+
+  it("finds drinks like one that is named, without a login", async () => {
+    const { data } = await callTool("find_similar_cocktails", { name: "Negorni" });
+    expect(data).toMatchObject({
+      spelling_note: expect.stringContaining("Negorni"),
+      similar_to: { id: "negroni", name: "Negroni" },
+    });
+    expect(data.cocktails).toHaveLength(3);
+
+    const { data: byId } = await callTool("find_similar_cocktails", {
+      id: "negroni",
+      ingredients: ["bourbon", "campari", "sweet vermouth"],
+    });
+    expect(byId.cocktails).toHaveLength(3);
+    expect(byId.cocktails[0]).toMatchObject({ id: "boulevardier", missing: [] });
+
+    const unclear = await callTool("find_similar_cocktails", { name: "Irish Coffee" });
+    expect(unclear.data.several_match).toBe("Irish Coffee");
+    expect((await callTool("find_similar_cocktails", { name: "Purple Unicorn Fizz" })).isError).toBe(true);
+    expect((await callTool("find_similar_cocktails", {})).isError).toBe(true);
   });
 
   it("finds cocktails without a login", async () => {

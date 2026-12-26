@@ -1,6 +1,7 @@
 import type { MouseEvent, ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { RecipeMatch } from "../lib/matching";
+import type { RecipePageState } from "../lib/recipePanel";
 import { unspecified, type Cocktail } from "../lib/recipes";
 import { CardGlass, preparationIcons, RecipeIcon } from "./RecipeIcon";
 import { CardTastingNotes } from "./TastingNotes";
@@ -32,7 +33,10 @@ interface RecipeCardProps {
   // What to do differently, because of the filters.
   hints?: string[];
   markButtons: ReactNode;
-  onOpen: (event: MouseEvent, recipeId: string) => void;
+  // Opens the recipe in a panel. Without it, the card goes to the recipe's page.
+  onOpen?: (event: MouseEvent, recipeId: string) => void;
+  // For that page.
+  linkState?: RecipePageState;
 }
 
 export function RecipeCard({
@@ -43,6 +47,7 @@ export function RecipeCard({
   hints = [],
   markButtons,
   onOpen,
+  linkState,
 }: RecipeCardProps) {
   const { recipe, ready, missingRequired, missingOptional } = match;
   const isReady = ready && status === undefined;
@@ -53,8 +58,9 @@ export function RecipeCard({
         <Link
           className="card-link"
           to={`/recipes/${recipe.id}`}
-          aria-haspopup="dialog"
-          onClick={(event) => onOpen(event, recipe.id)}
+          state={linkState}
+          aria-haspopup={onOpen && "dialog"}
+          onClick={onOpen && ((event) => onOpen(event, recipe.id))}
         >
           {recipe.name}
         </Link>
