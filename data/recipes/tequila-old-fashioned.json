@@ -11,11 +11,12 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with orange peel squeezed over drink.",
+  "garnish": "Orange peel, squeezed over the drink",
   "tastingNotes": ["Sweet"],
   "tags": ["Old Fashioned"],
   "references": [
     { "type": "Website", "title": "ericscocktailguide.com", "url": "https://www.ericscocktailguide.com/recipes/tequila-old-fashioned" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-old-fashioned/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tequila-old-fashioned/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

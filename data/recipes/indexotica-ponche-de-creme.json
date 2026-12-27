@@ -10,6 +10,7 @@
     { "name": "Brown Rum", "variant": "Angostura 1919 rum", "amount": 12, "unit": "oz" },
     { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" }
   ],
+  "method": "Build",
   "steps": [
     "Whisk the eggs and lime zest in a mixing bowl.",
     "Mix in the evaporated milk, then the sweetened condensed milk, until smooth.",
@@ -24,5 +25,5 @@
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=_PYZd-sstE0&t=314s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/ponche-de-creme.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,10 +11,11 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with lemon zest.",
+  "garnish": "Lemon zest",
   "tags": ["IBA Cocktail", "The Unforgettables"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/rusty-nail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rusty-nail/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rusty-nail/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

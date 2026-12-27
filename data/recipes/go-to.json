@@ -18,10 +18,10 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a mint sprig and cucumber wheels",
+  "garnish": "Mint sprig and cucumber wheels",
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/go-to-st-germain-cocktail-recipe/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/go-to/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

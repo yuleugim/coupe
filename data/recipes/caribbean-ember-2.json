@@ -20,12 +20,12 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a sprig of mint, lime wheel, pineapple spears and an edible flower.",
+  "garnish": "Mint sprig, lime wheel, pineapple spears, and edible flower",
   "tastingNotes": ["Spicy", "Sweet", "Tropical", "Fruity"],
   "tags": ["Complex", "Classic"],
   "references": [
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/caribbean-ember" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/caribbean-ember-2/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

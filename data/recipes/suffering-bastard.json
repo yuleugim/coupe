@@ -15,11 +15,11 @@
   ],
   "glass": "Tiki",
   "ice": "cubes",
-  "garnish": "Garnish with mint springs and optionally an orange slice as well.",
+  "garnish": "Mint sprigs and, if you like, an orange slice",
   "tags": ["IBA Cocktail", "New Era Drinks", "Brandy", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/suffering-bastard/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/suffering-bastard/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

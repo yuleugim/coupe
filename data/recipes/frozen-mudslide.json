@@ -14,10 +14,11 @@
     "Served in a tall glass"
   ],
   "glass": "Highball",
-  "garnish": "Garnish with grated dark chocolate",
+  "garnish": "Grated dark chocolate",
   "tastingNotes": ["Coffee", "Sweet"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/frozen-mudslide/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/frozen-mudslide/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/frozen-mudslide/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

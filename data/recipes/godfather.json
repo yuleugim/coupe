@@ -13,9 +13,10 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lemon peel.",
+  "garnish": "Lemon peel",
   "references": [
     { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/godfather-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/godfather/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/godfather/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

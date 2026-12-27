@@ -12,11 +12,12 @@
   ],
   "glass": "Julep",
   "ice": "crushed",
-  "garnish": "Garnish with a mint sprig.",
+  "garnish": "Mint sprig",
   "tastingNotes": ["Sweet"],
   "tags": ["Contemporary Classics", "IBA Cocktail", "Julep"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mint-julep/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mint-julep/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mint-julep/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

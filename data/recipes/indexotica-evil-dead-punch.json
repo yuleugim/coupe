@@ -14,6 +14,7 @@
     { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 6, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine all the ingredients.",
     "Serve in a punch bowl or cups over ice."
@@ -28,5 +29,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 234" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/evil-dead-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/evil-dead-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

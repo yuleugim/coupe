@@ -15,8 +15,9 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a french sprig of mint, or a handful of borage or other edible flowers.",
+  "garnish": "Mint sprig, or borage or other edible flowers",
   "tastingNotes": ["Fruity"],
   "tags": ["Classics", "Summer", "Historical"],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pimms-cup/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pimms-cup/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

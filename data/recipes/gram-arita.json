@@ -16,11 +16,12 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lime wheel",
+  "garnish": "Lime wheel",
   "tastingNotes": ["Citrusy"],
   "tags": ["Margarita"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gram-arita/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gram-arita/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gram-arita/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,10 +12,11 @@
     "Strain into a chilled cocktail glass or coupe."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with 2 brandied cherries and a mint sprig speared on a pick.",
+  "garnish": "2 brandied cherries and mint sprig speared on a pick",
   "tastingNotes": ["Citrusy"],
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/kentucky-flyer/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kentucky-flyer/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kentucky-flyer/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

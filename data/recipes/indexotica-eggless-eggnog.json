@@ -9,6 +9,7 @@
     { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 4, "unit": "oz" },
     { "name": "Cognac", "amount": 4, "unit": "oz" }
   ],
+  "method": "Blend",
   "steps": [
     "Whisk the custard powder into 4 oz of the cold milk.",
     "Heat over medium-low, whisking constantly, until it bubbles and thickens. Continue cooking for 60 seconds, then remove from the heat.",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=luJOFkyQG14&t=243s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/eggless-eggnog.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/eggless-eggnog.json" },
+  "changedByCoupe": "2026-12-27"
 }

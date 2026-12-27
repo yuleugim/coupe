@@ -12,10 +12,11 @@
     "Pour all ingredients into a cocktail shaker, shake well with ice, double-strain into chilled cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with a red chilli pepper",
+  "garnish": "Red chilli pepper",
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/spicy-fifty/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spicy-fifty/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spicy-fifty/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -13,10 +13,11 @@
     "Double-strain into a coupe."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a pear slice or lemon wheel.",
+  "garnish": "Pear slice or lemon wheel",
   "tastingNotes": ["Fruity", "Citrusy"],
   "references": [
     { "type": "Website", "title": "alpenz.com", "url": "https://alpenz.com/recipe-RsPGn5chya.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/good-christian-pear/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/good-christian-pear/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -15,11 +15,12 @@
     "Fine-strain into a coupe glass."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with an Angostura bitters swirl.",
+  "garnish": "Angostura bitters swirl",
   "tastingNotes": ["Bitter"],
   "tags": ["Classics"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rattlesnake/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rattlesnake/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rattlesnake/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

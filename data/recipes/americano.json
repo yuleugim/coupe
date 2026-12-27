@@ -14,12 +14,12 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with half orange slice and a lemon zest.",
+  "garnish": "Half orange slice and lemon zest",
   "tastingNotes": ["Bitter"],
   "tags": ["IBA Cocktail", "The Unforgettables"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/americano/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/americano/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

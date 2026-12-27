@@ -20,10 +20,11 @@
     "Pour the contents of the shaker into the highball glass and allow to settle before adding a final topper."
   ],
   "glass": "Highball",
-  "garnish": "Garnish with grated nutmeg and a straw.",
+  "garnish": "Grated nutmeg, with a straw",
   "tags": ["Fizz"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/wiz-fizz/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wiz-fizz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wiz-fizz/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

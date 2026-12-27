@@ -13,7 +13,7 @@
     "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into a chilled cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with orange zest and maraschino cherry.",
+  "garnish": "Orange zest and maraschino cherry",
   "tags": ["IBA Cocktail", "The Unforgettables", "Brandy"],
   "attributions": [
     { "role": "Created by", "name": "Walter Bergeron" },
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/vieux-carre/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/vieux-carre/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/vieux-carre/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

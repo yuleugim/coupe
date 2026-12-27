@@ -16,11 +16,12 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lime wheel.",
+  "garnish": "Lime wheel",
   "tastingNotes": ["Citrusy", "Sweet"],
   "tags": ["Summer"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/mexican-firing-squad/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mexican-firing-squad/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mexican-firing-squad/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,6 +12,7 @@
     { "name": "Red wine", "variant": "Gamay", "amount": 8, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 8, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine all the ingredients.",
     "Serve in a punch bowl or cups over ice."
@@ -27,5 +28,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 215" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/family-affair-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/family-affair-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

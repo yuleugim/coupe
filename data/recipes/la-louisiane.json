@@ -13,9 +13,10 @@
     "Add all ingredients to a cocktail mixing glass (or any other type of glass). Fill the mixing glass with 1 handful ice and stir continuously for 30 seconds until very cold."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with a Luxardo cherry.",
+  "garnish": "Luxardo cherry",
   "references": [
     { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/la-louisiane-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-louisiane/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/la-louisiane/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

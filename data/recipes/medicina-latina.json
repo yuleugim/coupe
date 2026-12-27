@@ -18,9 +18,10 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with skewered candied ginger",
+  "garnish": "Skewered candied ginger",
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/medicina-latina-penicillin-riff-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/medicina-latina/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/medicina-latina/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,6 +12,7 @@
     { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 4.5, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine all the ingredients.",
     "Serve in a punch bowl or cups over ice."
@@ -26,5 +27,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 236" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/hoist-the-colours-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/hoist-the-colours-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

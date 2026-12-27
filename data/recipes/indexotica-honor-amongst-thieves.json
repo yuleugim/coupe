@@ -8,6 +8,7 @@
     { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.5, "unit": "oz" },
     { "name": "Red wine", "variant": "Saint Cosme Crozes-Hermitage", "amount": 3, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Warm all the ingredients in a small saucepan over medium-low heat, stirring now and then. Stop when it steams, before it boils.",
     "Pour into a glass mug.",
@@ -24,5 +25,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 233" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/honor-amongst-thieves.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

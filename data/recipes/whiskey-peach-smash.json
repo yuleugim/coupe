@@ -16,7 +16,7 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a peach slice and a mint sprig",
+  "garnish": "Peach slice and mint sprig",
   "tags": ["Smash", "Summer"],
   "attributions": [
     { "role": "Created by", "name": "Dale DeGroff" }
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/whiskey-peach-smash/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-peach-smash/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-peach-smash/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

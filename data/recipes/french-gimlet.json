@@ -13,10 +13,11 @@
     "Strain into a chilled coupe glass"
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a lime wheel",
+  "garnish": "Lime wheel",
   "tastingNotes": ["Citrusy", "Sweet"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/st-germain-elderflower-french-gimlet/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-gimlet/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-gimlet/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

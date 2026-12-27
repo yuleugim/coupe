@@ -17,7 +17,7 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lime wedge.",
+  "garnish": "Lime wedge",
   "tastingNotes": ["Citrusy"],
   "attributions": [
     { "role": "Created by", "name": "Gonçalo de Sousa" }
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/beuser-angus-special/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/beuser-angus-special/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/beuser-angus-special/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,6 +12,7 @@
     { "name": "Bourbon Whiskey", "variant": "Elijah Craig bourbon", "amount": 4, "unit": "oz" },
     { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" }
   ],
+  "method": "Build",
   "steps": [
     "Beat egg yolks with sugar and nutmeg in a large mixing bowl until the mixture lightens in color.",
     "Combine dairy, spirits, and salt in a separate vessel.",
@@ -31,5 +32,6 @@
     { "type": "Website", "title": "Alton Brown", "url": "https://altonbrown.com/recipes/aged-eggnog/" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-KDjhv0ueHQ&t=360s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/alton-browns-aged-eggnog.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/alton-browns-aged-eggnog.json" },
+  "changedByCoupe": "2026-12-27"
 }

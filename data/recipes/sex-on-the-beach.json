@@ -13,10 +13,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a half orange slice.",
+  "garnish": "Half orange slice",
   "tags": ["Contemporary Classics", "IBA Cocktail"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/sex-on-the-beach/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sex-on-the-beach/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sex-on-the-beach/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

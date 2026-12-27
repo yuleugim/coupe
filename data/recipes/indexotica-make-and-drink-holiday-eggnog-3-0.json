@@ -14,6 +14,7 @@
     { "name": "Rum", "amount": 5, "unit": "oz" },
     { "name": "Nutmeg", "amount": 2, "unit": "tsp" }
   ],
+  "method": "Blend",
   "steps": [
     "Combine the eggs and sugar, then blend or mix in the dairy, spirits, syrup, vanilla, and nutmeg.",
     "Bottle and refrigerate before serving."
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Me4sb7g8KQA&t=204s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/make-and-drink-holiday-eggnog-3-0.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/make-and-drink-holiday-eggnog-3-0.json" },
+  "changedByCoupe": "2026-12-27"
 }

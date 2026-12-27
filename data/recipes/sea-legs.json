@@ -16,10 +16,11 @@
     "Strain into a chilled coupe."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a salted rim and lime wheel.",
+  "garnish": "Salted rim and lime wheel",
   "tastingNotes": ["Smoky"],
   "references": [
     { "type": "Website", "title": "elevatedcraft.com", "url": "https://elevatedcraft.com/blogs/cocktail-recipes/sea-legs" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sea-legs/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sea-legs/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

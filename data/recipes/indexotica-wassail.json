@@ -12,6 +12,7 @@
     { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 16, "unit": "oz" },
     { "name": "Beer", "variant": "Porter", "amount": 8, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Place cloves, allspice, cinnamon, cardamom, and ginger slices in a muslin bag.",
     "Combine apple juice, sherry, beer, brandy, and sugar in a pot.",
@@ -29,5 +30,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=9cp5upHowwI&t=312s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/wassail.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/wassail.json" },
+  "changedByCoupe": "2026-12-27"
 }

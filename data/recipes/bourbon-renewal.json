@@ -16,7 +16,7 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lemon wedge, or if in season, fresh currants",
+  "garnish": "Lemon wedge, or fresh currants if in season",
   "tastingNotes": ["Citrusy"],
   "attributions": [
     { "role": "Created by", "name": "Jeffrey Morgenthaler" }
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/bourbon-renewal/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bourbon-renewal/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bourbon-renewal/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

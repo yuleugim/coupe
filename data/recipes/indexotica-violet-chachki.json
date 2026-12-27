@@ -9,7 +9,7 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a nick and nora glass over ice."
+    "Strain into a Nick and Nora glass over ice."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Over ice cubes",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 131" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/violet-chachki.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/violet-chachki.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

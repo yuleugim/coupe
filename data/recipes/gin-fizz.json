@@ -16,7 +16,7 @@
     "Serve without ice"
   ],
   "glass": "Highball",
-  "garnish": "Garnish with a lemon slice, optional lemon zest.",
+  "garnish": "Lemon slice and, if you like, lemon zest",
   "tastingNotes": ["Citrusy"],
   "tags": ["IBA Cocktail", "The Unforgettables", "Fizz"],
   "attributions": [
@@ -26,5 +26,5 @@
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/gin-fizz/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-fizz/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

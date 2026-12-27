@@ -17,11 +17,12 @@
   ],
   "glass": "Tiki",
   "ice": "blended",
-  "garnish": "Garnish with a gardenia.",
+  "garnish": "Gardenia",
   "tastingNotes": ["Citrusy", "Fruity", "Sweet", "Nutty"],
   "tags": ["Tiki"],
   "references": [
     { "type": "Source", "title": "Trader Vic" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scorpion-bowl/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scorpion-bowl/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

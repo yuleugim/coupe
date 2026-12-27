@@ -15,10 +15,11 @@
     "Double strain into a chilled cocktail glass"
   ],
   "glass": "Nick and Nora",
-  "garnish": "Garnish with a twist of grapefruit",
+  "garnish": "Grapefruit twist",
   "tastingNotes": ["Smoky"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/oaxacanite-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oaxacanite/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oaxacanite/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

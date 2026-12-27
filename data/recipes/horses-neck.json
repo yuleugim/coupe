@@ -14,10 +14,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a rind of one lemon spiral.",
+  "garnish": "Lemon peel spiral",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Brandy"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/horses-neck/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/horses-neck/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/horses-neck/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

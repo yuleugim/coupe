@@ -17,7 +17,7 @@
   ],
   "glass": "Highball",
   "ice": "crushed",
-  "garnish": "Garnish with skewered cherry, sprig of mint and an orange twist.",
+  "garnish": "Skewered cherry, mint sprig, and orange twist",
   "tastingNotes": ["Tropical", "Citrusy", "Fruity", "Sweet"],
   "tags": ["Complex", "Tiki", "Refreshing"],
   "attributions": [
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/norwegian-paralysis" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/norwegian-paralysis/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/norwegian-paralysis/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -14,10 +14,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with two skewered Luxardo maraschino cherries.",
+  "garnish": "Two skewered Luxardo maraschino cherries",
   "tags": ["Virgin"],
   "references": [
     { "type": "Website", "title": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Shirley_Temple_(drink)" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shirley-temple/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shirley-temple/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

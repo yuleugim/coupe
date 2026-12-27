@@ -18,7 +18,7 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with lemon peel and brandied cherries.",
+  "garnish": "Lemon peel and brandied cherries",
   "tastingNotes": ["Citrusy", "Sweet"],
   "attributions": [
     { "role": "Created by", "name": "Jeffrey Morgenthaler" }
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/i-make-the-best-amaretto-sour-in-the-world/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amaretto-sour-jeffrey-morgenthaler/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/amaretto-sour-jeffrey-morgenthaler/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

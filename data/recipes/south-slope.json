@@ -15,9 +15,10 @@
     "Strain into a chilled coupe"
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a twist of lemon",
+  "garnish": "Lemon twist",
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/south-slope-unusual-negroni-sour/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/south-slope/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/south-slope/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

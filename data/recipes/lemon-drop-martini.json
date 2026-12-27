@@ -12,10 +12,11 @@
     "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with sugar rim around the glass.",
+  "garnish": "Sugar rim",
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/lemon-drop-martini/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lemon-drop-martini/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/lemon-drop-martini/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

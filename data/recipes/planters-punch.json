@@ -14,11 +14,11 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with orange zest.",
+  "garnish": "Orange zest",
   "tags": ["IBA Cocktail", "The Unforgettables", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/planters-punch/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/planters-punch/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

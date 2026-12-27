@@ -13,10 +13,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with orange zest and cherry",
+  "garnish": "Orange zest and cherry",
   "tags": ["Contemporary Classics", "IBA Cocktail"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/sea-breeze/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sea-breeze/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sea-breeze/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

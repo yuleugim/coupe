@@ -15,10 +15,11 @@
     "Double strain into an absinthe-rinsed, chilled coupe"
   ],
   "glass": "Nick and Nora",
-  "garnish": "Garnish with a lemon twist",
+  "garnish": "Lemon twist",
   "tastingNotes": ["Floral", "Citrusy"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/sunflower-gin-elderflower-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sunflower-cocktail-recipe/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sunflower-cocktail-recipe/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

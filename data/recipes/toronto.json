@@ -14,11 +14,12 @@
     "Strain into a glass."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with an orange peel and serve.",
+  "garnish": "Orange peel",
   "tastingNotes": ["Bitter"],
   "tags": ["Classic", "Aperitivo"],
   "references": [
     { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/toronto-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/toronto/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/toronto/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

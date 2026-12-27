@@ -8,7 +8,7 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a nick and nora glass."
+    "Strain into a Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 254" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/matthews-martini.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/matthews-martini.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

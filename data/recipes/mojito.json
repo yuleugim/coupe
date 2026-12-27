@@ -15,11 +15,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with sprigs of mint and slice of lime.",
+  "garnish": "Mint sprigs and lime slice",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Mojito"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mojito/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/mojito/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

@@ -15,11 +15,12 @@
     "Garnish with skewered olives."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with skewered olives.",
+  "garnish": "Skewered olives",
   "tastingNotes": ["Savory"],
   "tags": ["Dry", "Classics"],
   "attributions": [
     { "role": "Created by", "name": "G. F. Steele" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dirty-martini/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dirty-martini/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

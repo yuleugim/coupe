@@ -15,11 +15,12 @@
     "Finish with a generous float of whipped cream."
   ],
   "glass": "Glass mug",
-  "garnish": "Garnish with ground cinnamon.",
+  "garnish": "Ground cinnamon",
   "tastingNotes": ["Coffee"],
   "tags": ["Hot"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/keoke-coffee/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/keoke-coffee/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/keoke-coffee/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

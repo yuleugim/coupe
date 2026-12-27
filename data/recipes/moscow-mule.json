@@ -13,10 +13,11 @@
   ],
   "glass": "Copper mug",
   "ice": "cubes",
-  "garnish": "Garnish with a lime slice",
+  "garnish": "Lime slice",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Mule"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/moscow-mule/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/moscow-mule/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/moscow-mule/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

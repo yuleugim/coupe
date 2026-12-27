@@ -16,9 +16,10 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lemon wheel and an orchid",
+  "garnish": "Lemon wheel and orchid",
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/trader-vics-sour/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trader-vics-sour/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/trader-vics-sour/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

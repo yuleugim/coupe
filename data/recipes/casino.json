@@ -15,7 +15,7 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with lemon zest and a maraschino cherry.",
+  "garnish": "Lemon zest and maraschino cherry",
   "tastingNotes": ["Citrusy", "Herbal", "Sweet", "Bitter"],
   "tags": ["IBA Cocktail", "The Unforgettables", "Classic"],
   "attributions": [
@@ -25,5 +25,5 @@
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/casino/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/casino/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

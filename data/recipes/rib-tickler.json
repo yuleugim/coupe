@@ -17,10 +17,10 @@
   ],
   "glass": "Wine",
   "ice": "cubes",
-  "garnish": "Garnish with a grapefruit wedge",
+  "garnish": "Grapefruit wedge",
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/st-germain-white-negroni-recipe/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/rib-tickler/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

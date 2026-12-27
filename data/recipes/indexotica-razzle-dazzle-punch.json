@@ -11,6 +11,7 @@
     { "name": "Champagne", "amount": 2, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 12, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Muddle the Orange and Raspberry.",
     "Combine all the ingredients.",
@@ -26,5 +27,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 241" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/razzle-dazzle-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/razzle-dazzle-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

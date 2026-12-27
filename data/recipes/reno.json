@@ -14,7 +14,7 @@
   ],
   "glass": "Lowball",
   "ice": "large",
-  "garnish": "Garnish with scorched lemon wedge.",
+  "garnish": "Scorched lemon wedge",
   "tastingNotes": ["Bitter", "Herbal", "Citrusy"],
   "attributions": [
     { "role": "Created by", "name": "Giorgio Ferrarese" }
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/4676/reno" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/reno/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/reno/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

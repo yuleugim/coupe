@@ -12,10 +12,11 @@
   ],
   "glass": "Wine",
   "ice": "cubes",
-  "garnish": "Garnish with a slice of orange.",
+  "garnish": "Orange slice",
   "tags": ["IBA Cocktail", "New Era Drinks", "Spritz"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/spritz/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/aperol-spritz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/aperol-spritz/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

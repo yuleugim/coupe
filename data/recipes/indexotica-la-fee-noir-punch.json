@@ -10,6 +10,7 @@
     { "name": "Old Tom Gin", "variant": "Hayman's Old Tom Gin", "amount": 6, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Muddle the Blackberries.",
     "Combine all the ingredients.",
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 236" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/la-fee-noir-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/la-fee-noir-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

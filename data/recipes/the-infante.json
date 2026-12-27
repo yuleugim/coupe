@@ -14,10 +14,11 @@
   ],
   "glass": "Lowball",
   "ice": "large",
-  "garnish": "Garnish with freshly ground nutmeg.",
+  "garnish": "Freshly ground nutmeg",
   "tags": ["Margarita", "Light"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/infante/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-infante/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-infante/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

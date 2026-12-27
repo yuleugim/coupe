@@ -14,11 +14,12 @@
     "Double strain into a chilled cocktail glass."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a twist of lime and a dehydrated lime wheel.",
+  "garnish": "Lime twist and dehydrated lime wheel",
   "tastingNotes": ["Smoky", "Bitter"],
   "tags": ["Tiki", "Classic"],
   "references": [
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/blog-post-petes-word" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/petes-word/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/petes-word/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

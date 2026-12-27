@@ -14,9 +14,10 @@
     "Double strain into a chilled coupe glass"
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a lemon twist",
+  "garnish": "Lemon twist",
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/old-friend/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-friend/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-friend/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

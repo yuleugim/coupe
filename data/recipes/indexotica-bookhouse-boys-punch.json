@@ -10,6 +10,7 @@
     { "name": "Bourbon Whiskey", "variant": "Old Weller Antique 107 Bourbon", "amount": 3, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 5, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine all the ingredients.",
     "Serve in a punch bowl or cups over ice."
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 233" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/bookhouse-boys-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/bookhouse-boys-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

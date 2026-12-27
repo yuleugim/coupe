@@ -14,9 +14,10 @@
     "Strain into a chilled cocktail glass."
   ],
   "glass": "Nick and Nora",
-  "garnish": "Garnish with a lemon twist.",
+  "garnish": "Lemon twist",
   "references": [
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/blog-post-the-wardays" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-wardays/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-wardays/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

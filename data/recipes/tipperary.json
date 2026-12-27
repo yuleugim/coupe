@@ -13,10 +13,11 @@
     "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with a slice of orange.",
+  "garnish": "Orange slice",
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/tipperary/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tipperary/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tipperary/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

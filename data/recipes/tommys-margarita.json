@@ -12,10 +12,11 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a lime slice.",
+  "garnish": "Lime slice",
   "tags": ["IBA Cocktail", "New Era Drinks", "Margarita"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/tommys-margarita/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tommys-margarita/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tommys-margarita/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

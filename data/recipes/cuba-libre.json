@@ -12,10 +12,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with lime wedge.",
+  "garnish": "Lime wedge",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Summer"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/cuba-libre/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cuba-libre/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cuba-libre/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

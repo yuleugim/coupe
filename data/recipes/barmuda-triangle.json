@@ -15,10 +15,11 @@
     "Garnish."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with 3 cherries.",
+  "garnish": "3 cherries",
   "tastingNotes": ["Sweet", "Bitter"],
   "references": [
     { "type": "Source", "title": "Jim Meehan [2012]" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barmuda-triangle/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barmuda-triangle/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

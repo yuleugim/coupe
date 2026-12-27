@@ -12,10 +12,11 @@
     "Add all ingredients into a cocktail shaker filled with ice. Shake well and strain into a large cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with a lemon twist.",
+  "garnish": "Lemon twist",
   "tags": ["Contemporary Classics", "IBA Cocktail"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/cosmopolitan/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cosmopolitan/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cosmopolitan/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

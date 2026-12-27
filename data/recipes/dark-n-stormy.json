@@ -13,10 +13,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a lime wedge or slice.",
+  "garnish": "Lime wedge or slice",
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/dark-n-stormy/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dark-n-stormy/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/dark-n-stormy/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

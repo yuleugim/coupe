@@ -15,10 +15,11 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a twist of lemon",
+  "garnish": "Lemon twist",
   "tastingNotes": ["Smoky", "Sweet"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/needle-in-the-hay-smoky-autumn-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/needle-in-the-hay/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/needle-in-the-hay/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -17,10 +17,11 @@
     "Fine strain into a cocktail glass."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with remaining cucumber slice and mint sprig.",
+  "garnish": "Cucumber slice and mint sprig",
   "tastingNotes": ["Herbal"],
   "references": [
     { "type": "Website", "title": "sipsfromscripts.com", "url": "https://sipsfromscripts.com/eastside-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eastside/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/eastside/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

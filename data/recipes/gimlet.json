@@ -13,11 +13,12 @@
     "Strain into glass and top with a splash of soda water, if desired."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a lime wheel",
+  "garnish": "Lime wheel",
   "tastingNotes": ["Citrusy"],
   "tags": ["Classics"],
   "references": [
     { "type": "Website", "title": "acouplecooks.com", "url": "https://www.acouplecooks.com/gin-gimlet-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gimlet/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gimlet/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

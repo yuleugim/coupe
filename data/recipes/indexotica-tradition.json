@@ -9,6 +9,7 @@
     { "name": "Apple Brandy", "variant": "Lemorton Selection Calvados Domfrontais", "amount": 0.5, "unit": "oz" },
     { "name": "Islay Scotch Whiskey", "variant": "Caol Ila 12 Year", "amount": 1, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine everything except the water in a glass mug.",
     "Add the boiling water.",
@@ -26,5 +27,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 243" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/tradition.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

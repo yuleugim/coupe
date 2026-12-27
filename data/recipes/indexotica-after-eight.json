@@ -10,6 +10,7 @@
     { "name": "Mint Oreos", "amount": 7, "unit": "whole", "note": "6 to 7" },
     { "name": "Mint foam", "note": "To top" }
   ],
+  "method": "Build",
   "steps": [
     "For the mint foam, blanch mint for 15 to 20 seconds, blend it with 400 ml of water, and strain. Blend half of the mint water with 0.8 g of xanthan gum. Warm the other half gently and whisk in 12 g of methylcellulose F50. Combine the two, add 1 oz of crème de menthe, a scant 0.5 oz of simple syrup, and a scant 0.5 oz of lime juice, and charge it twice in a cream whipper. Chill it.",
     "Crush the Oreos, stir them into the milk, let them infuse, and strain.",

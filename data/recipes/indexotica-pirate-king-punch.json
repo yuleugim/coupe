@@ -11,6 +11,7 @@
     { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 3, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Bacardí Heritage", "amount": 3, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine all the ingredients.",
     "Serve in a punch bowl or cups over crushed ice."
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/pirate-king-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/pirate-king-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -16,10 +16,11 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a cucumber slice.",
+  "garnish": "Cucumber slice",
   "tastingNotes": ["Citrusy"],
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/irish-maid/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/irish-maid/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/irish-maid/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,6 +10,7 @@
     { "name": "Tequila", "variant": "Tequila añejo", "amount": 2, "unit": "oz" },
     { "name": "Amontillado sherry", "sourceName": "Sherry (Amontillado)", "amount": 2.5, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine all the ingredients.",
     "Serve in a punch bowl or cups."
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=mwxaJQhld80&t=172s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clyde-commons-eggnog-tequila-sherry.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clyde-commons-eggnog-tequila-sherry.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

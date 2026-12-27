@@ -12,11 +12,12 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with a half orange slice.",
+  "garnish": "Half orange slice",
   "tastingNotes": ["Bitter"],
   "tags": ["IBA Cocktail", "The Unforgettables", "Negroni"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/negroni/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/negroni/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/negroni/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

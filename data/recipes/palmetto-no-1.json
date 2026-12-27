@@ -11,10 +11,11 @@
     "Strain into a coupe."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with orange peel.",
+  "garnish": "Orange peel",
   "tastingNotes": ["Sweet"],
   "references": [
     { "type": "Website", "title": "alpenz.com", "url": "https://alpenz.com/recipe-B5xMGa5Nyp.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/palmetto-no-1/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/palmetto-no-1/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

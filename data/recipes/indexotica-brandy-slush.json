@@ -8,6 +8,7 @@
     { "name": "Brandy", "variant": "Korbel Brandy", "amount": 2, "unit": "cup" },
     { "name": "Lemon-lime soda", "variant": "Sprite", "amount": 1.5, "unit": "oz" }
   ],
+  "method": "Build",
   "steps": [
     "Combine orange juice concentrate, lemonade concentrate, brandy, black tea syrup, and water in a sealable container.",
     "Stir to combine.",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=rQ59lgXm8Ho&t=349s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/brandy-slush.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/brandy-slush.json" },
+  "changedByCoupe": "2026-12-27"
 }

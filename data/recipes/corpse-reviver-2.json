@@ -13,10 +13,11 @@
     "Pour all ingredients into shaker with ice. Shake well and strain in chilled cocktail glass."
   ],
   "glass": "Fizzio",
-  "garnish": "Garnish with orange zest",
+  "garnish": "Orange zest",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/corpse-reviver-2/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/corpse-reviver-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/corpse-reviver-2/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

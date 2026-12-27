@@ -14,6 +14,7 @@
     { "name": "Cinnamon", "amount": 1, "unit": "tsp" },
     { "name": "Nutmeg", "amount": 1, "unit": "tsp" }
   ],
+  "method": "Build",
   "steps": [
     "Combine the eggs and sugar, then mix in the dairy, spices, sherry, and rums.",
     "Chill before serving."
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=0sT3iNIyWkA&t=154s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tiki-eggnog.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tiki-eggnog.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,7 +12,7 @@
   "steps": [
     "Muddle the pineapple cubes in a shaker.",
     "Add the remaining ingredients and shake with ice.",
-    "Double strain into a chilled nick & nora glass.",
+    "Double strain into a chilled Nick and Nora glass.",
     "Garnish with a pineapple frond."
   ],
   "glass": "Nick and Nora",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=6FZtQNdTReg&t=397s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pago-pago.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pago-pago.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -13,7 +13,7 @@
   "steps": [
     "Muddle the Cherry tomato.",
     "Stir all the ingredients with ice until cold.",
-    "Strain into a nick and nora glass."
+    "Strain into a Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 193" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/rebel-rebel.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/rebel-rebel.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

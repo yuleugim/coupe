@@ -11,11 +11,11 @@
     "Strain into a coupe."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with a lemon peel.",
+  "garnish": "Lemon peel",
   "tastingNotes": ["Fruity"],
   "references": [
     { "type": "Website", "title": "alpenz.com", "url": "https://alpenz.com/recipe-xIXbVwK4kA.html" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/pear-martini/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

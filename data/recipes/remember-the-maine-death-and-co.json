@@ -12,9 +12,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Rinse a nick and nora glass with the Absinthe.",
+    "Rinse a Nick and Nora glass with the Absinthe.",
     "Stir everything except the Absinthe with ice until cold.",
-    "Strain into a nick and nora glass."
+    "Strain into a Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 150" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/remember-the-maine.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/remember-the-maine.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

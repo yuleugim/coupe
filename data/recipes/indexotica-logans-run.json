@@ -10,7 +10,7 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a nick and nora glass."
+    "Strain into a Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 201" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/logans-run.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/logans-run.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

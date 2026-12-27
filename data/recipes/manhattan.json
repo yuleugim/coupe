@@ -11,10 +11,11 @@
     "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into a chilled cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with a cocktail cherry.",
+  "garnish": "Cocktail cherry",
   "tags": ["IBA Cocktail", "The Unforgettables"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/manhattan/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/manhattan/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/manhattan/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -22,10 +22,11 @@
   ],
   "glass": "Highball",
   "ice": "blended",
-  "garnish": "Garnish with mint leaves.",
+  "garnish": "Mint leaves",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/zombie/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/zombie/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/zombie/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -14,7 +14,7 @@
     "Strain into a chilled stemmed cocktail glass"
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with a maraschino cherry",
+  "garnish": "Maraschino cherry",
   "tastingNotes": ["Bitter", "Herbal", "Sweet"],
   "tags": ["Classic", "Complex"],
   "attributions": [
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/left-hand/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/left-hand/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/left-hand/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

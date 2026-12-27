@@ -18,11 +18,12 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with candied ginger.",
+  "garnish": "Candied ginger",
   "tastingNotes": ["Smoky"],
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/penicillin/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/penicillin/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/penicillin/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

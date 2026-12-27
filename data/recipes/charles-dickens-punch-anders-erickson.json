@@ -10,6 +10,7 @@
     { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 8, "unit": "oz" },
     { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 16, "unit": "oz", "note": "Infused with pineapple" }
   ],
+  "method": "Build",
   "steps": [
     "Peel the lemons into a pot, add the Demerara sugar, and massage the sugar into the peels to make an oleo-saccharum.",
     "Let the lemon peels and sugar rest for about 30 minutes.",
@@ -30,5 +31,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=BXGS7Ai2hec&t=227s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/charles-dickens-punch.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/charles-dickens-punch.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,7 +12,7 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with orange and lemon twists.",
+  "garnish": "Orange and lemon twists",
   "tastingNotes": ["Bitter"],
   "tags": ["Negroni"],
   "attributions": [
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/7257/comte-de-sureau" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/comte-de-sureau/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/comte-de-sureau/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

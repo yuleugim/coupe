@@ -17,10 +17,11 @@
     "Strain the mixed drink into the glass."
   ],
   "glass": "Lowball",
-  "garnish": "Garnish with lemon zest.",
+  "garnish": "Lemon zest",
   "tags": ["IBA Cocktail", "The Unforgettables", "Brandy"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/sazerac/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sazerac/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sazerac/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

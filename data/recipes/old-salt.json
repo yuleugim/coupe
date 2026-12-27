@@ -16,10 +16,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with an oversized salted grapefruit wedge on top.",
+  "garnish": "Oversized salted grapefruit wedge",
   "tastingNotes": ["Citrusy"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/old-salt/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-salt/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-salt/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

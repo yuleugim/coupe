@@ -17,10 +17,11 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with an orange slice or zest, and a cocktail cherry.",
+  "garnish": "Orange slice or zest, and cocktail cherry",
   "tags": ["IBA Cocktail", "The Unforgettables", "Old Fashioned"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/old-fashioned/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-fashioned/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-fashioned/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

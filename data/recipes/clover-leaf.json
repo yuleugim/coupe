@@ -7,6 +7,7 @@
     { "name": "Egg White", "amount": 30, "unit": "ml" },
     { "name": "Old Tom Gin", "amount": 30, "unit": "ml" }
   ],
+  "method": "Shake",
   "steps": [
     "Combine the Chambord or grenadine, lemon juice, egg white or half-and-half, and gin in a cocktail shaker with ice cubes.",
     "Shake vigorously for 10 seconds, until the ingredients are cold and the mix is frothy with a pink blush.",
@@ -17,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/clover-leaf-cocktail-recipe-8576334" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/clover-leaf/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/clover-leaf/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

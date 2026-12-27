@@ -11,6 +11,7 @@
     { "name": "Club soda", "variant": "Seltzer", "amount": 4, "unit": "oz" },
     { "name": "Salt", "amount": 1, "unit": "pinch" }
   ],
+  "method": "Build",
   "steps": [
     "Muddle the Cucumber and Makrut lime leaf.",
     "Combine all the ingredients.",
@@ -26,5 +27,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 234" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/east-river-underground.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/14_Punch/east-river-underground.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

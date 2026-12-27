@@ -13,10 +13,11 @@
     "Combine all ingredients in a mixing tin and shake with ice. Strain into a sour glass."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with freshly grated nutmeg.",
+  "garnish": "Freshly grated nutmeg",
   "tags": ["Flip"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/death-flip/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/death-flip/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/death-flip/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,7 +11,7 @@
   "method": "Stir",
   "steps": [
     "Stir all ingredients with ice.",
-    "Strain into a chilled nick and nora glass.",
+    "Strain into a chilled Nick and Nora glass.",
     "Expressed lemon oil and lemon peel for garnish."
   ],
   "glass": "Nick and Nora",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=bzAUGmZf8zQ&t=408s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/arsenic-and-old-lace.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/arsenic-and-old-lace.json" },
+  "changedByCoupe": "2026-12-27"
 }

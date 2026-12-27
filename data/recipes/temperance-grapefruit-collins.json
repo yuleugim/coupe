@@ -13,12 +13,12 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a half-wheel of grapefruit.",
+  "garnish": "Grapefruit half-wheel",
   "tastingNotes": ["Citrusy"],
   "tags": ["Refreshing"],
   "references": [
     { "type": "Website", "title": "barpretending.com", "url": "https://barpretending.com/spirit-free/temperance-grapefruit-collins" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/temperance-grapefruit-collins/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

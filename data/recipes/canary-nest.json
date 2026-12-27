@@ -9,6 +9,7 @@
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" }
   ],
+  "method": "Shake",
   "steps": [
     "Combine all ingredients in a mixing tin and whip with pebble ice or crushed ice.",
     "Pour into a glass of your choosing.",
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/canary-nest/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/canary-nest/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/canary-nest/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

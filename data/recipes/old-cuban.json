@@ -13,10 +13,11 @@
     "Pour all ingredients into cocktail shaker except the wine, shake well with ice, strain into chilled elegant cocktail glass. Top up with the sparkling wine."
   ],
   "glass": "Coupe",
-  "garnish": "Garnish with mint springs.",
+  "garnish": "Mint sprigs",
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/old-cuban/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-cuban/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-cuban/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

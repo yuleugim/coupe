@@ -16,8 +16,9 @@
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "Garnish with lime wedge.",
+  "garnish": "Lime wedge",
   "tastingNotes": ["Citrusy"],
   "tags": ["Historical", "Classics"],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grog/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/grog/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

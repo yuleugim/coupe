@@ -16,10 +16,11 @@
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with a lime wheel.",
+  "garnish": "Lime wheel",
   "tastingNotes": ["Savory"],
   "references": [
     { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/andalusian-buck/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/andalusian-buck/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/andalusian-buck/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

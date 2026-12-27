@@ -17,11 +17,11 @@
   ],
   "glass": "Lowball",
   "ice": "large",
-  "garnish": "Garnish with a celery spear.",
+  "garnish": "Celery spear",
   "tags": ["Virgin"],
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/see-you-on-wednesday-cocktail-recipe-7091325" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/see-you-on-wednesday/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

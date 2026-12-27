@@ -13,10 +13,11 @@
     "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass."
   ],
   "glass": "Cocktail",
-  "garnish": "Garnish with cherry and lemon zest",
+  "garnish": "Cherry and lemon zest",
   "tags": ["IBA Cocktail", "The Unforgettables"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/tuxedo/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tuxedo/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tuxedo/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

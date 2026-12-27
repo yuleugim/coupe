@@ -6,6 +6,7 @@ import { toAgentRecipe } from "../worker/agentRecipe";
 
 const negroni = getRecipeById("negroni")!;
 const changed = { ...negroni, source: { ...negroni.source, changedByCoupe: "2026-12-26" } };
+const unchanged = { ...negroni, source: { ...negroni.source, changedByCoupe: undefined } };
 
 async function show(recipe: typeof negroni, sourceCodeUrl: string) {
   vi.stubEnv("VITE_SOURCE_CODE_URL", sourceCodeUrl);
@@ -33,7 +34,7 @@ describe("a recipe that Coupe changed", () => {
   });
 
   it("says nothing on other recipes", async () => {
-    await show(negroni, "https://github.com/example/coupe");
+    await show(unchanged, "https://github.com/example/coupe");
     expect(screen.queryByText(/Changed by Coupe/)).not.toBeInTheDocument();
   });
 
