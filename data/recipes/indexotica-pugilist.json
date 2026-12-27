@@ -1,7 +1,7 @@
 {
   "name": "Pugilist",
   "ingredients": [
-    { "name": "Grapefruit", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Grapefruit", "amount": 0.5, "unit": "wheel", "note": "Wheeled; Muddled" },
     { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Cruzan Single Barrel", "amount": 0.5, "unit": "oz" },
     { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.75, "unit": "oz", "aliases": ["fernet-branca"] },
@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Grapefruit.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the grapefruit half wheel in a shaker.",
+    "Add the remaining ingredients and shake with a few pieces of crushed ice until just combined.",
+    "Pour everything into a lowball glass and fill with more crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -23,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 241" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 241" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/dd6m20txq5v724irm5ay6zujq/pugilist" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/pugilist.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/pugilist.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

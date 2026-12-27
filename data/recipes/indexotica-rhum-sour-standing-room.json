@@ -1,16 +1,16 @@
 {
   "name": "Rhum Sour (Standing Room)",
   "ingredients": [
-    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
     { "name": "Demerara Syrup", "variant": "Turbinado syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Key lime cordial", "amount": 0.75, "unit": "oz" },
+    { "name": "Key lime cordial", "amount": 0.5, "unit": "oz" },
     { "name": "Rhum agricole", "variant": "Clairin Sajous", "amount": 0.5, "unit": "oz" },
     { "name": "Light Rum", "variant": "Probitas Rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -20,7 +20,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/1lq9ot832xm4bcaf9enbe91hd/rhum-sour-standing-r" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/rhum-sour-standing-room.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/rhum-sour-standing-room.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

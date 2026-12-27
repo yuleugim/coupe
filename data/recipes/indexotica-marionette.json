@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Dry apple cider with ice.",
-    "Strain into a flute.",
-    "Top with the Dry apple cider."
+    "Pour the dry apple cider into a chilled flute.",
+    "Shake the remaining ingredients with ice.",
+    "Double strain into the flute."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 201" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 201" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/2gt296vj4lzfjh0kp5b4kdfoc/marionette" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/marionette.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/marionette.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

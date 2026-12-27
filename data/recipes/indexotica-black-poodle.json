@@ -10,9 +10,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir everything except the Club soda with ice until cold.",
-    "Strain into a highball glass over ice.",
-    "Top with the Club soda."
+    "Pour the club soda into a highball glass.",
+    "Stir the remaining ingredients with ice.",
+    "Strain into the glass and fill with fresh ice."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 178" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 178" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/84477l6mc3ik7aj2vqp7zmdam/black-poodle" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/black-poodle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/black-poodle.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

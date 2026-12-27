@@ -9,8 +9,8 @@
   ],
   "method": "Build",
   "steps": [
-    "Muddle the Lime.",
-    "Combine all the ingredients in a lowball glass over crushed ice."
+    "Muddle the lime in a lowball glass.",
+    "Add the remaining ingredients, fill with cracked ice, and stir briefly."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -19,7 +19,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 241" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 241" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/7hccgoxwt5rfqk5j013t0so75/queen-snake" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/queen-snake.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/queen-snake.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

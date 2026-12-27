@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a wine glass over ice.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a chilled wine glass.",
+    "Shake the remaining ingredients with ice for about 5 seconds.",
+    "Double strain into the glass and fill with ice."
   ],
   "glass": "Wine",
   "servedOn": "Over ice cubes",
@@ -25,7 +25,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 181" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 181" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ex9m1fhkel70jzxxjowu9b7fm/gramercy-riffs" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/gramercy-riffs.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/gramercy-riffs.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

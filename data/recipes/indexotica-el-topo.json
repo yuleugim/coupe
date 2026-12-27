@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Pour the club soda into a collins glass.",
+    "Shake the remaining ingredients with ice for about 5 seconds.",
+    "Strain into the glass and fill with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -23,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/0ghq3q7k0hq1sy6r561w7o8ef/el-topo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/el-topo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/el-topo.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

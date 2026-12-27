@@ -4,7 +4,7 @@
     { "name": "Peach bitters", "variant": "Bitter Truth Peach Bitters", "amount": 1, "unit": "dash" },
     { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 1, "unit": "tsp" },
     { "name": "Maraschino", "variant": "Luxardo Maraschino Liqueur", "amount": 0.5, "unit": "tsp" },
-    { "name": "Vodka", "variant": "Anchor Hophead Vodka", "amount": 0.5, "unit": "oz" },
+    { "name": "Vodka", "variant": "Anchor Hophead Vodka", "amount": 0.25, "unit": "oz" },
     { "name": "Brandy", "variant": "Bertoux", "amount": 0.5, "unit": "oz" },
     { "name": "Bourbon Whiskey", "variant": "Old Forester 100", "amount": 1.25, "unit": "oz" }
   ],
@@ -21,7 +21,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/cwpebjj30ptvbsbfazg0hwo2h/diamond-squad" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/diamond-squad.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/diamond-squad.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

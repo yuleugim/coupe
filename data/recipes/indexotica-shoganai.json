@@ -10,7 +10,9 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a collins glass over ice."
+    "Add everything except the cider and sparkling wine to a collins glass.",
+    "Fill with ice.",
+    "Top with the cider and sparkling wine."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -20,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 187" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 187" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/c9pquwpl6zh85pbvld60pmi6t/shoganai" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/shoganai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/shoganai.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

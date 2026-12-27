@@ -11,8 +11,11 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine everything except the Dark Rum in a julep cup over crushed ice.",
-    "Top with the Dark Rum."
+    "Add everything except the dark rum to a julep cup.",
+    "Fill the cup halfway with crushed ice and stir for about 10 seconds.",
+    "Add crushed ice until it is two-thirds full and stir until the outside frosts.",
+    "Mound more crushed ice on top.",
+    "Drizzle the dark rum over the ice."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -22,7 +25,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/0wm5gpdym8dw2ajcr1zrdvqvz/match-grip-julep" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/match-grip-julep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/match-grip-julep.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,11 +11,11 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Orange.",
-    "Shake all the ingredients with ice.",
-    "Strain into a wine glass over crushed ice."
+    "Lightly muddle the orange wheel in a shaker.",
+    "Add the remaining ingredients and shake with ice.",
+    "Strain into a snifter filled with crushed ice."
   ],
-  "glass": "Wine",
+  "glass": "Snifter",
   "servedOn": "Over crushed ice",
   "garnish": "Orange slice and mint bouquet; powdered sugar",
   "attributions": [
@@ -23,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 229" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 229" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/f1yufos3lij8vl3fch9mhyxmf/badlands-cobbler" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/badlands-cobbler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/badlands-cobbler.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

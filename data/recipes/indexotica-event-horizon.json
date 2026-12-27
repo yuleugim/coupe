@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Orgeat Syrup", "variant": "Orgeat Works Ltd macadamia nut syrup", "amount": 1, "unit": "tsp" },
     { "name": "Macadamia nut liqueur", "variant": "Trader Vic's Macadamia Nut Liqueur", "amount": 0.5, "unit": "tsp" },
-    { "name": "Amaro", "variant": "Fernet Vallet", "amount": 0.25, "unit": "oz" },
+    { "name": "Amaro", "variant": "Fernet Vallet", "amount": 0.75, "unit": "oz" },
     { "name": "Tequila", "variant": "Siete Leguas Añejo Tequila", "amount": 2, "unit": "oz" }
   ],
   "method": "Stir",
@@ -19,7 +19,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 233" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 233" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/25ol3s2e2x6i50qyizzl9hsfb/event-horizon" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/event-horizon.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/event-horizon.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

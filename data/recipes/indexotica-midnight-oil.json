@@ -1,8 +1,8 @@
 {
   "name": "Midnight Oil",
   "ingredients": [
-    { "name": "Orange", "amount": 1, "unit": "wheel", "note": "Wheeled; Muddled" },
-    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Orange", "amount": 0.5, "unit": "wheel", "note": "Wheeled; Muddled" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Yellow Chartreuse", "amount": 0.25, "unit": "oz" },
     { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 0.5, "unit": "oz" },
     { "name": "Red wine", "variant": "Faussé Piste Garde Manger Syrah", "amount": 1.5, "unit": "oz" },
@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Orange.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the orange half wheel in a shaker.",
+    "Add the remaining ingredients and shake with a few pieces of crushed ice until just combined.",
+    "Pour everything into a lowball glass and fill with more crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/79e120gs9k3c2c1dufmm1wwj5/midnight-oil" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/midnight-oil.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/midnight-oil.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

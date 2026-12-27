@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Tonic with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Tonic."
+    "Pour the tonic into a collins glass.",
+    "Shake the remaining ingredients with ice for about 5 seconds.",
+    "Strain into the glass and fill with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 203" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 203" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ddvv6xhbwu7ki2tescopaf6hn/parachute" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/parachute.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/parachute.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

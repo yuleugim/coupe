@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Cucumber.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Gently muddle the cucumber in a shaker.",
+    "Add the remaining ingredients and shake with ice.",
+    "Double strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -22,8 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 207" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 207" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/bgynuehe8icuw1mo7nwsfk1ix/wicked-game" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/wicked-game.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/wicked-game.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

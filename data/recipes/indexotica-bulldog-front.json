@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Beer with ice.",
-    "Strain into a pilsner glass over ice.",
-    "Top with the Beer."
+    "Pour the beer into a pilsner glass.",
+    "Shake the remaining ingredients with ice for about 5 seconds.",
+    "Strain into the glass and fill with ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over ice cubes",
@@ -23,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 179" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 179" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/4u58jyup8cyutkxp2x4bxmi1f/bulldog-front" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/bulldog-front.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/bulldog-front.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

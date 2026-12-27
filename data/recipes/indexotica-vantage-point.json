@@ -3,7 +3,10 @@
   "ingredients": [
     { "name": "Bergamot liqueur", "variant": "Italicus", "amount": 0.25, "unit": "oz" },
     { "name": "Brandy", "variant": "Bertoux", "amount": 0.5, "unit": "oz" },
-    { "name": "Japanese Whiskey", "variant": "Suntory Toki", "amount": 1.5, "unit": "oz" }
+    { "name": "Japanese Whiskey", "variant": "Suntory Toki", "amount": 1.5, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.5, "unit": "tsp" },
+    { "name": "Orange bitters", "amount": 1, "unit": "dash" },
+    { "name": "Islay Scotch Whiskey", "variant": "Caol Ila 12", "amount": 0.25, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [
@@ -12,12 +15,15 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
   "attributions": [
     { "role": "Created by", "name": "Javelle Taft" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 245" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 245" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/1pe5pko7rd9w0u1s2uq95tv7i/vantage-point" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/vantage-point.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/vantage-point.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

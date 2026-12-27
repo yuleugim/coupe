@@ -11,7 +11,7 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -20,7 +20,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 197" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 197" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/24aysxic7595hqx2mri7ik9tn/gramophone" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/gramophone.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/gramophone.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

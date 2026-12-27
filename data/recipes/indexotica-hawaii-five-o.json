@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Shake all the ingredients with a few pieces of crushed ice until just combined.",
+    "Pour everything into a lowball glass and fill with more crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 197" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 197" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/31u48970tih5m5ef7nk60ju2b/hawaii-fiveo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/hawaii-five-o.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/hawaii-five-o.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

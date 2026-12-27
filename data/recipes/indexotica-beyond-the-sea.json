@@ -5,16 +5,16 @@
     { "name": "Rose water", "amount": 3, "unit": "drop" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Grapefruit Cordial", "amount": 0.75, "unit": "oz" },
-    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.25, "unit": "oz" },
     { "name": "Pisco", "variant": "Campo de Encanto Pisco", "amount": 1.25, "unit": "oz" },
     { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Cucumber.",
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a flute.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a chilled flute.",
+    "Gently muddle the cucumber in a shaker.",
+    "Add the remaining ingredients and shake with ice.",
+    "Double strain into the flute."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -23,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 178" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 178" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6ihi1ax5nmqmp2vtuc0wr3ceh/beyond-the-sea" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/beyond-the-sea.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/beyond-the-sea.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Lemon.",
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Muddle the lemon wheel in a shaker.",
+    "Add the remaining ingredients and shake with a few pieces of crushed ice until just combined.",
+    "Pour everything into a collins glass and fill with more crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -21,7 +21,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/1u2zncqf5l0e86y5ety4u6ivm/mononoke" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/mononoke.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/mononoke.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

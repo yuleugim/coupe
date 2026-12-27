@@ -12,10 +12,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Apple.",
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a flute.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a chilled flute.",
+    "Gently muddle the apple in a shaker.",
+    "Add the remaining ingredients and shake with ice.",
+    "Double strain into the flute."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -24,7 +24,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/8wnjxta9xy55ntdyi4gze7zb2/drama-queen" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/drama-queen.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/drama-queen.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

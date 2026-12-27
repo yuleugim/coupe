@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Tonic with ice.",
-    "Strain into a wine glass over ice.",
-    "Top with the Tonic."
+    "Pour the tonic into a wine glass.",
+    "Shake the remaining ingredients with ice.",
+    "Strain into the glass and fill with ice."
   ],
   "glass": "Wine",
   "servedOn": "Over ice cubes",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 181" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 181" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/8yiw374ftmq8p0bqm323yszh7/harlequin" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/harlequin.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/harlequin.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Mint.",
-    "Shake all the ingredients with ice.",
-    "Strain into a julep cup over crushed ice."
+    "Shake all the ingredients without ice.",
+    "Add ice and shake again.",
+    "Double strain into a julep cup and top with crushed ice."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -21,7 +21,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 239" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 239" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/dotupa0g4jil58iopsv9st67y/papi-chulep" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/papi-chulep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/papi-chulep.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

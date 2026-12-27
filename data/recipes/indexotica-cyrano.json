@@ -10,8 +10,8 @@
   ],
   "method": "Build",
   "steps": [
-    "Muddle the Lime.",
-    "Combine all the ingredients in a lowball glass over crushed ice."
+    "Muddle the lime with the pineapple gum syrup in a lowball glass.",
+    "Add the remaining ingredients, fill with cracked ice, and stir briefly."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -21,7 +21,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/egz255cujndhayg4b82d90to0/cyrano" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/cyrano.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/cyrano.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

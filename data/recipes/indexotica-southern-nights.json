@@ -5,21 +5,25 @@
     { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Oloroso", "variant": "Lustau Don Nuño Oloroso Sherry", "amount": 0.75, "unit": "oz", "note": "Infused with peanut" },
     { "name": "Aquavit", "variant": "Linie Aquavit", "amount": 0.75, "unit": "oz" },
-    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 0.75, "unit": "oz" }
+    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 0.75, "unit": "oz" },
+    { "name": "Mascarpone", "amount": 1, "unit": "barspoon" }
   ],
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Strain into a lowball glass packed with crushed ice."
   ],
-  "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Peanut brittle",
   "attributions": [
     { "role": "Created by", "name": "Alex Jump" },
     { "role": "Bar", "name": "Death & Co", "location": "Denver, CO" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 279" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 279" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/9qpd5ync4h2zy2gdf87iafe9q/southern-nights" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/southern-nights.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/southern-nights.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

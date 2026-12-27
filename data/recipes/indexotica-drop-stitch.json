@@ -6,15 +6,15 @@
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Fennel liqueur", "variant": "Don Ciccio & Figli Finocchietto", "amount": 0.5, "unit": "oz" },
     { "name": "Navy Strength Gin", "variant": "Perry's Tot Navy Strength Gin", "amount": 0.75, "unit": "oz" },
-    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.75, "unit": "oz" },
+    { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.25, "unit": "oz" },
     { "name": "Manzanilla sherry", "variant": "Lustau Papirusa Manzanilla", "amount": 1.5, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Pour the club soda into a collins glass.",
+    "Shake the remaining ingredients with ice for about 5 seconds.",
+    "Strain into the glass and fill with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -24,7 +24,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/72k10x7nlxkk2mu1lcivi2dx7/drop-stitch" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/drop-stitch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/drop-stitch.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

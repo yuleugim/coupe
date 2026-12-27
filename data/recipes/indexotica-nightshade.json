@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a pilsner glass over crushed ice."
+    "Shake all the ingredients with a few pieces of crushed ice until just combined.",
+    "Pour everything into a pilsner glass and fill with more crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -22,7 +22,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/5n5v1l8swrtds433v7cm7wtc3/nightshade" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/nightshade.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/nightshade.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

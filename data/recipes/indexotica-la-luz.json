@@ -10,7 +10,7 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a Nick and Nora glass."
+    "Double strain into a chilled Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -20,8 +20,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 199" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 199" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/8p2d2ax7v3b3z2lyaolvb6bx6/la-luz" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/la-luz.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/la-luz.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

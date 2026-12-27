@@ -10,7 +10,10 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a julep cup over crushed ice."
+    "Add all the ingredients to a julep cup.",
+    "Fill the cup halfway with crushed ice and stir for about 10 seconds.",
+    "Add crushed ice until it is two-thirds full and stir until the outside frosts.",
+    "Mound more crushed ice on top."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -20,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 237" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/aq9tkeph9xp92sq0suy89enzv/monarch-julep" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/monarch-julep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/monarch-julep.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
