@@ -9,7 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Garnish with a Sage Sprig"
+    "Shake all the ingredients with ice. There's no need to muddle the sage, because the shaking breaks it up.",
+    "Double strain into a lowball glass filled with ice.",
+    "Slap a sage sprig between your hands to release its scent, then add it as a garnish."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
@@ -17,5 +19,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=6BD7DCZ0RPo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/quatresse.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/quatresse.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -8,13 +8,16 @@
   ],
   "method": "Shake",
   "steps": [
-    "Garnish with dehydrated orange wheel"
+    "Shake all the ingredients with ice.",
+    "Double strain into a chilled Nick and Nora glass.",
+    "Garnish with a dehydrated orange wheel."
   ],
-  "glass": "Coupe",
+  "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
   "garnish": "Dehydrated orange wheel",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VXjcObds5DY&t=92s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-havana-cocktail.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-havana-cocktail.json" },
+  "changedByCoupe": "2026-12-27"
 }

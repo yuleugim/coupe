@@ -7,17 +7,21 @@
     { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Jamaican Rum", "amount": 0.5, "unit": "oz" },
     { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" },
-    { "name": "Overproof Rum", "variant": "Black blended overproof rum", "amount": 1, "unit": "oz" },
-    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
+    { "name": "Overproof Rum", "variant": "151 Demerara rum", "amount": 1, "unit": "oz" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "A splash" }
   ],
   "method": "Shake",
   "steps": [
-    "Top with soda."
+    "Shake everything except the club soda with ice.",
+    "Strain into a lowball glass filled with crushed ice.",
+    "Garnish with a pineapple spear and mint, then add a splash of club soda."
   ],
-  "glass": "Tiki",
+  "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple spear and mint",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=koqudLa4p1c&t=152s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-kai-no.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-kai-no.json" },
+  "changedByCoupe": "2026-12-27"
 }

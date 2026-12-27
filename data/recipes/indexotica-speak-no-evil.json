@@ -10,10 +10,13 @@
   ],
   "method": "Shake",
   "steps": [
-    "Garnish with orange wheel, grated cinnamon, and cocktail cherry"
+    "For the guava syrup, heat 1 cup of guava pulp, 1 cup of sugar, and 1/2 cup of water over low heat until the sugar dissolves. Simmer for 5 minutes, then let it cool. This makes more than one drink needs.",
+    "Shake all the ingredients briefly with crushed ice.",
+    "Pour everything into a chilled collins glass and top with more crushed ice.",
+    "Garnish with an orange wheel, grated cinnamon, and a cocktail cherry."
   ],
-  "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "glass": "Collins",
+  "servedOn": "Over crushed ice",
   "garnish": "Orange wheel, grated cinnamon, and cocktail cherry",
   "attributions": [
     { "role": "Created by", "name": "Anders Erickson" }
@@ -21,5 +24,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-DnpmdGBmgs&t=518s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/speak-no-evil.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/speak-no-evil.json" },
+  "changedByCoupe": "2026-12-27"
 }

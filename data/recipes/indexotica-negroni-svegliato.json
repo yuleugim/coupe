@@ -7,7 +7,10 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with an orange twist"
+    "For the coffee vermouth, fill the base of a moka pot with sweet vermouth, up to the valve. Fill the basket loosely with ground coffee and brew as usual. Stay with it, because the alcohol vapor can catch fire. Let it cool. This makes more than one drink needs.",
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain over one large ice cube in a lowball glass.",
+    "Garnish with an orange twist."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -17,5 +20,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=d3dVE7L4Gww" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=SWh0dTdEgc0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/negroni-svegliato.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/negroni-svegliato.json" },
+  "changedByCoupe": "2026-12-27"
 }

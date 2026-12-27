@@ -9,13 +9,18 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with a black sesame rice krispy treat."
+    "For the black sesame syrup, toast 2 cups of black sesame seeds, simmer them with 2 cups of water for 10 to 15 minutes, and strain. Weigh the liquid and stir in twice its weight in sugar and a pinch of salt. This makes more than one drink needs.",
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain over one large ice cube in a lowball glass.",
+    "Rest a thin slice of black sesame rice krispy treat on top."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
   "garnish": "Black sesame rice krispy treat",
   "references": [
-    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=hzh81ln1Rtc" }
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=hzh81ln1Rtc" },
+    { "type": "Website", "title": "The Barspoon", "url": "https://thebarspoon.com/recipe/black_sesame_syrup/" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/miracle-mile.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/miracle-mile.json" },
+  "changedByCoupe": "2026-12-27"
 }

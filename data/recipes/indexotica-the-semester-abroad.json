@@ -7,11 +7,13 @@
   ],
   "method": "Stir",
   "steps": [
-    "Express orange oil over the drink and garnish with the peel."
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain into a chilled coupe.",
+    "Twist an orange peel over the drink to release its oils, then add it as a garnish."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
-  "garnish": "Expressed orange oil",
+  "garnish": "Expressed orange oil; orange peel",
   "attributions": [
     { "role": "Created by", "name": "Anders Erickson" }
   ],
@@ -20,5 +22,6 @@
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=JIQ_UNrQZR8&t=248s" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=rziEGJ5xR7c&t=708s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-semester-abroad.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-semester-abroad.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,6 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
+    "For the black sesame syrup, toast 2 cups of black sesame seeds, simmer them with 2 cups of water for 10 to 15 minutes, and strain. Weigh the liquid and stir in 1.5 times its weight in sugar and a pinch of salt. This makes more than one drink needs.",
+    "Shake all the ingredients briefly with crushed ice, or flash blend them.",
+    "Pour everything into a tiki mug or a lowball glass and top with more crushed ice.",
     "Garnish with pineapple fronds."
   ],
   "glass": "Tiki",
@@ -21,5 +24,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=LaqklLOgeCY&t=367s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-black-lantern.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-black-lantern.json" },
+  "changedByCoupe": "2026-12-27"
 }

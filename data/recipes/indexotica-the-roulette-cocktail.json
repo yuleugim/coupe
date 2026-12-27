@@ -7,13 +7,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "Express orange oil over the drink and garnish with orange peel"
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain over one large ice cube in a lowball glass.",
+    "Twist an orange peel over the drink to release its oils, then add it as a garnish."
   ],
-  "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
   "garnish": "Expressed orange oil; orange peel",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VXjcObds5DY&t=411s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-roulette-cocktail.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-roulette-cocktail.json" },
+  "changedByCoupe": "2026-12-27"
 }
