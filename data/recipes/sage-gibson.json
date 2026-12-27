@@ -8,14 +8,18 @@
   ],
   "method": "Stir",
   "steps": [
-    "Add all of the ingredients to a mixing glass with ice and stir to chill. Add the onion and sage to a chilled glass. Pour the cocktail into the glass.",
-    "Sage-Infused VodkaAllow fresh sage (roughly 1 leafy sprig per 8 oz) to steep and infuse vodka for 3 days."
+    "For the sage-infused vodka, steep about one leafy sprig of fresh sage in every 8 oz of vodka for 3 days, then strain.",
+    "Stir all the ingredients with ice until chilled.",
+    "Put the pickled onion and sage leaf in a chilled Nick and Nora glass.",
+    "Strain the drink into the glass."
   ],
+  "glass": "Nick and Nora",
   "garnish": "Pickled onion and fresh sage leaf",
   "tastingNotes": ["Herbal", "Citrusy", "Savory"],
   "tags": ["Dry"],
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/sage-gibson-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sage-gibson/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sage-gibson/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

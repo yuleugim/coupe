@@ -2,22 +2,25 @@
   "name": "Mango Mule",
   "ingredients": [
     { "name": "Ginger beer", "amount": 45, "unit": "ml" },
-    { "name": "Cucumber", "amount": 5, "unit": "slices" },
+    { "name": "Cucumber", "amount": 5, "unit": "slice", "note": "4 to 5; Muddled" },
     { "name": "Honey Syrup", "amount": 30, "unit": "ml" },
     { "name": "Mango puree", "amount": 45, "unit": "ml" },
     { "name": "Lime juice", "amount": 45, "unit": "ml" }
   ],
   "method": "Shake",
   "steps": [
-    "Muddle cucumber and honey syrup in the bottom of a cocktail shaker. Add the mango puree and lime juice and shake with ice vigorously. Strain into a copper mug over fresh ice. Top with ginger beer and stir."
+    "Muddle the cucumber with the honey syrup in a shaker.",
+    "Add the mango puree and lime juice and shake hard with ice for 10 seconds.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Top with the ginger beer and stir."
   ],
-  "glass": "Copper mug",
+  "glass": "Highball",
   "ice": "cubes",
   "garnish": "Lime slices",
   "tags": ["Virgin", "Mule"],
   "references": [
-    { "type": "Website", "title": "againstallgrain.com", "url": "http://againstallgrain.com/" }
+    { "type": "Website", "title": "daniellewalker.com", "url": "https://daniellewalker.com/paleo-mango-mule/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/mango-mule/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

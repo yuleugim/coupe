@@ -8,13 +8,15 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all of the ingredients in a mixing glass with ice until chilled. Strain into a chilled glass and garnish.",
-    "Tip“I would also try this with blanc vermouth, as many of the recipes of this era like the Algonquin, El Presidente, and Blackthorn that call for dry vermouth taste better with blanc vermouth, in my opinion,” notes Meehan."
+    "Stir all the ingredients with ice until chilled.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange twist."
   ],
-  "glass": "Absinthe",
+  "glass": "Coupe",
   "garnish": "Orange twist",
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/chrysanthemum-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/chrysanthemum/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/chrysanthemum/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

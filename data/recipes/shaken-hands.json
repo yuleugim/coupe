@@ -11,10 +11,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Combine all of the ingredients in a shaker.",
-    "Add a small handful of ice and whip shake vigorously to create a light, frothy foam on top.",
-    "Strain into the glass."
+    "Shake all the ingredients hard with a small handful of ice, until light and frothy.",
+    "Strain into a rocks glass or coupe."
   ],
+  "glass": "Lowball",
   "tastingNotes": ["Tropical", "Bitter", "Spicy", "Citrusy", "Sweet"],
   "tags": ["Refreshing"],
   "attributions": [
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/shaken-hands-aperol-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shaken-hands/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/shaken-hands/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,14 +10,14 @@
   ],
   "method": "Shake",
   "steps": [
-    "Build the orgeat, lime juice, pineapple juice, Amaro di Angostura, and aged rum in a shaker.",
-    "Add ice and shake.",
-    "Pour the contents into a glass.",
+    "Shake all the ingredients with ice.",
+    "Pour into a tiki mug without straining.",
     "Top with more ice as needed.",
-    "Garnish with frond, mint, lime wheel, and cherry."
+    "Garnish with a pineapple frond, mint, a lime wheel, and a cherry."
   ],
+  "glass": "Tiki",
   "ice": "cubes",
-  "garnish": "Frond, mint, lime wheel, and cherry",
+  "garnish": "Pineapple frond, mint, lime wheel, and cherry",
   "tastingNotes": ["Nutty", "Citrusy", "Fruity", "Herbal"],
   "tags": ["Tiki"],
   "attributions": [
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "old.reddit.com", "url": "https://old.reddit.com/r/cocktails/comments/1xt98dv/the_bainbridge/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-bainbridge/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-bainbridge/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -15,9 +15,12 @@
   ],
   "method": "Stir",
   "steps": [
-    "Heat the water, sugar, ginger, rosemary sprig, cinnamon stick, and star anise in large saucepan over medium heat, stirring often, until sugar has dissolved, about 5 minutes; do not boil. Stir in cranberries and cook, stirring often, until cranberries just begin to pop open, about 3 minutes. Off heat, let cranberry mixture cool completely, about 30 minutes. Transfer to bowl or storage container, cover, and refrigerate until well chilled, at least 1 hour or up to 4 days.",
-    "Combine the cranberry mixture, seltzer, cranberry juice, and orange juice in large punch bowl. Add an ice ring and garnish with rosemary sprigs and orange slices. Serve in chilled punch cups.",
-    "NOTEAn ice ring does the best job of keeping the punch chilled for several hours without overdiluting. If necessary, 8 large ice cubes can be used instead."
+    "Slice the ginger. Heat it with the water, sugar, rosemary sprig, cinnamon stick, and star anise in a large saucepan over medium heat for about 5 minutes, stirring often, until the sugar dissolves. Don't let it boil.",
+    "Add the cranberries and cook for about 3 minutes, stirring often, until they just begin to pop.",
+    "Take the pan off the heat and let it cool for about 30 minutes. Cover and refrigerate for at least 1 hour, until well chilled.",
+    "Combine the cranberry mixture, club soda, cranberry juice, and orange juice in a large punch bowl.",
+    "Add an ice ring, or 8 large ice cubes.",
+    "Garnish with rosemary sprigs and orange slices, and serve in chilled punch cups."
   ],
   "glass": "Punch",
   "ice": "cubes",
@@ -26,5 +29,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/spiced-cranberry-orange-punch/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spiced-cranberry-orange-punch/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/spiced-cranberry-orange-punch/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

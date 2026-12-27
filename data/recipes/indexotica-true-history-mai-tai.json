@@ -1,7 +1,7 @@
 {
   "name": "True History Mai Tai",
   "ingredients": [
-    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "optional": true },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
@@ -9,13 +9,17 @@
   ],
   "method": "Shake",
   "steps": [
-    "The simple syrup is optional in the source formula."
+    "Shake all the ingredients with plenty of crushed ice. The simple syrup is optional.",
+    "Pour into a rocks glass without straining, and drop in a spent lime shell.",
+    "Garnish with mint."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and spent lime shell",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DCt0I2x5xls&t=102s" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=iOKebLVlqR8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/true-history-mai-tai.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/true-history-mai-tai.json" },
+  "changedByCoupe": "2026-12-27"
 }

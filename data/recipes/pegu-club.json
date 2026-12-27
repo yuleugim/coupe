@@ -3,23 +3,22 @@
   "description": "A classic sour, the Pegu Club Cocktail is a fantastic gin drink with orange and lime accents. Get the recipe and mix up this old-school favorite.",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },
-    { "name": "Triple Sec", "variant": "Cointreau", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "amount": 22.5, "unit": "ml" },
     { "name": "Lime juice", "amount": 15, "unit": "ml" },
-    { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
-    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+    { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dash" }
   ],
   "method": "Shake",
   "steps": [
-    "Gather the ingredients.",
-    "Pour the ingredients into a cocktail shaker filled with ice.",
-    "Shake well.",
+    "Shake all the ingredients with ice.",
     "Strain into a chilled cocktail glass.",
-    "Garnish with a lime wedge or twist. Serve and enjoy."
+    "Garnish with a lime wedge or twist."
   ],
   "glass": "Cocktail",
+  "garnish": "Lime wedge or twist",
   "tags": ["Dry"],
   "references": [
     { "type": "Website", "title": "thespruceeats.com", "url": "https://www.thespruceeats.com/pegu-club-cocktail-760109" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pegu-club/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pegu-club/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

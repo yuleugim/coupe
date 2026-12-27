@@ -5,13 +5,15 @@
     { "name": "Bourbon Whiskey", "amount": 0.75, "unit": "oz" },
     { "name": "Crème de cassis", "amount": 0.75, "unit": "oz" },
     { "name": "Bigallet China China", "amount": 0.5, "unit": "oz" },
-    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz", "note": "Lustau Vermut Rojo" },
-    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz", "note": "Lustau Vermut Rojo" }
+    { "name": "Sweet Vermouth", "amount": 0.5, "unit": "oz", "note": "Little Sparrow uses half Bordiga Rosso and half Lustau Vermut Rojo" },
+    { "name": "Lemon", "amount": 1, "unit": "peel", "note": "For stirring" }
   ],
   "method": "Stir",
   "steps": [
-    "Combine all of the ingredients in a mixing glass with ice and expressed lemon peel. Stir to chill, then strain over a large ice cube in the glass. Garnish with a lemon peel.",
-    "Note“This cocktail calls for a very under-utilized technique called the ‘Royal Stir’ where we incorporate a lemon peel in the mixing glass to gently add brightness and texture during the stir—but not getting in the way of the aromatics of the final cocktail via an expression. We encourage home bartenders to experiment with this approach if they want to highlight the high quality of the spirits that are being used rather than the citrus garnish.”—Allison Lovelace"
+    "Express a lemon peel into a mixing glass and drop it in.",
+    "Add the other ingredients and ice, and stir until chilled.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with a fresh lemon peel, without expressing it."
   ],
   "glass": "Lowball",
   "ice": "large",
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/belleville-bourbon-and-cassis-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/belleville/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/belleville/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

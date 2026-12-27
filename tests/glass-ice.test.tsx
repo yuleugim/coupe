@@ -5,7 +5,7 @@ import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { RecipeArticle } from "../src/components/RecipeArticle";
 import { angularGlasses, CardGlass, glassIcons } from "../src/components/RecipeIcon";
-import { cocktails, getRecipeById, type Ice } from "../src/lib/recipes";
+import { cocktails, getRecipeById, unspecified, type Ice } from "../src/lib/recipes";
 
 const kinds: Ice[] = ["cubes", "large", "crushed", "blended"];
 
@@ -130,7 +130,9 @@ describe("the large glass on a recipe page", () => {
   });
 
   it("is left out when the recipe names no glass", () => {
-    const { id } = cocktails.find(({ glass }) => glass === "Not specified")!;
-    expect(open(id).querySelector(".card-glass")).toBeNull();
+    // Every recipe names one for now, so this one is made up.
+    const recipe = { ...getRecipeById("negroni")!, glass: unspecified };
+    const { container } = render(<RecipeArticle recipe={recipe} />, { wrapper: MemoryRouter });
+    expect(container.querySelector(".card-glass")).toBeNull();
   });
 });
