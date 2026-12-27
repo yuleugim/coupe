@@ -1,20 +1,21 @@
 {
   "name": "Mimosa",
+  "description": "Also known as Buck’s Fizz.",
   "ingredients": [
     { "name": "Orange juice", "amount": 75, "unit": "ml" },
     { "name": "Prosecco", "amount": 75, "unit": "ml" }
   ],
   "method": "Build",
   "steps": [
-    "Pour orange juice into a flute glass and gently pour the sparkling wine. Stir gently.",
-    "Note:",
-    "Also known as Buck’s Fizz."
+    "Pour the orange juice into a flute glass, then gently pour in the prosecco.",
+    "Stir gently."
   ],
   "glass": "Champagne",
-  "garnish": "Garnish with an orange twist (optional).",
+  "garnish": "Orange twist (optional)",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Wine"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/mimosa/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mimosa/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/mimosa/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

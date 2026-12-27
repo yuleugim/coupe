@@ -4,21 +4,22 @@
   "description": "Its origins are subject to speculation. It has been proposed that it gets its name from either the South Side district of the city of Chicago, Illinois, or from the Southside Sportsmen's Club on Long Island.",
   "ingredients": [
     { "name": "Gin", "amount": 60, "unit": "ml" },
-    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Lemon juice", "amount": 30, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
-    { "name": "Mint", "amount": 5, "unit": "leaves" }
+    { "name": "Mint", "amount": 5, "unit": "leaves" },
+    { "name": "Egg White", "optional": true, "note": "A few drops" }
   ],
   "method": "Shake",
   "steps": [
-    "Pour all ingredients into a cocktail shaker, shake well with ice, double-strain into chilled cocktail glass.",
-    "Note:",
-    "If egg white is used shake vigorously."
+    "Shake all the ingredients well with ice. If you use egg white, shake harder.",
+    "Double-strain into the chilled glass."
   ],
   "glass": "Nick and Nora",
-  "garnish": "Garnish with mint springs.",
+  "garnish": "Mint sprig",
   "tags": ["IBA Cocktail", "New Era Drinks"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/iba-cocktail/south-side/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/southside/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/southside/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

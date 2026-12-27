@@ -1,20 +1,20 @@
 {
-  "name": "KIR",
+  "name": "Kir",
   "description": "In France it is usually drunk as an apéritif before a meal or snack. It was originally made with Bourgogne Aligoté, a white wine of Burgundy, but today various white wines are used throughout France, according to the region and the barkeeper. Many prefer a white Chardonnay-based Burgundy, such as Chablis.",
   "ingredients": [
-    { "name": "White wine", "amount": 90, "unit": "ml" },
+    { "name": "White wine", "variant": "Dry white wine", "amount": 90, "unit": "ml" },
     { "name": "Crème de cassis", "amount": 10, "unit": "ml" }
   ],
   "method": "Build",
   "steps": [
-    "Pour Crème de cassis into glass, top up with white wine.",
-    "Note:",
-    "KIR ROYAL – Use Champagne instead of white wine"
+    "Pour the crème de cassis into the glass and top with the white wine.",
+    "To make a Kir Royal, use Champagne instead of white wine."
   ],
   "glass": "Champagne",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Wine"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/kir/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kir/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/kir/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

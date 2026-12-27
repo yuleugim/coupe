@@ -11,11 +11,11 @@
     { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" }
   ],
   "steps": [
-    "In a mixing bowl, whisk together the eggs and lime zest.",
-    "Add the evaporated milk, followed by the sweetened condensed milk, and mix until fully incorporated.",
-    "Add the rum, bitters, vanilla, and nutmeg, and mix to combine.",
-    "Fine-strain, bottle, and rest in the fridge for at least 12 hours.",
-    "Shake gently before serving on the rocks with freshly grated nutmeg. Keep refrigerated and enjoy within 3-5 days."
+    "Whisk the eggs and lime zest in a mixing bowl.",
+    "Mix in the evaporated milk, then the sweetened condensed milk, until smooth.",
+    "Mix in the rum, bitters, vanilla, and nutmeg.",
+    "Fine-strain into a bottle and rest it in the fridge for at least 12 hours.",
+    "Shake gently, pour over ice, and grate fresh nutmeg on top. Keep the rest in the fridge."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=_PYZd-sstE0&t=314s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/ponche-de-creme.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/ponche-de-creme.json" },
+  "changedByCoupe": "2026-12-26"
 }

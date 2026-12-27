@@ -4,21 +4,15 @@
   "ingredients": [
     { "name": "Campari", "amount": 1.5, "unit": "oz" },
     { "name": "Jamaican Rum", "amount": 0.75, "unit": "oz", "note": "preferably Smith & Cross" },
-    { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.5, "unit": "oz" },
-    { "name": "Orgeat Syrup", "amount": 0.75, "unit": "oz", "note": "see Editor's Note" },
+    { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Combine all the ingredients in a cocktail shaker. Add ice and shake until chilled, about 10 seconds.",
+    "Shake all the ingredients with ice for about 10 seconds.",
     "Strain into a large rocks glass over crushed ice.",
-    "Garnish with mint sprig.",
-    "## Editors note:",
-    "### Orgeat:",
-    "300 grams raw almonds (about 3 1&frasl;2 cups/ 1&frasl;2 pound)",
-    "Water, as needed",
-    "Sugar",
-    "Put the almonds in a bowl and add water to cover. Set aside tosoak overnight. Drain the water, then weigh the almonds. Transferthem to a blender and slowly add an equal weight of fresh waterwhile the blender is running on slow, for about 1 minute. Increaseto high speed, until the mixture is opaque. Strain through a nutmilk bag or a fine- mesh strainer lined with cheesecloth. Weigh thestrained milk. Transfer to a medium saucepan and add an equalweight of sugar. Heat over medium, stirring, until the sugar hasdissolved. Remove from the heat and let cool. Store in an airtightcontainer in the refrigerator for up to 2 weeks."
+    "Garnish with a mint bouquet."
   ],
   "glass": "Lowball",
   "ice": "crushed",
@@ -26,5 +20,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bitter-mai-tai-2/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bitter-mai-tai/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bitter-mai-tai/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

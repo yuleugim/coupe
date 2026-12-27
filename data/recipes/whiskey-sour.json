@@ -5,23 +5,21 @@
     { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
     { "name": "Lemon juice", "amount": 25, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 20, "unit": "ml" },
-    { "name": "Egg White", "amount": 1, "unit": "drops", "optional": true }
+    { "name": "Egg White", "optional": true, "note": "A few drops" }
   ],
   "method": "Shake",
   "steps": [
-    "Pour all ingredients into a cocktail shaker filled with ice.",
-    "Shake well.",
-    "Strain into cobbler glass.",
-    "If served “On the rocks”, strain ingredients into an old fashioned glass filled with ice.",
-    "NOTE:",
-    "If egg white is used shake little harder to release and incorporate the foam from the egg white."
+    "Shake all the ingredients well with ice. If you use egg white, shake a little harder to build the foam.",
+    "Strain into a cobbler glass or goblet.",
+    "To serve it on the rocks, strain it into an old fashioned glass filled with ice instead."
   ],
-  "glass": "Lowball",
-  "garnish": "Garnish with a half orange slice and maraschino cherry, optionally use orange zest.",
+  "glass": "Goblet",
+  "garnish": "Half orange slice and maraschino cherry; orange zest (optional)",
   "tastingNotes": ["Citrusy"],
   "tags": ["IBA Cocktail", "The Unforgettables"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/whiskey-sour/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-sour/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-sour/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -2,15 +2,16 @@
   "name": "Angie",
   "description": "During a visit to Panama in 2017, Bratislav Glisic, head bartender and co-founder of Dear Strangers in New York, had his first taste of maracujá, aka passion fruit. Enamored by its appearance and flavor, he decided to create a tropical cocktail to showcase the fruit. Using the classic Pisco Sour as a template, Glisic balances the sweet tartness of passion fruit with gin, elderflower, and lemon. The earthiness from a sprinkle of matcha powder rounds out the flavors.",
   "ingredients": [
-    { "name": "Gin", "amount": 60, "unit": "ml" },
-    { "name": "Passionfruit syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Gin", "amount": 1.75, "unit": "oz" },
+    { "name": "Passionfruit syrup", "amount": 0.75, "unit": "oz", "note": "Equal parts passion fruit purée and superfine sugar, boiled, cooled, and strained" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Add all of the ingredients to a shaker with ice. Shake to chill, then strain into the glass. Garnish.",
-    "Passion Fruit SyrupCombine 1 cup of passion fruit purée and 1 cup of superfine sugar in a pot and boil. Allow to cool, then strain. Will keep in the refrigerator for 2 weeks."
+    "Shake all the ingredients with ice.",
+    "Strain into a Nick and Nora glass.",
+    "Sprinkle with matcha powder and garnish with a dehydrated lime wheel."
   ],
   "glass": "Nick and Nora",
   "garnish": "Matcha powder and dehydrated lime wheel",
@@ -18,5 +19,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/angie-a-passion-fruit-gin-sour/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/angie/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/angie/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
