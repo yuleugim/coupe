@@ -10,21 +10,18 @@
   ],
   "method": "Shake",
   "steps": [
-    "Add all ingredients to a shaker and dry-shake vigorously.",
-    "Add ice, and quickly hard-shake.",
-    "Double-strain into a rocks glass with light ice.",
-    "To garnish, place a white chocolate eggshell on top of the cocktail.",
-    "## Editors note:",
-    "### White Chocolate Eggshell",
-    "Temper high-quality white chocolate. While the chocolate is heating, blow up water balloons to roughly the size of an extra-large egg, and assemble a cold water bath.",
-    "When the white chocolate is tempered, dip the balloon halfway and allow the chocolate to drip off, then place directly into the cold water to set.",
-    "Once the chocolate has set, pop the balloon with a paring knife or scissors, and peel it away from the chocolate shell. Chocolate eggs may be stored in the freezer until ready to use."
+    "For the white chocolate eggshell, temper good white chocolate, and blow up a water balloon to about the size of an extra-large egg.",
+    "Dip the balloon halfway into the chocolate, let the extra drip off, and set it in cold water until firm. Pop the balloon and peel it away.",
+    "Shake all the ingredients hard without ice, then add ice and shake hard again, briefly.",
+    "Double-strain into a rocks glass with a little ice.",
+    "Set the eggshell on top."
   ],
   "glass": "Lowball",
   "ice": "cubes",
-  "garnish": "white chocolate eggshell (see Editor’s Note)",
+  "garnish": "White chocolate eggshell",
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/bluebird-eggnog/?utm_source=Sailthru&utm_medium=email&utm_campaign=20241214_Punch_Content_5%20Things%20to%20Drink%20and%20Read%20This%20Weekend&utm_term=Punch%20-%20Latest%20%28LIST%20TO%20SEND%20TO%29%20%2A%2ASecond%20Attempt%2A%2A" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bluebird-eggnog/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bluebird-eggnog/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

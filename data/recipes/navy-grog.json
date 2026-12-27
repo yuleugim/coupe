@@ -8,14 +8,15 @@
     { "name": "Demerara Rum", "amount": 1, "unit": "oz" },
     { "name": "Honey Syrup", "amount": 1, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Grapefruit juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "variant": "White grapefruit juice", "amount": 0.75, "unit": "oz" },
     { "name": "Allspice dram", "amount": 3, "unit": "dash" },
     { "name": "Crushed ice", "amount": 3, "unit": "oz", "note": "one small handful" }
   ],
   "method": "Blend",
   "steps": [
-    "Put all the ingredients in a blender. Flash-blend for 3 to 5 seconds. Pour into a glass. Serve with an ice cone around straw.",
-    "Ice Cone&#8220;This was the signature Navy Grog garnish throughout Tiki’s midcentury golden age. Prep the cone in advance with a Beachbum Berry Navy Grog Ice Cone Kit. (Or you can just pack a pilsner glass with finely shaved ice, run a chopstick through the middle to make a hole for the straw, then remove the cone from the glass and freeze the cone overnight. I won’t take it personally. Well, maybe just a little bit.)&#8221;—Jeff &#8220;Beachbum&#8221; Berry"
+    "Make the ice cone the day before. Pack a pilsner glass with finely shaved ice, push a chopstick through the middle to make a hole for the straw, then slide the cone out and freeze it overnight. You can also use an ice cone kit.",
+    "Flash-blend all the ingredients for 3 to 5 seconds.",
+    "Pour into a double old fashioned glass, and serve with the ice cone around the straw."
   ],
   "glass": "Lowball",
   "ice": "blended",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/navy-grog/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/navy-grog/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/navy-grog/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

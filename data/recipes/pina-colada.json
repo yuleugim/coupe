@@ -9,16 +9,17 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice in an electric blender, pour into a large glass, and serve with straws.",
-    "*Note:**",
-    "Historically a few drops of fresh lime juice were added to taste. 4 slices of fresh pineapple can be used instead of juice"
+    "Blend all the ingredients with ice.",
+    "Pour into a large glass and serve with straws.",
+    "If you like, add a few drops of fresh lime juice, or use 4 slices of fresh pineapple instead of the juice."
   ],
   "glass": "Hurricane",
   "ice": "blended",
-  "garnish": "Garnish with a slice of pineapple with a cocktail cherry.",
+  "garnish": "Pineapple slice and cocktail cherry",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Tiki"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/pina-colada/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pina-colada/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pina-colada/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

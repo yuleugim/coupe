@@ -4,14 +4,15 @@
   "ingredients": [
     { "name": "Lemon juice", "amount": 2, "unit": "oz" },
     { "name": "Ginger syrup", "amount": 1, "unit": "oz" },
-    { "name": "Apple cider vinegar", "amount": 1, "unit": "barspoon" },
+    { "name": "Apple cider vinegar", "amount": 1, "unit": "tsp" },
     { "name": "Aquafaba", "amount": 15, "unit": "ml", "substitutes": ["egg white"] },
     { "name": "Saline solution", "amount": 6, "unit": "drops", "note": "4 parts water to 1 part sea salt" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all of the ingredients with ice until chilled and foamy, then strain into a chilled glass and garnish.",
-    "Ginger SyrupHeat 1 cup of white sugar and 1 cup of water in a saucepan until the sugar dissolves. Remove from the heat and add 2 Tbsp. of grated ginger (with skin). Allow to cool. Add a squeeze of lemon juice and strain out the ginger. If you prefer a spicier ginger syrup, add a few dashes of freshly squeezed ginger juice before straining."
+    "For the ginger syrup, heat 1 cup of sugar and 1 cup of water until the sugar dissolves. Off the heat, stir in 2 tbsp of grated, unpeeled ginger. Let it cool, add a squeeze of lemon juice, and strain. For more spice, stir in a few dashes of fresh ginger juice before you strain it.",
+    "Shake all the ingredients with ice until chilled and foamy.",
+    "Strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "garnish": "Lemon wheel",
@@ -20,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/derek-brown-pinch-hitter-recipe/?utm_source=Tasting+Notes&utm_campaign=63ddc7e926-imb-rotw-spiced-pear_COPY_01&utm_medium=email&utm_term=0_34951449a6-63ddc7e926-114967543&mc_cid=63ddc7e926" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pinch-hitter/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/pinch-hitter/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

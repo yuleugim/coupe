@@ -6,7 +6,7 @@
     { "name": "Coconut Rum", "amount": 30, "unit": "ml", "note": "Koloa" },
     { "name": "Green Chartreuse", "amount": 30, "unit": "ml" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
-    { "name": "Saline solution", "amount": 1, "unit": "drops" }
+    { "name": "Saline solution", "amount": 2, "unit": "drops" }
   ],
   "method": "Shake",
   "steps": [
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "barfaith.com", "url": "https://barfaith.com/the-last-rainstorm/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-last-rainstorm/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-last-rainstorm/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

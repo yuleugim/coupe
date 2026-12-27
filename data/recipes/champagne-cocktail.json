@@ -6,18 +6,21 @@
     { "name": "Champagne", "amount": 90, "unit": "ml" },
     { "name": "Cognac", "amount": 10, "unit": "ml" },
     { "name": "Angostura aromatic bitters", "amount": 2, "unit": "dashes" },
-    { "name": "Grand Marnier", "amount": 1, "unit": "drops", "optional": true },
+    { "name": "Grand Marnier", "optional": true, "note": "A few drops" },
     { "name": "Sugar", "amount": 1, "unit": "cube" }
   ],
   "method": "Build",
   "steps": [
-    "Place the sugar cube with 2 dashes of bitters in a large Champagne glass, add the cognac. Pour gently chilled Champagne."
+    "Put the sugar cube in a large Champagne glass and soak it with the bitters.",
+    "Add the Cognac, then gently pour in the chilled Champagne.",
+    "If you like, add a few drops of Grand Marnier."
   ],
   "glass": "Champagne",
-  "garnish": "Garnish with orange zest and maraschino cherry.",
+  "garnish": "Orange zest and maraschino cherry",
   "tags": ["Contemporary Classics", "IBA Cocktail", "Wine"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/champagne-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/champagne-cocktail/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/champagne-cocktail/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

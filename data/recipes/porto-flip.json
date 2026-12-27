@@ -1,20 +1,21 @@
 {
   "name": "Porto Flip",
-  "description": "The Porto Flip was first recorded by Jerry Thomas in his 1862 book The Bartender’s Guide: How to Mix Drinks; A Bon Vivant’s Companion. albeit under the name &quot;Coffee Cocktail&quot;, named for its appearance rather than its ingredients.",
+  "description": "The Porto Flip was first recorded by Jerry Thomas in his 1862 book The Bartender’s Guide: How to Mix Drinks; A Bon Vivant’s Companion, albeit under the name \"Coffee Cocktail\", named for its appearance rather than its ingredients.",
   "ingredients": [
     { "name": "Brandy", "amount": 15, "unit": "ml" },
-    { "name": "Red wine", "amount": 45, "unit": "ml" },
-    { "name": "Egg", "amount": 1, "unit": "yolk" }
+    { "name": "Tawny Port", "amount": 45, "unit": "ml" },
+    { "name": "Egg yolk", "amount": 10, "unit": "ml" }
   ],
   "method": "Shake",
   "steps": [
     "Pour all ingredients into a cocktail shaker, shake well with ice, strain into a chilled cocktail glass."
   ],
   "glass": "Coupe",
-  "garnish": "Sprinkle with ground nutmeg.",
+  "garnish": "Freshly ground nutmeg",
   "tags": ["IBA Cocktail", "The Unforgettables", "Wine", "Flip"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/porto-flip/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/porto-flip/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/porto-flip/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

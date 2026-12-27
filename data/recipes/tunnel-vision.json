@@ -6,19 +6,18 @@
     { "name": "Pear Brandy", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Absinthe", "amount": 2, "unit": "dash" }
+    { "name": "Absinthe", "amount": 2, "unit": "dash" },
+    { "name": "Club soda", "note": "To top" }
   ],
-  "method": "Muddle",
+  "method": "Shake",
   "steps": [
-    "Combine the vermouth, eau de vie, lime juice, simple syrup, and absinthe in a cocktail shaker.",
-    "Add ice and shake until chilled.",
-    "Strain into a Collins glass over ice and add the garnish.",
-    "### Basil-Infused Dolin Blanc Vermouth:",
-    "Add 4 to 6 basil leaves to a half bottle, or 8 to 10 leaves to a full 750 ml bottle of Dolin Blanc vermouth. Let infuse for 2 hours, strain, and rebottle. If you don&rsquo;t have time for infusing, gently muddle 4 to 6 basil leaves into the simple syrup."
+    "For the basil vermouth, steep 8 to 10 basil leaves in a 750 ml bottle of blanc vermouth for 2 hours, then strain. If you're short on time, gently muddle 4 to 6 basil leaves in the simple syrup instead.",
+    "Shake everything except the club soda with ice.",
+    "Strain into a collins glass over ice and top with club soda."
   ],
   "glass": "Collins",
   "ice": "cubes",
-  "garnish": "basil and lime wheel",
+  "garnish": "Basil and lime wheel",
   "tastingNotes": ["Herbal", "Citrusy", "Sweet", "Savory", "Fruity"],
   "tags": ["Refreshing"],
   "attributions": [
@@ -28,5 +27,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/tunnel-vision/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tunnel-vision/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tunnel-vision/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

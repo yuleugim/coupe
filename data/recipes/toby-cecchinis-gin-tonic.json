@@ -3,22 +3,23 @@
   "description": "The best Gin and Tonic cocktail recipe, which won our blind tasting of the drink, combines Tanqueray gin, tonic water and julienned lime.",
   "ingredients": [
     { "name": "Gin", "amount": 3, "unit": "oz" },
-    { "name": "Tonic", "amount": 6, "unit": "oz", "note": "well-chilled" },
+    { "name": "Tonic", "amount": 6, "unit": "oz", "note": "Well chilled; up to 8 oz" },
     { "name": "Lime", "amount": 1, "unit": "whole" }
   ],
   "method": "Build",
   "steps": [
-    "Clean well a fat, fresh lime. Cut in half and juice both halves, setting the juice aside for another use. Julienne the spent hulls into thin strips and put into a small mixing tin or glass. Add gin and muddle well for a minute or so.",
-    "In a large highball glass half-filled with ice, pour the tonic water carefully at a slant, so as to not disturb the effervescence, and slip a straw down the side of the glass now.",
-    "Strain the gin-lime mixture over a spoon onto the top, so that it floats. With tongs or a spoon, garnish atop with the julienned strips of lime. Present as such, but mix lightly before drinking.",
-    "## Editors note:",
-    "This may seem a stiff pour, but in maceration the juiced hulls will actually soak up a significant cut of the gin&mdash;up to 3/4 ounce&mdash;and can leave the drink wan if not fortified a touch."
+    "Wash the lime, halve it, and juice it. The juice isn't used here. Cut the squeezed halves into thin strips.",
+    "Muddle the lime strips with the gin for about a minute. They soak up as much as 3/4 oz of it, which is why the pour is so big.",
+    "Half fill a large highball glass with ice, tilt it, and pour in the tonic gently to keep the bubbles. Slip in a straw.",
+    "Strain the gin over the back of a spoon so it floats on top.",
+    "Garnish with the lime strips, and mix lightly before drinking."
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "lime strips",
+  "garnish": "Lime strips",
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/toby-cecchinis-gin-and-tonic/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/toby-cecchinis-gin-tonic/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/toby-cecchinis-gin-tonic/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

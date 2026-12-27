@@ -6,25 +6,23 @@
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "1:1, sugar to water" },
     { "name": "Club soda", "amount": 1, "unit": "oz", "note": "such as Topo Chico" },
-    { "name": "Egg", "amount": 1, "unit": "whole" }
+    { "name": "Egg White", "amount": 1, "unit": "whole", "note": "Keep the yolk for the prairie oyster" }
   ],
   "method": "Shake",
   "steps": [
-    "In a shaker, combine all ingredients except for soda water. Add one small piece of ice and shake until the ice is dissolved; this helps emulsify the egg white.",
-    "Add more ice to the shaker and hard shake, then strain into a fizz glass or short Collins glass.",
-    "Top with soda water.",
-    "Serve the fizz with the prairie oyster in a shot glass.",
-    "### Prairie Oyster",
-    "Reserve the egg yolk, taking care not to puncture it. Season the yolk with a pinch of salt, black pepper and Worcestershire sauce and Tabasco to taste (start with one dash of each). Serve in a shot glass alongside the drink.",
-    "Note: The appeal of the Prairie Oyster lies in the seasoned yolk bursting during the shot, so take care not to puncture it."
+    "For the prairie oyster, put the unbroken egg yolk in a shot glass. Season it with a pinch of salt, black pepper, and a dash each of Worcestershire sauce and Tabasco, or more to taste.",
+    "Shake the gin, lemon juice, simple syrup, and egg white with one small piece of ice until it melts.",
+    "Add more ice, shake hard, and strain into a fizz glass or short collins glass.",
+    "Top with the club soda and serve with the prairie oyster."
   ],
   "glass": "Highball",
-  "garnish": "Prairie Oyster in a shot glass",
+  "garnish": "Prairie oyster in a shot glass",
   "attributions": [
     { "role": "Created by", "name": "Michael Madrusan" }
   ],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/electric-current-fizz/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/electric-current-fizz/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/electric-current-fizz/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

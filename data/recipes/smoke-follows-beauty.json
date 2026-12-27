@@ -3,23 +3,24 @@
   "description": "This mezcal cocktail is both spicy and refreshing, thanks to serrano-infused triple sec, cucumbers, and cilantro.",
   "ingredients": [
     { "name": "Mezcal", "amount": 60, "unit": "ml" },
-    { "name": "Triple Sec", "variant": "Cointreau", "amount": 22.5, "unit": "ml" },
+    { "name": "Triple Sec", "variant": "Cointreau", "amount": 22.5, "unit": "ml", "note": "Infused with serrano pepper" },
     { "name": "Lime juice", "amount": 22.5, "unit": "ml", "note": "freshly squeezed" },
     { "name": "Agave Syrup", "amount": 7.5, "unit": "ml" },
     { "name": "Cucumber", "amount": 3, "unit": "slice" },
     { "name": "Cilantro", "amount": 2, "unit": "stalks" },
-    { "name": "Chilli Pepper", "amount": 1, "unit": "slice" }
+    { "name": "Chilli Pepper", "variant": "Serrano pepper", "amount": 1, "unit": "slice", "note": "To infuse the triple sec" }
   ],
   "method": "Shake",
   "steps": [
-    "In a shaker, muddle the cucumber and cilantro.",
-    "Add the mezcal, infused triple sec, lime juice, agave syrup, and ice, and shake until well-chilled.",
-    "Double-strain into a Nick &amp; Nora glass.",
-    "Garnish with a chilled slice of jicama seasoned with sal de gusano."
+    "Muddle the cucumber and cilantro in a shaker.",
+    "Add the mezcal, infused triple sec, lime juice, agave syrup, and ice, and shake until well chilled.",
+    "Double-strain into a Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
+  "garnish": "Chilled jicama slice seasoned with sal de gusano",
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/smoke-follows-beauty-cocktail-recipe-5220390" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/smoke-follows-beauty/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/smoke-follows-beauty/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

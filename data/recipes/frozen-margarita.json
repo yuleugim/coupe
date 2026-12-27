@@ -11,18 +11,18 @@
   ],
   "method": "Blend",
   "steps": [
-    "Prepare the glass, if using the lime-salt rim. Moisten half the rim of a double rocks glass with a lime wheel, then dip gently in kosher salt.",
-    "Combine all ingredients in a blender.",
-    "Fill a 13-ounce double rocks glass with a heaping scoop of pebble ice (see Editor’s Note).",
-    "Add ice to the blender and blend until smooth.",
-    "Pour into a double rocks glass."
+    "For the optional salt rim, wet half the rim of a 13 oz double rocks glass with a lime wheel and dip it in kosher salt.",
+    "Put all the ingredients in a blender.",
+    "Measure the ice by filling the glass with a heaping scoop of pebble or crushed ice, then tip it into the blender.",
+    "Blend until smooth and pour back into the glass."
   ],
   "glass": "Lowball",
   "ice": "blended",
-  "garnish": "lime and kosher salt rim, optional",
+  "garnish": "Lime and kosher salt rim (optional)",
   "tastingNotes": ["Fruity"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/haley-traubs-frozen-margarita/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/frozen-margarita/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/frozen-margarita/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

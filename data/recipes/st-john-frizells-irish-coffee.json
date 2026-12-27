@@ -5,21 +5,19 @@
     { "name": "Irish whiskey", "amount": 1.5, "unit": "oz", "note": "preferably Powers Gold Label Irish Whiskey" },
     { "name": "Simple Syrup", "amount": 1, "unit": "oz" },
     { "name": "Espresso", "amount": 45, "unit": "ml" },
-    { "name": "Cream", "note": "Floated on top" }
+    { "name": "Cream", "variant": "Heavy cream", "note": "Floated on top" },
+    { "name": "Water", "variant": "Boiling water", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
-    "Add the whiskey and simple syrup into a mixing tin.",
-    "Add a small amount of boiling water to an 11-ounce mug to heat it, and nestle the tin in the mug so that the tin heats as well.",
-    "Dump the water out of the mug, add the whiskey-sugar mixture and top with boiling water to about 1 inch below the rim of the glass.",
-    "Pour the espresso shot directly into the mug.",
-    "Float the cream on top and garnish with freshly grated cinnamon.",
-    "## Editors note:",
-    "### Whipped Heavy Cream:",
-    "Pour several ounces of heavy cream into a mixing tin. Dry shake without ice until the cream begins to thicken, but is still pourable."
+    "Shake a few ounces of heavy cream without ice until it thickens but still pours.",
+    "Combine the whiskey and simple syrup in a mixing tin. Pour a little boiling water into an 11 oz mug and stand the tin in it, so both warm up.",
+    "Empty the mug, add the whiskey and syrup, and top with boiling water to about 1 inch below the rim.",
+    "Pour in the espresso, then float the cream on top."
   ],
   "glass": "Glass mug",
-  "garnish": "freshly grated cinnamon",
+  "servedOn": "Warm",
+  "garnish": "Freshly grated cinnamon",
   "tastingNotes": ["Coffee"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/st-john-frizells-irish-coffee/" }

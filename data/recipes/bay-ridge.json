@@ -11,13 +11,14 @@
   ],
   "method": "Stir",
   "steps": [
-    "Combine all ingredients except garnish in a mixing glass filled with ice.",
-    "Stir for 15–20 seconds until well chilled.",
-    "Strain into chilled coupe or Nick &amp; Nora glass, and garnish with an orange twist."
+    "Stir all the ingredients with ice for 15 to 20 seconds.",
+    "Strain into a chilled coupe or Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
+  "garnish": "Orange twist",
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/bay-ridge-cocktail-recipe-8399143" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bay-ridge/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bay-ridge/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

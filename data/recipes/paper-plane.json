@@ -1,6 +1,6 @@
 {
   "name": "Paper Plane",
-  "description": "Developed around 2007 by Sasha Petraske and Sam Ross of Milk &amp; Honey for their former colleague Toby Maloney&#039;s Chicago bar The Violet Hour. The recipe is a riff on a Last Word, which is a riff on the classic Corpse Reviver #2.",
+  "description": "Developed around 2007 by Sasha Petraske and Sam Ross of Milk & Honey for their former colleague Toby Maloney's Chicago bar The Violet Hour. The recipe is a riff on a Last Word, which is a riff on the classic Corpse Reviver #2.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 30, "unit": "ml" },
     { "name": "Amaro Nonino", "amount": 30, "unit": "ml", "substitutes": ["pelinkovac"] },
@@ -16,5 +16,6 @@
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/paper-plane/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/paper-plane/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/paper-plane/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -8,13 +8,15 @@
     { "name": "Coffee liqueur", "amount": 1, "unit": "oz" },
     { "name": "Cold brew coffee", "amount": 0.5, "unit": "oz", "note": "medium to dark roast" },
     { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Cream", "amount": 1, "unit": "whole", "note": "Foam cream" }
+    { "name": "Cream", "variant": "Heavy cream", "note": "For the foam cream" }
   ],
   "method": "Layer",
   "steps": [
-    "Put a glass in the freezer for at least 30 minutes before preparing the cocktail. Combine the vodka, coffee liqueur, coffee, and vanilla syrup with ice and shake to chill, then set aside.",
-    "Fill the chilled glass with large ice cubes. Add the foam cream to the bottom of the glass over ice, filling a 1/3 of the glass. Carefully pour the prepared cocktail base over the foam cream for a rich, layered presentation.",
-    "Foam CreamCombine 8 parts of heavy cream with 1 part of simple syrup (1:1)  in a shaker. Shake until thickened but still pourable."
+    "Chill a double old fashioned glass in the freezer for at least 30 minutes.",
+    "For the foam cream, shake 8 parts of heavy cream with 1 part of simple syrup (1:1) until it thickens but still pours.",
+    "Shake the vodka, coffee liqueur, coffee, and vanilla syrup with ice.",
+    "Fill the chilled glass with large ice cubes, then pour in foam cream to about a third of the way up.",
+    "Strain the drink slowly over the foam cream, so it stays in layers."
   ],
   "glass": "Lowball",
   "ice": "cubes",
@@ -23,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/white-russian-cocktail-gus-sip-and-dip/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/white-russian-gus-sip-and-dip/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/white-russian-gus-sip-and-dip/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

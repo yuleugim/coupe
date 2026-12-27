@@ -1,6 +1,6 @@
 {
   "name": "English Garden",
-  "description": "The English Garden brings together some classic pairings for St-Germain Elderflower liqueur - gin, apple, lime &amp; cucumber. Served long, this one is filled with quintessential English flavours.",
+  "description": "The English Garden brings together some classic pairings for St-Germain Elderflower liqueur - gin, apple, lime & cucumber. Served long, this one is filled with quintessential English flavours.",
   "ingredients": [
     { "name": "Gin", "amount": 45, "unit": "ml" },
     { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 30, "unit": "ml" },
@@ -9,16 +9,16 @@
   ],
   "method": "Shake",
   "steps": [
-    "Combine all the ingredients into your cocktail shaker",
-    "Shake with ice for 12-15 seconds",
-    "Strain over fresh ice into a high ball"
+    "Shake all the ingredients with ice for 12 to 15 seconds.",
+    "Strain into a highball glass over fresh ice."
   ],
   "glass": "Highball",
   "ice": "cubes",
-  "garnish": "Garnish with cucumber",
+  "garnish": "Cucumber",
   "tastingNotes": ["Fruity", "Herbal"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/english-garden-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/english-garden/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/english-garden/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

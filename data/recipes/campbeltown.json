@@ -8,13 +8,14 @@
   ],
   "method": "Stir",
   "steps": [
-    "Add the Springbank 10-year-old scotch, Cherry Heering liqueur, and green Chartreuse into a mixing glass with ice and stir until well-chilled.",
-    "Strain into a chilled Nick &amp; Nora glass.",
-    "Express the oil of a lemon peel over the drink and discard."
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain into a chilled Nick and Nora glass.",
+    "Twist a lemon peel over the drink to release its oils, then discard it."
   ],
-  "glass": "Coupe",
+  "glass": "Nick and Nora",
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/campbeltown/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/campbeltown/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/campbeltown/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

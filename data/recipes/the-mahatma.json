@@ -3,23 +3,23 @@
   "description": "An homage to Martin \"Mahatma\" Lomasney, who received the first Ward Eight cocktail, this riff adds hibiscus-infused grenadine and orange oil.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 2, "unit": "oz", "note": "preferably Bulleit bourbon" },
-    { "name": "Grenadine Syrup", "amount": 0.75, "unit": "oz", "note": "Hibiscus infused" },
+    { "name": "Grenadine Syrup", "variant": "Hibiscus grenadine", "amount": 0.75, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" }
   ],
   "method": "Shake",
   "steps": [
-    "Pour the liquids into shaker with ice and shake hard for 10 seconds.",
-    "Express orange oil from an orange peel over a chilled coupe glass and discard.",
-    "Double strain into the coupe.",
-    "## Editors note:",
-    "### Hibiscus Grenadine:"
+    "For the hibiscus grenadine, stir 1 tbsp of sugar, 2 oz of hibiscus liqueur, 3 oz of pomegranate molasses, 4 oz of honey, and 5 oz of hot water until dissolved, then let it cool. This makes more than one drink needs.",
+    "Shake the bourbon, grenadine, lime juice, and bitters hard with ice for 10 seconds.",
+    "Twist an orange peel over a chilled coupe to release its oils, then discard it.",
+    "Double-strain the drink into the coupe."
   ],
-  "glass": "Cocktail",
-  "garnish": "dried roses and sprig of thyme",
+  "glass": "Coupe",
+  "garnish": "Dried roses and sprig of thyme",
   "tastingNotes": ["Citrusy"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/the-mahatma/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-mahatma/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-mahatma/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -16,11 +16,12 @@
   ],
   "glass": "Hurricane",
   "ice": "crushed",
-  "garnish": "Garnish with a lemon wheel, or pineapple &amp; maraschino",
+  "garnish": "Lemon wheel, or pineapple and maraschino cherry",
   "tastingNotes": ["Tropical", "Citrusy", "Sweet", "Fruity"],
   "tags": ["Tiki"],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/hurricane-rum-cocktail-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hurricane-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hurricane-2/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

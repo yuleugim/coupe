@@ -2,30 +2,24 @@
   "name": "Bee’s Knees",
   "description": "The Bee's Knees was invented by Frank Meier, an Austrian-born, part Jewish bartender who was the first head bartender at the Ritz in Paris in 1921, when its Cafe Parisian opened its doors.\n\nThe name comes from prohibition-era slang meaning \"the best\".",
   "ingredients": [
-    { "name": "Gin", "amount": 60, "unit": "ml" },
-    { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Gin", "amount": 52.5, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 2, "unit": "tsp" },
     { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
-    { "name": "Orange juice", "amount": 22.5, "unit": "ml", "optional": true }
+    { "name": "Orange juice", "amount": 22.5, "unit": "ml" }
   ],
   "method": "Shake",
   "steps": [
-    "Stir honey with lemon and orange juices until it dissolves",
-    "Add gin and shake with ice",
-    "Strain into a chilled cocktail glass",
-    "*Variations:**",
-    "Barr Hill Gin is sometimes recommended for its honey infusion, though other gins may be used (including Barr Hill's Tom Cat gin).",
-    "The honey may be diluted 1:1 with warm water to thin the consistency.",
-    "The honey may be diluted 1:1 with simple syrup instead of water.",
-    "A sprig of basil or thyme may be used for garnish instead of lemon peel.",
-    "Some variations contain orange juice",
-    "Add 2 dashes of absinthe and 2 dashes of orange bitters to make a variation called \"Oldest Living Confederate Widow\""
+    "Stir the honey syrup with the lemon and orange juices until it dissolves.",
+    "Add the gin and shake with ice.",
+    "Strain into a chilled cocktail glass."
   ],
   "glass": "Coupe",
-  "garnish": "Optionally garnish with a lemon or orange zest.",
+  "garnish": "Lemon or orange zest (optional)",
   "tastingNotes": ["Citrusy", "Herbal", "Sweet"],
   "tags": ["IBA Cocktail", "New Era Drinks", "Classic"],
   "references": [
     { "type": "Website", "title": "IBA", "url": "https://iba-world.com/bees-knees/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bees-knees/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bees-knees/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

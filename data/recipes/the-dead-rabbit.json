@@ -11,15 +11,15 @@
   ],
   "method": "Shake",
   "steps": [
-    "In a shaker, add all the ingredients.",
-    "Vigorously dry shake for 30 seconds (without ice).",
-    "Add a scoop of ice to the shaker and shake for another 30 seconds.",
-    "Double strain into a coupe.",
-    "Note: For the Halloween edition, add 2 bags of Celestial Raspberry tea during the steep for that spooky black color."
+    "Shake all the ingredients hard without ice for 30 seconds.",
+    "Add ice and shake for another 30 seconds.",
+    "Double-strain into a coupe.",
+    "For a black Halloween version, steep 2 bags of Celestial raspberry tea in the raspberry syrup while you make it."
   ],
   "glass": "Coupe",
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/the-dead-rabbit-mezcal-sour/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-dead-rabbit/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-dead-rabbit/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

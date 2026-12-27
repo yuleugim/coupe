@@ -1,6 +1,6 @@
 {
   "name": "Sang Amer",
-  "description": "For something light to whet the appetite, mix together this tequila aperitif cocktail from Chemin &#224; la Mer in New Orleans.",
+  "description": "For something light to whet the appetite, mix together this tequila aperitif cocktail from Chemin à la Mer in New Orleans.",
   "ingredients": [
     { "name": "Tequila Blanco", "amount": 30, "unit": "ml" },
     { "name": "Campari", "amount": 15, "unit": "ml" },

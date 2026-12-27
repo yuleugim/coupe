@@ -12,14 +12,12 @@
     { "name": "Saline solution", "amount": 1, "unit": "dash" },
     { "name": "Egg White", "amount": 1, "unit": "whole", "note": "pasteurized if you like" }
   ],
-  "method": "Layer",
+  "method": "Shake",
   "steps": [
-    "Add all of the ingredients to a shaker.",
-    "Dry shake to incorporate the egg white with the liquid.",
-    "Add ice and shake.",
-    "Fine strain over a large 2&#215;2 block ice if you have it. Regular ice can work but the slower dilution of the large ice plus the straight layer for the grated gingersnap to sit is ideal.",
-    "Let the drink settle after 10 seconds.",
-    "Grate the Gingersnap over the egg foam."
+    "Shake all the ingredients without ice to work in the egg white.",
+    "Add ice and shake again.",
+    "Fine-strain over one large ice cube, or regular ice if that's what you have.",
+    "Let it settle for 10 seconds, then grate a gingersnap over the foam."
   ],
   "glass": "Lowball",
   "ice": "large",
@@ -32,5 +30,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/ginger-baker-gingersnap-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ginger-baker/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ginger-baker/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
