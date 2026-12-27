@@ -11,9 +11,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Rinse a lowball glass with the Islay Scotch Whiskey.",
-    "Stir everything except the Islay Scotch Whiskey with ice until cold.",
-    "Strain into a lowball glass."
+    "Rinse a lowball glass with the Laphroaig 10.",
+    "Stir the remaining ingredients, including the Bowmore, with ice until cold.",
+    "Strain into the glass."
   ],
   "glass": "Lowball",
   "servedOn": "Up, without ice",
@@ -23,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 245" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 245" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6kb189xuvae8kysptoo5jnfby/wall-of-sound" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/wall-of-sound.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/wall-of-sound.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Muddle the pineapple with the lime juice and syrup in a shaker.",
+    "Add the remaining ingredients and shake with ice.",
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -18,7 +19,8 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 171" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 171" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6nuvm1nuubg5btglrq3dtg8mj/hotel-nacional-speci" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/hotel-nacional-special.json", "generatedSteps": true },
   "changedByCoupe": "2026-12-27"

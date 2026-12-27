@@ -10,17 +10,19 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe over crushed ice."
+    "Shake all the ingredients with a few small pieces of crushed ice until combined.",
+    "Pour into a snifter and fill with fresh crushed ice."
   ],
-  "glass": "Coupe",
+  "glass": "Snifter",
   "servedOn": "Over crushed ice",
   "attributions": [
     { "role": "Created by", "name": "Caleb Russell" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/09so5ulf4zc3utqt4rv210kzu/monkeys-fist" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/monkeys-fist.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/monkeys-fist.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

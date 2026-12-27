@@ -8,17 +8,19 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir everything except the Stiegl-Radler grapefruit beer with ice until cold.",
-    "Strain into a lowball glass over ice.",
-    "Top with the Stiegl-Radler grapefruit beer."
+    "Combine all the ingredients in a lowball glass filled with ice.",
+    "Stir."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
+  "garnish": "Expressed grapefruit peel",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 206" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 206" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/8zpjj4xclgk21cf6zxiifekxl/donn-day-afternoon" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/donn-day-afternoon.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/donn-day-afternoon.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,16 +9,19 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Strain into a coupe."
+    "Flash blend the egg white and rum without ice.",
+    "Add the remaining ingredients and shake with ice.",
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Dash of aromatic bitters",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/dkrowwqlv08h1qz4adfi02ya1/cora-middleton" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/cora-middleton.json", "generatedSteps": true },
   "changedByCoupe": "2026-12-27"

@@ -12,17 +12,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Carbonated chai tea with crushed ice.",
-    "Pour into a punch bowl or cups.",
-    "Top with the Carbonated chai tea."
+    "Divide all the ingredients between two mixing tins.",
+    "Flash blend each with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a punch bowl."
   ],
   "glass": "Punch",
+  "servings": 4,
   "servedOn": "Over crushed ice",
+  "garnish": "4 lemon slices and 4 lime slices",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/5ewtft8q1ogiuc5833gvez8yd/arrack-punch" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/arrack-punch.json", "generatedSteps": true },
   "changedByCoupe": "2026-12-27"

@@ -7,18 +7,22 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a coupe."
+    "Stir the curaçao and rum with ice until cold.",
+    "Strain into a chilled coupe.",
+    "Float the cream on top by pouring it over the back of a spoon."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Freshly grated cinnamon",
   "attributions": [
     { "role": "Book", "name": "The Savoy Cocktail Book" },
     { "role": "Adapted by", "name": "Erik Ellestad" },
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/aqza8mt0o4kt4his0blqb0mgw/parisian-blonde" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/parisian-blonde.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/parisian-blonde.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

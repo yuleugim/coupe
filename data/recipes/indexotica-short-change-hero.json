@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Shake all the ingredients without ice.",
+    "Add ice and shake again.",
+    "Double strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -19,7 +20,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/844pt8c8zd4nmf05he69onafu/short-change-hero" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/short-change-hero.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/short-change-hero.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

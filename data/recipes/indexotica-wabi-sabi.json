@@ -9,10 +9,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe over crushed ice."
+    "Shake all the ingredients with a few pieces of crushed ice until just combined.",
+    "Pour into a snifter and pack with more crushed ice."
   ],
-  "glass": "Coupe",
+  "glass": "Snifter",
   "servedOn": "Over crushed ice",
   "garnish": "Dehydrated lemon wheel and mint bouquet",
   "attributions": [
@@ -20,7 +20,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 206" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 206" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/9ywn38rottjqztsf1hueoa1k3/wabisabi" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/wabi-sabi.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/wabi-sabi.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

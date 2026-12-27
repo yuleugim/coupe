@@ -11,16 +11,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a punch bowl or cups."
+    "Mix all the ingredients, then divide them between two mixing tins.",
+    "Flash blend each with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a large scorpion bowl."
   ],
   "glass": "Punch",
+  "servings": 4,
   "servedOn": "Over crushed ice",
+  "garnish": "3 orange slices and 3 lime slices",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 134" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 134" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/9n2w4fv1pv1rh3y5ewa9q3n8z/top-notch-volcano" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/top-notch-volcano.json", "generatedSteps": true },
   "changedByCoupe": "2026-12-27"

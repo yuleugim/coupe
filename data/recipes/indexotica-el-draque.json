@@ -8,16 +8,20 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Muddle the mint with the syrup and lime juice in a shaker.",
+    "Add the cachaça and shake with ice.",
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Lime wheel",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/a30g5myu3gr2wm7gjr8ld5ihw/el-draque" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/el-draque.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/el-draque.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

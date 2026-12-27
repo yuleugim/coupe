@@ -11,19 +11,21 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Orange and Lemon.",
-    "Shake all the ingredients with ice.",
-    "Strain into a julep cup over crushed ice."
+    "Lightly muddle the orange and lemon in a shaker.",
+    "Add the remaining ingredients and shake with a few pieces of crushed ice until cold.",
+    "Strain into a julep cup and top with crushed ice."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
-  "garnish": "Powdered sugar and grated cinnamon",
+  "garnish": "Mint bouquet, orange half wheel, and apple slice, dusted with powdered sugar and grated cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Dave Anderson" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/20b7jt549fgwqvjz2a7bziyn9/empty-nester" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/empty-nester.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/empty-nester.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

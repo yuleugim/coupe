@@ -12,8 +12,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a punch bowl or cups over ice."
+    "Multiply the ingredients by the number of guests.",
+    "Whisk all the ingredients together and chill for 1 to 2 hours before serving.",
+    "Pour into a punch bowl over one large block of ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
@@ -21,7 +22,9 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 311" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 311" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/blao2nligx7437mb72vi8t7s9/hondo-hatties-jungle" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/hondo-hatties-jungle-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/hondo-hatties-jungle-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

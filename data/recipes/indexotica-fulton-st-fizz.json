@@ -11,18 +11,22 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a collins glass.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a chilled collins glass.",
+    "Shake the remaining ingredients without ice.",
+    "Add ice and shake again.",
+    "Double strain into the glass."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",
+  "garnish": "Stripe of Peychaud's bitters",
   "attributions": [
     { "role": "Created by", "name": "Brian Wyner" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 196" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 196" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/99f5yh4pipm9um9pubzsl6jqm/fulton-st-fizz" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/fulton-st-fizz.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/fulton-st-fizz.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

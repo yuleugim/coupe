@@ -9,9 +9,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Ginger ale to a collins glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Ginger ale."
+    "Squeeze the lime wedge into a collins glass and drop it in.",
+    "Fill the glass with cracked ice.",
+    "Add the remaining ingredients and stir."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -19,7 +19,9 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 43" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 43" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/7t9a0b67jsdxo0ou7jsxxoz2w/mexican-el-diablo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/mexican-el-diablo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/mexican-el-diablo.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

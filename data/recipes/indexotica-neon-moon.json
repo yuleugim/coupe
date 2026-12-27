@@ -10,9 +10,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass.",
-    "Top with the Club soda."
+    "Pour the club soda into a chilled collins glass.",
+    "Shake the remaining ingredients without ice.",
+    "Add ice and shake again.",
+    "Double strain into the glass."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",
@@ -22,7 +23,9 @@
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
   ],
   "references": [
-    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" }
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/82b4h26drjmgokeo6kng5y29e/neon-moon" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/neon-moon.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/neon-moon.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

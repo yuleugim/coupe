@@ -7,8 +7,8 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add all the ingredients to a lowball glass without ice.",
-    "Swizzle until combined."
+    "Swizzle the syrup and rhum in a lowball glass without ice.",
+    "Squeeze the lime disc over the drink and drop it in."
   ],
   "glass": "Lowball",
   "servedOn": "Up, without ice",
@@ -16,7 +16,8 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 179" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 179" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/b6gk6bkivpj2gaenqp2uz08i0/ti-punch-vieux" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/ti-punch-vieux.json", "generatedSteps": true },
   "changedByCoupe": "2026-12-27"
