@@ -5,15 +5,15 @@
     { "name": "Rye whiskey", "amount": 0.75, "unit": "oz" },
     { "name": "Apple Brandy", "amount": 0.75, "unit": "oz" },
     { "name": "Sweet Vermouth", "amount": 0.75, "unit": "oz" },
-    { "name": "Strega", "amount": 0.25, "unit": "oz" }
+    { "name": "Strega", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon tincture", "amount": 2, "unit": "dash" }
   ],
   "method": "Stir",
   "steps": [
-    "Combine the rye, apple brandy, vermouth, Strega, and cinnamon tincture* in a mixing glass.",
-    "Add ice and stir until chilled.",
-    "Strain into an ice-filled old fashioned glass.",
-    "Garnish with the orange peel.",
-    "To make cinnamon tincture, soak 4 ounces whole cinnamon sticks in 16 oz grain alcohol for three weeks. Strain solids and bottle."
+    "For the cinnamon tincture, soak 4 oz of whole cinnamon sticks in 16 oz of grain alcohol for three weeks, then strain. This makes more than one drink needs.",
+    "Stir the rye, apple brandy, vermouth, Strega, and cinnamon tincture with ice until chilled.",
+    "Strain into a rocks glass filled with ice.",
+    "Garnish with a large strip of orange peel."
   ],
   "glass": "Lowball",
   "ice": "cubes",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "jeffreymorgenthaler.com", "url": "https://jeffreymorgenthaler.com/autumn-leaves/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/autumn-leaves/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/autumn-leaves/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

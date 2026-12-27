@@ -11,16 +11,22 @@
     { "name": "Amaro Montenegro", "amount": 7.5, "unit": "ml", "substitutes": ["amaro averna"] },
     { "name": "Amaro Sibilla", "amount": 7.5, "unit": "ml", "substitutes": ["fernet branca"] },
     { "name": "Peychauds Bitters", "amount": 4, "unit": "dash" },
-    { "name": "Orange bitters", "amount": 1, "unit": "dash" }
+    { "name": "Bittermens Orange Cream Citrate bitters", "amount": 1, "unit": "dash" },
+    { "name": "Green Chartreuse", "note": "To rinse the glass" }
   ],
   "method": "Stir",
   "steps": [
-    "Stir with ice, strain into a rocks glass pre-rinsed with Green Chartreuse, and garnish with a lemon twist."
+    "Rinse a rocks glass with the Green Chartreuse.",
+    "Stir the other ingredients with ice.",
+    "Strain into the rinsed glass.",
+    "Express a lemon twist over the drink and garnish with the twist."
   ],
   "glass": "Lowball",
+  "garnish": "Lemon twist",
   "tastingNotes": ["Bitter"],
   "references": [
     { "type": "Website", "title": "kindredcocktails.com", "url": "https://kindredcocktails.com/cocktail/8-amaro-sazerac" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/8-amaro-sazerac/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/8-amaro-sazerac/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

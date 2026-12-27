@@ -6,20 +6,24 @@
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Cucumber", "amount": 3, "unit": "slice" },
-    { "name": "Mint", "amount": 1, "unit": "sprigs" }
+    { "name": "Mint", "amount": 1, "unit": "sprigs" },
+    { "name": "Salt", "amount": 1, "unit": "pinch" },
+    { "name": "Rose water", "amount": 1, "unit": "dash", "note": "On the mint leaf" },
+    { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash", "note": "On top" }
   ],
   "method": "Shake",
   "steps": [
-    "Combine cucumber and salt in a mixing tin and muddle.",
-    "Add all remaining ingredients and shake with ice.",
+    "Muddle the cucumber with the salt in a shaker.",
+    "Add the gin, lime juice, simple syrup, and mint, and shake with ice.",
     "Strain into a chilled coupe.",
-    "Garnish with mint leaf, 1 dash of rosewater on the mint leaf and 3 dashes of Angostura bitters."
+    "Garnish with a mint leaf, put the rose water on the leaf, and dash the bitters on top."
   ],
-  "glass": "Cocktail",
-  "garnish": "mint leaf, 1 dash of rosewater, 3 dashes of Angostura bitters.",
+  "glass": "Coupe",
+  "garnish": "Mint leaf",
   "tastingNotes": ["Citrusy"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/juliet-romeo/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/juliet-romeo/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/juliet-romeo/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

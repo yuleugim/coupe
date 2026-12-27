@@ -1,21 +1,24 @@
 {
   "name": "Cucumber Gimlet",
   "ingredients": [
-    { "name": "Club soda", "amount": 45, "unit": "ml" },
-    { "name": "Cucumber", "amount": 5, "unit": "slices" },
+    { "name": "Gin", "variant": "Bombay Sapphire", "amount": 45, "unit": "ml" },
+    { "name": "Cucumber", "amount": 5, "unit": "slice", "note": "4 to 5" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 30, "unit": "ml" }
   ],
   "method": "Shake",
   "steps": [
-    "Combine all ingredients and shake with ice. Serve in a rocks glass over crushed ice. Garnish with a rolled cucumber slice."
+    "Muddle the cucumber with the lime juice, simple syrup, and three ice cubes until the cucumber breaks down.",
+    "Add the gin, fill the shaker halfway with ice, and shake gently.",
+    "Strain into a highball glass filled with ice.",
+    "Garnish with a cucumber ribbon."
   ],
-  "glass": "Lowball",
-  "ice": "crushed",
-  "garnish": "Cucumber slices",
-  "tags": ["Virgin"],
+  "glass": "Highball",
+  "ice": "cubes",
+  "garnish": "Cucumber ribbon",
   "references": [
-    { "type": "Website", "title": "ocean-prime.com", "url": "http://www.ocean-prime.com/" }
+    { "type": "Website", "title": "ocean-prime.com", "url": "https://ocean-prime.com/table-talk/cool-off-in-style-with-our-refreshing-take-on-the-classic-gimlet/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cucumber-gimlet/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/cucumber-gimlet/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -4,12 +4,15 @@
   "ingredients": [
     { "name": "Aperitivo Cappelletti", "amount": 1, "unit": "oz" },
     { "name": "Sweet Vermouth", "amount": 1, "unit": "oz", "note": "Cinzano 1757 Rosso Vermouth" },
-    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.25, "unit": "oz" }
+    { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 0.25, "unit": "oz" },
+    { "name": "Edible gold flakes", "amount": 1, "unit": "barspoon", "optional": true },
+    { "name": "Prosecco", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
-    "Add the Cappelletti, vermouth, Italicus and gold flakes to a small wine glass filled with ice.",
-    "Top with prosecco, and garnish with an orange wedge."
+    "Add the Cappelletti, vermouth, Italicus, and gold flakes to a small wine glass filled with ice.",
+    "Top with the prosecco.",
+    "Garnish with an orange wedge."
   ],
   "glass": "Wine",
   "ice": "cubes",
@@ -22,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/golden-sbagliato/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/golden-sbagliato/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/golden-sbagliato/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

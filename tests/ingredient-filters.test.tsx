@@ -182,7 +182,7 @@ describe("ingredients in the filter menu", () => {
   });
 
   it("suggests removing one when nothing is left", async () => {
-    setup("/suggestions?with=mezcal&without=any+citrus&with=milk");
+    setup("/suggestions?with=mezcal&without=any+citrus&with=egg+yolk");
 
     expect(await screen.findByText(/Try removing an ingredient/)).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Clear search and filters" }));

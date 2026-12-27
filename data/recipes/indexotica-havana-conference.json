@@ -5,21 +5,24 @@
     { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Grand Marnier", "amount": 0.25, "unit": "oz" },
-    { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.5, "unit": "oz" },
+    { "name": "Grog concentrate syrup", "variant": "Tropical Standard grog concentrate, made with Coca-Cola", "amount": 0.5, "unit": "oz" },
     { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 1, "unit": "oz" },
     { "name": "Whiskey", "variant": "Jack Daniel's Tennessee Whiskey", "amount": 1, "unit": "oz" },
-    { "name": "Cola", "variant": "Coca-Cola", "amount": 12, "unit": "oz" }
+    { "name": "Vanilla Extract", "amount": 3, "unit": "drop" }
   ],
-  "method": "Shake",
+  "method": "Flash blend",
   "steps": [
-    "Shake everything except the Cola with ice.",
-    "Strain into a highball glass over ice.",
-    "Top with the Cola."
+    "For the grog concentrate, crush 21 g of allspice berries and toast them lightly. Add 355 ml of Coca-Cola and 572 g of white sugar and bring to a simmer. Cover and cook over low heat for 15 minutes, then turn off the heat and leave it covered for 12 to 24 hours before straining. This makes more than one drink needs.",
+    "Flash blend all the ingredients with crushed ice, or shake them.",
+    "Pour into a rocks glass and fill with crushed ice.",
+    "Garnish with mint, a lime wedge, and freshly grated nutmeg."
   ],
-  "glass": "Highball",
-  "servedOn": "Over ice cubes",
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint, lime wedge, and freshly grated nutmeg",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=zV5kKb1yZbo&t=364s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/havana-conference.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/havana-conference.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -4,15 +4,15 @@
     { "name": "Ice cream", "variant": "Vanilla ice cream", "amount": 200, "unit": "gram" },
     { "name": "Cream", "variant": "Half and half", "amount": 1, "unit": "oz" },
     { "name": "Crème de menthe", "variant": "Tempus Fugit Crème de Menthe", "amount": 1.5, "unit": "oz" },
-    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 1.5, "unit": "oz" }
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 1.5, "unit": "oz" },
+    { "name": "Chartreuse whipped cream", "note": "To top" }
   ],
   "method": "Blend",
   "steps": [
-    "Add vanilla ice cream, crème de menthe, crème de cacao, and half and half to a blender.",
-    "Add 1/4 cup crushed ice.",
-    "Blend until smooth.",
+    "For the Chartreuse whipped cream, whip 2 cups of heavy cream with 2 oz of Green Chartreuse and 1 tbsp of powdered sugar. This makes more than one drink needs.",
+    "Blend the ice cream, crème de menthe, crème de cacao, and half and half with 1/4 cup of crushed ice until smooth.",
     "Pour into a frozen goblet.",
-    "Top with Chartreuse whipped cream.",
+    "Top with the Chartreuse whipped cream.",
     "Garnish with grated chocolate and a mint sprig."
   ],
   "glass": "Goblet",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=kRPWDOCVByk&t=272s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blended-grasshopper.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blended-grasshopper.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -5,20 +5,21 @@
     { "name": "Bitter apéritif", "amount": 0.5, "unit": "oz" },
     { "name": "Falernum", "amount": 0.5, "unit": "oz" },
     { "name": "Allspice dram", "amount": 1, "unit": "oz" },
-    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
+    { "name": "Club soda", "note": "To top" }
   ],
-  "method": "Shake",
+  "method": "Stir",
   "steps": [
-    "Combine everything except the seltzer in a shaker with ice.",
-    "Shake and strain into a collins glass.",
-    "Top with the seltzer and fill with crushed ice.",
+    "Fill a collins glass with ice and pour in a little of the soda water.",
+    "Stir everything else with ice for 30 to 60 seconds.",
+    "Strain into the glass and top slowly with more soda water, because it foams up.",
     "Garnish with a mint sprig."
   ],
   "glass": "Collins",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Mint sprig",
   "references": [
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=eKCUsD-7djQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/antilles.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/antilles.json" },
+  "changedByCoupe": "2026-12-27"
 }

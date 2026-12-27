@@ -2,16 +2,22 @@
   "name": "Mint Frappe (7 Up)",
   "ingredients": [
     { "name": "Crème de menthe", "amount": 0.375, "unit": "oz" },
-    { "name": "Vodka", "amount": 0.75, "unit": "oz" }
+    { "name": "Vodka", "amount": 0.75, "unit": "oz" },
+    { "name": "Lemon-lime soda", "variant": "Cherry 7 Up", "note": "Frozen into ice cubes" }
   ],
   "method": "Build",
   "steps": [
-    "Build over 7 Up ice cubes."
+    "Freeze the Cherry 7 Up into ice cubes.",
+    "Crush the cubes and fill a rocks glass with them.",
+    "Pour in the vodka and crème de menthe and stir.",
+    "Garnish with mint."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mint-frappe-7-up.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mint-frappe-7-up.json" },
+  "changedByCoupe": "2026-12-27"
 }

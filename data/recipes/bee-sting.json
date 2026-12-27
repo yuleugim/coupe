@@ -5,14 +5,15 @@
     { "name": "Honey liqueur", "amount": 30, "unit": "ml" },
     { "name": "Islay Scotch Whiskey", "amount": 30, "unit": "ml" },
     { "name": "Fernet", "variant": "Fernet Branca", "amount": 7.5, "unit": "ml" },
-    { "name": "Egg White", "amount": 1, "unit": "ml" },
-    { "name": "Peychauds Bitters", "amount": 3, "unit": "dash" }
+    { "name": "Egg White", "amount": 1, "unit": "whole" },
+    { "name": "Peychauds Bitters", "amount": 3, "unit": "dash" },
+    { "name": "Tangerine juice", "amount": 45, "unit": "ml" }
   ],
   "method": "Shake",
   "steps": [
-    "Add the Bärenjäger, Laphroaig, Fernet-Branca, egg white and tangerine juice into a shaker and vigorously dry-shake (without ice).",
-    "Fill with ice and shake again until well-chilled.",
-    "Double-strain into an Old Fashioned glass filled with fresh ice.",
+    "Dry shake the honey liqueur, Scotch, Fernet-Branca, tangerine juice, and egg white without ice.",
+    "Add ice and shake again until well chilled.",
+    "Double strain into a rocks glass over fresh ice.",
     "Top with the bitters."
   ],
   "glass": "Lowball",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/the-bee-sting/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bee-sting/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bee-sting/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

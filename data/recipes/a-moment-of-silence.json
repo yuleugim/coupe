@@ -6,14 +6,15 @@
     { "name": "Apricot liqueur", "amount": 1, "unit": "oz", "note": "preferably Marie Brizard Apry" },
     { "name": "Amaro Averna", "amount": 0.5, "unit": "oz" },
     { "name": "Angostura aromatic bitters", "amount": 0.5, "unit": "oz" },
-    { "name": "Apple Brandy", "amount": 0.25, "unit": "oz", "note": "preferably Laird's Bonded" }
+    { "name": "Apple Brandy", "amount": 0.25, "unit": "oz", "note": "preferably Laird's Bonded" },
+    { "name": "Campari", "note": "To rinse the glass" }
   ],
   "method": "Stir",
   "steps": [
-    "Fill a rocks glass with ice. Rinse ice in glass with Campari.",
-    "Combine remaining ingredients in a mixing glass over ice and stir until chilled.",
-    "Strain into rocks glass.",
-    "Garnish with orange twist."
+    "Fill a rocks glass with ice and rinse the ice and glass with the Campari.",
+    "Stir the other ingredients with ice until chilled.",
+    "Strain into the rocks glass.",
+    "Garnish with an orange twist."
   ],
   "glass": "Lowball",
   "ice": "cubes",
@@ -27,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/a-moment-of-silence/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/a-moment-of-silence/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/a-moment-of-silence/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

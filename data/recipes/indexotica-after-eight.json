@@ -2,15 +2,21 @@
   "name": "After Eight",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.5, "unit": "cup" },
-    { "name": "Lime juice", "amount": 1, "unit": "cup" },
+    { "name": "Lemon juice", "amount": 1, "unit": "cup" },
     { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.25, "unit": "cup" },
     { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "cup" },
-    { "name": "Gin", "amount": 1.5, "unit": "cup" }
+    { "name": "Gin", "amount": 1.5, "unit": "cup" },
+    { "name": "Milk", "amount": 1, "unit": "cup" },
+    { "name": "Mint Oreos", "amount": 7, "unit": "whole", "note": "6 to 7" },
+    { "name": "Mint foam", "note": "To top" }
   ],
   "steps": [
-    "Combine the cocktail ingredients, and mix 6–7 crushed Mint Oreo cookies into the whole milk before clarifying.",
-    "Serve 2.5 oz (75ml) portions.",
-    "Top each serving with mint foam: blend 400ml mint water with 0.8g xanthan gum and 12g methylcellulose F50, then add 1 oz crème de menthe, ½ oz simple syrup, and ½ oz lime juice. Aerate until foamy and spoon over the drink."
+    "For the mint foam, blanch mint for 15 to 20 seconds, blend it with 400 ml of water, and strain. Blend half of the mint water with 0.8 g of xanthan gum. Warm the other half gently and whisk in 12 g of methylcellulose F50. Combine the two, add 1 oz of crème de menthe, a scant 0.5 oz of simple syrup, and a scant 0.5 oz of lime juice, and charge it twice in a cream whipper. Chill it.",
+    "Crush the Oreos, stir them into the milk, let them infuse, and strain.",
+    "Combine the lemon juice, simple syrup, Cointreau, crème de cacao, and gin, and pour them over the milk. Leave it for up to an hour to curdle.",
+    "Strain slowly through a filter. When it drips clear, change containers and slowly pour the first cloudy part back through.",
+    "Stir in 20% water by volume and chill.",
+    "Pour 2.5 oz into a coupe for each drink and top with the mint foam."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -19,5 +25,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=OWLMeZ-ljx4&t=773s" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=LncplhTmoKs" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/after-eight.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/after-eight.json" },
+  "changedByCoupe": "2026-12-27"
 }

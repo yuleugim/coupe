@@ -6,17 +6,24 @@
     { "name": "Hot chocolate", "variant": "Abuelita’s Hot Chocolate", "amount": 2, "unit": "oz" },
     { "name": "Chile liqueur", "variant": "Ancho Reyes Ancho Chile Liqueur", "amount": 0.5, "unit": "oz" },
     { "name": "Mezcal", "amount": 0.75, "unit": "oz" },
-    { "name": "Coffee liqueur", "amount": 0.75, "unit": "oz" }
+    { "name": "Coffee liqueur", "amount": 0.75, "unit": "oz" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 2, "unit": "oz", "note": "For the milk foam" },
+    { "name": "Sugar", "variant": "Powdered sugar", "amount": 1, "unit": "tbsp", "note": "For the milk foam" },
+    { "name": "Vanilla Extract", "amount": 1, "unit": "dash", "note": "1 to 2, for the milk foam" }
   ],
   "method": "Shake",
   "steps": [
-    "Let the hot chocolate rest until cold.",
-    "Top with milk foam: 2 oz whole milk, 1 tbsp powdered sugar, 1-2 Dashes of vanilla extract. Wip until frothy."
+    "Make the hot chocolate and let it cool.",
+    "For the milk foam, froth the milk, powdered sugar, and vanilla extract.",
+    "Shake the other ingredients with ice.",
+    "Strain into a highball glass over ice.",
+    "Froth the foam again until silky and spoon it on top."
   ],
   "glass": "Highball",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=nzydMhulR-s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/abuelitas-revenge.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/abuelitas-revenge.json" },
+  "changedByCoupe": "2026-12-27"
 }

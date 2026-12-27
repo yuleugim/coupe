@@ -6,14 +6,16 @@
     { "name": "Tequila Blanco", "amount": 45, "unit": "ml" },
     { "name": "Lime juice", "amount": 15, "unit": "ml" },
     { "name": "Grapefruit soda", "amount": 120, "unit": "ml" },
-    { "name": "Salt", "amount": 1, "unit": "pinch" }
+    { "name": "Salt", "amount": 1, "unit": "pinch" },
+    { "name": "Grapefruit juice", "amount": 7.5, "unit": "ml" }
   ],
   "method": "Build",
   "steps": [
     "Fill a highball glass two-thirds full with ice.",
-    "Slowly pour in about 2 oz. grapefruit soda, filling glass about one-third full.",
-    "Add 1½ oz. blanco tequila, ½ oz. lime juice, ¼ oz. grapefruit juice, and a pinch of kosher salt.",
-    "Top with remaining grapefruit soda, stir gently, and garnish with a grapefruit wedge or slice."
+    "Slowly pour in about half of the grapefruit soda.",
+    "Add the tequila, lime juice, grapefruit juice, and salt.",
+    "Top with the rest of the soda and stir gently.",
+    "Garnish with a grapefruit wedge or slice."
   ],
   "glass": "Highball",
   "ice": "cubes",
@@ -23,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "epicurious.com", "url": "https://www.epicurious.com/recipes/food/views/paloma-cocktail" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/paloma/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/paloma/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -7,20 +7,20 @@
     { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 1, "unit": "oz" },
     { "name": "Beer", "variant": "Founder's Porter", "amount": 12, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Shake",
   "steps": [
-    "Add rum, cognac, lime juice, and Demerara syrup to a shaker with ice.",
-    "Shake until well chilled.",
-    "Strain into a collins glass with ice.",
-    "Top with porter.",
+    "Pour the porter into a large beer mug.",
+    "Shake the rum, cognac, lime juice, and Demerara syrup with ice for 5 to 8 seconds.",
+    "Strain slowly on top of the beer, which foams up if you pour fast, and stir gently.",
     "Garnish with freshly grated nutmeg."
   ],
-  "glass": "Collins",
-  "servedOn": "Over ice cubes",
+  "glass": "Glass mug",
+  "servedOn": "Up, without ice",
   "garnish": "Freshly grated nutmeg",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=7JgKLcCqWR4&t=243s" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Eg7DLBgwJqM&t=45s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/rattle-skull.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/rattle-skull.json" },
+  "changedByCoupe": "2026-12-27"
 }

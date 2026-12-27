@@ -9,16 +9,19 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with a scoop of crushed ice until the ice has melted.",
+    "Pour into a tiki mug without straining, and add more crushed ice.",
+    "Garnish with a pineapple frond and a cocktail cherry."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple frond and cocktail cherry",
   "attributions": [
     { "role": "Bar", "name": "Trader Sam's Enchanted Tiki Bar", "location": "Anaheim, CA" }
   ],
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=OH2uUeltD60&t=57s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jungle-all-the-way.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jungle-all-the-way.json" },
+  "changedByCoupe": "2026-12-27"
 }

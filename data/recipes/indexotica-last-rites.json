@@ -8,11 +8,13 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a highball glass."
+    "Flash blend all the ingredients with crushed ice for about 8 seconds.",
+    "Pour into a highball glass and fill with more crushed ice.",
+    "Garnish with a cocktail cherry and a mint bouquet."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
+  "garnish": "Cocktail cherry and mint bouquet",
   "attributions": [
     { "role": "Created by", "name": "Mariano Licudine" },
     { "role": "Bar", "name": "Mai-Kai", "location": "Fort Lauderdale, FL" }
@@ -20,5 +22,6 @@
   "references": [
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=2XDFzrL9epQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/last-rites.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/last-rites.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

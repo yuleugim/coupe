@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Celery bitters", "variant": "Bitter Truth Celery Bitters", "amount": 1, "unit": "dash" },
     { "name": "Absinthe", "amount": 1, "unit": "dash" },
-    { "name": "Absinthe", "variant": "Absentroux", "amount": 0.5, "unit": "oz" },
+    { "name": "Absentroux", "amount": 0.5, "unit": "oz" },
     { "name": "Vermouth Bianco", "variant": "La Quintinye Vermouth Royal Blanc", "amount": 0.5, "unit": "oz" },
     { "name": "Apple Brandy", "variant": "Cyril Zangs 00 Apple Cider Eau-de-Vie", "amount": 0.75, "unit": "oz" },
     { "name": "Gin", "variant": "Reisetbauer Blue Gin", "amount": 1.5, "unit": "oz" }
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 250" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/emerald-city.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/emerald-city.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

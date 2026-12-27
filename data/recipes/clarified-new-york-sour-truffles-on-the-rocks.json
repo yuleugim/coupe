@@ -6,13 +6,16 @@
     { "name": "Simple Syrup", "amount": 4, "unit": "oz" },
     { "name": "Lemon juice", "amount": 5, "unit": "oz" },
     { "name": "Bourbon Whiskey", "variant": "Wild Turkey 101", "amount": 10, "unit": "oz" },
-    { "name": "Red wine", "amount": 5, "unit": "oz", "note": "Floated on top" }
+    { "name": "Red wine", "amount": 2.5, "unit": "oz", "note": "Floated on top" },
+    { "name": "Milk", "variant": "Whole milk", "amount": 5, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [
-    "Mix bourbon, simple syrup, and lemon juice in one container",
-    "For immediate serving: Pour 2.5 oz of the milk punch in a mixing glass and stir over ice for 10 seconds",
-    "Pour over fresh ice and add red wine as a float"
+    "Combine the bourbon, simple syrup, and lemon juice.",
+    "Put the milk in a second container and pour the cocktail over it, so that the milk curdles.",
+    "Strain through a nut milk bag, a coffee filter, or four layers of cheesecloth. When it drips clear, change containers and slowly pour the first cloudy part back through. This takes several hours.",
+    "For each drink, stir 2.5 oz with ice for about 10 seconds.",
+    "Pour over one large ice cube in a rocks glass and float 0.5 oz of the red wine on top."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -20,5 +23,6 @@
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=xa9eKNBde74" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/clarified-new-york-sour.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/clarified-new-york-sour.json" },
+  "changedByCoupe": "2026-12-27"
 }
