@@ -6,7 +6,7 @@
     { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
     { "name": "Orange juice", "amount": 0.75, "unit": "oz" },
     { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz", "note": "Dark or white", "substitutes": ["crème de cacao (white)"] },
     { "name": "Amaro", "variant": "Branca Menta", "amount": 0.75, "unit": "oz" },
     { "name": "Overproof Rum", "amount": 1.25, "unit": "oz" }
   ],

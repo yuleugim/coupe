@@ -5,7 +5,7 @@
     { "name": "Orange juice", "amount": 3, "unit": "oz" },
     { "name": "Lemon juice", "amount": 3, "unit": "oz" },
     { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz", "note": "Dark or white", "substitutes": ["crème de cacao (white)"] },
     { "name": "Sweet Vermouth", "amount": 1, "unit": "oz" },
     { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1.5, "unit": "oz" }
   ],

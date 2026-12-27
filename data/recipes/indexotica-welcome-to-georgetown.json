@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Fassionola", "amount": 0.75, "unit": "oz" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz", "note": "Dark or white", "substitutes": ["crème de cacao (white)"] },
     { "name": "Overproof Rum", "variant": "Lemon Hart 151", "amount": 0.5, "unit": "oz" },
     { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 1.5, "unit": "oz" }
   ],
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 148" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/welcome-to-georgetown.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/welcome-to-georgetown.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz", "note": "Dark or white", "substitutes": ["crème de cacao (white)"] },
     { "name": "Yellow Chartreuse", "amount": 0.5, "unit": "oz" },
     { "name": "Jamaican Rum", "amount": 2, "unit": "oz" }
   ],
@@ -17,5 +17,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=tLxrfnYs8ZI" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pago-pago-no-2.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pago-pago-no-2.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

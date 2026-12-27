@@ -4,7 +4,7 @@
     { "name": "Simple Syrup", "amount": 0.5, "unit": "cup" },
     { "name": "Lemon juice", "amount": 1, "unit": "cup" },
     { "name": "Triple Sec", "variant": "Cointreau", "amount": 0.25, "unit": "cup" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "cup" },
+    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "cup", "note": "Dark or white", "substitutes": ["crème de cacao (white)"] },
     { "name": "Gin", "amount": 1.5, "unit": "cup" },
     { "name": "Milk", "amount": 1, "unit": "cup" },
     { "name": "Mint Oreos", "amount": 7, "unit": "whole", "note": "6 to 7" },
