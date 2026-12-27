@@ -10,11 +10,18 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake ingredients"
+    "Shake all the ingredients with ice.",
+    "Double-strain into a chilled Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
-  "references": [
-    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/12lv3c5/absinthe_anyone_made_a_fairy_sugar_momma_and_a/" }
+  "attributions": [
+    { "role": "Created by", "name": "Andy Mil" },
+    { "role": "Bar", "name": "London Cocktail Club", "location": "London, England" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fairy-sugar-momma/data.json" }
+  "references": [
+    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/12lv3c5/absinthe_anyone_made_a_fairy_sugar_momma_and_a/" },
+    { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/3383/fairy-sugar-mama" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fairy-sugar-momma/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

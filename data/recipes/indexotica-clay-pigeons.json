@@ -4,11 +4,14 @@
     { "name": "Coffee", "amount": 3, "unit": "oz", "note": "Hot" },
     { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.25, "unit": "oz" },
     { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
-    { "name": "Rye whiskey", "variant": "Leopold Bros. Maryland Rye", "amount": 1, "unit": "oz" }
+    { "name": "Rye whiskey", "variant": "Leopold Bros. Maryland Rye", "amount": 1, "unit": "oz" },
+    { "name": "Toasted oat cream", "amount": 0.5, "unit": "oz", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a glass mug."
+    "Combine everything except the oat cream in a glass mug and stir.",
+    "Spoon the oat cream on top.",
+    "Grate nutmeg over the drink."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
@@ -20,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 275" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/clay-pigeons.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/clay-pigeons.json" },
+  "changedByCoupe": "2026-12-26"
 }

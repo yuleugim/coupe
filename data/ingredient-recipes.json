@@ -325,6 +325,28 @@
         "name": "Bar Assistant (MIT)",
         "url": "https://github.com/bar-assistant/data/blob/v5/data/ingredients/gardenia-mix/data.json"
       }
+    },
+    {
+      "ingredient": "toasted oat cream",
+      "summary": "Steep toasted steel-cut oats in heavy cream for a day in the fridge, then strain.",
+      "parts": [
+        "2 oz (60 ml) steel-cut oats",
+        "16 oz (480 ml) heavy cream"
+      ],
+      "steps": [
+        "Toast the oats on a baking sheet at 350°F (175°C) for about 10 minutes, until they smell nutty and start to brown.",
+        "Let them cool a little, then stir them into the cream.",
+        "Cover and leave in the fridge for 24 hours.",
+        "Strain through a fine sieve."
+      ],
+      "notes": [
+        "For a smaller batch, use 1 part oats to 8 parts cream."
+      ],
+      "allergens": "milk",
+      "credit": {
+        "name": "Death & Co: Welcome Home, via Bartender's Manual",
+        "url": "https://bartendersmanual.com/ingredients/a5448ac2-5cbd-4850-8156-fe1ce4bcb946"
+      }
     }
   ]
 }

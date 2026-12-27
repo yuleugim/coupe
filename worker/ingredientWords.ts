@@ -150,6 +150,7 @@ export const filterWords: Record<string, string[]> = {
     "salted cream",
     "sweetened condensed milk",
     "tiger's milk batter",
+    "toasted oat cream",
     "tom & jerry batter",
   ],
   nut: nuts,

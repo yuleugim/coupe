@@ -13,8 +13,12 @@
   "glass": "Highball",
   "ice": "cubes",
   "tastingNotes": ["Fruity"],
-  "references": [
-    { "type": "Source", "title": "Shady Pines Saloon, Sydney, Australia, 2010" }
+  "attributions": [
+    { "role": "Bar", "name": "Shady Pines Saloon", "location": "Sydney, Australia" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-apple-highball/data.json" }
+  "references": [
+    { "type": "Website", "title": "theeducatedbarfly.com", "url": "https://theeducatedbarfly.com/blogs/recipes/whiskey-apple-highball" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/whiskey-apple-highball/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

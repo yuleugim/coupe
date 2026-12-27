@@ -10,8 +10,10 @@
     { "name": "Islay Scotch Whiskey", "variant": "Caol Ila 12 Year", "amount": 1, "unit": "oz" }
   ],
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a glass mug."
+    "Combine everything except the water in a glass mug.",
+    "Add the boiling water.",
+    "Twist the orange peel over the drink to release its oils, then discard it.",
+    "Garnish with the cinnamon stick."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
@@ -23,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 243" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/tradition.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/tradition.json" },
+  "changedByCoupe": "2026-12-26"
 }

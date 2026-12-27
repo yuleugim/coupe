@@ -1,5 +1,5 @@
 {
-  "name": "Floppydisk",
+  "name": "Floppy Disk",
   "description": "The tricky thing when it comes to low ABV drinks is that the end result doesn’t always give that same feeling of a proper mixed drink. They can easily lack complexity and fall flat. On imbibes website they state this drink is “half the booze and double the flavor” which describes this drink perfectly.",
   "ingredients": [
     { "name": "Grapefruit juice", "amount": 60, "unit": "ml" },
@@ -10,13 +10,21 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake without soda"
+    "Shake everything except the club soda with ice.",
+    "Pour the club soda into a lowball glass over ice.",
+    "Strain the shaken drink into the glass."
   ],
   "glass": "Lowball",
   "ice": "large",
   "garnish": "Dried grapefruit",
+  "attributions": [
+    { "role": "Created by", "name": "Jenner Cormier" },
+    { "role": "Bar", "name": "Bar Kismet", "location": "Halifax, Nova Scotia" }
+  ],
   "references": [
+    { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/low-abv-cocktail-floppy-disk/" },
     { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/131qe97/made_a_low_abv_cocktail_floppy_disc_and_a_mix_of/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/floppydisk/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/floppydisk/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -11,9 +11,15 @@
     "Strain into a cocktail glass."
   ],
   "glass": "Cocktail",
+  "garnish": "Lemon twist",
   "tastingNotes": ["Fruity", "Smoky"],
-  "references": [
-    { "type": "Source", "title": "Wardman Park Hotel, Washington, D. C." }
+  "attributions": [
+    { "role": "Bar", "name": "Wardman Park Hotel", "location": "Washington, DC" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wardman-park/data.json" }
+  "references": [
+    { "type": "Book", "title": "Bottoms Up by Ted Saucier" },
+    { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2010/10/wardman-park.html" }
+  ],
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/wardman-park/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

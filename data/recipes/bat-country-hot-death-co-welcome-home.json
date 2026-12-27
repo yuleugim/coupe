@@ -7,11 +7,14 @@
     { "name": "Coffee", "amount": 3, "unit": "oz", "note": "Hot" },
     { "name": "Coffee liqueur", "variant": "Galliano Ristretto", "amount": 0.25, "unit": "oz" },
     { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 0.5, "unit": "oz" },
-    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 0.75, "unit": "oz" }
+    { "name": "Cognac", "variant": "Pierre Ferrand Ambré", "amount": 0.75, "unit": "oz" },
+    { "name": "Grand Marnier", "amount": 0.25, "unit": "oz", "note": "Whisked into the cream" },
+    { "name": "Cream", "variant": "Heavy cream", "amount": 1, "unit": "oz", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a glass mug."
+    "Combine everything except the Grand Marnier and cream in a glass mug.",
+    "Whisk the Grand Marnier into the cream, then spoon a layer of it on top of the drink."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
@@ -22,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 273" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bat-country-hot.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bat-country-hot.json" },
+  "changedByCoupe": "2026-12-26"
 }

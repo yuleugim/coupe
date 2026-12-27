@@ -5,12 +5,15 @@
     { "name": "Amaretto", "amount": 45, "unit": "ml" },
     { "name": "Apple Brandy", "amount": 22.5, "unit": "ml" },
     { "name": "Lemon juice", "amount": 30, "unit": "ml" },
-    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml", "substitutes": ["cinnamon syrup"] },
-    { "name": "Egg White", "amount": 1, "unit": "whole", "optional": true }
+    { "name": "Demerara Syrup", "amount": 7.5, "unit": "ml", "note": "2:1", "substitutes": ["cinnamon syrup"] },
+    { "name": "Egg White", "amount": 15, "unit": "ml", "optional": true, "substitutes": ["aquafaba"] }
   ],
   "method": "Shake",
   "steps": [
-    "Shake"
+    "Shake everything hard without ice for 10 to 15 seconds.",
+    "Add ice and shake for another 15 seconds.",
+    "Double-strain into a chilled lowball glass over ice.",
+    "Twist a lemon peel over the drink to release its oils, then add a cocktail cherry."
   ],
   "glass": "Lowball",
   "ice": "cubes",
@@ -19,5 +22,6 @@
   "references": [
     { "type": "Video", "title": "youtube.com", "url": "https://www.youtube.com/watch?v=_nIr7E-cMOs" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apple-amaretto-sour/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apple-amaretto-sour/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

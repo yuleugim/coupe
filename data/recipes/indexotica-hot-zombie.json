@@ -1,7 +1,7 @@
 {
   "name": "Hot Zombie",
   "ingredients": [
-    { "name": "Butter", "amount": 1, "unit": "whole" },
+    { "name": "Butter", "amount": 0.5, "unit": "tbsp", "note": "1 small pat" },
     { "name": "Sugar", "variant": "Brown sugar", "amount": 1, "unit": "tsp" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
@@ -11,7 +11,8 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a glass mug."
+    "Combine everything except the water in an 8 oz mug.",
+    "Add the boiling water and stir."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/hot-zombie.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/hot-zombie.json" },
+  "changedByCoupe": "2026-12-26"
 }

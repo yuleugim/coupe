@@ -10,7 +10,7 @@ Edit the files in `data/`. `npm run build:data` builds what the app reads from t
 | --- | --- |
 | `recipes/<id>.json` | One recipe |
 | `ingredients.json` | Every ingredient a recipe may use, with the names that count as it |
-| `ingredient-recipes.json` | How to make 18 ingredients at home instead of buying them |
+| `ingredient-recipes.json` | How to make 19 ingredients at home instead of buying them |
 | `sources.json` | The two collections: their licenses, credits, and the commits Coupe copied and last reviewed |
 | `source-review.json` | Which recipe collections were reviewed, and whether their terms allow using them |
 | `bar-assistant-LICENSE.txt` | Bar Assistant's license, which has to stay with its recipes |

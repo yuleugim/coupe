@@ -11,12 +11,20 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake ingredients"
+    "If you use the egg white, first shake everything without ice.",
+    "Shake with ice.",
+    "Strain into a chilled cocktail glass."
   ],
   "glass": "Cocktail",
   "tastingNotes": ["Herbal"],
+  "attributions": [
+    { "role": "Created by", "name": "Tyson Buhler" },
+    { "role": "Bar", "name": "Death & Co" }
+  ],
   "references": [
+    { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" },
     { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/16z9ttn/the_ole_bull_credit_to_death_co/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-ole-bull/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-ole-bull/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

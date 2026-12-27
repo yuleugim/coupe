@@ -60,7 +60,7 @@ const flavors = [
   [/\b(amaretto|amaro lazzaroni|walnut|hazelnut|macadamia|pistachio|pecan|almond|sesame)\b/, { Nutty: 9 }],
   [/\b(amontillado|oloroso|madeira|cream sherry|sherry)\b/, { Nutty: 4 }],
 
-  [/^cream$|\b(irish cream|cream liqueur|milk|ice cream|coconut cream|cream of coconut|coconut mix|custard|butter|yogurt|horchata|egg yolk|batter|coffee cream|salted cream|blue cream)\b|^egg$/, { Creamy: 9 }],
+  [/^cream$|\b(irish cream|cream liqueur|milk|ice cream|coconut cream|cream of coconut|coconut mix|custard|butter|yogurt|horchata|egg yolk|batter|coffee cream|salted cream|toasted oat cream|blue cream)\b|^egg$/, { Creamy: 9 }],
   [/\b(egg white|aquafaba|fee foamer)\b/, { Creamy: 3 }],
   [/\b(coffee|espresso)\b/, { Coffee: 10 }],
 
