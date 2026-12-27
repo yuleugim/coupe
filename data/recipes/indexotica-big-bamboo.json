@@ -15,12 +15,13 @@
     "Pour into a tiki mug."
   ],
   "glass": "Tiki",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Mariano Licudine" }
   ],
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/big-bamboo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/big-bamboo.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,15 +10,16 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe over ice."
+    "Strain into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 171" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/hotel-nacional-special.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/hotel-nacional-special.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

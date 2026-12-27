@@ -20,10 +20,11 @@
     "Garnish with a cherry and an orange slice."
   ],
   "glass": "Lowball",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "garnish": "Cherry and orange slice",
   "references": [
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=xXCi2nOokHs" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/rum-runner.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/rum-runner.json" },
+  "changedByCoupe": "2026-12-27"
 }

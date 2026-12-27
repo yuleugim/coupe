@@ -11,10 +11,10 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe over ice."
+    "Strain into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,5 +23,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 195" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=F60vThZDHA4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pineapple-princess.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pineapple-princess.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,10 +10,10 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe over ice."
+    "Strain into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -22,5 +22,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 188" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZcYY2Advi7k" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/derby-daiquiri.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/derby-daiquiri.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

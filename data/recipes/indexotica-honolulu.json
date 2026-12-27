@@ -13,12 +13,13 @@
     "Pour into a chilled coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Trader Vic" }
   ],
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Y7YB-bRN_Y8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/honolulu.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/honolulu.json" },
+  "changedByCoupe": "2026-12-27"
 }

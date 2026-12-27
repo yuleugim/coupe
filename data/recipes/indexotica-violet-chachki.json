@@ -9,10 +9,10 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a Nick and Nora glass over ice."
+    "Strain into a Nick and Nora glass."
   ],
   "glass": "Nick and Nora",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }

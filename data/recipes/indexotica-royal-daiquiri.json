@@ -12,12 +12,13 @@
     "Serve in a coupe"
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Don the Beachcomber" }
   ],
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=EWNxkplokOY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/royal-daiquiri.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/royal-daiquiri.json" },
+  "changedByCoupe": "2026-12-27"
 }

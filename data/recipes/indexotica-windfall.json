@@ -16,7 +16,7 @@
     "Float the Amaro Sibilla on top."
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "garnish": "Fresh rosemary sprig or edible flower",
   "attributions": [
     { "role": "Created by", "name": "Karen Jarman" },
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 136" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/windfall.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/windfall.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

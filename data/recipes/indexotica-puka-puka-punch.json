@@ -14,7 +14,7 @@
     "Pour into a snifter."
   ],
   "glass": "Snifter",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "garnish": "Mint sprigs and 2 dashes of Angostura bitters",
   "attributions": [
     { "role": "Created by", "name": "Jane Danger" }
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 73" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/puka-puka-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/puka-puka-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

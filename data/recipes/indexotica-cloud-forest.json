@@ -14,7 +14,7 @@
     "Pour into a goblet."
   ],
   "glass": "Goblet",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,5 +23,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 109" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=iHjt-x46Rx8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/cloud-forest.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/cloud-forest.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

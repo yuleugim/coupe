@@ -13,7 +13,7 @@
     "Pour into a goblet."
   ],
   "glass": "Goblet",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 103" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/slushy-dog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/slushy-dog.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

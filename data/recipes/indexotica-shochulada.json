@@ -14,10 +14,11 @@
     "Pour into a snifter."
   ],
   "glass": "Snifter",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "garnish": "Freshly grated lime zest",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 132" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/shochulada.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/shochulada.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

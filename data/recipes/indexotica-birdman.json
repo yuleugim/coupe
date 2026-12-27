@@ -13,10 +13,11 @@
     "Pour into a collins glass."
   ],
   "glass": "Collins",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "garnish": "2 pineapple leaves",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 126" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/birdman.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/birdman.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -14,7 +14,7 @@
     "Pour into a hurricane glass."
   ],
   "glass": "Hurricane",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "garnish": "Pineapple wedge and cocktail umbrella",
   "attributions": [
     { "role": "Created by", "name": "Brian Evans" },
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 122" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/samurais-downfall.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/samurais-downfall.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
