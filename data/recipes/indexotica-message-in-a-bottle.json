@@ -11,7 +11,8 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a collins glass over ice."
+    "Combine all the ingredients and refrigerate for several days to let the flavors develop.",
+    "Serve in a collins glass over ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 236" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/message-in-a-bottle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/message-in-a-bottle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

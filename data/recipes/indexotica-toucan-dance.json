@@ -10,8 +10,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a collins glass."
+    "Flash blend or shake all the ingredients well with crushed ice until the cream of coconut is frothy.",
+    "Pour everything into a collins glass."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 248" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=_D6iDnjqlbY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/toucan-dance.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/toucan-dance.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

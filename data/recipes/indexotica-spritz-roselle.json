@@ -11,9 +11,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir everything except the Sparkling wine with ice until cold.",
-    "Strain into a wine glass over ice.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a wine glass.",
+    "Stir everything else with ice until cold.",
+    "Strain into the glass and fill it with ice."
   ],
   "glass": "Wine",
   "servedOn": "Over ice cubes",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 189" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/spritz-roselle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/spritz-roselle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Cucumber.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Gently muddle the cucumber in a shaker.",
+    "Add everything else and shake with ice.",
+    "Double strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/rabble-rouser.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/rabble-rouser.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

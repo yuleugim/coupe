@@ -9,8 +9,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add all the ingredients to a highball glass with crushed ice.",
-    "Swizzle until the outside is frosty."
+    "Combine all the ingredients in a highball glass and fill it with crushed ice.",
+    "Swizzle until chilled, about 10 seconds.",
+    "Add more crushed ice if it needs filling."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 126" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/apres-ski-swizzle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/apres-ski-swizzle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -14,10 +14,12 @@
     { "name": "Brown Rum", "variant": "Santa Teresa 1796 Rum", "amount": 6, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 6, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Combine everything except the club soda in a pitcher.",
+    "Fill the pitcher three-quarters full with ice and stir until cold.",
+    "Strain into a punch bowl over one large block of ice.",
+    "Top with the club soda."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

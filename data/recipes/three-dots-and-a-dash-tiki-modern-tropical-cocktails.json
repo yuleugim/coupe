@@ -13,8 +13,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a lowball glass and fill it with crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 26" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/three-dots-and-a-dash.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/three-dots-and-a-dash.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

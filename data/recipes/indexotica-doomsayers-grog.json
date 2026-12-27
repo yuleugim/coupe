@@ -13,8 +13,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a snifter."
+    "Flash blend or shake all the ingredients with crushed ice.",
+    "Pour everything into a snifter and fill it with crushed ice."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 168" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Wq4li5M3FM8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/doomsayers-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/doomsayers-grog.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

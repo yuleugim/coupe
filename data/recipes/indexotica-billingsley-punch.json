@@ -9,10 +9,12 @@
     { "name": "Gin", "variant": "Tanqueray No. Ten", "amount": 6, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 8, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Muddle the sugar cubes with 4 oz of the club soda in a pitcher until the sugar breaks up. Add everything else except the remaining club soda.",
+    "Fill the pitcher three-quarters full with ice and stir until cold.",
+    "Strain into a punch bowl over one large block of ice.",
+    "Top with the remaining 4 oz of club soda."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

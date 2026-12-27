@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Sage.",
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Gently muddle the sage leaves in a shaker.",
+    "Add everything else and shake with ice.",
+    "Double strain into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 159" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/pink-flag.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/pink-flag.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

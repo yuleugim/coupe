@@ -10,8 +10,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Strain into a lowball glass and fill it with fresh crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 207" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/no-quarter.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/no-quarter.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

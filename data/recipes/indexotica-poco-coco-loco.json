@@ -10,7 +10,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a tiki mug."
   ],
   "glass": "Tiki",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=O4jJvMZZBi8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/poco-coco-loco.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/poco-coco-loco.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

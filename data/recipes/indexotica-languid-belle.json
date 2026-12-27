@@ -15,7 +15,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Flash blend everything except the Club soda with crushed ice.",
     "Pour into a pilsner glass.",
     "Top with the Club soda."
   ],
@@ -29,5 +29,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 202" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8CSun3cBjpk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/languid-belle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/languid-belle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

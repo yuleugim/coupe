@@ -11,9 +11,11 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
+    "Shake everything except the club soda without ice.",
+    "Add ice and shake again.",
     "Strain into a highball glass over ice.",
-    "Top with the Club soda."
+    "Top with the club soda.",
+    "Spoon some of the foam left in the shaker on top."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
@@ -24,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 211" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/jokers-wild.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/jokers-wild.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

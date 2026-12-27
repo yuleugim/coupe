@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Shake or flash blend all the ingredients with crushed ice.",
+    "Pour everything into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 273" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/mr-black-and-gold.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/mr-black-and-gold.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

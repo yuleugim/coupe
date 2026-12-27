@@ -8,8 +8,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over crushed ice."
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
+    "Pour everything into a highball glass and fill it with crushed ice."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 109" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=HNu12SLVALA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/baldwins-easy-sherry-colada.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/baldwins-easy-sherry-colada.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

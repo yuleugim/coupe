@@ -13,8 +13,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a goblet over crushed ice."
+    "Flash blend all the ingredients without ice.",
+    "Add 8 oz of crushed ice and flash blend again.",
+    "Pour everything into a goblet and top it with crushed ice.",
+    "If you leave out the egg white, just shake or flash blend everything once with 8 oz of crushed ice."
   ],
   "glass": "Goblet",
   "servedOn": "Over crushed ice",
@@ -26,5 +28,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/porch-light.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/porch-light.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -8,7 +8,10 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a julep cup over crushed ice."
+    "Put all the ingredients in a julep cup.",
+    "Half fill the cup with crushed ice. Churn it with a teaspoon for about 10 seconds, holding the cup by the rim so it can frost.",
+    "Add crushed ice until the cup is two-thirds full and stir until it is completely frosted.",
+    "Heap more crushed ice above the rim."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -16,5 +19,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 147" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mint-julep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mint-julep.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

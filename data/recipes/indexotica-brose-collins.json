@@ -9,9 +9,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass.",
-    "Top with the Club soda."
+    "Pour the club soda into a chilled collins glass.",
+    "Shake everything else with ice.",
+    "Double strain into the glass.",
+    "Top with a scoop of oat milk sorbet."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 275" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/brose-collins.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/brose-collins.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

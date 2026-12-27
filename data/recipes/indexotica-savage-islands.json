@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Beer with ice.",
-    "Strain into a pilsner glass over ice.",
-    "Top with the Beer."
+    "Pour the beer into a pilsner glass.",
+    "Shake everything else briefly with ice.",
+    "Strain into the glass and fill it with ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over ice cubes",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 187" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/savage-islands.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/savage-islands.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -13,10 +13,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Strawberry.",
-    "Shake everything except the Dry apple cider with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Dry apple cider."
+    "Gently muddle the strawberry in a shaker.",
+    "Add everything else except the cider and shake with ice.",
+    "Double strain into a collins glass over ice.",
+    "Top with the cider."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -28,5 +28,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/left-a-woman-waiting.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/left-a-woman-waiting.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

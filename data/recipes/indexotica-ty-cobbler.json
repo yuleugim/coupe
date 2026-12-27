@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Cocktail cherry.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the cherries and sugar in a shaker.",
+    "Add everything else and shake without ice.",
+    "Pour everything into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 189" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/ty-cobbler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/ty-cobbler.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

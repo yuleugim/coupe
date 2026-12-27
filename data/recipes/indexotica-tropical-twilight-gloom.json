@@ -11,9 +11,10 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Pineapple drinking vinegar to a collins glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Pineapple drinking vinegar."
+    "Gently roll the mint leaves. Muddle them with the pineapple and drinking vinegar in a collins glass.",
+    "Add everything else and 1 cup of crushed ice.",
+    "Swizzle hard, adding more crushed ice as needed, until the outside is frosty.",
+    "Top with more crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 202" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-twilight-gloom.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-twilight-gloom.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

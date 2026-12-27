@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Overproof Rum with ice.",
-    "Strain into a tiki mug over crushed ice.",
-    "Float the Overproof Rum on top."
+    "Shake everything except the overproof rum with crushed ice.",
+    "Pour everything into a tiki mug and fill it with crushed ice.",
+    "Float the overproof rum on top."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 197" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-forgotten-headhunter.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-forgotten-headhunter.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

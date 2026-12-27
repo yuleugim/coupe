@@ -11,11 +11,12 @@
     { "name": "Champagne", "amount": 2, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 12, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Muddle the Orange and Raspberry.",
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Muddle the raspberries with the sugar and orange twists in a pitcher.",
+    "Add everything else except the champagne, fill the pitcher with ice, and stir until cold.",
+    "Pour the champagne into a punch bowl, then strain in the punch.",
+    "Add one large block of ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

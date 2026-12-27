@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass.",
-    "Top with the Club soda."
+    "Pour the club soda into a collins glass.",
+    "Shake everything else briefly with ice, for about 5 seconds.",
+    "Double strain into the glass."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 277" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/sleepy-gary-fizz.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/sleepy-gary-fizz.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

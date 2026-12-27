@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
+    "Shake everything except the club soda with ice until chilled, about 10 seconds.",
     "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Top with the club soda."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 92" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rCAnw7qUz7U" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/improved-bajan-rum-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/improved-bajan-rum-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

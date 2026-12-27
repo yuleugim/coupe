@@ -12,10 +12,12 @@
     { "name": "Barbados Rum", "variant": "Plantation Barbados 5 Year", "amount": 3, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Combine everything except the club soda in a pitcher.",
+    "Fill the pitcher three-quarters full with ice and stir until cold.",
+    "Strain into a small punch bowl over ice.",
+    "Top with the club soda."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

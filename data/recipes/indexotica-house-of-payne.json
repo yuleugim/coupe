@@ -8,9 +8,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Muddle the Raspberry.",
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over one large ice cube."
+    "Gently muddle the raspberries in a mixing glass.",
+    "Add everything else and stir with ice until cold.",
+    "Double strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 258" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/house-of-payne.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/house-of-payne.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

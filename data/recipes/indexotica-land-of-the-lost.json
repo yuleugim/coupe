@@ -11,8 +11,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a hurricane glass."
+    "Flash blend all the ingredients with ice for 8 to 10 seconds.",
+    "Pour into a hurricane glass over crushed ice."
   ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 87" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/land-of-the-lost.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/land-of-the-lost.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

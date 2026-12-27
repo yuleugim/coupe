@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Shake all the ingredients hard with a handful of ice.",
+    "Pour everything into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 120" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ce8IHqiUVHU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/s-o-s-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/s-o-s-mai-tai.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

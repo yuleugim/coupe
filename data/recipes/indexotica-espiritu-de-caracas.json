@@ -11,7 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Quarter the cucumber and muddle it in a shaker.",
+    "Add everything else and shake hard with ice.",
     "Strain into a highball glass over ice."
   ],
   "glass": "Highball",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 228" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/espiritu-de-caracas.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/espiritu-de-caracas.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

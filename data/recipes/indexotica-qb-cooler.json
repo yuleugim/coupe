@@ -14,7 +14,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Flash blend everything except the Club soda with crushed ice.",
     "Pour into a collins glass.",
     "Top with the Club soda."
   ],
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aAsPsEtxqLQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/qb-cooler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/qb-cooler.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

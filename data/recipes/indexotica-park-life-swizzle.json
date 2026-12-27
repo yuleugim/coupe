@@ -10,9 +10,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Angostura aromatic bitters to a pilsner glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Angostura aromatic bitters."
+    "Shake everything except the bitters without ice.",
+    "Pour into a pilsner glass over crushed ice.",
+    "Top with the bitters."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 251" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/park-life-swizzle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/park-life-swizzle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

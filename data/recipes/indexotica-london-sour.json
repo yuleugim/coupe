@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Orange.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the orange in a shaker to release its oils and juice.",
+    "Add everything else and shake with ice until chilled, about 10 seconds.",
+    "Fine strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 87" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/london-sour.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/london-sour.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

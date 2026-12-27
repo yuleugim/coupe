@@ -10,8 +10,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over crushed ice."
+    "Shake all the ingredients hard with ice for about 30 seconds.",
+    "Pour everything into a highball glass."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 129" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/a-coy-decoy.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/a-coy-decoy.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

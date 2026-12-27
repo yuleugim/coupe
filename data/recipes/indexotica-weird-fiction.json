@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Orange.",
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Gently muddle the orange in a shaker.",
+    "Add everything else and shake briefly with ice, for about 5 seconds.",
+    "Strain into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 191" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/weird-fiction.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/weird-fiction.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

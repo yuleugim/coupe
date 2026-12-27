@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
+    "Shake everything except the club soda briefly with 3 ice cubes.",
     "Strain into a highball glass over ice.",
-    "Top with the Club soda."
+    "Top with the club soda."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 143" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/gin-rickey.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/gin-rickey.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -17,8 +17,9 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a snifter."
+    "Flash blend everything except the overproof rum with crushed ice.",
+    "Pour into a snifter.",
+    "Float the overproof rum on top."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -28,5 +29,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 318" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/puka-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/puka-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,9 +11,11 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Grapefruit soda with ice.",
-    "Strain into a highball glass over ice.",
-    "Top with the Grapefruit soda."
+    "Rim a highball glass with kosher salt.",
+    "Squeeze half a lime into a shaker and drop it in.",
+    "Add everything else except the grapefruit soda and shake briefly with 3 ice cubes.",
+    "Strain into the glass over ice.",
+    "Top with the grapefruit soda."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 148" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/paloma.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/paloma.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

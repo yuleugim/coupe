@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Manzanilla sherry with ice.",
-    "Strain into a collins glass over crushed ice.",
-    "Float the Manzanilla sherry on top."
+    "Shake everything except the manzanilla sherry with crushed ice.",
+    "Pour everything into a collins glass and fill it with crushed ice.",
+    "Float the manzanilla sherry on top."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 175" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/alcatraz-island.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/alcatraz-island.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

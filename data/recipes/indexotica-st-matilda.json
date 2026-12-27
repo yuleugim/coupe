@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Muddle the pear in a shaker.",
+    "Add everything else and shake with ice.",
+    "Double strain into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 188" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/st-matilda.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/st-matilda.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

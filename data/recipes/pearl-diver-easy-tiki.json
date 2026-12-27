@@ -12,8 +12,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with a few small pieces of ice until they melt.",
+    "Pour into a tiki mug and top it with crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 71" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/pearl-diver.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/pearl-diver.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

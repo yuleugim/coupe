@@ -10,10 +10,10 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Muddle the Mint.",
-    "Add everything except the Angostura aromatic bitters and Peychauds Bitters to a pilsner glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Angostura aromatic bitters and Peychauds Bitters."
+    "Gently muddle the mint in a shaker.",
+    "Add everything else except the bitters and shake without ice.",
+    "Pour into a pilsner glass, fill it with crushed ice, and swizzle until cold.",
+    "Add the bitters and swizzle them into the top of the drink."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 250" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/hyde-park-swizzle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/hyde-park-swizzle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

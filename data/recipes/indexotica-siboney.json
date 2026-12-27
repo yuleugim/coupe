@@ -10,7 +10,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
     "Strain into a coupe."
   ],
   "glass": "Coupe",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 84" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/siboney.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/siboney.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

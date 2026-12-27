@@ -12,8 +12,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a pilsner glass over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a pilsner glass and fill it with crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 267" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/copperheads-fang.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/copperheads-fang.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

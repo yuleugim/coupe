@@ -12,8 +12,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a pilsner glass."
+    "Flash blend all the ingredients with 4 oz of crushed ice for 5 seconds.",
+    "Pour everything into a pilsner glass and top it with crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dons-beach-planter.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dons-beach-planter.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,8 +11,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add all the ingredients to a highball glass with crushed ice.",
-    "Swizzle until the outside is frosty."
+    "Combine all the ingredients in a highball glass and fill it most of the way with crushed ice.",
+    "Swizzle hard.",
+    "Top with more crushed ice."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 194" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/jamaican-spiced-swizzle-3.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/jamaican-spiced-swizzle-3.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

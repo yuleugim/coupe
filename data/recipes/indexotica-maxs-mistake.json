@@ -10,7 +10,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Fentimans victorian lemonade with crushed ice for a few seconds.",
+    "Flash blend everything except the Fentimans victorian lemonade with crushed ice.",
     "Pour into a snifter.",
     "Top with the Fentimans victorian lemonade."
   ],
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 115" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/maxs-mistake.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/maxs-mistake.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

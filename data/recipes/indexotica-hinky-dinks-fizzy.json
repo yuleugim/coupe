@@ -11,7 +11,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Sparkling wine with crushed ice for a few seconds.",
+    "Flash blend everything except the Sparkling wine with crushed ice.",
     "Pour into a snifter.",
     "Top with the Sparkling wine."
   ],
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 97" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/hinky-dinks-fizzy.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/hinky-dinks-fizzy.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

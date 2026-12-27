@@ -9,7 +9,8 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
+    "Pour everything into a lowball glass.",
+    "Float a spent lemon half on top, holding a sugar cube soaked in 151-proof rum, and carefully light it."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
@@ -19,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/pahoehoe.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/pahoehoe.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

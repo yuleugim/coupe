@@ -13,8 +13,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Shake or flash blend all the ingredients with crushed ice.",
+    "Pour everything into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 269" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=7mSk2E_LBlo&t=207s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/the-martinique-lighthouse.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/the-martinique-lighthouse.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

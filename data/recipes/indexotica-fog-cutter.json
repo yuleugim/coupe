@@ -11,8 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with 1 cup of crushed ice for 5 seconds.",
+    "Pour everything into a tiki mug and top it with another cup of crushed ice.",
+    "Express an orange peel over the drink."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -25,5 +26,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 79" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=XEPtHqQ5DzE&t=357s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/fog-cutter.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/fog-cutter.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

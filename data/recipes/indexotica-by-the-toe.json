@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Angostura aromatic bitters with ice.",
-    "Strain into a collins glass over crushed ice.",
-    "Float the Angostura aromatic bitters on top."
+    "Shake or flash blend everything except the bitters with crushed ice.",
+    "Pour everything into a collins glass and fill it with crushed ice.",
+    "Top with the bitters."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 269" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/by-the-toe.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/by-the-toe.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,7 +10,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Flash blend everything except the Club soda with crushed ice.",
     "Pour into a tiki mug.",
     "Top with the Club soda."
   ],
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 144" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/falinum.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/falinum.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

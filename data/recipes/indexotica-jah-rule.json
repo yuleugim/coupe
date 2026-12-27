@@ -9,7 +9,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
     "Strain into a tiki mug over crushed ice."
   ],
   "glass": "Tiki",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 146" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jah-rule.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jah-rule.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

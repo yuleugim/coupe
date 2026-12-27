@@ -10,7 +10,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
     "Strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 133" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ve0A397FfA0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/kentucky-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/kentucky-mai-tai.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

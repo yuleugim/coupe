@@ -10,8 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Shake everything except the dark rum with a few pieces of crushed ice until they melt.",
+    "Pour into a lowball glass and add the dark rum.",
+    "Top with crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -26,5 +27,6 @@
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=H8FytOh2ZJs" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Fzn1nH1W1Ys" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/breakfast-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/breakfast-mai-tai.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

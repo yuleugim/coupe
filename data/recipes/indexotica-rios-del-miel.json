@@ -17,7 +17,12 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a punch bowl or cups over ice."
+    "Peel the lemons, then juice them and set the juice aside.",
+    "Muddle the lemon peels, pineapple, spices and sugar in a large bowl.",
+    "Stir in the hot green tea, then add the boiling water and cover right away.",
+    "Let it sit overnight, then strain out the solids.",
+    "Add the cachaça, pisco, falernum, yuzu liqueur and lemon juice.",
+    "Stir, then pour into a punch bowl over one large block of ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
@@ -26,5 +31,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 154" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/rios-del-miel.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/rios-del-miel.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

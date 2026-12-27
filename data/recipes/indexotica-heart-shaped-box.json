@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Strawberry.",
-    "Shake all the ingredients with ice.",
+    "Gently muddle the strawberry in a shaker.",
+    "Add everything else and shake briefly with ice.",
     "Strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 211" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/heart-shaped-box.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/heart-shaped-box.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

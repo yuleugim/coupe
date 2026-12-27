@@ -10,8 +10,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a flute."
+    "Pour the sake into a chilled flute.",
+    "Stir everything else with ice until cold.",
+    "Double strain into the glass."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 191" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/water-tiger.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/water-tiger.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

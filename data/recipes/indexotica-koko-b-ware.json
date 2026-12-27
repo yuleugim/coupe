@@ -12,7 +12,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients briefly with 3 ice cubes.",
     "Strain into a tiki mug over crushed ice."
   ],
   "glass": "Tiki",
@@ -26,5 +26,6 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 173" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jFyOlO9XJms&t=37s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/koko-b-ware.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/koko-b-ware.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -15,10 +15,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Strawberry and Cucumber.",
-    "Shake everything except the Club soda with ice.",
+    "Muddle the strawberry and cucumber in a shaker.",
+    "Add everything else except the club soda and shake briefly with ice.",
     "Strain into a highball glass over ice.",
-    "Top with the Club soda."
+    "Top with the club soda."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
@@ -29,5 +29,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 158" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/overhead-smash.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/overhead-smash.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

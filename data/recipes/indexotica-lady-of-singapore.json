@@ -10,7 +10,7 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
+    "Blend all the ingredients with 4 oz of crushed ice.",
     "Pour into a tiki mug."
   ],
   "glass": "Tiki",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/lady-of-singapore.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/lady-of-singapore.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

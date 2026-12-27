@@ -12,8 +12,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a goblet over crushed ice."
+    "Shake all the ingredients briefly with ice, for about 5 seconds.",
+    "Strain into a goblet and fill it with crushed ice."
   ],
   "glass": "Goblet",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 219" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/golden-fang.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/golden-fang.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

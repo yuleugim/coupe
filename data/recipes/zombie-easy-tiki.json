@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
+    "Pour everything into a collins glass and add more ice if it needs filling."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 62" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/zombie.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/zombie.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

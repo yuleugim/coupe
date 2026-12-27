@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 179" },
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=TMFi0sm5LVY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/jade-idol.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/jade-idol.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -7,8 +7,9 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine everything except the Grapefruit soda in a collins glass over ice.",
-    "Top with the Grapefruit soda."
+    "Combine the rum and Campari in a collins glass and fill it with ice.",
+    "Top with the grapefruit soda and stir once.",
+    "Sprinkle a pinch of salt on top."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -20,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kingston-americano.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kingston-americano.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

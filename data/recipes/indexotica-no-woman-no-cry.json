@@ -12,7 +12,9 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a punch bowl or cups over ice."
+    "Stir all the ingredients together in a container.",
+    "Cover and refrigerate for at least 4 hours, or overnight.",
+    "Stir again, then pour into a punch bowl over one large block of ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 157" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/no-woman-no-cry.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/no-woman-no-cry.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -13,7 +13,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda and Dark Rum with crushed ice for a few seconds.",
+    "Flash blend everything except the Club soda and Dark Rum with crushed ice.",
     "Pour into a collins glass.",
     "Top with the Club soda.",
     "Float the Dark Rum on top."
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 239" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/16_Restoration - Ray Buhen and the Tiki-Ti/rays-mystique.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/16_Restoration - Ray Buhen and the Tiki-Ti/rays-mystique.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

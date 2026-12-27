@@ -8,7 +8,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients briefly with ice, for about 5 seconds.",
     "Strain into a tiki mug over crushed ice."
   ],
   "glass": "Tiki",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 118" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/coco-no-coco.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/coco-no-coco.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

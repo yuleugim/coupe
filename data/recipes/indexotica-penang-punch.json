@@ -14,7 +14,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a hurricane glass."
   ],
   "glass": "Hurricane",
@@ -29,5 +29,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=270omsGw3zg&t=281s" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=_Mn0Uwp3prc&t=706s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/penang-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/penang-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,10 +11,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Raspberry.",
-    "Shake everything except the Beer with ice.",
-    "Strain into a pilsner glass over crushed ice.",
-    "Top with the Beer."
+    "Gently muddle the raspberries in a shaker.",
+    "Add everything else except the beer and shake briefly with 3 ice cubes.",
+    "Double strain into a pilsner glass over crushed ice.",
+    "Pour in the beer."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 184" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/la-valentina.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/la-valentina.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

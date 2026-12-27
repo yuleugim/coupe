@@ -12,7 +12,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a pilsner glass."
   ],
   "glass": "Pilsner",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 40" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=kJPO1zCgwdo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/port-au-prince.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/port-au-prince.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

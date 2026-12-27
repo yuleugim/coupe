@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Cucumber.",
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Gently muddle the cucumber in a shaker.",
+    "Add everything else and shake with ice.",
+    "Double strain into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 253" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/game-loves-game.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/game-loves-game.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

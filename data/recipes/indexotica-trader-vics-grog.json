@@ -9,7 +9,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice for about 5 seconds.",
     "Strain into a pilsner glass over crushed ice."
   ],
   "glass": "Pilsner",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 74" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-grog.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

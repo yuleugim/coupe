@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a tiki mug."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DLjXocLodV0&t=107s" },
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=wmMjJFvb_pU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/nui-nui.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/nui-nui.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

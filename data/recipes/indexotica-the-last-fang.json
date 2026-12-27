@@ -10,9 +10,9 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
-    "Pour into a snifter.",
-    "Top with the Club soda."
+    "Flash blend or shake everything except the club soda with crushed ice.",
+    "Pour everything into a snifter and fill it with crushed ice.",
+    "Top with the club soda."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 194" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-last-fang.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-last-fang.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with ½ cup of crushed ice for 5 seconds.",
+    "Pour everything into a tiki mug and fill it with crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 61" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=rQ8rOp_wS-s&t=114s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/donga-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/donga-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

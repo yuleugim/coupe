@@ -8,12 +8,13 @@
     { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz", "note": "Floated on top" },
     { "name": "Angostura aromatic bitters", "variant": "Whiskey Barrel-Aged Bitters", "amount": 4, "unit": "dash", "note": "To top" }
   ],
-  "method": "Swizzle",
+  "method": "Build",
   "steps": [
-    "Add everything except the Jamaican Rum and Whiskey Barrel-Aged Bitters to a julep cup with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Whiskey Barrel-Aged Bitters.",
-    "Float the Jamaican Rum on top."
+    "Put everything except the Jamaican rum and bitters in a julep cup.",
+    "Half fill the cup with crushed ice. Churn it with a teaspoon for about 10 seconds, holding the cup by the rim so it can frost.",
+    "Add crushed ice until the cup is two-thirds full and stir until it is completely frosted.",
+    "Heap more crushed ice above the rim.",
+    "Float the Jamaican rum on top, then add the bitters."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 242" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/double-barrel-julep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/double-barrel-julep.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Ginger.",
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the ginger in a shaker.",
+    "Add everything else and shake with crushed ice.",
+    "Double strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 194" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/caribbean-goddess.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/caribbean-goddess.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

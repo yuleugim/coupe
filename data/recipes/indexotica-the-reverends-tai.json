@@ -10,7 +10,8 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Strain into a lowball glass and fill it with crushed ice.",
+    "Sink the spent lime shell into the drink."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 215" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/the-reverends-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/the-reverends-tai.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

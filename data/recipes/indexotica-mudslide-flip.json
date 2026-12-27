@@ -10,7 +10,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients briefly with 3 ice cubes.",
     "Strain into a pilsner glass over crushed ice."
   ],
   "glass": "Pilsner",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 147" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mudslide-flip.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mudslide-flip.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

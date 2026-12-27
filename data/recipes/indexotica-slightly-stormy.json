@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Tonic with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Tonic."
+    "Pour the tonic into a collins glass.",
+    "Shake everything else briefly with ice, for about 5 seconds.",
+    "Strain into the glass and fill it with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 189" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/slightly-stormy.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/slightly-stormy.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

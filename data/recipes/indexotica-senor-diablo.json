@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Ginger beer with ice.",
-    "Strain into a collins glass over crushed ice.",
-    "Top with the Ginger beer."
+    "Shake everything except the ginger beer with crushed ice.",
+    "Pour the ginger beer into a collins glass, then pour in everything from the shaker.",
+    "Top with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 269" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/senor-diablo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/senor-diablo.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

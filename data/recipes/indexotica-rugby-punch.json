@@ -10,11 +10,12 @@
     { "name": "Blended Scotch Whisky", "variant": "Famous Grouse", "amount": 6, "unit": "oz", "note": "Infused with coconut green tea" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Muddle the Lemon.",
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Muddle the sugar cubes and lemon twists with the club soda in a pitcher until the sugar breaks up. Add everything else except the champagne.",
+    "Fill the pitcher three-quarters full with ice and stir until cold.",
+    "Strain into a punch bowl over one large block of ice.",
+    "Top with the champagne."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

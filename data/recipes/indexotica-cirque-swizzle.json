@@ -11,9 +11,10 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Crème de Violette to a pilsner glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Crème de Violette."
+    "Shake all the ingredients without ice, keeping back the crème de violette for the top.",
+    "Pour into a pilsner glass over crushed ice.",
+    "Swizzle until cold.",
+    "Top with a thin layer of the crème de violette."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 248" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/cirque-swizzle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/cirque-swizzle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

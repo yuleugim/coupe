@@ -8,9 +8,10 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Dark Rum to a julep cup with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Dark Rum."
+    "Rub the mint around the inside of a julep cup and discard it.",
+    "Fill the cup with crushed ice and add the bourbon and syrup.",
+    "Swizzle briefly, then top with more crushed ice.",
+    "Pour the dark rum over the top."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 243" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/just-another-julep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/just-another-julep.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

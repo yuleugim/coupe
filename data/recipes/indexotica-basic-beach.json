@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a hurricane glass over crushed ice."
+    "Shake all the ingredients hard with ice.",
+    "Double strain into a hurricane glass.",
+    "Fill it with crushed ice and swizzle."
   ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 260" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/basic-beach.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/basic-beach.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

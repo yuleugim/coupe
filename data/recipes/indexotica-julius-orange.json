@@ -10,7 +10,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients briefly with 3 ice cubes.",
     "Strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 172" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=q5QPWvgKMyw" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/julius-orange.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/julius-orange.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

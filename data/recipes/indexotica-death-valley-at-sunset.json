@@ -11,12 +11,13 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Double strain into a chilled coupe rimmed with chile salt."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 46" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/death-valley-at-sunset.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/death-valley-at-sunset.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

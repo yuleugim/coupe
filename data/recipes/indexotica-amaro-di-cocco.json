@@ -10,8 +10,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with 1 cup of crushed ice for about 5 seconds.",
+    "Pour everything into a tiki mug."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jczq-fE4foM&t=410s" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=6ZKh6FYMHlo&t=154s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/amaro-di-cocco.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/amaro-di-cocco.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,8 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Line a collins glass with a banana leaf and half fill it with crushed ice.",
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into the glass and fill it with more crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 212" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/theres-always-money-in-the-banana-stand.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/theres-always-money-in-the-banana-stand.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

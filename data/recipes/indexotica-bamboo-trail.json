@@ -10,8 +10,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a collins glass."
+    "Flash blend all the ingredients with crushed ice for 10 seconds.",
+    "Pour into a chilled collins glass."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 130" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/bamboo-trail.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/07_Frozen and Blended/bamboo-trail.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

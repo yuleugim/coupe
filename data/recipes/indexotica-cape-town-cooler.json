@@ -12,8 +12,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a snifter over crushed ice."
+    "Shake all the ingredients with cracked or crushed ice.",
+    "Pour everything into a snifter."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 23" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/cape-town-cooler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/cape-town-cooler.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

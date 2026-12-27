@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Rose water with ice.",
-    "Strain into a coupe.",
-    "Top with the Rose water."
+    "Shake everything except the rose water with ice.",
+    "Double strain into a coupe.",
+    "Top with the rose water."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 246" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/16_Flips and Fizzes/pearls-before-swine.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/16_Flips and Fizzes/pearls-before-swine.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

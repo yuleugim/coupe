@@ -11,10 +11,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Blackberries.",
-    "Shake everything except the Peychauds Bitters with ice.",
-    "Strain into a pilsner glass over crushed ice.",
-    "Top with the Peychauds Bitters."
+    "Gently muddle the blackberries in a pilsner glass and fill it with crushed ice.",
+    "Shake everything else except the Peychaud's bitters with a few pieces of crushed ice, just until combined.",
+    "Strain into the glass.",
+    "Finish with a thin layer of the Peychaud's bitters."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -27,5 +27,6 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 171" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=eCmkfjNTBBI" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/get-lucky.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/get-lucky.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

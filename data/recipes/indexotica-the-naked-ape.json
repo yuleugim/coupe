@@ -10,7 +10,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a tiki mug."
   ],
   "glass": "Tiki",
@@ -22,5 +22,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 134" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JVWFGI5W5ZE" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-naked-ape.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-naked-ape.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,7 +10,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
     "Strain into a tiki mug over crushed ice."
   ],
   "glass": "Tiki",
@@ -25,5 +25,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=uwb0r1Db8sg" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Bf8r7Q53_dU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/shaken-missionarys-downfall.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/shaken-missionarys-downfall.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

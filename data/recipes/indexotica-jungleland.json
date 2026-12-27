@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a pilsner glass over crushed ice."
+    "Shake all the ingredients with a few pieces of crushed ice, just until combined.",
+    "Pour everything into a pilsner glass and fill it with crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/jungleland.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/jungleland.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

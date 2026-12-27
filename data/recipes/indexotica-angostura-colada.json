@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a snifter over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a snifter and fill it with crushed ice."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-DnpmdGBmgs&t=293s" },
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=8khc6ujS9P4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/angostura-colada.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/angostura-colada.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

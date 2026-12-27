@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a tiki mug over crushed ice.",
-    "Top with the Club soda."
+    "Shake everything except the club soda with ice.",
+    "Pour everything into a tiki mug.",
+    "Add the club soda and fill it with crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 145" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/hms-glasgow-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/hms-glasgow-grog.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Jamaican Rum with ice.",
-    "Strain into a tiki mug over crushed ice.",
-    "Float the Jamaican Rum on top."
+    "Shake everything except the rum with crushed ice.",
+    "Pour everything into a tiki mug and fill it with crushed ice.",
+    "Float the rum on top."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 215" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/aztec-warrior.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/aztec-warrior.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,11 +10,12 @@
     { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 6, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Muddle the Orange.",
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Muddle the sugar cubes with the orange twists in a pitcher.",
+    "Add the club soda, lemon juice and pineapple juice and stir until the sugar dissolves.",
+    "Add the aquavit and vermouth, fill the pitcher three-quarters full with ice, and stir until cold.",
+    "Pour the champagne into a punch bowl over one large block of ice, then strain in the punch."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

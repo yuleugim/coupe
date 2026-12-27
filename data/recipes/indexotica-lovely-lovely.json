@@ -9,7 +9,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Dissolve the sugar in the lime and lemon juices.",
+    "Add everything else and flash blend with 1¼ oz of crushed ice.",
     "Pour into a snifter."
   ],
   "glass": "Snifter",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/lovely-lovely.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/lovely-lovely.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

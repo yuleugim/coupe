@@ -10,7 +10,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a pilsner glass."
   ],
   "glass": "Pilsner",
@@ -22,5 +22,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KzhfvJV7MV4" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=pIg-f3VqG7s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/permanent-holiday.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/permanent-holiday.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

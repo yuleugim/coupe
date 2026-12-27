@@ -9,7 +9,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients briefly with 3 ice cubes.",
     "Strain into a highball glass over crushed ice."
   ],
   "glass": "Highball",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 211" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/golden-gate.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/10_Brandy Shaken/golden-gate.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

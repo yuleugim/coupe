@@ -12,8 +12,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a lowball glass."
+    "Flash blend or shake all the ingredients with 1 cup of crushed ice.",
+    "Pour everything into a lowball glass and fill it with crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 202" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/salty-in-all-the-right-places.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/salty-in-all-the-right-places.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

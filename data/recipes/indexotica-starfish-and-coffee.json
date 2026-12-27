@@ -9,12 +9,12 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Tonic with ice.",
-    "Strain into a lowball glass over ice.",
-    "Top with the Tonic."
+    "Pour the tonic into a lowball glass over one large ice cube.",
+    "Shake everything else with ice.",
+    "Strain it slowly over the ice so it floats on the tonic."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
   "garnish": "None",
   "attributions": [
     { "role": "Created by", "name": "Tyson Buhler" },
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 190" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/starfish-and-coffee.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/starfish-and-coffee.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

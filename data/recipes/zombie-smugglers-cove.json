@@ -15,7 +15,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a collins glass."
   ],
   "glass": "Collins",
@@ -27,5 +27,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 268" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=vWoULgvPRv0&t=74s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/zombie.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/zombie.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

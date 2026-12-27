@@ -9,7 +9,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients briefly with 3 ice cubes.",
     "Strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 254" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/19_Aquavit/great-northern.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/19_Aquavit/great-northern.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

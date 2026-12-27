@@ -10,8 +10,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a hurricane glass."
+    "Flash blend all the ingredients with a little ice for 10 to 15 seconds.",
+    "Pour into a chilled hurricane glass over ice."
   ],
   "glass": "Hurricane",
   "servedOn": "Over ice cubes",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 58" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/flaneuse.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/flaneuse.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

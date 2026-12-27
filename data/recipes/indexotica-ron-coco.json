@@ -10,7 +10,10 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a highball glass over ice."
+    "Chill all the ingredients.",
+    "Combine them in a carbonation bottle and charge with CO₂.",
+    "Refrigerate for at least 20 minutes.",
+    "Pour into a highball glass over ice."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
@@ -22,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 187" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/ron-coco.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/ron-coco.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -13,8 +13,9 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a collins glass."
+    "Flash blend everything except the sherry with crushed ice.",
+    "Pour into a collins glass.",
+    "Float the sherry on top."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 275" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/fog-cutter.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/fog-cutter.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

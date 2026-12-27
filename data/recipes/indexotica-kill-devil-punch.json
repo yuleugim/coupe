@@ -9,11 +9,12 @@
     { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 6, "unit": "oz" },
     { "name": "Club soda", "variant": "Seltzer", "amount": 3, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Muddle the Raspberry.",
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Muddle the sugar cubes and raspberries with the club soda in a pitcher until the sugar breaks up. Add everything else except the champagne.",
+    "Fill the pitcher three-quarters full with ice and stir until cold.",
+    "Strain into a punch bowl over one large block of ice.",
+    "Top with the champagne."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

@@ -16,7 +16,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a collins glass."
   ],
   "glass": "Collins",
@@ -29,5 +29,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 265" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YkgV9Uy5t-g" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/donns-demon.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/donns-demon.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

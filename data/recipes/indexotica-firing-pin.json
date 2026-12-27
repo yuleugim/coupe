@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Campari with ice.",
-    "Strain into a pilsner glass over crushed ice.",
-    "Float the Campari on top."
+    "Shake everything except the Campari with a few pieces of crushed ice, just until combined.",
+    "Pour everything into a pilsner glass and fill it with crushed ice.",
+    "Float the Campari on top by pouring it slowly over the back of a spoon."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 215" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/firing-pin.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/firing-pin.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,7 +11,10 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a flute."
+    "Chill all the ingredients.",
+    "Combine them in a carbonation bottle and charge with CO₂.",
+    "Refrigerate for at least 20 minutes.",
+    "Pour into a chilled flute."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -23,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 187" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/repeater.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/repeater.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

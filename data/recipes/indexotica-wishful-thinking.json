@@ -10,8 +10,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with cracked ice until chilled, about 10 seconds.",
+    "Pour everything into a tiki mug and add more cracked ice if it needs filling."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 101" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/wishful-thinking.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/wishful-thinking.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

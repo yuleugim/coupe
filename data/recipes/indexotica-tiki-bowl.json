@@ -12,7 +12,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a punch bowl or cups."
   ],
   "glass": "Punch",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 68" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/tiki-bowl.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/tiki-bowl.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

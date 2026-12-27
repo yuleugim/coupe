@@ -10,8 +10,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add all the ingredients to a collins glass with crushed ice.",
-    "Swizzle until the outside is frosty."
+    "Combine all the ingredients in a collins glass and fill it most of the way with crushed ice.",
+    "Swizzle hard.",
+    "Top with more crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 215" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/passion-grove-swizzle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/passion-grove-swizzle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

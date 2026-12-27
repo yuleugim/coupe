@@ -8,7 +8,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a snifter."
   ],
   "glass": "Snifter",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=l96xzj9ojZM" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tiki-tiki-tiki-tiki-tiki-rum.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tiki-tiki-tiki-tiki-tiki-rum.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

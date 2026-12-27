@@ -10,9 +10,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Beer with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Beer."
+    "Rub a lemon wedge around half of the rim of a collins glass and roll it in kosher salt.",
+    "Pour the beer into the glass.",
+    "Shake everything else with ice.",
+    "Strain into the glass and fill it with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 191" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/windup-bird.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/windup-bird.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

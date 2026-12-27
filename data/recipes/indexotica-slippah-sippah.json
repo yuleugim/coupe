@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Dark Rum with ice.",
-    "Strain into a hurricane glass over crushed ice.",
-    "Float the Dark Rum on top."
+    "Shake or flash blend everything except the dark rum with crushed ice.",
+    "Pour everything into a hurricane glass and fill it with crushed ice.",
+    "Float the dark rum on top."
   ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/slippah-sippah.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/slippah-sippah.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

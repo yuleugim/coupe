@@ -17,8 +17,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a highball glass."
+    "Flash blend all the ingredients with 4 oz of crushed ice for about 5 seconds.",
+    "Pour everything into a highball glass."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -28,5 +28,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/zombie-1956.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/zombie-1956.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

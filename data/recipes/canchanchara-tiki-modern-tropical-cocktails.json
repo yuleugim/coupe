@@ -9,12 +9,15 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a lowball glass."
+    "Muddle the lemon with the honey in a lowball glass.",
+    "Add the rum and stir.",
+    "For a colder drink, add 3 to 4 ice cubes and stir until chilled."
   ],
   "glass": "Lowball",
   "servedOn": "Up, without ice",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 12" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/canchanchara.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/canchanchara.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

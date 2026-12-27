@@ -10,9 +10,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Rinse a lowball glass with the Pernod.",
-    "Shake everything except the Pernod with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Rinse a lowball glass with the pastis and discard it.",
+    "Muddle the mint with the syrup in a shaker.",
+    "Add everything else and shake with ice.",
+    "Strain into the glass and top with crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -20,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 64" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/good-fortune.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/good-fortune.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

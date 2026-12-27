@@ -11,11 +11,11 @@
     { "name": "Club soda", "variant": "Seltzer", "amount": 4, "unit": "oz" },
     { "name": "Salt", "amount": 1, "unit": "pinch" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Muddle the Cucumber and Makrut lime leaf.",
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups over ice."
+    "Muddle the sugar cubes, cucumber, makrut lime leaves and salt with the club soda in a pitcher until the sugar breaks up. Add everything else.",
+    "Fill the pitcher three-quarters full with ice and stir until cold.",
+    "Strain into a punch bowl over one large block of ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",

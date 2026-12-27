@@ -11,7 +11,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a lowball glass."
   ],
   "glass": "Lowball",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DOWzKPe4h78" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cool-headed-monkey-make-and-drink.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cool-headed-monkey-make-and-drink.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,12 +9,15 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a lowball glass over ice."
+    "Gently muddle the lime with the sugar in a lowball glass, pressing the flesh more than the skin.",
+    "Add the cachaça and 3 to 4 ice cubes.",
+    "Stir gently until the glass is chilled."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 10" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/caipirinha.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/caipirinha.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

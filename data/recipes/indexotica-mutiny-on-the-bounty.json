@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a tiki mug and fill it with crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 98" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/mutiny-on-the-bounty.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/mutiny-on-the-bounty.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

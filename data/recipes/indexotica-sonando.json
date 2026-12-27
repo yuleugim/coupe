@@ -11,8 +11,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a goblet over crushed ice."
+    "Shake or flash blend all the ingredients with crushed ice until frothy, about 7 seconds.",
+    "Pour everything into a goblet."
   ],
   "glass": "Goblet",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 275" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rIbEvkbG4lQ&t=264s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/sonando.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/sonando.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,10 +11,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Apple.",
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass.",
-    "Top with the Club soda."
+    "Pour the club soda into a chilled collins glass.",
+    "Gently muddle the apple in a shaker.",
+    "Add everything else and shake with ice.",
+    "Double strain into the glass."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",

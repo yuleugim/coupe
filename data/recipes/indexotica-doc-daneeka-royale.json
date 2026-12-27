@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Champagne with ice.",
-    "Strain into a coupe.",
-    "Top with the Champagne."
+    "Shake everything except the champagne with ice.",
+    "Double strain into a coupe.",
+    "Top with the champagne."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 222" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/doc-daneeka-royale.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/doc-daneeka-royale.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

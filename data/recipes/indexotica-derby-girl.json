@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Nectarine.",
-    "Shake all the ingredients with ice.",
+    "Muddle the nectarine in a shaker.",
+    "Add everything else and shake briefly with ice.",
     "Strain into a julep cup over crushed ice."
   ],
   "glass": "Julep",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 229" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/13_Fortified Wine Cocktails/derby-girl.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/13_Fortified Wine Cocktails/derby-girl.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

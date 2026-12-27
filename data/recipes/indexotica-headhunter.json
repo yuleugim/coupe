@@ -9,8 +9,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a tiki mug."
+    "Flash blend all the ingredients with a small scoop of crushed ice for 10 to 15 seconds.",
+    "Pour into a tiki mug and top it with crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 105" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/headhunter.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/headhunter.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

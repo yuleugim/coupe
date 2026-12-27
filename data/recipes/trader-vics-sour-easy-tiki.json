@@ -10,7 +10,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
     "Strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 86" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-sour.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-sour.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

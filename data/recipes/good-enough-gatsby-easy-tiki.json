@@ -12,7 +12,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice until chilled, about 10 seconds.",
     "Strain into a lowball glass over crushed ice."
   ],
   "glass": "Lowball",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 151" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/good-enough-gatsby.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/good-enough-gatsby.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

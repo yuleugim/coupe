@@ -12,8 +12,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a collins glass."
+    "Flash blend or shake all the ingredients with crushed ice.",
+    "Pour everything into a collins glass and fill it with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 168" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jfca83ZlXTA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/arkham-kula.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/arkham-kula.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

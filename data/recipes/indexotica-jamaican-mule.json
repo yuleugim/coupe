@@ -9,8 +9,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a pilsner glass over crushed ice."
+    "Shake all the ingredients with ½ cup of crushed ice for about 5 seconds.",
+    "Pour everything into a pilsner glass over crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 141" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jamaican-mule.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jamaican-mule.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

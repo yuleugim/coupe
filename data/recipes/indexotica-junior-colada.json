@@ -9,9 +9,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Coconut soda to a highball glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Coconut soda."
+    "Stir everything except the coconut soda together in a highball glass.",
+    "Add crushed ice and top with the coconut soda.",
+    "Stir until well combined."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 97" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/junior-colada.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/junior-colada.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

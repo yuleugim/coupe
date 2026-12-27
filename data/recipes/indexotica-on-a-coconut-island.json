@@ -9,8 +9,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a hurricane glass."
+    "Flash blend or shake all the ingredients with crushed ice.",
+    "Pour everything into a hurricane glass and fill it with crushed ice."
   ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 267" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/on-a-coconut-island.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/on-a-coconut-island.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

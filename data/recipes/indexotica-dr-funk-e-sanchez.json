@@ -11,7 +11,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake or flash blend all the ingredients with crushed ice.",
     "Strain into a pilsner glass over crushed ice."
   ],
   "glass": "Pilsner",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 268" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/dr-funk-e-sanchez.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/dr-funk-e-sanchez.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,9 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Pour the club soda into a collins glass.",
+    "Shake everything else briefly with ice.",
+    "Strain into the glass and fill it with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kinsale-cooler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kinsale-cooler.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

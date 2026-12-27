@@ -8,8 +8,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over ice."
+    "Shake all the ingredients with ice until chilled.",
+    "Pour into a collins glass over ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -23,5 +23,6 @@
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 119" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dXH6BOSGioE" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/rum-firewalker.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/rum-firewalker.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

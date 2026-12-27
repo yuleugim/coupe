@@ -12,8 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Shake all the ingredients without ice.",
+    "Add ice and shake again.",
+    "Double strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 148" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/pink-lady.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/pink-lady.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

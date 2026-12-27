@@ -9,8 +9,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a hurricane glass."
+    "Flash blend or shake all the ingredients with crushed ice.",
+    "Pour everything into a hurricane glass and fill it with crushed ice."
   ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 159" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Basq2yij6Lc&t=127s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bird-of-paradise.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bird-of-paradise.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

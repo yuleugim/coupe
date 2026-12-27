@@ -12,8 +12,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a tiki mug."
+    "Flash blend all the ingredients with 4 oz of crushed ice for 5 seconds.",
+    "Pour everything into a tiki mug over crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/kon-tiki-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/kon-tiki-mai-tai.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -9,7 +9,9 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a highball glass over crushed ice."
+    "Lightly muddle the mint in a highball glass.",
+    "Add the rum, lime juice, sugar and club soda and fill it with crushed ice.",
+    "Stir to combine."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 105" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/mojito-criollo-no-1.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/mojito-criollo-no-1.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

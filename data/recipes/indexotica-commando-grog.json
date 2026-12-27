@@ -12,8 +12,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a snifter."
+    "Flash blend or shake all the ingredients with crushed ice.",
+    "Pour everything into a snifter and fill it with crushed ice."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 166" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Idc1VjdF-Gs&t=102s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/commando-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/commando-grog.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

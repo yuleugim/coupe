@@ -14,7 +14,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Squeeze the lime wedge into a shaker and drop it in.",
+    "Add everything else and shake briefly with 3 ice cubes.",
     "Strain into a snifter over crushed ice."
   ],
   "glass": "Snifter",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 144" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mai-tai.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,8 +12,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a glass mug."
+    "Shake all the ingredients without ice.",
+    "Add ice and shake again.",
+    "Double strain into a glass mug."
   ],
   "glass": "Glass mug",
   "servedOn": "Up, without ice",
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 277" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/little-coconut.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/little-coconut.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

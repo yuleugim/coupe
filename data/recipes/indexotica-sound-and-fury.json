@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
+    "Rub a lime wedge around half of the rim of a collins glass and roll it in Aleppo salt.",
     "Shake all the ingredients with ice.",
-    "Strain into a collins glass over ice."
+    "Strain into the glass and fill it with ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 189" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/sound-and-fury.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/sound-and-fury.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

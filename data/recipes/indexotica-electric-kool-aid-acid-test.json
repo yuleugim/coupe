@@ -10,9 +10,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Blackberries.",
-    "Shake all the ingredients with ice.",
-    "Strain into a pilsner glass over crushed ice."
+    "Shake everything except the blackberries and maraschino briefly with 3 ice cubes.",
+    "Strain into a pilsner glass over crushed ice.",
+    "Empty the ice from the shaker and gently muddle the blackberries with the maraschino in it.",
+    "Pour them over the drink."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 252" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/18_Multiple Choice/electric-kool-aid-acid-test.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/18_Multiple Choice/electric-kool-aid-acid-test.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

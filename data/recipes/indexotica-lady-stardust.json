@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a flute.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a chilled flute.",
+    "Shake everything else with ice.",
+    "Double strain into the glass."
   ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/lady-stardust.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/lady-stardust.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

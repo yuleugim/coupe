@@ -8,9 +8,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Muddle the Raspberry.",
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over crushed ice."
+    "Shake the gin, lemon juice and ¾ oz of the simple syrup briefly with 3 ice cubes.",
+    "Strain into a highball glass over crushed ice.",
+    "Empty the shaker and gently muddle the raspberries in it with the other ½ oz of simple syrup.",
+    "Pour them over the drink."
   ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
@@ -20,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 160" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/ramble.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/ramble.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

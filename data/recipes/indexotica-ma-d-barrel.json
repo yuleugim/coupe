@@ -18,7 +18,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice for a few seconds.",
+    "Flash blend everything except the Club soda with crushed ice.",
     "Pour into a tiki mug.",
     "Top with the Club soda."
   ],
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=OIUOkzjyYGY&t=402s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ma-d-barrel.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ma-d-barrel.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

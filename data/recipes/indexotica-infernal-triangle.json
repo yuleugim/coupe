@@ -13,8 +13,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake everything except the bitters with ice.",
+    "Pour everything into a tiki mug lined with a banana leaf.",
+    "Top with crushed ice and float the bitters on top."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 110" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/infernal-triangle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/infernal-triangle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

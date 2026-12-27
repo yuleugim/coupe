@@ -10,8 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the mint and cucumber with the lime juice in a shaker.",
+    "Add everything else and shake with ice.",
+    "Strain into a chilled lowball glass lined with a cucumber strip, over crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -19,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 54" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/jade-merchant-no-2.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/jade-merchant-no-2.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

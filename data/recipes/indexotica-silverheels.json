@@ -11,9 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Dry apple cider with ice.",
-    "Strain into a pilsner glass over crushed ice.",
-    "Top with the Dry apple cider."
+    "Pour the cider into a pilsner glass.",
+    "Shake everything else with a few pieces of crushed ice, just until combined.",
+    "Pour it all into the glass and fill it with crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 189" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/silverheels.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/silverheels.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

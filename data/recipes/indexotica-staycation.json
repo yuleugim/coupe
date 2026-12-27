@@ -10,7 +10,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a collins glass."
   ],
   "glass": "Collins",
@@ -23,5 +23,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 115" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=p2xacBfTkTk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/staycation.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/staycation.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

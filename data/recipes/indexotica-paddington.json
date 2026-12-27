@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Rinse a coupe with the Absinthe.",
-    "Shake everything except the Absinthe with ice.",
-    "Strain into a coupe."
+    "Rinse a chilled coupe with the absinthe and discard it.",
+    "Shake everything else with ice.",
+    "Double strain into the coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "Punch", "url": "https://punchdrink.com/recipes/paddington/" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/paddington.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/paddington.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

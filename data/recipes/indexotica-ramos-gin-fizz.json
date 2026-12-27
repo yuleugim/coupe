@@ -13,9 +13,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a highball glass.",
-    "Top with the Club soda."
+    "Shake everything except the club soda without ice.",
+    "Fill the shaker with ice and shake until it is almost too cold to hold.",
+    "Double strain into a highball glass.",
+    "Let it rest for 30 seconds, then slowly top with the club soda."
   ],
   "glass": "Highball",
   "servedOn": "Up, without ice",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 150" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/ramos-gin-fizz.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/ramos-gin-fizz.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

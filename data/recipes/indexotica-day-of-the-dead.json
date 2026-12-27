@@ -16,9 +16,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a tiki mug over crushed ice.",
-    "Top with the Club soda."
+    "Shake everything except the club soda with crushed ice.",
+    "Pour everything into a tiki mug.",
+    "Top with the club soda, then fill it with crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -30,5 +30,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 257" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/day-of-the-dead.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/day-of-the-dead.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

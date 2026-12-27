@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake everything except the coconut water briefly with ice.",
+    "Strain into a tiki mug and fill it with crushed ice.",
+    "Top with the coconut water."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 244" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/escape-hatch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/escape-hatch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,8 +11,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
+    "Shake everything except the bitters with ice.",
+    "Strain into a collins glass over ice.",
+    "Top with crushed ice and float the bitters on top."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -20,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 112" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/abeille.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/06_Fiery, Savory, and Bitters/abeille.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

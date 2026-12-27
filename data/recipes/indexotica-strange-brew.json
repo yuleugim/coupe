@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Beer with ice.",
+    "Shake everything except the beer briefly with 3 ice cubes.",
     "Strain into a pilsner glass over crushed ice.",
-    "Top with the Beer."
+    "Top with the beer."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 160" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/strange-brew.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/strange-brew.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

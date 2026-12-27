@@ -7,8 +7,8 @@
     { "name": "Dry Vermouth", "variant": "Noilly Prat Extra Dry Vermouth", "amount": 1.5, "unit": "oz" }
   ],
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a cocktail glass."
+    "Combine all the ingredients in a container and freeze for 24 hours.",
+    "Strain out the solid oil and pour the drink into a chilled cocktail glass."
   ],
   "glass": "Cocktail",
   "servedOn": "Up, without ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 263" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/poniente.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/poniente.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

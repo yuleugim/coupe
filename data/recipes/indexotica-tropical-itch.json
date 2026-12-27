@@ -14,7 +14,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a highball glass."
   ],
   "glass": "Highball",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 39" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/tropical-itch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/tropical-itch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

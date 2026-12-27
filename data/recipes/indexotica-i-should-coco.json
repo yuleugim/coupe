@@ -9,9 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a snifter over crushed ice.",
-    "Top with the Sparkling wine."
+    "Shake everything except the sparkling wine with crushed ice.",
+    "Pour everything into a snifter and fill it with crushed ice.",
+    "Top with the sparkling wine."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 212" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/i-should-coco.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/i-should-coco.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -12,7 +12,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with crushed ice.",
     "Pour into a goblet."
   ],
   "glass": "Goblet",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 161" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/lost-navigator.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/lost-navigator.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

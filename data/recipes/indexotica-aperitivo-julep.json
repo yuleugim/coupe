@@ -5,10 +5,12 @@
     { "name": "Amaro CioCiaro", "sourceName": "CioCiaro", "amount": 0.75, "unit": "oz" },
     { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 2, "unit": "oz" }
   ],
-  "method": "Swizzle",
+  "method": "Build",
   "steps": [
-    "Add all the ingredients to a julep cup with crushed ice.",
-    "Swizzle until the outside is frosty."
+    "Put all the ingredients in a julep cup.",
+    "Half fill the cup with crushed ice. Churn it with a teaspoon for about 10 seconds, holding the cup by the rim so it can frost.",
+    "Add crushed ice until the cup is two-thirds full and stir until it is completely frosted.",
+    "Heap more crushed ice above the rim."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -19,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 242" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/aperitivo-julep.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/aperitivo-julep.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

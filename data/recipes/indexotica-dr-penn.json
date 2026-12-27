@@ -9,9 +9,8 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add everything except the Club soda to a collins glass with crushed ice.",
-    "Swizzle until the outside is frosty.",
-    "Top with the Club soda."
+    "Combine everything except the club soda in a collins glass with crushed ice and swizzle until mixed.",
+    "Add the club soda and top with more crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -22,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 147" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/dr-penn.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/dr-penn.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

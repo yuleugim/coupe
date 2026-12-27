@@ -10,9 +10,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Tonic with ice.",
-    "Strain into a tiki mug over crushed ice.",
-    "Top with the Tonic."
+    "Muddle the cardamom pods with the simple syrup in a shaker until fragrant.",
+    "Add the gin, pineapple juice and lime juice and shake with ice until chilled, about 10 seconds.",
+    "Fine strain into a tiki mug over crushed ice.",
+    "Top with the tonic and stir gently."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 121" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/gunga-din.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/gunga-din.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

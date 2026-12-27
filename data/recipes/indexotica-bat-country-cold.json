@@ -11,7 +11,8 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a collins glass over crushed ice."
+    "Combine everything except the cold brew in a collins glass and fill it with crushed ice.",
+    "Float the cold brew on top by pouring it slowly over the back of a spoon."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 273" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bat-country-cold.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Rich & Comforting (Flip)/bat-country-cold.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

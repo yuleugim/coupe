@@ -9,7 +9,7 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice for a few seconds.",
+    "Flash blend all the ingredients with ice for 5 seconds.",
     "Pour into a pilsner glass."
   ],
   "glass": "Pilsner",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dr-wong.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dr-wong.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

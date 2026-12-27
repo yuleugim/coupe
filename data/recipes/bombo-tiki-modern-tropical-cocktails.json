@@ -8,7 +8,8 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a lowball glass over one large ice cube."
+    "Combine the syrup and rum in a chilled lowball glass.",
+    "Add one large ice cube and stir until chilled."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -16,5 +17,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 9" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/bombo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/01_Foundational Cocktails/bombo.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,8 +11,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a collins glass over ice."
+    "Rim half of a collins glass with the salt and add 2 ice cubes.",
+    "Stir everything else with ice until cold.",
+    "Strain into the glass."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 192" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/hot-lips.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/hot-lips.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

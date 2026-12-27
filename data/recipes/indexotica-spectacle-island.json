@@ -10,8 +10,9 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add all the ingredients to a tiki mug with crushed ice.",
-    "Swizzle until the outside is frosty."
+    "Combine all the ingredients in a tiki mug and fill it with crushed ice.",
+    "Swizzle.",
+    "Top with more crushed ice."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 123" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/spectacle-island.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/spectacle-island.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

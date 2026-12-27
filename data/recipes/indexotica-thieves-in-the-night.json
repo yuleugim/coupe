@@ -8,8 +8,10 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a julep cup over crushed ice."
+    "Put all the ingredients in a julep cup.",
+    "Half fill the cup with crushed ice. Churn it with a teaspoon for about 10 seconds, holding the cup by the rim so it can frost.",
+    "Add crushed ice until the cup is two-thirds full and stir until it is completely frosted.",
+    "Heap more crushed ice above the rim."
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 243" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/thieves-in-the-night.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/thieves-in-the-night.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
