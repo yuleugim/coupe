@@ -11,15 +11,19 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Double strain into a chilled coupe.",
+    "Float the lime wheel in the center and put the raspberry on it."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Lime wheel with a raspberry on top",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 121" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 121" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/dwp29ta1r0h7ppjyo28q3wsw4/center-of-the-galaxy" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/center-of-the-galaxy.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/center-of-the-galaxy.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

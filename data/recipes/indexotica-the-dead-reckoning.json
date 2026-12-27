@@ -12,18 +12,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a collins glass.",
-    "Top with the Club soda."
+    "Pour the club soda into a collins glass.",
+    "Flash blend the remaining ingredients with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Strain into the glass and fill with cracked ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "2 pineapple fronds, mint sprig, and lemon spiral",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 142" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 142" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/4lxvisv4dor21k32hzlsfeqkc/the-dead-reckoning" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-dead-reckoning.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-dead-reckoning.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -10,16 +10,18 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a hurricane glass."
   ],
-  "glass": "Tiki",
+  "glass": "Hurricane",
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple fronds and lemon slice",
   "attributions": [
     { "role": "Bar", "name": "Trader Sam's Enchanted Tiki Bar", "location": "Anaheim, CA" }
   ],
   "references": [
     { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=fmi1_13KjmI" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/notes-of-adventure.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/notes-of-adventure.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

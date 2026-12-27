@@ -1,7 +1,7 @@
 {
   "name": "Boo Loo",
   "ingredients": [
-    { "name": "Pineapple", "amount": 6, "unit": "oz", "note": "Chunked" },
+    { "name": "Pineapple", "amount": 8, "unit": "whole", "note": "1-inch chunks" },
     { "name": "Honey Syrup", "amount": 1.25, "unit": "oz", "note": "50 brix" },
     { "name": "Lime juice", "amount": 1.5, "unit": "oz" },
     { "name": "Pineapple juice", "amount": 2.5, "unit": "oz" },
@@ -13,18 +13,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a tiki mug.",
-    "Top with the Club soda."
+    "Flash blend all the ingredients with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a hollowed-out pineapple or a tiki mug."
   ],
   "glass": "Tiki",
+  "servings": 2,
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple lid",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 249" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 249" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6kkclozapmajhx01eqx1k6fe9/boo-loo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/boo-loo.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/boo-loo.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

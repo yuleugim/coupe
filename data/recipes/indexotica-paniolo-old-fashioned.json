@@ -12,11 +12,14 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
+  "garnish": "Orange peel (expressed)",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 203" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 203" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/9fyczfgg81qxpsbuires13tn7/paniolo-oldfashioned" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/paniolo-old-fashioned.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/paniolo-old-fashioned.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

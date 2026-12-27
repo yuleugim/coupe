@@ -8,7 +8,7 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
+    "Shake all the ingredients with ice for 8 to 10 seconds.",
     "Strain into a coupe."
   ],
   "glass": "Coupe",
@@ -17,5 +17,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=qKgCw8f50BQ&t=56s" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=Uts74uHEVqk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/the-oriental.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/the-oriental.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

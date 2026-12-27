@@ -12,17 +12,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a tiki mug."
+    "Flash blend everything except the overproof rum with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a hollowed-out pineapple or a tiki mug.",
+    "Float the overproof rum on top."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple lid",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 252" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 252" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ydj9zbzmtz0x07db70nep9aw/bumboat" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/bumboat.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/bumboat.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

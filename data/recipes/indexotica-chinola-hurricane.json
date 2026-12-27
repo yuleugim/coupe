@@ -8,15 +8,17 @@
     { "name": "Overproof Rum", "variant": "Worthy Park Estate 109 Dark Rum", "amount": 1, "unit": "oz" },
     { "name": "Passion fruit liqueur", "variant": "Chinola Passion Fruit Liqueur", "amount": 1, "unit": "oz", "aliases": ["passoã"] }
   ],
-  "method": "Shake",
+  "method": "Flash blend",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a hurricane glass over crushed ice."
+    "Flash blend all the ingredients with crushed ice.",
+    "Pour into a hurricane glass over crushed ice."
   ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel and cocktail cherry",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=2KV63sBHC3M&t=384s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/chinola-hurricane.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/chinola-hurricane.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -11,15 +11,18 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Edible orchid and edible hibiscus",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 137" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 137" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/39jcuvx09kt73st64bvd17exb/the-sexpert" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-sexpert.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-sexpert.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,17 +10,20 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Ginger beer with ice.",
-    "Strain into a coupe.",
-    "Top with the Ginger beer."
+    "Pour the ginger beer into a chilled coupe.",
+    "Shake the remaining ingredients with ice.",
+    "Double strain into the coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Lime twist",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 116" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 116" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ap3nvzarhe35ioujaqiw32426/la-guildive" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/la-guildive.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/la-guildive.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -10,18 +10,19 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Fentimans victorian lemonade with crushed ice.",
-    "Pour into a snifter.",
-    "Top with the Fentimans victorian lemonade."
+    "Flash blend all the ingredients with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a large snifter."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 115" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 115" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/8jqn5w053ctvt4lwz3tw64bst/maxs-mistake" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/maxs-mistake.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/maxs-mistake.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

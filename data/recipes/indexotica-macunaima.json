@@ -10,12 +10,13 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Strain into a chilled lowball glass without ice."
   ],
-  "glass": "Coupe",
+  "glass": "Lowball",
   "servedOn": "Up, without ice",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=xnXFbjQSu-k" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/macunaima.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/macunaima.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

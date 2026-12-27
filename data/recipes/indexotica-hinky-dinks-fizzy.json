@@ -11,18 +11,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Sparkling wine with crushed ice.",
-    "Pour into a snifter.",
-    "Top with the Sparkling wine."
+    "Pour the sparkling wine into a large snifter.",
+    "Flash blend the remaining ingredients with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into the snifter."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 97" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 97" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/cdb2vvkg21y5gf9w3ph55ntnf/hinky-dinks-fizzy" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/hinky-dinks-fizzy.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/hinky-dinks-fizzy.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

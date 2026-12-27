@@ -10,9 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Pour the club soda into a collins glass.",
+    "Shake the remaining ingredients with ice.",
+    "Strain into the glass and fill with cracked ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -20,7 +20,9 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 167" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 167" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/1h98y2t14qk15lour5q6fh245/calibogus" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/calibogus.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/calibogus.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

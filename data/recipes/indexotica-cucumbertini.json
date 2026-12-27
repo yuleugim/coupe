@@ -10,7 +10,7 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a cocktail glass."
+    "Double strain into a chilled cocktail glass."
   ],
   "glass": "Cocktail",
   "servedOn": "Up, without ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=epleXpr5LAw&t=569s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cucumbertini.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cucumbertini.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

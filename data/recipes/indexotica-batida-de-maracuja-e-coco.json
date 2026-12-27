@@ -8,17 +8,19 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
+    "Add everything except the condensed milk to a mixing tin with crushed ice, then add the condensed milk.",
+    "Flash blend, then pour everything into a lowball glass."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 175" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 175" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/c7j0tr6h8kjmckhyvnosgj9va/batida-de-maracuja-e" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/batida-de-maracuja-e-coco.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/batida-de-maracuja-e-coco.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

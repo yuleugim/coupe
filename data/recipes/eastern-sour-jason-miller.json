@@ -11,16 +11,18 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a lowball glass and top with more crushed ice."
   ],
   "glass": "Lowball",
-  "servedOn": "Over one large ice cube",
+  "servedOn": "Over crushed ice",
+  "garnish": "Cocktail cherry and mint sprig",
   "attributions": [
     { "role": "Created by", "name": "Trader Vic" }
   ],
   "references": [
     { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=IW5DM-TpXhQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/eastern-sour.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/eastern-sour.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

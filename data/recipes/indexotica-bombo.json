@@ -12,11 +12,14 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
+  "garnish": "Freshly grated nutmeg",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 167" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 167" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/26ekqy7sqpleb83gk0c63x5gq/bombo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/bombo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/bombo.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

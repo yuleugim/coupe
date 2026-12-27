@@ -11,16 +11,18 @@
     { "name": "Gin", "amount": 3, "unit": "oz" },
     { "name": "Lemon-lime soda", "variant": "7 Up", "note": "To top" }
   ],
-  "method": "Shake",
+  "method": "Flash blend",
   "steps": [
-    "Shake everything except the 7 Up with ice.",
-    "Strain into a collins glass.",
-    "Top with the 7 Up."
+    "Rub the rim of a collins glass with lemon and dip it in powdered sugar.",
+    "Flash blend everything except the 7 Up with ice.",
+    "Strain into the glass and top with the 7 Up."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",
+  "garnish": "Powdered sugar rim",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ramos-gin-fizz-7-up.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ramos-gin-fizz-7-up.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

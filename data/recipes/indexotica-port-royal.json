@@ -9,8 +9,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Shake everything except the Hellfire tincture with ice.",
+    "Double strain into a chilled coupe.",
+    "Add the Hellfire tincture on top."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -18,7 +19,9 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 204" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 204" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/e6m63f625liifb98ia14wtumk/port-royal" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/port-royal.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/port-royal.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

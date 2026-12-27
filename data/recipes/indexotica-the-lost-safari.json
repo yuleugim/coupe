@@ -8,16 +8,18 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over ice."
+    "Shake all the ingredients with crushed ice.",
+    "Pour everything into a hurricane glass."
   ],
-  "glass": "Tiki",
-  "servedOn": "Over ice cubes",
+  "glass": "Hurricane",
+  "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge",
   "attributions": [
     { "role": "Bar", "name": "Trader Sam's Enchanted Tiki Bar", "location": "Anaheim, CA" }
   ],
   "references": [
     { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=C-dTFBiLwqo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/the-lost-safari.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/jason-miller/the-lost-safari.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

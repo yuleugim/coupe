@@ -13,18 +13,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the sherry with crushed ice.",
-    "Pour into a collins glass.",
+    "Flash blend everything except the sherry with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a collins glass.",
     "Float the sherry on top."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 275" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 275" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/12kddqhoruw6od96dzrk5ej5q/fog-cutter" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/fog-cutter.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/fog-cutter.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

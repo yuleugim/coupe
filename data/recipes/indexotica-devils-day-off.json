@@ -9,14 +9,17 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Stappi red bitter soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Stappi red bitter soda."
+    "Shake everything except the red bitter soda with ice.",
+    "Pour into a collins glass with ice.",
+    "Top with the red bitter soda, about 3 oz.",
+    "Smack the rosemary before adding it."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
+  "garnish": "Rosemary sprig",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=5wgvpo-xBnA&t=184s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/devils-day-off.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/devils-day-off.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

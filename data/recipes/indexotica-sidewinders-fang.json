@@ -10,18 +10,20 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a snifter.",
-    "Top with the Club soda."
+    "Cut an orange peel into one long snake-like strip, line a large snifter with it, and fill the glass with ice.",
+    "Flash blend all the ingredients with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Strain into the snifter."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
+  "garnish": "Long orange peel and mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 62" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 62" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/b4rdq69tbir8xpyod27t9sqt5/sidewinders-fang" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/sidewinders-fang.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/sidewinders-fang.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

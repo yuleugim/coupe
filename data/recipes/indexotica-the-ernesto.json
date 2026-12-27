@@ -10,17 +10,20 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Ting with ice.",
-    "Strain into a lowball glass over ice.",
-    "Top with the Ting."
+    "Pour the Ting into a lowball glass.",
+    "Shake the remaining ingredients with ice.",
+    "Strain into the glass and top with cracked ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
+  "garnish": "Edible orchid and lime wheel",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 137" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 137" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/7xqgpn9gp6j18taj7cdo6anea/the-ernesto" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-ernesto.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/the-ernesto.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

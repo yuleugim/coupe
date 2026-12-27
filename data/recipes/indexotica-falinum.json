@@ -10,9 +10,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a tiki mug.",
-    "Top with the Club soda."
+    "Flash blend all the ingredients with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Pour everything into a tiki mug."
   ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
@@ -20,8 +19,9 @@
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 144" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 144" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ccp8wz6hed13vz1jpg0ljtcfc/falinum" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/falinum.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/falinum.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

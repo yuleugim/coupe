@@ -9,12 +9,15 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a lowball glass over ice."
+    "Add the coffee liqueur and vodka to a lowball glass over ice and stir.",
+    "Shake the cream briefly on its own to thicken it a little.",
+    "Float the cream on top by pouring it over a spoon."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=z2lAXggbDDY&t=403s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/white-russian.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/white-russian.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

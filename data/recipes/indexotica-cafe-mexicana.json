@@ -10,13 +10,14 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over ice."
+    "Shake all the ingredients with ice for 8 to 10 seconds.",
+    "Strain into a collins glass over ice."
   ],
-  "glass": "Highball",
+  "glass": "Collins",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=nzydMhulR-s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cafe-mexicana.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cafe-mexicana.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

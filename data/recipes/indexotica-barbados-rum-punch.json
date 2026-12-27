@@ -13,11 +13,14 @@
   ],
   "glass": "Pilsner",
   "servedOn": "Over ice cubes",
+  "garnish": "Freshly grated nutmeg",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 179" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 179" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/d86tmrrduvmqthfhav1hbmy4s/barbados-rum-punch" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/barbados-rum-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/barbados-rum-punch.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
