@@ -13,14 +13,14 @@
   "steps": [
     "Combine all ingredients in a shaker with ice.",
     "Shake well and strain into a Collins glass filled with crushed ice.",
-    "Garnish with a mint sprig and a cherry."
+    "Garnish with a mint sprig and a cinnamon stick."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
-  "garnish": "Mint sprig and cherry",
+  "garnish": "Mint sprig and cinnamon stick",
   "references": [
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=LcJkVfKgqEk" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/night-of-the-living-dead.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

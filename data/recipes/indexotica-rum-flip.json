@@ -8,7 +8,7 @@
   "method": "Flash blend",
   "steps": [
     "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a coupe."
+    "Strain into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 165" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/rum-flip.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/rum-flip.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

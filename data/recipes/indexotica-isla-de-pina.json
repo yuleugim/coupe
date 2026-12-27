@@ -10,7 +10,7 @@
   "method": "Flash blend",
   "steps": [
     "Flash blend all the ingredients with crushed ice for a few seconds.",
-    "Pour into a coupe."
+    "Strain into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -19,5 +19,6 @@
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 49" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ulni1E5X0Bo&t=101s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/isla-de-pina.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/isla-de-pina.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
