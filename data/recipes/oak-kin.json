@@ -10,15 +10,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "Add all of the ingredients to a mixing glass with ice and stir.",
+    "Stir all the ingredients with ice.",
     "Strain into a chilled coupe.",
-    "Express with orange and lime peels and use as a garnish."
+    "Express orange and lime peels over the drink and garnish with them."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Coupe",
   "garnish": "Orange and lime peels",
   "tags": ["Negroni"],
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/oak-kin-mezcal-negroni/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oak-kin/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/oak-kin/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

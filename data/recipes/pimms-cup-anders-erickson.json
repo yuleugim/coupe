@@ -3,24 +3,27 @@
   "version": "Anders Erickson",
   "versionOf": "pimms-cup",
   "ingredients": [
-    { "name": "Cucumber", "amount": 1, "unit": "slice", "note": "Sliced" },
-    { "name": "Strawberry", "amount": 3, "unit": "slice", "note": "Sliced" },
+    { "name": "Cucumber", "amount": 1, "unit": "slice", "note": "A long ribbon" },
+    { "name": "Strawberry", "amount": 2, "unit": "whole", "note": "Sliced" },
     { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
     { "name": "Pimm’s #1", "sourceName": "Pimm's No.1", "amount": 2, "unit": "oz" },
-    { "name": "Ginger ale", "amount": 4, "unit": "oz" }
+    { "name": "Ginger ale", "amount": 4, "unit": "oz", "note": "3 to 4 oz" }
   ],
-  "method": "Build",
+  "method": "Shake",
   "steps": [
-    "Shake Pimm's and lemon juice with ice. Pour over ice.",
-    "Build in a highball glass over ice.",
-    "Garnish with cucumber, strawberries, and mint."
+    "Peel a long ribbon of cucumber and slice the strawberries.",
+    "Add a few ice cubes to a collins glass, twirl the cucumber ribbon around the inside, and drop in the strawberries.",
+    "Shake the Pimm's and lemon juice briefly with ice.",
+    "Strain into the glass while pouring in the ginger ale, so that they mix.",
+    "Garnish with mint."
   ],
-  "glass": "Highball",
+  "glass": "Collins",
   "servedOn": "Over ice cubes",
   "garnish": "Cucumber, strawberries, and mint",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=VBSjE-P_C58" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=CGq0rFP_Jl0&t=470s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pimms-cup.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/pimms-cup.json" },
+  "changedByCoupe": "2026-12-27"
 }

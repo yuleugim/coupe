@@ -10,13 +10,14 @@
   ],
   "method": "Shake",
   "steps": [
-    "In a shaker tin, add the lime juice, simple syrup and mint then muddle.",
-    "Add the gin, pastis and ice and shake until chilled.",
+    "Muddle the mint with the lime juice and simple syrup in a shaker.",
+    "Add the gin, pastis, and ice, and shake until chilled.",
     "Fine strain into a coupe."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Coupe",
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/french-pearl/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-pearl/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/french-pearl/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

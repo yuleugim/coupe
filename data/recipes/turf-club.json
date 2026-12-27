@@ -14,10 +14,11 @@
     "Strain into a chilled coupe glass.",
     "Garnish with a lemon twist."
   ],
-  "glass": "Cocktail",
+  "glass": "Coupe",
   "garnish": "lemon twist",
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/turf-club/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/turf-club/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/turf-club/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

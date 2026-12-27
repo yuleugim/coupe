@@ -9,11 +9,11 @@
   ],
   "method": "Stir",
   "steps": [
-    "Combine all ingredients in a mixing glass with ice and stir until chilled.",
+    "Stir all the ingredients with ice until chilled.",
     "Strain into a chilled coupe.",
     "Garnish with a cherry."
   ],
-  "glass": "Cocktail",
+  "glass": "Coupe",
   "garnish": "cherry",
   "tastingNotes": ["Bitter", "Spicy"],
   "attributions": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/black-manhattan/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/black-manhattan/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/black-manhattan/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

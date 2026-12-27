@@ -13,7 +13,7 @@
     "Strain into a coupe.",
     "Garnish with a lemon twist."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Coupe",
   "garnish": "Lemon twist",
   "tastingNotes": ["Herbal", "Bitter", "Citrusy"],
   "tags": ["Complex"],
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "cocktailvirgin.blogspot.com", "url": "https://cocktailvirgin.blogspot.com/2026/10/burning-times.html" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/burning-times/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/burning-times/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

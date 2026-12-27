@@ -6,14 +6,15 @@
     { "name": "Umeshu", "amount": 1.5, "unit": "oz", "note": "preferably Kamoizumi" },
     { "name": "Plum Brandy", "amount": 0.5, "unit": "oz", "note": "preferably Maison de la Mirabelle" },
     { "name": "Génépy", "amount": 0.25, "unit": "oz", "note": "preferably Dolin" },
-    { "name": "Demerara Syrup", "amount": 0.2, "unit": "barspoon" }
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.2, "unit": "tsp" }
   ],
   "method": "Stir",
   "steps": [
-    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
-    "Strain into a chilled Martini glass and serve with a \"sidecar\" containing an extra pour of the cocktail."
+    "Stir all the ingredients with ice until chilled.",
+    "Strain into a chilled Martini glass.",
+    "Serve with the extra drink on the side as a \"sidecar\"."
   ],
-  "glass": "Coupe",
+  "glass": "Cocktail",
   "tastingNotes": ["Fruity", "Herbal", "Sweet"],
   "tags": ["Complex"],
   "attributions": [
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/hummingbird/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hummingbird/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/hummingbird/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

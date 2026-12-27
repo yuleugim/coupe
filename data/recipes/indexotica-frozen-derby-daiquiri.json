@@ -7,13 +7,13 @@
     { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 2, "unit": "oz" },
     { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
   ],
-  "method": "Shake",
+  "method": "Blend",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe over ice."
+    "Blend all the ingredients with ice until smooth.",
+    "Pour into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 190" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/frozen-derby-daiquiri.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/frozen-derby-daiquiri.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

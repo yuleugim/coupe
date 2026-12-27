@@ -14,7 +14,7 @@
     "Pour into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 256" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/18_Restoration - Harry Yee and the Hilton Hawaiian Village/frozen-banana-daiquiri.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/18_Restoration - Harry Yee and the Hilton Hawaiian Village/frozen-banana-daiquiri.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -4,7 +4,7 @@
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Mole Bitters", "variant": "Dave Arnold's chocolate bitters", "amount": 3, "unit": "dash" },
     { "name": "Sugar mix", "amount": 1, "unit": "tbsp" },
-    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Crème de Cacao (Dark)", "variant": "Tempus Fugit Crème de Cacao", "amount": 0.5, "unit": "oz" },
     { "name": "Rum", "amount": 1.5, "unit": "oz", "note": "Infused with cacao nibs" },
     { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
@@ -15,7 +15,7 @@
     "Pour into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 98" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/dark-star.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/dark-star.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

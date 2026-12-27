@@ -14,7 +14,7 @@
     "Strain into a chilled Martini glass.",
     "Garnish with a lemon twist."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Cocktail",
   "garnish": "lemon twist",
   "tastingNotes": ["Savory", "Herbal", "Bitter"],
   "tags": ["Dry"],
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/fish-sauce-vesper/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fish-sauce-vesper/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/fish-sauce-vesper/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

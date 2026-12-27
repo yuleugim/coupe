@@ -12,12 +12,13 @@
     "Strain into a chilled coupe.",
     "Twist a piece of grapefruit zest over the drink and drop into the glass."
   ],
-  "glass": "Cocktail",
+  "glass": "Coupe",
   "garnish": "grapefruit twist",
   "tastingNotes": ["Citrusy"],
   "tags": ["Classics"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/blinker/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blinker/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blinker/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

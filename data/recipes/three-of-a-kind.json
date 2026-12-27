@@ -7,10 +7,11 @@
     { "name": "Maraschino", "amount": 30, "unit": "ml" },
     { "name": "Grapefruit bitters", "amount": 2, "unit": "dash" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "Stir all of the ingredients with ice",
-    "Strain into a glass filled with fresh ice"
+    "Stir all the ingredients with ice.",
+    "Strain into a double rocks glass filled with fresh ice.",
+    "Garnish with a lemon twist."
   ],
   "glass": "Lowball",
   "ice": "cubes",
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/three-of-a-kind-from-bar-cleeta/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/three-of-a-kind/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/three-of-a-kind/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

@@ -4,21 +4,22 @@
   "ingredients": [
     { "name": "Dark Rum", "amount": 30, "unit": "ml" },
     { "name": "Scotch whiskey", "amount": 30, "unit": "ml" },
-    { "name": "Coconut water", "amount": 15, "unit": "ml" },
-    { "name": "Triple Sec", "variant": "Cointreau", "amount": 7.5, "unit": "ml" },
+    { "name": "Coconut water", "amount": 15, "unit": "ml", "note": "Frozen into a large ice cube" },
+    { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 7.5, "unit": "ml" },
     { "name": "Demerara Syrup", "amount": 1, "unit": "barspoon" },
     { "name": "Mole Bitters", "amount": 2, "unit": "dash" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
-    "A day ahead of making the cocktail, freeze the coconut water in a large ice cube mold.",
-    "When ready to make the drink, combine the ingredients in a shaker with ice and stir until chilled.",
-    "Strain into a rocks glass over the frozen coconut water ice."
+    "A day ahead, freeze the coconut water in a large ice cube mold.",
+    "Stir the other ingredients with ice until chilled.",
+    "Strain into a rocks glass over the frozen coconut water."
   ],
   "glass": "Lowball",
-  "ice": "cubes",
+  "ice": "large",
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/scotch-and-coconut-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scotch-and-coconut/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scotch-and-coconut/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

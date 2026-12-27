@@ -10,16 +10,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "In a chilled coupe or cocktail glass, add a dash of absinthe. Roll around to coat and discard excess.",
-    "Add all ingredients to a mixing glass.",
-    "Add ice and stir well.",
-    "Strain into prepared coupe or cocktail glass.",
+    "Add the absinthe to a chilled coupe or cocktail glass, roll it around to coat the glass, and discard the rest.",
+    "Stir the rye, sweet vermouth, and Cherry Heering with ice.",
+    "Strain into the prepared glass.",
     "Garnish with a brandied cherry."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Coupe",
   "garnish": "brandied cherry (preferably Luxardo)",
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/remember-the-maine/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/remember-the-maine/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/remember-the-maine/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

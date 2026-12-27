@@ -8,13 +8,15 @@
   ],
   "method": "Stir",
   "steps": [
-    "Combine all ingredients over ice and stir around 15 seconds",
-    "Strain into a chilled coupe and garnish"
+    "Stir all the ingredients with ice for about 15 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with an orange peel."
   ],
-  "glass": "Cocktail",
-  "garnish": "orange peel for garnish",
+  "glass": "Coupe",
+  "garnish": "Orange peel",
   "references": [
     { "type": "Website", "title": "tuxedono2.com", "url": "https://tuxedono2.com/revolver-cocktail-recipe" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/revolver/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/revolver/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

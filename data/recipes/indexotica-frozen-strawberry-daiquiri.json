@@ -3,18 +3,20 @@
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Strawberry", "amount": 60, "unit": "gram", "note": "Frozen" },
-    { "name": "Sugar mix", "amount": 1, "unit": "tbsp" },
-    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Sugar mix", "amount": 1, "unit": "tbsp", "note": "Half turbinado, half cane sugar" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Rum", "variant": "Uruapan Charanda Blanco Rum", "amount": 2, "unit": "oz" },
     { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a coupe."
+    "Blend everything except the xanthan gum without ice until the sugar dissolves.",
+    "Add the xanthan gum while the blender is running.",
+    "Add 170 g of crushed ice and blend until smooth.",
+    "Pour into a chilled coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Blended with ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,5 +25,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 95" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=LwvhRy0iIfk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frozen-strawberry-daiquiri.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frozen-strawberry-daiquiri.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

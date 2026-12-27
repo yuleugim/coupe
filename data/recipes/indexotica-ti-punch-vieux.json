@@ -7,8 +7,8 @@
   ],
   "method": "Swizzle",
   "steps": [
-    "Add all the ingredients to a lowball glass with crushed ice.",
-    "Swizzle until the outside is frosty."
+    "Add all the ingredients to a lowball glass without ice.",
+    "Swizzle until combined."
   ],
   "glass": "Lowball",
   "servedOn": "Up, without ice",
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 179" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/ti-punch-vieux.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/ti-punch-vieux.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

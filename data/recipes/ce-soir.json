@@ -10,16 +10,17 @@
   ],
   "method": "Stir",
   "steps": [
-    "Combine all ingredients in a mixing glass over ice and stir until chilled.",
+    "Stir all the ingredients with ice until chilled.",
     "Strain into a chilled coupe or cocktail glass.",
-    "Express the lemon peel and discard."
+    "Express a lemon peel over the drink and discard it."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Coupe",
   "garnish": "expressed lemon peel",
   "tastingNotes": ["Bitter"],
   "tags": ["Aperitivo"],
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/ce-soir/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ce-soir/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/ce-soir/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

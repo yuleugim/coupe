@@ -6,7 +6,7 @@
     { "name": "Jägermeister", "amount": 30, "unit": "ml" },
     { "name": "Sweet Vermouth", "amount": 30, "unit": "ml" }
   ],
-  "method": "Build",
+  "method": "Stir",
   "steps": [
     "Combine all ingredients in a mixing glass over ice and stir until chilled.",
     "Strain into a rocks glass over fresh ice.",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gaz-regans-negroni/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gaz-regans-negroni/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gaz-regans-negroni/data.json" },
+  "changedByCoupe": "2026-12-27"
 }
