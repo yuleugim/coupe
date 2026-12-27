@@ -13,7 +13,7 @@
     { "name": "Vanilla Extract", "amount": 2.5, "unit": "ml" },
     { "name": "Crushed ice", "amount": 600, "unit": "ml" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Blend all the ingredients for up to 10 seconds.",
     "Pour into a large snifter without straining."

@@ -9,9 +9,9 @@
     { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 2, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Ron del Barrilito 3 Star", "amount": 2, "unit": "oz" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend all the ingredients with ice for 10 seconds.",
+    "Flash blend all the ingredients with ice for 10 seconds.",
     "Pour into a punch bowl or cups."
   ],
   "glass": "Punch",

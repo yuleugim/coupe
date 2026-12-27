@@ -8,9 +8,9 @@
     { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.5, "unit": "oz" },
     { "name": "Shochu", "variant": "Mizu Saga Barley shochu", "amount": 1.5, "unit": "oz", "aliases": ["barley shochu"] }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend all the ingredients with ice on low speed for 3 seconds, then on high speed for about 8 seconds.",
+    "Flash blend all the ingredients with ice on low speed for 3 seconds, then on high speed for about 8 seconds.",
     "Pour into a hurricane glass."
   ],
   "glass": "Hurricane",

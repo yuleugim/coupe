@@ -6,9 +6,9 @@
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 2, "unit": "oz", "note": "Infused with anise" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend all the ingredients with ice for 10 seconds.",
+    "Flash blend all the ingredients with ice for 10 seconds.",
     "Pour into a collins glass."
   ],
   "glass": "Collins",

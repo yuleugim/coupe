@@ -8,9 +8,9 @@
     { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
     { "name": "Shochu", "variant": "Iichiko Mugi Shochu", "amount": 2, "unit": "oz", "note": "Fat-washed with coconut oil", "aliases": ["barley shochu"] }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend all the ingredients with ice for 10 seconds.",
+    "Flash blend all the ingredients with ice for 10 seconds.",
     "Pour into a snifter."
   ],
   "glass": "Snifter",

@@ -9,9 +9,9 @@
     { "name": "Dark Rum", "variant": "Black blended rum (Jamaica)", "amount": 0.5, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Column still aged rum", "amount": 1, "unit": "oz" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend all the ingredients with ice for about 5 seconds.",
+    "Flash blend all the ingredients with ice for about 5 seconds.",
     "Pour into a tiki mug."
   ],
   "glass": "Tiki",

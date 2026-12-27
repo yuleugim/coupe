@@ -16,7 +16,7 @@
     { "name": "Crushed ice", "amount": 240, "unit": "ml" },
     { "name": "Demerara Rum", "amount": 22.5, "unit": "ml", "note": "151-proof Demerara rum, Reserve for the float" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Add all ingredients except the 151-proof Demerara rum to a blender.",
     "Blend on high for 5 seconds.",
@@ -36,5 +36,6 @@
   "references": [
     { "type": "Website", "title": "saveur.com", "url": "https://www.saveur.com/article/Recipes/Puka-Punch/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/puka-punch/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/puka-punch/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

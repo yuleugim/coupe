@@ -12,7 +12,7 @@
     { "name": "Allspice dram", "amount": 3, "unit": "dash" },
     { "name": "Crushed ice", "amount": 3, "unit": "oz", "note": "one small handful" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Make the ice cone the day before. Pack a pilsner glass with finely shaved ice, push a chopstick through the middle to make a hole for the straw, then slide the cone out and freeze it overnight. You can also use an ice cone kit.",
     "Flash-blend all the ingredients for 3 to 5 seconds.",
@@ -26,5 +26,5 @@
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/navy-grog/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/navy-grog/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

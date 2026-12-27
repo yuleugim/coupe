@@ -13,7 +13,7 @@
     { "name": "Angostura aromatic bitters", "amount": 1, "unit": "dash" },
     { "name": "Pastis", "variant": "Pernod", "amount": 6, "unit": "drops" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Add all ingredients into an electric blender with 170 grams of cracked ice.",
     "With pulse bottom blend for a few seconds.",

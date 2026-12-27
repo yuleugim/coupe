@@ -8,7 +8,7 @@
     { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 0.5, "unit": "oz", "note": "such as Pierre Ferrand" },
     { "name": "Orgeat Syrup", "amount": 1, "unit": "oz" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Combine all in a shaker tin and add pebble ice.",
     "Flash blend.",
@@ -27,5 +27,5 @@
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/pinky-gonzales/" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/pinky-gonzales/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-27"
 }

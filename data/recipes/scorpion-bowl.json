@@ -9,7 +9,7 @@
     { "name": "Brandy", "amount": 30, "unit": "ml" },
     { "name": "Crushed ice", "amount": 480, "unit": "ml" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Put everything in a blender.",
     "Blend for up to 10 seconds.",

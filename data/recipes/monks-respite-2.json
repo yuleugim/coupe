@@ -11,7 +11,7 @@
     { "name": "Club soda", "amount": 1, "unit": "oz" },
     { "name": "Orange bitters", "amount": 1, "unit": "dash" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Combine the ingredients in a blender and add 10 oz. of crushed ice.",
     "Blend for 10 seconds, then pour into a coconut shell or double Old Fashioned glass; garnish."
@@ -28,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/monks-respite-from-smugglers-cove/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/monks-respite-2/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/monks-respite-2/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

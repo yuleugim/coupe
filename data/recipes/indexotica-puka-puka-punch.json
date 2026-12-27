@@ -8,9 +8,9 @@
     { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 1, "unit": "oz" },
     { "name": "Light Rum", "variant": "Banks 5 Island Rum", "amount": 1, "unit": "oz" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend all the ingredients with ice for 5 seconds.",
+    "Flash blend all the ingredients with ice for 5 seconds.",
     "Pour into a snifter."
   ],
   "glass": "Snifter",

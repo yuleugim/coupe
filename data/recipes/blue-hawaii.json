@@ -11,7 +11,7 @@
     { "name": "Lemon juice", "amount": 15, "unit": "ml" },
     { "name": "Simple Syrup", "amount": 15, "unit": "ml" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
     "Combine all ingredients in a shaker tin.",
     "Flash-blend for 4 to 5 seconds with 4 ounces of crushed ice.",
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/blue-hawaii/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blue-hawaii/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/blue-hawaii/data.json" },
+  "changedByCoupe": "2026-12-27"
 }

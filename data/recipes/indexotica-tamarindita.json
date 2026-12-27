@@ -7,9 +7,9 @@
     { "name": "Cynar", "amount": 0.5, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Ron Abuelo 7-Year Añejo Rum", "amount": 2, "unit": "oz" }
   ],
-  "method": "Blend",
+  "method": "Flash blend",
   "steps": [
-    "Blend everything except the Fernet with ice for about 15 seconds.",
+    "Flash blend everything except the Fernet with ice for about 15 seconds.",
     "Strain into a lowball glass filled with crushed ice.",
     "Top with the Fernet."
   ],
