@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 311" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/blao2nligx7437mb72vi8t7s9/hondo-hatties-jungle" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/hondo-hatties-jungle-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/hondo-hatties-jungle-punch.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

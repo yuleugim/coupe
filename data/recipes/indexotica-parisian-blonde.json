@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/aqza8mt0o4kt4his0blqb0mgw/parisian-blonde" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/parisian-blonde.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/parisian-blonde.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

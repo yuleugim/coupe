@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 203" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6vf7nctnejm2slyvycb84nlhu/pipe-dream" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/pipe-dream.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/pipe-dream.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

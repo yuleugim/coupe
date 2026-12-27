@@ -22,6 +22,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/a30g5myu3gr2wm7gjr8ld5ihw/el-draque" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/el-draque.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/el-draque.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

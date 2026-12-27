@@ -21,6 +21,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 206" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/8zpjj4xclgk21cf6zxiifekxl/donn-day-afternoon" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/donn-day-afternoon.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/donn-day-afternoon.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

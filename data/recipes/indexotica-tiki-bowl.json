@@ -26,6 +26,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 68" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/a0dol6bz8bo781hcvbxfxzybd/tiki-bowl" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/tiki-bowl.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/tiki-bowl.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

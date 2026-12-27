@@ -21,6 +21,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8fj4CHN5Icw" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pina-colada.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pina-colada.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

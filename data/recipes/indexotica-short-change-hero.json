@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/844pt8c8zd4nmf05he69onafu/short-change-hero" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/short-change-hero.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/short-change-hero.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

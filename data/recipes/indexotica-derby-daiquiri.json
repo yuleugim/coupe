@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 188" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZcYY2Advi7k" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/derby-daiquiri.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/derby-daiquiri.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

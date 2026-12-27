@@ -21,6 +21,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JKdFB4FNra4&t=148s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-banana-cow.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-banana-cow.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 43" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=QJTbaGcdCh0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/special-daiquiri-no-1.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/special-daiquiri-no-1.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

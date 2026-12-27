@@ -26,6 +26,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=nk3V6NX3slI&t=110s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-wine-cup.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-wine-cup.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

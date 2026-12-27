@@ -27,6 +27,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 196" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/99f5yh4pipm9um9pubzsl6jqm/fulton-st-fizz" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/fulton-st-fizz.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/fulton-st-fizz.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

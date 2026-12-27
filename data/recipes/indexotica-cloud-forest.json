@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 109" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=iHjt-x46Rx8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/cloud-forest.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/cloud-forest.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

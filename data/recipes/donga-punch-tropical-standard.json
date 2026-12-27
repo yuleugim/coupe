@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 151" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Cxp9bigA1UA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/donga-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/donga-punch.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

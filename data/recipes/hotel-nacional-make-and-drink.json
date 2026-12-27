@@ -28,6 +28,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=khG5qiqQhc0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/hotel-nacional.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/hotel-nacional.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

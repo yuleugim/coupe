@@ -2,7 +2,7 @@
   "name": "Surf's Up",
   "ingredients": [
     { "name": "Pineapple Pulp Cordial", "amount": 1.5, "unit": "oz" },
-    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 0.5, "unit": "oz" },
+    { "name": "Rhum agricole", "variant": "La Favorite Rhum Agricole Blanc", "amount": 0.25, "unit": "oz" },
     { "name": "Light Rum", "variant": "Planteray 3 Star", "amount": 1.75, "unit": "oz" }
   ],
   "method": "Shake",
@@ -21,6 +21,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 206" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ath3f30fyti0ylv3a8a3w8p4u/surfs-up" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/surfs-up.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/surfs-up.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -67,7 +67,7 @@ const ingredientFields = {
 };
 const attributionFields = { role: isText, name: isText, location: isText, url: isWebUrl };
 const referenceFields = { type: isText, title: isText, detail: isText, url: isWebUrl };
-const sourceFields = { id: isText, file: isText, generatedSteps: isTrue, rewrittenSteps: isTrue };
+const sourceFields = { id: isText, file: isText, generatedSteps: isTrue, rewrittenSteps: isTrue, sourcedSteps: isTrue };
 const listedIngredientFields = { name: isText, otherNames: isTextList, formerNames: isTextList };
 
 function checkFields(value, fields, required, report) {
@@ -131,9 +131,8 @@ function checkIngredient(ingredient, { byName, replacedBy }, report) {
 function checkRecipe(recipe, ingredientList, sources, report) {
   if (!checkFields(recipe, recipeFields, ["name", "ingredients", "steps", "source"], report)) return;
   if (recipe.servedOn && recipe.ice) report(`can't have both "servedOn" and "ice"`);
-  if (recipe.source?.generatedSteps && recipe.source.rewrittenSteps) {
-    report(`can't have both "generatedSteps" and "rewrittenSteps"`);
-  }
+  const stepNotes = ["generatedSteps", "rewrittenSteps", "sourcedSteps"].filter((key) => recipe.source?.[key]);
+  if (stepNotes.length > 1) report(`can't have both "${stepNotes[0]}" and "${stepNotes[1]}"`);
 
   const each = (key, check) => {
     if (!Array.isArray(recipe[key])) return;

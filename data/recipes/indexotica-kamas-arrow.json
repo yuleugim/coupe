@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 199" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ezdozfmr0cfu59z9haaytvziy/kamas-arrow" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/kamas-arrow.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/kamas-arrow.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

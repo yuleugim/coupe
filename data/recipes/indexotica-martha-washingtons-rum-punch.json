@@ -28,6 +28,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=MJynCzH5It4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/martha-washingtons-rum-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/martha-washingtons-rum-punch.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

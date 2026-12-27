@@ -26,6 +26,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/82b4h26drjmgokeo6kng5y29e/neon-moon" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/neon-moon.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/neon-moon.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

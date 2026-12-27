@@ -17,6 +17,6 @@
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-Uhu81wqOl8&t=280s" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=mUrZxbsNIYQ&t=200s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/artists-special.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/artists-special.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

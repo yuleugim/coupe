@@ -20,6 +20,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 201" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/zfcj80x96ev2uzepti8vqn4y/the-chadburn" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/the-chadburn.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/the-chadburn.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

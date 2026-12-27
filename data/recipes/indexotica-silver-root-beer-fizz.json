@@ -23,6 +23,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=laOctsP6v4U" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/silver-root-beer-fizz.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/silver-root-beer-fizz.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -2,10 +2,10 @@
   "name": "Monkey's Fist",
   "ingredients": [
     { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 1, "unit": "tsp" },
-    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Cream of Coconut", "amount": 0.5, "unit": "oz" },
-    { "name": "Carrot brandy", "variant": "Reisetbauer Carrot Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Carrot brandy", "variant": "Reisetbauer Carrot Eau-de-Vie", "amount": 0.25, "unit": "oz" },
     { "name": "Gin", "variant": "Monkey 47 Schwarzwald Dry Gin", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 202" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/09so5ulf4zc3utqt4rv210kzu/monkeys-fist" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/monkeys-fist.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/monkeys-fist.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

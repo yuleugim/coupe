@@ -64,14 +64,15 @@ describe("building the recipe data", () => {
     expect(recipe.references).toEqual([{ type: "Book", title: "Test Book", detail: "page 12", url: null }]);
   });
 
-  it("says when Coupe wrote the steps from the original instructions", () => {
+  it.each([
+    ["rewrittenSteps", "Steps were written by Coupe from the original instructions."],
+    ["sourcedSteps", "Steps were written by Coupe from the recipe's source."],
+  ])("says when Coupe wrote the steps, with %s", (key, note) => {
     const { generatedSteps, ...source } = fizz.source;
     const recipes = {
-      "indexotica-test-fizz": { ...fizz, garnish: "Mint sprig", source: { ...source, rewrittenSteps: true } },
+      "indexotica-test-fizz": { ...fizz, garnish: "Mint sprig", source: { ...source, [key]: true } },
     };
-    expect(buildFolder({ recipes }).cocktails.recipes[1].source.reuseNote).toBe(
-      "Steps were written by Coupe from the original instructions.",
-    );
+    expect(buildFolder({ recipes }).cocktails.recipes[1].source.reuseNote).toBe(note);
   });
 
   it("refuses steps marked as both generated and rewritten", () => {

@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 44" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=eOysgDe_76U&t=162s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/port-light.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/port-light.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

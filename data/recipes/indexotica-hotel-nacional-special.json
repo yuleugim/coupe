@@ -22,6 +22,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 171" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6nuvm1nuubg5btglrq3dtg8mj/hotel-nacional-speci" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/hotel-nacional-special.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/hotel-nacional-special.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

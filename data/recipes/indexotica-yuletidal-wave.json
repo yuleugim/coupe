@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 313" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/00wzb1oa35u70trzpm3q6cjv4/yuletidal-wave" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/yuletidal-wave.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/yuletidal-wave.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

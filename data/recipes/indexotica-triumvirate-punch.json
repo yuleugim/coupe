@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 312" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/42x15g2j9q74kuuheshv7khen/triumvirate-punch" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/triumvirate-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/triumvirate-punch.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

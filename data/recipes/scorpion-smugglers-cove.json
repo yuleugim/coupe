@@ -27,6 +27,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 272" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/37qwrhypphsdkczgcsj3n04z4/scorpion" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/scorpion.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/scorpion.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

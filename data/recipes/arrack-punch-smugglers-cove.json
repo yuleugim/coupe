@@ -27,6 +27,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 163" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/5ewtft8q1ogiuc5833gvez8yd/arrack-punch" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/arrack-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/arrack-punch.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

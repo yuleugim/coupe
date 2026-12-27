@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 201" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/2ogtq6i5zgqsinfoep6natbyz/love-bug" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/love-bug.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/love-bug.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

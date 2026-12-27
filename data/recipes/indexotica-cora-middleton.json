@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 174" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/dkrowwqlv08h1qz4adfi02ya1/cora-middleton" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/cora-middleton.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/cora-middleton.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

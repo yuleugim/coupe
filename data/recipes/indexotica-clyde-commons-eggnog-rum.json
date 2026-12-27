@@ -24,6 +24,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=mwxaJQhld80&t=238s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clyde-commons-eggnog-rum.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clyde-commons-eggnog-rum.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

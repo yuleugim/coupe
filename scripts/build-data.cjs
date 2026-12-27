@@ -41,9 +41,10 @@ function buildIngredient(ingredient, sourceId) {
   };
 }
 
-function describeSteps({ generatedSteps, rewrittenSteps }) {
+function describeSteps({ generatedSteps, rewrittenSteps, sourcedSteps }) {
   if (generatedSteps) return "Steps were generated from the listed method and glass.";
   if (rewrittenSteps) return "Steps were written by Coupe from the original instructions.";
+  if (sourcedSteps) return "Steps were written by Coupe from the recipe's source.";
 }
 
 function buildSource({ source, garnish, changedByCoupe }, sources) {

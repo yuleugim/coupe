@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 313" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/d028dq9qnzxm8tekbhma887n0/rumbustion-punch" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/rumbustion-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/rumbustion-punch.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

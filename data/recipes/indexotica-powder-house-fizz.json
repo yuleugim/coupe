@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 203" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/dxpnfwko95gi3koz4mwdmbbhn/powder-house-fizz" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/powder-house-fizz.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/powder-house-fizz.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

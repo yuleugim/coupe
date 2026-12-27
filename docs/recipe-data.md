@@ -62,7 +62,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `tags` | Other labels from the source. The site doesn't show them, but "IBA Cocktail" and "Classic" decide which recipes search engines may list |
 | `attributions` | Who made the drink: `role` and `name`, with optional `location` and `url` |
 | `references` | Where it was published: `type` and `title`, with optional `detail` and `url` |
-| `source` | The collection and the file it was copied from. A book's wording isn't copied, so Coupe writes the steps: `generatedSteps` marks steps made from only the method and glass, and `rewrittenSteps` marks steps written from the original instructions. The recipe page says which |
+| `source` | The collection and the file it was copied from. A book's wording isn't copied, so Coupe writes the steps: `generatedSteps` marks steps made from only the method and glass, and `rewrittenSteps` marks steps written from the original instructions, and `sourcedSteps` marks steps written from the recipe's video, web page, or book. The recipe page says which |
 | `changedByCoupe` | The day Coupe last changed what it copied, as `2026-12-26`. The recipe page shows it with a link to the file's history on GitHub, and agents get the date |
 
 **Set `changedByCoupe` to today's date** whenever you change what a recipe says, and describe the change in the commit message, which the history shows. Don't set it when you only copy a newer value from the source, because the recipe then says what its source says. Indexotica's license asks for a notice that a recipe was modified, with a date.

@@ -20,6 +20,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=0hpf8ZRe1ss&t=648s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/margaritas-and-cream.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/margaritas-and-cream.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

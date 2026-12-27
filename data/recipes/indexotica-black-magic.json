@@ -31,6 +31,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=iKip_xCPNWU" },
     { "type": "Website", "title": "The Atomic Grog", "url": "https://www.slammie.com/atomicgrog/blog/2012/04/04/mai-kai-cocktail-review-the-black-magic-emerges-from-the-shadows-as-a-true-classic/" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/black-magic.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/black-magic.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

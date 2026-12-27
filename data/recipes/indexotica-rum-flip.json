@@ -21,6 +21,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 165" },
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/024qeqbqgl7plry7voobwh6ob/rum-flip" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/rum-flip.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/rum-flip.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

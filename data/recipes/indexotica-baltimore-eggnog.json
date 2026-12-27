@@ -20,6 +20,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=5vD03Woy9s8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/baltimore-eggnog.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/baltimore-eggnog.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }
