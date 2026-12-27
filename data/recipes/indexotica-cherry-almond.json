@@ -7,7 +7,8 @@
     { "name": "Amaretto", "amount": 0.5, "unit": "oz" },
     { "name": "Coconut Rum", "amount": 0.5, "unit": "oz" },
     { "name": "Rum", "amount": 1.25, "unit": "oz" },
-    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "note": "To top" }
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "note": "To top" },
+    { "name": "Xanthan gum", "amount": 0.25, "unit": "tsp" }
   ],
   "method": "Blend",
   "steps": [

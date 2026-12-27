@@ -3,12 +3,12 @@
   "version": "Punch",
   "description": "Adapted from a recipe created in the late 1930s by Donn Beach at his Don The Beachcomber restaurant in Hollywood, California, USA.",
   "ingredients": [
-    { "name": "Light Rum", "amount": 30, "unit": "ml" },
+    { "name": "Light Rum", "amount": 37.5, "unit": "ml" },
     { "name": "Honey Syrup", "amount": 15, "unit": "ml" },
-    { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
-    { "name": "Mint", "amount": 15, "unit": "leaves" },
+    { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
+    { "name": "Mint", "amount": 6, "unit": "leaves" },
     { "name": "Peach liqueur", "amount": 15, "unit": "ml" },
-    { "name": "Pineapple juice", "amount": 15, "unit": "ml" }
+    { "name": "Pineapple", "amount": 1, "unit": "chunk", "note": "Large" }
   ],
   "method": "Flash blend",
   "steps": [

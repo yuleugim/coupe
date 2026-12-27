@@ -12,10 +12,10 @@
   "steps": [
     "Blend everything except the sparkling wine with ½ to ¾ cup of crushed ice until smooth.",
     "Add the sparkling wine and blend very briefly, just to combine.",
-    "Pour into an old fashioned glass.",
+    "Pour into a collins glass.",
     "Garnish with a grape."
   ],
-  "glass": "Lowball",
+  "glass": "Collins",
   "servedOn": "Blended with ice",
   "garnish": "Grape",
   "references": [
