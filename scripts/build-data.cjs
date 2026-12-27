@@ -10,6 +10,8 @@ const { addTastingNotes } = require("./tasting-notes.cjs");
 
 const defaultOutputDir = path.resolve(__dirname, "../src/data");
 const unspecified = "Not specified";
+// What people and agents see. "Up" already means without ice, and some blended drinks use none.
+const shorterServing = { "Up, without ice": "Up", "Blended with ice": "Blended" };
 const fileNames = {
   cocktails: "cocktails.json",
   ingredients: "ingredients.json",
@@ -73,8 +75,7 @@ function buildRecipe(recipe, sources, byId) {
     method: method ?? unspecified,
     steps,
     glass: glass ?? unspecified,
-    // "Up" already means without ice, so that is all people see.
-    ...(servedOn && { servedOn: servedOn === "Up, without ice" ? "Up" : servedOn }),
+    ...(servedOn && { servedOn: shorterServing[servedOn] ?? servedOn }),
     ...(ice && { ice }),
     ...(servings && { servings }),
     garnish: garnish ?? unspecified,
