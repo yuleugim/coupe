@@ -16,6 +16,7 @@
     "Garnish with a lemon twist or olive."
   ],
   "glass": "Cocktail",
+  "servings": 6,
   "garnish": "Lemon twist or olive",
   "tastingNotes": ["Savory", "Citrusy"],
   "tags": ["Batch"],
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/umami-martini" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/umami-martini/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/umami-martini/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

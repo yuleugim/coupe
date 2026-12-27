@@ -6,7 +6,7 @@
     { "name": "Simple Syrup", "amount": 15, "unit": "ml" },
     { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
   ],
-  "method": "Stir",
+  "method": "Shake",
   "steps": [
     "Add all ingredients to a cocktail shaker and shake with ice.",
     "Strain into a Nick & Nora glass, then garnish with the lemon twist on the rim of the glass."
@@ -17,5 +17,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/gin-pahit/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-pahit/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/gin-pahit/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

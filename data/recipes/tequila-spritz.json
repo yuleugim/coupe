@@ -10,12 +10,14 @@
   ],
   "method": "Build",
   "steps": [
-    "In a 750ml bottle, combine the tequila, Aperol, sweet vermouth and bitters. Cap the bottle securely, then shake well to mix. Store in the freezer.",
-    "To serve, pour into a wine glass filled halfway with ice cubes and an orange slice. Top with tonic water.",
-    "NOTEStarting with a full bottle Pour off 15 oz. (450ml). Makes 5 to 7 cocktails."
+    "Combine the tequila, Aperol, vermouth, and bitters in a 750 ml bottle. If you start with a full bottle of tequila, pour off 15 oz (450 ml) first.",
+    "Cap the bottle tightly and shake well.",
+    "Store it in the freezer.",
+    "To serve, pour into a wine glass half filled with ice cubes and an orange slice, and top with tonic water. The bottle makes 5 to 7 drinks."
   ],
   "glass": "Wine",
   "ice": "cubes",
+  "servings": 6,
   "garnish": "Orange slice",
   "tags": ["Spritz", "Batch"],
   "attributions": [

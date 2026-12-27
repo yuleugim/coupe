@@ -5,20 +5,26 @@
     { "name": "Gin", "amount": 30, "unit": "ml" },
     { "name": "Elderflower liqueur", "variant": "St-Germain", "amount": 15, "unit": "ml" },
     { "name": "Lime juice", "amount": 30, "unit": "ml" },
-    { "name": "Simple Syrup", "amount": 7.5, "unit": "ml" },
-    { "name": "Tonic", "amount": 45, "unit": "ml" }
+    { "name": "Simple Syrup", "variant": "Gum syrup", "amount": 7.5, "unit": "ml" },
+    { "name": "Tonic", "variant": "Elderflower tonic", "amount": 45, "unit": "ml" },
+    { "name": "Aloe liqueur", "variant": "Chareau", "note": "To drizzle on top" },
+    { "name": "Blue spirulina", "note": "To color the Chareau" }
   ],
-  "method": "Build",
+  "method": "Shake",
   "steps": [
-    "Add the first 4 ingredients to a shaker with ice. Shake until chilled, then strain into a glass over fresh ice. Add the tonic, top with pebble ice, then drizzle the blue Chareau on top. Garnish.",
-    "Blue ChareauAnd 1/8 tsp. of blue spirulina to 1/2 cup Chareau and whisk. Will keep in the refrigerator for 2 weeks."
+    "For the blue Chareau, whisk 1/8 tsp of blue spirulina into 1/2 cup of Chareau. This makes more than one drink needs.",
+    "Shake the gin, elderflower liqueur, lime juice, and syrup with ice.",
+    "Strain into a collins glass over fresh ice.",
+    "Add the tonic and top with pebble ice.",
+    "Drizzle some of the blue Chareau on top."
   ],
-  "glass": "Highball",
+  "glass": "Collins",
   "ice": "crushed",
   "garnish": "Thin lemon wheel; viola flowers (optional)",
   "tastingNotes": ["Bitter"],
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/gin-and-tonic-from-apb-melrose/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apb-melrose-gin-tonic/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/apb-melrose-gin-tonic/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

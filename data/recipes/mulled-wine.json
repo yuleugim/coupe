@@ -2,27 +2,28 @@
   "name": "Mulled Wine",
   "description": "Mulled Wine, or Hypocras, is one of those drinks that predates the era of cocktails. The earliest mentions of heated, spiced wine date back to ancient Rome. Right after they built all those roads, they used them to bring mulled wine all over Europe. It's been a common tradition in Germany, France, and England ever since and is especially popular around Christmas time. ⁣ ⁣",
   "ingredients": [
-    { "name": "White wine", "amount": 1000, "unit": "ml", "substitutes": ["red wine"] },
-    { "name": "Orange juice", "amount": 90, "unit": "ml" },
-    { "name": "Orange", "amount": 2, "unit": "slices", "optional": true },
-    { "name": "Clove", "amount": 7, "unit": "whole" },
-    { "name": "Star anise", "amount": 1, "unit": "whole" },
-    { "name": "Sugar", "amount": 50, "unit": "g" },
-    { "name": "Brandy", "amount": 60, "unit": "ml", "substitutes": ["dark rum"] },
-    { "name": "Candied Ginger", "amount": 3, "unit": "whole", "optional": true }
+    { "name": "Red wine", "variant": "Beaujolais", "amount": 750, "unit": "ml" },
+    { "name": "Cognac", "amount": 0.25, "unit": "cup" },
+    { "name": "Sugar", "variant": "Demerara sugar", "amount": 0.5, "unit": "cup" },
+    { "name": "Orange", "amount": 1, "unit": "whole", "note": "Zest only" },
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 2, "unit": "whole", "substitutes": ["cardamom pods"], "note": "If you use cardamom instead, crush 5 pods" },
+    { "name": "Clove", "amount": 5, "unit": "whole" },
+    { "name": "Ginger", "amount": 1, "unit": "tsp" },
+    { "name": "Nutmeg", "amount": 0.5, "unit": "tsp", "note": "Grated" }
   ],
   "method": "Build",
   "steps": [
-    "Put everything except the sugar and brandy in a pot. Heat it slowly on the lowest heat with the lid off, and never let it boil. The longer it takes, the more flavor the spices give.",
-    "Once it is hot, stir in the sugar until it dissolves.",
-    "Add the brandy, or dark rum instead.",
-    "Strain and serve."
+    "Put everything in a slow cooker or a nonreactive saucepan, such as stainless steel.",
+    "Warm it gently over low heat, without letting it boil, and stir until the sugar dissolves.",
+    "Serve warm."
   ],
-  "glass": "Wine",
-  "garnish": "Cinnamon stick, orange slice",
+  "glass": "Glass mug",
+  "servedOn": "Warm",
+  "servings": 5,
   "tags": ["Wine"],
   "references": [
-    { "type": "Website", "title": "reddit.com", "url": "https://www.reddit.com/r/cocktails/comments/zhqrbx/gl%C3%BChwein_traditional_german_mulled_wine/" }
+    { "type": "Book", "title": "Home Bar Basics", "detail": "3rd edition" },
+    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/ey239meqtvg3ywfdshum5840a/mulled-wine" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/mulled-wine/data.json" },
   "changedByCoupe": "2026-12-26"

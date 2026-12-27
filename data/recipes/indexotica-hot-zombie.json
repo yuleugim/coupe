@@ -11,8 +11,10 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine everything except the water in an 8 oz mug.",
-    "Add the boiling water and stir."
+    "Warm an 8 oz mug with hot water, then empty it.",
+    "Dissolve the brown sugar in the mug with a little of the boiling water.",
+    "Add the lime juice, passion fruit syrup, pineapple juice, and rum, then the rest of the boiling water, and stir.",
+    "Place the butter on top and let it melt."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",

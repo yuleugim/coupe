@@ -1,16 +1,16 @@
 {
   "name": "Miami Vice Slushi",
   "ingredients": [
-    { "name": "Sugar", "amount": 85, "unit": "gram" },
-    { "name": "Sugar", "amount": 102, "unit": "gram" },
-    { "name": "Strawberry syrup", "amount": 5.5, "unit": "oz", "note": "50 brix" },
-    { "name": "Coconut milk", "amount": 6, "unit": "oz" },
-    { "name": "Lime juice", "amount": 10, "unit": "oz" },
-    { "name": "Water", "amount": 10.75, "unit": "oz" },
-    { "name": "Water", "amount": 17, "unit": "oz" },
-    { "name": "Pineapple juice", "amount": 18, "unit": "oz" },
-    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 9.5, "unit": "oz" },
-    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 15.5, "unit": "oz" }
+    { "name": "Sugar", "amount": 85, "unit": "gram", "note": "For the strawberry daiquiri" },
+    { "name": "Sugar", "amount": 102, "unit": "gram", "note": "For the piña colada" },
+    { "name": "Strawberry syrup", "amount": 5.5, "unit": "oz", "note": "50 brix. For the strawberry daiquiri" },
+    { "name": "Coconut milk", "amount": 6, "unit": "oz", "note": "For the piña colada" },
+    { "name": "Lime juice", "amount": 10, "unit": "oz", "note": "For the strawberry daiquiri" },
+    { "name": "Water", "amount": 10.75, "unit": "oz", "note": "For the piña colada" },
+    { "name": "Water", "amount": 17, "unit": "oz", "note": "For the strawberry daiquiri" },
+    { "name": "Pineapple juice", "amount": 18, "unit": "oz", "note": "For the piña colada" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 9.5, "unit": "oz", "note": "For the piña colada" },
+    { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 15.5, "unit": "oz", "note": "For the strawberry daiquiri" }
   ],
   "steps": [
     "Combine the lime juice, strawberry syrup, 85 grams of sugar, 15.5 ounces of light rum, and 17 ounces of water for the strawberry daiquiri side.",
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=WhOjUVnvW28&t=533s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/miami-vice-slushi.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/miami-vice-slushi.json" },
+  "changedByCoupe": "2026-12-26"
 }

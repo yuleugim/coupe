@@ -3,7 +3,7 @@
   "description": "A batch-friendly Old Fashioned variation created by Marcos Tello at The Raymond 1886, combining peanut butter-infused bourbon with rich honey syrup and Angostura bitters. It is spirit-forward with savory, nutty notes and a finish of aromatic spice and orange oil.",
   "ingredients": [
     { "name": "Bourbon Whiskey", "amount": 685, "unit": "ml", "note": "peanut butter-infused" },
-    { "name": "Honey Syrup", "amount": 55, "unit": "ml" },
+    { "name": "Honey Syrup", "amount": 55, "unit": "ml", "note": "3:1, honey to water" },
     { "name": "Angostura aromatic bitters", "amount": 15, "unit": "dash" },
     { "name": "Water", "amount": 135, "unit": "ml" }
   ],
@@ -17,6 +17,7 @@
   ],
   "glass": "Lowball",
   "ice": "large",
+  "servings": 6,
   "garnish": "orange twist",
   "tastingNotes": ["Sweet", "Nutty"],
   "tags": ["Batch"],
@@ -27,5 +28,6 @@
   "references": [
     { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/honey-nut-old-fashioned" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/honey-nut-old-fashioned/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/honey-nut-old-fashioned/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

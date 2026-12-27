@@ -7,15 +7,16 @@
     { "name": "Aperol", "amount": 15, "unit": "ml" },
     { "name": "Blood Orange Juice", "amount": 45, "unit": "ml", "substitutes": ["orange juice"] }
   ],
-  "method": "Stir",
+  "method": "Shake",
   "steps": [
     "Reverse dry shake (shake hard with ice first and then remove the ice and shake hard again) to achieve a frothy layer. Pour into an ice-filled glass. Garnish."
   ],
-  "glass": "Highball",
+  "glass": "Collins",
   "ice": "cubes",
   "garnish": "Blood orange wedge",
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/sang-amer-tequila-aperitif-cocktail/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sang-amer/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/sang-amer/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

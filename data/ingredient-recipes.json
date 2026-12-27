@@ -347,6 +347,29 @@
         "name": "Death & Co: Welcome Home, via Bartender's Manual",
         "url": "https://bartendersmanual.com/ingredients/a5448ac2-5cbd-4850-8156-fe1ce4bcb946"
       }
+    },
+    {
+      "ingredient": "tiger's milk batter",
+      "summary": "Mash 1/4 oz each of soft butter and honey with 1 oz of coconut cream.",
+      "parts": [
+        "1/4 oz (7.5 ml) soft butter",
+        "1/4 oz (7.5 ml) clover honey",
+        "1 oz (30 ml) coconut cream"
+      ],
+      "steps": [
+        "Mash everything together with a fork in a small bowl until smooth.",
+        "Scrape it into a small airtight jar and put it in the fridge."
+      ],
+      "notes": [
+        "This makes about 1 1/2 oz, enough for about 3 drinks at 3 teaspoons each.",
+        "Use salted butter, or add a pinch of salt.",
+        "Anders Erickson's version of Hot Tiger's Milk uses a different batter, with cinnamon and orange blossom water. His video shows how to make it."
+      ],
+      "allergens": "milk",
+      "credit": {
+        "name": "Sippin' Safari, via Tiny Paper Umbrella",
+        "url": "https://tinypaperumbrella.com/mixes/tigers-milk-batter/"
+      }
     }
   ]
 }

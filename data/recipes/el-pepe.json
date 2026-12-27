@@ -7,10 +7,10 @@
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "1:1, sugar to water" },
     { "name": "Basil", "amount": 2, "unit": "leaves" },
-    { "name": "Chilli Pepper", "amount": 1, "unit": "slice", "note": "thin" },
+    { "name": "Chilli Pepper", "variant": "Fresno pepper", "amount": 1, "unit": "slice", "note": "thin" },
     { "name": "Angostura aromatic bitters", "amount": 4, "unit": "dash" }
   ],
-  "method": "Blend",
+  "method": "Shake",
   "steps": [
     "Add all ingredients to a cocktail shaker.",
     "Add ice and shake until chilled.",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/el-pepe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-pepe/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-pepe/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

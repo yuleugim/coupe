@@ -10,14 +10,19 @@
     { "name": "Angostura aromatic bitters", "amount": 10, "unit": "dash" }
   ],
   "method": "Blend",
+  "glass": "Lowball",
   "steps": [
-    "Combine all of the ingredients in a sealable container, mix well, then chill for at least 6 hours. Before serving, mix briefly in a blender without ice until light and fluffy. Serve over ice cubes and garnish with freshly grated nutmeg."
+    "Mix all the ingredients in a container with a lid, then chill for at least 6 hours.",
+    "Just before serving, blend briefly without ice until light and fluffy.",
+    "Pour over ice cubes and grate nutmeg on top."
   ],
   "ice": "cubes",
+  "servings": 10,
   "garnish": "Nutmeg",
   "tags": ["Punch"],
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/jamaican-milk-punch/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jamaican-milk-punch/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/jamaican-milk-punch/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

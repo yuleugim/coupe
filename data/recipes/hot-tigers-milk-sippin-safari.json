@@ -10,13 +10,14 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine the batter and rum in a 6 oz mug.",
+    "Stud a strip of orange peel with the cloves.",
+    "Put the peel, batter, and rum in a 6 oz mug.",
     "Add the boiling water and stir until the batter dissolves.",
-    "Stud a strip of orange peel with the cloves and add it to the drink."
+    "Garnish with a cinnamon stick."
   ],
   "glass": "Glass mug",
   "servedOn": "Warm",
-  "garnish": "Strip of orange peel studded with the cloves",
+  "garnish": "Cinnamon stick",
   "attributions": [
     { "role": "Bar", "name": "Don the Beachcomber", "location": "Hollywood, CA" },
     { "role": "Adapted by", "name": "Jeff 'Beachbum' Berry" }

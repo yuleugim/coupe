@@ -8,7 +8,7 @@
     { "name": "Grapefruit juice", "amount": 22.5, "unit": "ml" },
     { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" }
   ],
-  "method": "Stir",
+  "method": "Shake",
   "steps": [
     "Add all of the ingredients to a shaker along with ice and shake. Strain into a chilled glass. Garnish."
   ],
@@ -18,5 +18,6 @@
   "references": [
     { "type": "Website", "title": "imbibemagazine.com", "url": "https://imbibemagazine.com/recipe/queen-of-the-rodeo-cosmo-recipe/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/queen-of-the-rodeo/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/queen-of-the-rodeo/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

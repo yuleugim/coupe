@@ -20,6 +20,7 @@
   ],
   "glass": "Lowball",
   "ice": "large",
+  "servings": 6,
   "garnish": "Orange twist",
   "tastingNotes": ["Smoky", "Citrusy"],
   "tags": ["Chocolatey", "Batch"],
@@ -29,5 +30,6 @@
   "references": [
     { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/the-nutty-oaxacan" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-nutty-oaxacan/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/the-nutty-oaxacan/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

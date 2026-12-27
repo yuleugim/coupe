@@ -20,6 +20,7 @@
     "Garnish with a lemon twist."
   ],
   "glass": "Cocktail",
+  "servings": 6,
   "garnish": "Lemon twist",
   "tastingNotes": ["Herbal"],
   "tags": ["Batch"],
@@ -29,5 +30,6 @@
   "references": [
     { "type": "Website", "title": "app.stevethebartender.com.au", "url": "https://app.stevethebartender.com.au/recipe/barrel-finished-la-louisiane" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barrel-finished-la-louisiane/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/barrel-finished-la-louisiane/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

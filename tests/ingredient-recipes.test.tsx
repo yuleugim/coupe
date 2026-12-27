@@ -18,7 +18,7 @@ describe("ingredient recipes", () => {
   it("covers only ingredients that Coupe has, and leaves infused alcohol to buy", () => {
     const known = new Set(ingredientCatalog.ingredients.map(({ normalizedName }) => normalizedName));
     const names = data.recipes.map(({ ingredient }) => ingredient);
-    expect(names).toHaveLength(19);
+    expect(names).toHaveLength(20);
     expect(names.filter((name) => !known.has(name))).toEqual([]);
     expect(names).not.toContain("falernum");
     expect(names).not.toContain("allspice dram");

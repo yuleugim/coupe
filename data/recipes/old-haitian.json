@@ -4,12 +4,12 @@
   "ingredients": [
     { "name": "Rhum agricole", "amount": 45, "unit": "ml", "note": "preferably Boukman Rhum" },
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
-    { "name": "Demerara Syrup", "amount": 15, "unit": "ml" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 15, "unit": "ml", "note": "2:1" },
     { "name": "Orange Curaçao", "variant": "Dry Curaçao", "amount": 1, "unit": "barspoon" },
     { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" },
     { "name": "Champagne", "amount": 60, "unit": "ml" }
   ],
-  "method": "Shake",
+  "method": "Build",
   "steps": [
     "Combine all ingredients in a swizzle glass over crushed ice.",
     "Garnish with a bouquet of mint."
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/old-haitian/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-haitian/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/old-haitian/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

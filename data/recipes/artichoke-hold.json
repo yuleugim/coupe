@@ -8,7 +8,7 @@
     { "name": "Lime juice", "amount": 22.5, "unit": "ml" },
     { "name": "Orgeat Syrup", "amount": 15, "unit": "ml" }
   ],
-  "method": "Stir",
+  "method": "Shake",
   "steps": [
     "Add all ingredients to a cocktail shaker.",
     "Add a small amount of ice and shake lightly.",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/artichoke-hold/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/artichoke-hold/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/artichoke-hold/data.json" },
+  "changedByCoupe": "2026-12-26"
 }

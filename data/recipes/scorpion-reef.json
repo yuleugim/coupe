@@ -3,25 +3,32 @@
   "description": "The Scorpion Reef is a creation of Marshall Davis from the Gallo Pelón Mezcaleria. Marshall drew inspiration from a smoked pineapple flan that he was working on for the dessert list. He noted that “After swizzling, you’ve got a tropical potion with just enough overproof heat to keep you on your toes with the sensation of caramelized pineapple fresh off the grill.”.",
   "ingredients": [
     { "name": "Mezcal", "amount": 30, "unit": "ml" },
-    { "name": "Jamaican Rum", "amount": 30, "unit": "ml" },
+    { "name": "Jamaican Rum", "variant": "Overproof Jamaican rum", "amount": 30, "unit": "ml" },
     { "name": "Pineapple juice", "amount": 30, "unit": "ml" },
     { "name": "Lemon juice", "amount": 22.5, "unit": "ml" },
     { "name": "Orgeat Syrup", "amount": 22.5, "unit": "ml" },
     { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 2, "unit": "dash" },
     { "name": "Angostura aromatic bitters", "amount": 5, "unit": "dash", "note": "floated" }
   ],
-  "method": "Stir",
+  "method": "Swizzle",
   "steps": [
-    "Add all ingredients except the Angostura bitters",
-    "Half fill with crushed / pebble ice",
-    "Swizzle until glass is frosted",
-    "Finish with Angostura bitters and five spice"
+    "Combine everything except the Angostura bitters in the glass.",
+    "Half fill the glass with crushed or pebble ice.",
+    "Swizzle until the glass is frosted.",
+    "Top with more ice, then float the Angostura bitters on top.",
+    "Sprinkle with five-spice powder."
   ],
   "glass": "Collins",
   "ice": "crushed",
+  "garnish": "Chinese five-spice powder",
   "tastingNotes": ["Smoky", "Tropical"],
+  "attributions": [
+    { "role": "Created by", "name": "Marshall Davis" },
+    { "role": "Bar", "name": "Gallo Pelón Mezcaleria", "location": "Raleigh, NC" }
+  ],
   "references": [
     { "type": "Website", "title": "stevethebartender.com.au", "url": "https://stevethebartender.com.au/scorpion-reef-rum-cocktail/?utm_source=convertkit&utm_medium=email&utm_campaign=%F0%9F%8D%AB%20Cocktails%20with%20Chocolate%20Bitters!%20-%2017325570" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scorpion-reef/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/scorpion-reef/data.json" },
+  "changedByCoupe": "2026-12-26"
 }
