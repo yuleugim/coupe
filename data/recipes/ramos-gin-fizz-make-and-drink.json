@@ -9,17 +9,21 @@
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },
     { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
-    { "name": "Gin", "variant": "London dry gin", "amount": 2, "unit": "oz" }
+    { "name": "Gin", "variant": "London dry gin", "amount": 2, "unit": "oz" },
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass."
+    "Shake everything except the club soda without ice for 30 seconds to 1 minute.",
+    "Add one large ice cube and a couple of smaller ones, and shake for 3 minutes.",
+    "Strain into a chilled collins glass and rest in the fridge or freezer for 5 to 10 minutes.",
+    "Make a hole in the foam with a bar spoon and slowly pour in the club soda."
   ],
   "glass": "Collins",
   "servedOn": "Up, without ice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jUHZoRY6prc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ramos-gin-fizz.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ramos-gin-fizz.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

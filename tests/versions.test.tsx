@@ -64,6 +64,9 @@ describe("what differs between versions", () => {
     expect(describeDifference(recipe(["Gin", 1], ["Campari", 1]), recipe(["Gin", 60], ["Campari", 20]))).toBe(
       "More gin, less Campari.",
     );
+    // When the rest barely changes, the one amount that does is enough.
+    const rest: [string, number][] = [["Lemon juice", 1], ["Cream", 1], ["Soda", 1], ["Milk", 1], ["Campari", 1]];
+    expect(describeDifference(recipe(["Gin", 1], ...rest), recipe(["Gin", 0.8], ...rest))).toBe("Less gin.");
   });
 
   it("has something to say about every version in the catalog", () => {

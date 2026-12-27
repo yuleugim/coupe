@@ -8,8 +8,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a goblet."
+    "Shake all the ingredients with ice for about 10 seconds.",
+    "Double strain into a chilled goblet."
   ],
   "glass": "Goblet",
   "servedOn": "Up, without ice",
@@ -17,5 +17,6 @@
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=-Uhu81wqOl8&t=280s" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=mUrZxbsNIYQ&t=200s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/artists-special.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/artists-special.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

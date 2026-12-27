@@ -139,6 +139,10 @@ export function describeDifference(from: ComparedRecipe, to: ComparedRecipe): st
     // "Uses Demerara rum; more Demerara rum" would say it twice.
     if (styles.length === 1 && styles[0] === most.name) said.length = 0;
     said.push(`more ${most.name}, less ${fewest.name}`);
+  } else if (said.length === 0) {
+    // Only one amount stands out.
+    if (most?.change > 0.02) said.push(`more ${most.name}`);
+    if (fewest && fewest.change < -0.02) said.push(`less ${fewest.name}`);
   }
   return said.length > 0 ? `${capitalize(said.join("; "))}.` : "Nearly the same, in other amounts.";
 }

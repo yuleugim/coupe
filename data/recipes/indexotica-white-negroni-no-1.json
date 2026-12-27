@@ -7,13 +7,15 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass."
+    "Stir all the ingredients with ice for 20 seconds.",
+    "Strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
-  "servedOn": "Up, without ice",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=A8GkSBY_vCQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/white-negroni-no-1.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/white-negroni-no-1.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
