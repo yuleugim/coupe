@@ -3,7 +3,8 @@
   "version": "Tropical Standard",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
-    { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "dash" },
+    { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "drop" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Orange syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Don Q Gold Rum", "amount": 2, "unit": "oz" }
   ],
