@@ -13,14 +13,15 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
+    "Blend all the ingredients with ice on high speed for 15 to 20 seconds, until smooth.",
     "Pour into a hurricane glass."
   ],
   "glass": "Hurricane",
-  "servedOn": "Up, without ice",
+  "servedOn": "Blended with ice",
   "garnish": "Generous mint bouquet, pineapple wedge, and scored lime wheel",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 30" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/missionarys-downfall.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/missionarys-downfall.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

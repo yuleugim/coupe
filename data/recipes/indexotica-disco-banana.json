@@ -11,11 +11,11 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
+    "Blend all the ingredients with ice for 30 seconds, or until smooth.",
     "Pour into a coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "servedOn": "Blended with ice",
   "garnish": "Plantain or banana chip and freshly grated cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Jeanie Grant" }
@@ -24,5 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 175" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=9s_DD-wAAew&t=63s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/disco-banana.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/disco-banana.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

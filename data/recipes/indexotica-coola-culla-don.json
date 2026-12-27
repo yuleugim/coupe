@@ -9,8 +9,8 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a lowball glass."
+    "Blend all the ingredients with ice for 20 seconds.",
+    "Strain into a lowball glass."
   ],
   "glass": "Lowball",
   "servedOn": "Up, without ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/coola-culla-don.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/coola-culla-don.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

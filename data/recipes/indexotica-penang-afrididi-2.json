@@ -11,8 +11,8 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a coupe."
+    "Blend all the ingredients with ice on high speed for about 5 seconds.",
+    "Strain into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/penang-afrididi-2.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/penang-afrididi-2.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

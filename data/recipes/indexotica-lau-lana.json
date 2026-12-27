@@ -10,7 +10,7 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
+    "Blend all the ingredients with ice for 2 seconds, or until smooth for a slushy drink.",
     "Pour into a collins glass."
   ],
   "glass": "Collins",
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 191" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/lau-lana.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/lau-lana.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
