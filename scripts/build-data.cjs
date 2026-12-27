@@ -73,7 +73,8 @@ function buildRecipe(recipe, sources, byId) {
     method: method ?? unspecified,
     steps,
     glass: glass ?? unspecified,
-    ...(servedOn && { servedOn }),
+    // "Up" already means without ice, so that is all people see.
+    ...(servedOn && { servedOn: servedOn === "Up, without ice" ? "Up" : servedOn }),
     ...(ice && { ice }),
     ...(servings && { servings }),
     garnish: garnish ?? unspecified,

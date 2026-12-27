@@ -109,7 +109,7 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(details).toEqual([
       "Preparation: Shake",
       "Glass: Coupe",
-      "Served: Up, without ice",
+      "Served: Up",
       "Garnish: Lime wedge",
     ]);
     expect(screen.getByRole("region", { name: "Attributions" })).toHaveTextContent("Created by Alex Day");
