@@ -7,13 +7,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with orange zest"
+    "Stir all the ingredients with ice until well chilled. If you like, add a tiny pinch of salt first.",
+    "Strain over one large ice cube in a chilled lowball glass.",
+    "Twist an orange zest over the drink to release its oils, and use it as the garnish."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
   "garnish": "Orange zest",
   "references": [
-    { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=1Dd01Wg7BMc" }
+    { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=e6ir4Wj4u9Q" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/away-colors.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/away-colors.json" },
+  "changedByCoupe": "2026-12-26"
 }

@@ -1,21 +1,25 @@
 {
   "name": "Angel City Shochu Highball",
   "ingredients": [
-    { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Melon liqueur", "variant": "Midori melon liqueur", "amount": 0.5, "unit": "oz" },
     { "name": "Shochu", "amount": 1.5, "unit": "oz" },
-    { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz" }
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
-    "Top with seltzer and stir gently."
+    "Shake everything except the seltzer with ice.",
+    "Strain into a highball glass filled with ice.",
+    "Pour the seltzer down a bar spoon so it reaches the bottom of the glass, then stir gently.",
+    "Garnish with a lime twist."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
+  "garnish": "Lime twist",
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=3tAqPyJseHg" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/angel-city-shochu-highball.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/angel-city-shochu-highball.json" },
+  "changedByCoupe": "2026-12-26"
 }

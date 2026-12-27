@@ -9,7 +9,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Express lemon oil over the glass as garnish."
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain into a chilled Nick and Nora glass.",
+    "Twist a lemon peel over the drink to release its oils, then discard it."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -17,5 +19,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Wqy0LuuERco&t=533s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blackthorn-2.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/blackthorn-2.json" },
+  "changedByCoupe": "2026-12-26"
 }

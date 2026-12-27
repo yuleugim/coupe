@@ -6,16 +6,20 @@
     { "name": "Cognac", "variant": "Maison Rouge VSOP Cognac", "amount": 1, "unit": "oz" },
     { "name": "Sparkling wine", "amount": 2, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Shake",
   "steps": [
-    "Garnish with expressed orange oil and a sugared rim"
+    "If you like, wet the rim of a Nick and Nora glass and dip it in sugar.",
+    "Shake the Cognac, curaçao, and bitters with ice.",
+    "Strain into the glass and top with the sparkling wine.",
+    "If you like, twist an orange peel over the drink to release its oils."
   ],
-  "glass": "Coupe",
+  "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
-  "garnish": "Expressed orange oil and sugared rim",
+  "garnish": "Expressed orange oil and sugared rim (optional)",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=bzN1zwAqgSY" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=IAaiRENeyvc&t=636s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/chicago-cocktail.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/chicago-cocktail.json" },
+  "changedByCoupe": "2026-12-26"
 }

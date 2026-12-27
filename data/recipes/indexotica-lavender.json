@@ -8,14 +8,18 @@
   ],
   "method": "Shake",
   "steps": [
-    "Garnish with a lavender sprig"
+    "For the blueberry lavender shrub, crush 350 g of blueberries with 250 g of sugar and leave for 1 hour. Stir in 1 cup of apple cider vinegar until the sugar dissolves. Seal it in a bag and cook sous vide for 2 hours, or leave it for 2 to 3 days instead.",
+    "Let the shrub cool, add 10 lavender sprigs, and put it in the fridge for 24 hours. Strain, squeezing out the liquid.",
+    "For the brown butter cognac, brown 2 tbsp of butter over low heat and let it cool a little. Add 200 ml of Cognac and half a split vanilla pod, and leave for 4 hours at room temperature, shaking it now and then. Freeze until the butter is solid, then strain through a coffee filter.",
+    "Pour the Champagne into the shaker slowly and let the bubbles settle. Add the verjus, shrub, cognac, and ice, and shake.",
+    "Strain into a coupe and garnish with a lavender sprig."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
   "garnish": "Lavender sprig",
   "references": [
-    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=WYceYlQ2Yj0" },
-    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=jHxRl7CWdaY" }
+    { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=WYceYlQ2Yj0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/lavender.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/lavender.json" },
+  "changedByCoupe": "2026-12-26"
 }

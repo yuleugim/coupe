@@ -8,7 +8,10 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with a makrut lime leaf"
+    "For the infused gin, seal 300 ml of gin, 55 g of toasted coconut chips, and 30 ml of melted cacao butter in a bag, and cook in a 65°C water bath for 1 hour. Chill it in ice water, then freeze until the fat is solid. Strain through a coffee filter, pressing the coconut well. This makes more than one drink needs.",
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain over one large ice cube in a chilled lowball glass.",
+    "Garnish with a makrut lime leaf."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -16,5 +19,6 @@
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=uh1UEEC9e5g" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/coco-chaos-negroni.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/coco-chaos-negroni.json" },
+  "changedByCoupe": "2026-12-26"
 }

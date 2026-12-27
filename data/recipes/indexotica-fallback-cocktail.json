@@ -9,7 +9,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with flamed orange oil"
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain into a chilled Nick and Nora glass.",
+    "Flame an orange peel over the drink, or just twist it to release its oils."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -17,5 +19,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=_bDARIxZlcE&t=369s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/fallback-cocktail.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/fallback-cocktail.json" },
+  "changedByCoupe": "2026-12-26"
 }

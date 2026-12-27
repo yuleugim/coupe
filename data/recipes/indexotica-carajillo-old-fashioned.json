@@ -8,7 +8,9 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with three coffee beans"
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain over one large ice cube in a chilled lowball glass.",
+    "Garnish with three coffee beans."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -20,5 +22,6 @@
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=DUDT6sSnDrE" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=5FY4ExZh6NQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/carajillo-old-fashioned.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/carajillo-old-fashioned.json" },
+  "changedByCoupe": "2026-12-26"
 }

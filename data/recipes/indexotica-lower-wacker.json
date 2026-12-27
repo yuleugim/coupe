@@ -10,7 +10,10 @@
   ],
   "method": "Stir",
   "steps": [
-    "Garnish with expressed lemon oil and a cocktail cherry"
+    "Rinse a chilled Nick and Nora glass with the Malört.",
+    "Stir the other ingredients with ice until well chilled.",
+    "Strain into the glass.",
+    "Twist a lemon peel over the drink to release its oils, then garnish with a cocktail cherry."
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
@@ -21,5 +24,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=bzN1zwAqgSY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/lower-wacker.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/lower-wacker.json" },
+  "changedByCoupe": "2026-12-26"
 }

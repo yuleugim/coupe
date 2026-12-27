@@ -8,13 +8,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "Express lemon oil over the glass and add lemon peel as garnish."
+    "Stir all the ingredients with ice until well chilled.",
+    "Strain into a chilled cocktail glass.",
+    "Twist a lemon peel over the drink to release its oils, then drop it in."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Cocktail",
   "servedOn": "Up, without ice",
   "garnish": "Expressed lemon oil",
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Wqy0LuuERco&t=395s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/irish-blackthorn.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/irish-blackthorn.json" },
+  "changedByCoupe": "2026-12-26"
 }

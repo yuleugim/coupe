@@ -8,8 +8,11 @@
     { "name": "Malört", "variant": "Jeppson's Malört", "amount": 0.75, "unit": "oz", "aliases": ["malört"] },
     { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1, "unit": "oz" }
   ],
-  "method": "Shake",
+  "method": "Swizzle",
   "steps": [
+    "Pour all the ingredients into a collins glass and nearly fill it with crushed ice.",
+    "Swizzle until the outside of the glass is frosty.",
+    "Top with more crushed ice.",
     "Garnish with pineapple fronds and a cocktail umbrella."
   ],
   "glass": "Collins",
@@ -21,5 +24,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=shi2LNARyxk&t=421s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/forced-retirement.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/forced-retirement.json" },
+  "changedByCoupe": "2026-12-26"
 }
