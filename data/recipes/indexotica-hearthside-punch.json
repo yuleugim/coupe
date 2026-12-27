@@ -10,10 +10,10 @@
     { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" },
     { "name": "Cognac", "variant": "Rémy Martin 1738 Accord Royal Cognac", "amount": 2, "unit": "oz" }
   ],
-  "method": "Stir",
+  "method": "Build",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a punch bowl or cups over ice."
+    "Combine all the ingredients in a punch bowl.",
+    "Pour into cups filled with ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
@@ -25,5 +25,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 209" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-0erGDQ0-Sc&t=166s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/hearthside-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/hearthside-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

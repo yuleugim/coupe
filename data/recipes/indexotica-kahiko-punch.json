@@ -8,10 +8,10 @@
     { "name": "SC Hibiscus liqueur", "amount": 0.5, "unit": "oz" },
     { "name": "Light Rum", "variant": "Pot still unaged rum", "amount": 2, "unit": "oz" }
   ],
-  "method": "Stir",
+  "method": "Build",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a punch bowl or cups over ice."
+    "Combine all the ingredients in a punch bowl.",
+    "Pour into cups filled with ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
@@ -22,5 +22,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 311" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-0erGDQ0-Sc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/kahiko-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/10_The Tiki Party/kahiko-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

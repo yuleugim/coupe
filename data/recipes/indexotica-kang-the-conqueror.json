@@ -8,14 +8,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir everything except the Amaro Averna with ice until cold.",
+    "Stir the gin and syrup with ice for 30 seconds.",
     "Strain into a lowball glass over one large ice cube.",
-    "Float the Amaro Averna on top."
+    "Slowly add the lemon juice, which turns the drink pink.",
+    "Whisk the Amaro Averna with 1/2 tsp of 210S until it thickens, then float it on top."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BXdM4Cin9io" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/kang-the-conqueror.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/kang-the-conqueror.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -7,12 +7,15 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a collins glass over ice."
+    "Gently muddle the mint with the sherry in a lowball glass.",
+    "Fill with ice, add the soda, and stir."
   ],
-  "glass": "Collins",
+  "glass": "Lowball",
   "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheel and mint sprig",
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=t8ZNLNtc1rE" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/the-rebujito.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/the-rebujito.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

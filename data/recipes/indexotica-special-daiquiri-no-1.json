@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 1, "unit": "tsp" },
-    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.25, "unit": "oz" },
     { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 0.5, "unit": "oz" },
@@ -12,8 +12,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a coupe."
+    "Flash blend all the ingredients with 1 cup of crushed ice.",
+    "Pour everything into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Over crushed ice",

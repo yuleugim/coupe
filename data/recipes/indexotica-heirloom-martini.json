@@ -11,7 +11,7 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
+    "Stir all the ingredients with ice until cold, with a basil leaf if you like.",
     "Strain into a cocktail glass."
   ],
   "glass": "Cocktail",
@@ -20,5 +20,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=d3dVE7L4Gww" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=S5r3hC2LGP0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/heirloom-martini.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/heirloom-martini.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

@@ -1,11 +1,11 @@
 {
   "name": "Trader Vic's Wine Cup",
   "ingredients": [
-    { "name": "Pineapple", "amount": 1, "unit": "whole" },
-    { "name": "Orange", "amount": 2, "unit": "whole" },
-    { "name": "Lemon", "amount": 2, "unit": "whole" },
-    { "name": "Strawberry", "amount": 6, "unit": "whole" },
-    { "name": "Mint", "sourceName": "Mint leaves", "amount": 1, "unit": "leaves" },
+    { "name": "Pineapple", "amount": 1, "unit": "slice" },
+    { "name": "Orange", "amount": 2, "unit": "whole", "note": "Thinly sliced" },
+    { "name": "Lemon", "amount": 2, "unit": "whole", "note": "Thinly sliced" },
+    { "name": "Strawberry", "amount": 6, "unit": "whole", "note": "Sliced" },
+    { "name": "Mint", "amount": 1, "unit": "sprig" },
     { "name": "Passionfruit puree", "variant": "Passion fruit nectar", "amount": 1, "unit": "oz" },
     { "name": "Grand Marnier", "amount": 1, "unit": "oz" },
     { "name": "Peach liqueur", "amount": 1, "unit": "oz" },
@@ -13,7 +13,10 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a punch bowl or cups over ice."
+    "Add the fruit to a punch bowl or pitcher filled with ice.",
+    "Pour in the remaining ingredients except the mint, and add more ice if needed.",
+    "Swizzle hard enough to bruise the fruit, then add the mint.",
+    "Pour into wine glasses."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
@@ -23,5 +26,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=nk3V6NX3slI&t=110s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-wine-cup.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-wine-cup.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

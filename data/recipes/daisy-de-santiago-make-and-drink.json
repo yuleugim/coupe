@@ -5,16 +5,18 @@
   "ingredients": [
     { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
-    { "name": "Green Chartreuse", "amount": 0.75, "unit": "oz" },
+    { "name": "Yellow Chartreuse", "amount": 0.75, "unit": "oz" },
     { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2.5, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a Nick and Nora glass over crushed ice."
+    "Stir the rum, lime juice, and syrup together.",
+    "Pour into a goblet filled with crushed ice.",
+    "Float the Chartreuse on top."
   ],
-  "glass": "Nick and Nora",
+  "glass": "Goblet",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Book", "name": "Gentlemen's Companion" }
   ],

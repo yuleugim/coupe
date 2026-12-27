@@ -8,10 +8,12 @@
     { "name": "Milk", "variant": "Whole milk", "amount": 6, "unit": "oz" },
     { "name": "Rum", "amount": 4, "unit": "oz" }
   ],
-  "method": "Build",
+  "method": "Blend",
   "steps": [
-    "Combine all the ingredients.",
-    "Serve in a punch bowl or cups."
+    "Blend the eggs on low speed.",
+    "Add the sugar and blend until it dissolves, then blend in the cream and milk.",
+    "Stir in the rum.",
+    "Chill in the fridge for a couple of hours, then pour into cups."
   ],
   "glass": "Punch",
   "servedOn": "Up, without ice",

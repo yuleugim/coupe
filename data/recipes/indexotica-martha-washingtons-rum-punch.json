@@ -8,16 +8,26 @@
     { "name": "Rum", "amount": 3, "unit": "oz" },
     { "name": "Dark Rum", "variant": "Black blended rum", "amount": 3, "unit": "oz" },
     { "name": "Orange Curaçao", "amount": 3, "unit": "oz" },
-    { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" }
+    { "name": "Nutmeg", "amount": 0.5, "unit": "tsp" },
+    { "name": "Lemon", "amount": 3, "unit": "whole", "note": "Quartered" },
+    { "name": "Orange", "amount": 1, "unit": "whole", "note": "Quartered" },
+    { "name": "Cinnamon", "variant": "cinnamon stick", "amount": 3, "unit": "whole", "note": "Broken" },
+    { "name": "Clove", "sourceName": "Cloves", "amount": 6, "unit": "whole" }
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a punch bowl or cups over ice."
+    "Combine the fruit, juices, syrup, and spices in a large container.",
+    "Add the boiling water and mash everything together.",
+    "Let it cool for about 5 minutes, then strain.",
+    "Stir in the rums and curaçao.",
+    "Pour into cups over ice."
   ],
   "glass": "Punch",
   "servedOn": "Over ice cubes",
+  "garnish": "Grated nutmeg",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=MJynCzH5It4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/martha-washingtons-rum-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/martha-washingtons-rum-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
