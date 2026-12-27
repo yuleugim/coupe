@@ -8,9 +8,9 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend everything except the Salted cream with ice until smooth.",
+    "Blend the sorbet, lime juice, and tequila without ice until smooth.",
     "Pour into a lowball glass.",
-    "Top with the Salted cream."
+    "Spoon the salted cream on top."
   ],
   "glass": "Lowball",
   "servedOn": "Blended with ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=0hpf8ZRe1ss&t=648s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/margaritas-and-cream.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/margaritas-and-cream.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

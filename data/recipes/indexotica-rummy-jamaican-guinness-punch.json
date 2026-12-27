@@ -9,9 +9,8 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend everything except the Stout with ice until smooth.",
-    "Pour into a lowball glass.",
-    "Top with the Stout."
+    "Blend all the ingredients, including the stout, without ice until combined.",
+    "Pour into lowball glasses over ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
@@ -19,5 +18,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=7X90Lx5eZXY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/rummy-jamaican-guinness-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/rummy-jamaican-guinness-punch.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

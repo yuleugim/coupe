@@ -8,16 +8,19 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a hurricane glass."
+    "Blend all the ingredients with 8 oz of ice until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with a banana leaf, and a cocktail cherry pinned to a pineapple wedge."
   ],
   "glass": "Hurricane",
   "servedOn": "Blended with ice",
+  "garnish": "Banana leaf, cocktail cherry, and pineapple wedge",
   "attributions": [
     { "role": "Bar", "name": "Kon-Tiki", "location": "Oakland, CA" }
   ],
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YIEgX6viFTo&t=322s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/uma-uma.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/uma-uma.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

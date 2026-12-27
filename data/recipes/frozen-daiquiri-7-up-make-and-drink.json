@@ -3,15 +3,15 @@
   "version": "Make and Drink (7 Up)",
   "versionOf": "indexotica-frozen-daiquiri",
   "ingredients": [
-    { "name": "Frozen concentrated lemonade", "amount": 1, "unit": "whole" },
-    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "whole" },
-    { "name": "Lemon-lime soda", "variant": "7 Up", "amount": 3, "unit": "whole" }
+    { "name": "Frozen concentrated lemonade", "amount": 1, "unit": "part" },
+    { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "part" },
+    { "name": "Lemon-lime soda", "variant": "7 Up", "amount": 3, "unit": "part" }
   ],
   "method": "Blend",
   "steps": [
-    "Blend everything except the 7 Up with ice until smooth.",
-    "Pour into a coupe.",
-    "Top with the 7 Up."
+    "Combine all the ingredients, pour them into an ice cube tray, and freeze overnight.",
+    "Blend the frozen cubes until slushy.",
+    "Pour into a coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Blended with ice",
@@ -19,5 +19,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-daiquiri-7-up.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-daiquiri-7-up.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

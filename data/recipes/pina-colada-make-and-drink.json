@@ -5,19 +5,22 @@
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Pineapple juice", "amount": 1, "unit": "oz", "note": "Acid-adjusted" },
-    { "name": "Coconut milk", "amount": 2, "unit": "oz" },
+    { "name": "Coconut mix", "amount": 2, "unit": "oz" },
     { "name": "Rum", "amount": 1, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a hurricane glass."
+    "Blend all the ingredients with 2 cups (16 oz) of ice until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with 2 pineapple fronds and a pineapple wedge."
   ],
   "glass": "Hurricane",
   "servedOn": "Blended with ice",
+  "garnish": "Pineapple fronds and pineapple wedge",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8fj4CHN5Icw" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pina-colada.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pina-colada.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

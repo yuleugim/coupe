@@ -10,8 +10,9 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a hurricane glass."
+    "Stir all the ingredients together.",
+    "Pour into a slush machine and run it until slushy.",
+    "Serve in hurricane glasses."
   ],
   "glass": "Hurricane",
   "servedOn": "Blended with ice",
@@ -19,5 +20,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=xd5MXWYyOOA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-hurricane-slush.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-hurricane-slush.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

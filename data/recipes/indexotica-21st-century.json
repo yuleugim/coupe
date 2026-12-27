@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Simple Syrup", "amount": 1, "unit": "tsp" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "amount": 0.5, "unit": "oz" },
     { "name": "Lillet Blanc", "amount": 0.5, "unit": "oz" },
     { "name": "Gin", "amount": 1.5, "unit": "oz" },
     { "name": "Lychee Foam", "note": "To top" }
@@ -22,5 +22,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=5I6CsA9IY1M&t=97s" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=4Lh-vhm4tt0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/21st-century.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/21st-century.json" },
+  "changedByCoupe": "2026-12-27"
 }

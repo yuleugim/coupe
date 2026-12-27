@@ -11,13 +11,17 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a lowball glass."
+    "Blend all the ingredients without ice until combined.",
+    "Add about 1 1/2 cups of crushed ice and blend again until smooth.",
+    "Pour into a coconut mug or a tiki mug.",
+    "Garnish with a banana leaf and a pineapple wedge."
   ],
-  "glass": "Lowball",
+  "glass": "Tiki",
   "servedOn": "Blended with ice",
+  "garnish": "Banana leaf and pineapple wedge",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=TnYC72GRkQQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banshee.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banshee.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }

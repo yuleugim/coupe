@@ -2,7 +2,7 @@
   "name": "Peppermint Dandy",
   "ingredients": [
     { "name": "Amaro", "variant": "Branca Menta", "amount": 1, "unit": "tsp" },
-    { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz" },
+    { "name": "Crème de Cacao (White)", "amount": 0.25, "unit": "oz" },
     { "name": "Cream liqueur", "amount": 0.75, "unit": "oz" },
     { "name": "Coffee liqueur", "variant": "Borghetti", "amount": 1, "unit": "oz" }
   ],
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=cAf-1JXWdcI&t=56s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/peppermint-dandy.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/peppermint-dandy.json" },
+  "changedByCoupe": "2026-12-27"
 }
