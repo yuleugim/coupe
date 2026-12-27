@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 116" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/southpaw-swizzle.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/southpaw-swizzle.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

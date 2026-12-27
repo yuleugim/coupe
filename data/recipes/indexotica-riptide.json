@@ -22,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 179" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/riptide.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/riptide.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

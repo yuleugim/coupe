@@ -21,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 152" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/morale-and-welfare.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/morale-and-welfare.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -24,6 +24,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jczq-fE4foM&t=410s" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=6ZKh6FYMHlo&t=154s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/amaro-di-cocco.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/amaro-di-cocco.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

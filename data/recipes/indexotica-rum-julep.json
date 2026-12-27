@@ -27,6 +27,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aAK15c5e7iQ" },
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=o59uM8NDUpE" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/rum-julep.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/rum-julep.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

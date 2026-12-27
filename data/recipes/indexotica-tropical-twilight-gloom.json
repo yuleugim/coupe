@@ -26,6 +26,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 202" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-twilight-gloom.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-twilight-gloom.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

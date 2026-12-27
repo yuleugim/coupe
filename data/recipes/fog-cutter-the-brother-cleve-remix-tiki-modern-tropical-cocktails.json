@@ -27,6 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 162" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/09_Bonus/fog-cutter-the-brother-cleve-remix.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/09_Bonus/fog-cutter-the-brother-cleve-remix.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

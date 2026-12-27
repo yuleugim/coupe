@@ -25,6 +25,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=pIg-f3VqG7s" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=UI8FbfBHVtI&t=565s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/iron-ranger.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/iron-ranger.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

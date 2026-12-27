@@ -26,6 +26,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 79" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=XEPtHqQ5DzE&t=357s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/fog-cutter.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/fog-cutter.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -25,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/port-au-prince.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/port-au-prince.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

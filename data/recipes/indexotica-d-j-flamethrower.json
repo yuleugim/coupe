@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 249" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/d-j-flamethrower.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/17_Swizzles/d-j-flamethrower.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

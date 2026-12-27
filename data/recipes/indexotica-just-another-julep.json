@@ -22,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 243" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/just-another-julep.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/15_Juleps/just-another-julep.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

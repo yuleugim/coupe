@@ -21,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 197" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/202-steps.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/202-steps.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

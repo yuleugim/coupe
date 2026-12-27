@@ -22,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 26" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/three-dots-and-a-dash.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/three-dots-and-a-dash.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

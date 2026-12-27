@@ -28,6 +28,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/zombie-1956.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/zombie-1956.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -19,6 +19,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 264" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/ravis-daiquiri.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/ravis-daiquiri.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

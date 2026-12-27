@@ -25,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 257" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pilikia.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pilikia.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

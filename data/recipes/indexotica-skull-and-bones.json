@@ -26,6 +26,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rDq673YI4so" },
     { "type": "Video", "title": "Jason Miller", "url": "https://www.youtube.com/watch?v=l5IMypuLeTs" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/skull-and-bones.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/skull-and-bones.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=wciFLpzB8zc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/r-b-r-rum-barrel-remix.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/r-b-r-rum-barrel-remix.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

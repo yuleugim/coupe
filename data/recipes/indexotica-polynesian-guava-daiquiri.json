@@ -17,6 +17,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/polynesian-guava-daiquiri.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/polynesian-guava-daiquiri.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 179" },
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=TMFi0sm5LVY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/jade-idol.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/jade-idol.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

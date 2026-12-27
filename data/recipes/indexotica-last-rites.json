@@ -22,6 +22,6 @@
   "references": [
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=2XDFzrL9epQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/last-rites.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/last-rites.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

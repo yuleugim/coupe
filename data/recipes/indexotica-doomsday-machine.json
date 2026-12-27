@@ -25,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 265" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/doomsday-machine.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/doomsday-machine.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

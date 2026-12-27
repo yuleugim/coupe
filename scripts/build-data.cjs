@@ -41,19 +41,23 @@ function buildIngredient(ingredient, sourceId) {
   };
 }
 
+function describeSteps({ generatedSteps, rewrittenSteps }) {
+  if (generatedSteps) return "Steps were generated from the listed method and glass.";
+  if (rewrittenSteps) return "Steps were written by Coupe from the original instructions.";
+}
+
 function buildSource({ source, garnish, changedByCoupe }, sources) {
   const { id, name, fileUrl, recipeAttribution, recipeReuseNote } = sources.find(
     (candidate) => candidate.id === source.id
   );
+  const stepsNote = describeSteps(source);
   return {
     id,
     name,
     url: fileUrl + source.file.split("/").map(encodeURIComponent).join("/"),
     attribution: recipeAttribution,
-    reuseNote: source.generatedSteps
-      ? `Steps were generated from the listed method and glass.${
-          garnish ? "" : " The source doesn't name a garnish."
-        }`
+    reuseNote: stepsNote
+      ? `${stepsNote}${garnish ? "" : " The source doesn't name a garnish."}`
       : recipeReuseNote,
     ...(changedByCoupe && { changedByCoupe })
   };

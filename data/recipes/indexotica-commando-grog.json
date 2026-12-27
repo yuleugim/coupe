@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 166" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Idc1VjdF-Gs&t=102s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/commando-grog.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/commando-grog.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -21,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 93" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/texas-tatsu-ya.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/texas-tatsu-ya.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

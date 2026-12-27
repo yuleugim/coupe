@@ -20,6 +20,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari", "detail": "page 144" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/jamoca.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/jamoca.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -25,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 228" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/espiritu-de-caracas.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/espiritu-de-caracas.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

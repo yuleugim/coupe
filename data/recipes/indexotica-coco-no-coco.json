@@ -21,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 118" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/coco-no-coco.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/coco-no-coco.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

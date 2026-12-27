@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 83" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/shingle-stain.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/shingle-stain.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

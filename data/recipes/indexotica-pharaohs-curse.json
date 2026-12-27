@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 63" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/pharaohs-curse.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/pharaohs-curse.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

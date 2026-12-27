@@ -24,6 +24,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DLjXocLodV0&t=107s" },
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=wmMjJFvb_pU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/nui-nui.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/nui-nui.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

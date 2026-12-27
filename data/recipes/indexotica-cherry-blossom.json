@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 180" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=xztrzQO1ISs" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/cherry-blossom.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/cherry-blossom.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

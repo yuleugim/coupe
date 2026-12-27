@@ -27,6 +27,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 273" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=TsfaahrA1HU&t=297s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/neptunes-wrath.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/neptunes-wrath.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

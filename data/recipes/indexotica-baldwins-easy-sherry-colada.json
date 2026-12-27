@@ -22,6 +22,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 109" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=HNu12SLVALA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/baldwins-easy-sherry-colada.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/baldwins-easy-sherry-colada.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

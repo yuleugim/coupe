@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 175" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=9s_DD-wAAew&t=63s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/disco-banana.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/disco-banana.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

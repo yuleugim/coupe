@@ -22,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 141" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jamaican-mule.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jamaican-mule.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

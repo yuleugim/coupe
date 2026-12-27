@@ -27,6 +27,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KLAkC0NbNU8&t=154s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/zombie-1950.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/zombie-1950.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

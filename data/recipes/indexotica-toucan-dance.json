@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 248" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=_D6iDnjqlbY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/toucan-dance.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/toucan-dance.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

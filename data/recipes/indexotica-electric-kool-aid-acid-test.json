@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 252" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/18_Multiple Choice/electric-kool-aid-acid-test.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/18_Multiple Choice/electric-kool-aid-acid-test.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

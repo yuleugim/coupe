@@ -27,6 +27,6 @@
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=H8FytOh2ZJs" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Fzn1nH1W1Ys" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/breakfast-mai-tai.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/breakfast-mai-tai.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

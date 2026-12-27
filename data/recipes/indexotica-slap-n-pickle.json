@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 254" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/19_Aquavit/slap-n-pickle.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/19_Aquavit/slap-n-pickle.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

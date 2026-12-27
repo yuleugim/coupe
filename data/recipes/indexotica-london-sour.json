@@ -26,6 +26,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 87" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/london-sour.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/london-sour.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

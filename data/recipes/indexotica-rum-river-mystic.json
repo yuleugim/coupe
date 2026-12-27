@@ -21,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 241" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/rum-river-mystic.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/rum-river-mystic.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 96" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/paradise-lost.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/paradise-lost.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -22,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 142" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/makalapa.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/makalapa.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

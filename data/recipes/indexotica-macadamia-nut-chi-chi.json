@@ -21,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 48" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/macadamia-nut-chi-chi.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/macadamia-nut-chi-chi.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

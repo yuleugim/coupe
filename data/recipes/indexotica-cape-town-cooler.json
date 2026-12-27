@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 23" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/cape-town-cooler.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/cape-town-cooler.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

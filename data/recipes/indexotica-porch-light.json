@@ -28,6 +28,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 276" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/porch-light.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/porch-light.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

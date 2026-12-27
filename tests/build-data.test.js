@@ -64,6 +64,21 @@ describe("building the recipe data", () => {
     expect(recipe.references).toEqual([{ type: "Book", title: "Test Book", detail: "page 12", url: null }]);
   });
 
+  it("says when Coupe wrote the steps from the original instructions", () => {
+    const { generatedSteps, ...source } = fizz.source;
+    const recipes = {
+      "indexotica-test-fizz": { ...fizz, garnish: "Mint sprig", source: { ...source, rewrittenSteps: true } },
+    };
+    expect(buildFolder({ recipes }).cocktails.recipes[1].source.reuseNote).toBe(
+      "Steps were written by Coupe from the original instructions.",
+    );
+  });
+
+  it("refuses steps marked as both generated and rewritten", () => {
+    const recipes = { "indexotica-test-fizz": { ...fizz, source: { ...fizz.source, rewrittenSteps: true } } };
+    expect(() => buildFolder({ recipes })).toThrow('can\'t have both "generatedSteps" and "rewrittenSteps"');
+  });
+
   it("draws no ice in a warm drink", () => {
     const recipe = buildFolder({ recipes: { "indexotica-test-fizz": { ...fizz, servedOn: "Warm" } } }).cocktails.recipes[1];
     expect(recipe.servedOn).toBe("Warm");

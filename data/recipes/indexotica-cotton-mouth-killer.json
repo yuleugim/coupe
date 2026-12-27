@@ -26,6 +26,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 261" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/cotton-mouth-killer.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/cotton-mouth-killer.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

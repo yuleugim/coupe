@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 147" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/island-to-islay-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/island-to-islay-punch.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dons-beach-planter.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/dons-beach-planter.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

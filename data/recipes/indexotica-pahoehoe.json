@@ -20,6 +20,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/pahoehoe.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/pahoehoe.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

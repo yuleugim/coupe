@@ -22,6 +22,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 180" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=Rro8SgnsNbQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-thunder.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/tropical-thunder.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

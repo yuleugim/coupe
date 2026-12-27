@@ -24,6 +24,6 @@
   "references": [
     { "type": "Website", "title": "Punch", "url": "https://punchdrink.com/recipes/paddington/" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/paddington.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/pdt-cocktail-book/paddington.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

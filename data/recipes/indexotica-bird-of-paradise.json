@@ -22,6 +22,6 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 159" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Basq2yij6Lc&t=127s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bird-of-paradise.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/bird-of-paradise.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

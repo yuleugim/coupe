@@ -27,6 +27,6 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 171" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=eCmkfjNTBBI" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/get-lucky.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/04_Rum Shaken/get-lucky.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

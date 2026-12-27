@@ -19,6 +19,6 @@
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 49" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Ulni1E5X0Bo&t=101s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/isla-de-pina.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/03_Sours/isla-de-pina.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }
