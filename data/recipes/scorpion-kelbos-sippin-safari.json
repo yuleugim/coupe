@@ -13,8 +13,8 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a punch bowl or cups."
+    "Blend all the ingredients with 8 oz of crushed ice.",
+    "Pour into a small tiki bowl filled with ice."
   ],
   "glass": "Punch",
   "servedOn": "Over crushed ice",
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/scorpion-kelbos.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/scorpion-kelbos.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-27"
 }
