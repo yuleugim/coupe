@@ -11,10 +11,10 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice until chilled, about 10 seconds.",
-    "Strain into a collins glass."
+    "Pour everything into a collins glass."
   ],
   "glass": "Collins",
-  "servedOn": "Up, without ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Freshly grated nutmeg",
   "attributions": [
     { "role": "Created by", "name": "Taylor Rae Adorno" },
