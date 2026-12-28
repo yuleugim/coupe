@@ -18,9 +18,10 @@
   "servedOn": "Over crushed ice",
   "garnish": "Orange twist and 2 pineapple spears",
   "references": [
-    { "type": "Book", "title": "Easy Tiki", "detail": "page 70" },
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 70" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=v2hWnRFJhf4" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=vziYnOb1ce4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/lorikeet.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/lorikeet.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

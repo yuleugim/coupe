@@ -1,7 +1,7 @@
 {
   "name": "Siboney",
   "ingredients": [
-    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
+    { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz", "note": "66 brix" },
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 84" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/siboney.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

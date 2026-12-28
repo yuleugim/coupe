@@ -21,7 +21,8 @@
   "servedOn": "Over crushed ice",
   "garnish": "Generous sprig of mint",
   "references": [
-    { "type": "Book", "title": "Easy Tiki", "detail": "page 60" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 60" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/cicada.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/cicada.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

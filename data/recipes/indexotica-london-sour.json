@@ -13,10 +13,10 @@
   "steps": [
     "Muddle the orange in a shaker to release its oils and juice.",
     "Add everything else and shake with ice until chilled, about 10 seconds.",
-    "Fine strain into a lowball glass over crushed ice."
+    "Fine strain into a lowball glass over ice."
   ],
   "glass": "Lowball",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Thin spiral of lemon peel",
   "attributions": [
     { "role": "Created by", "name": "Jane Danger" },
@@ -27,5 +27,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 87" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/london-sour.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -14,7 +14,7 @@
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
-  "garnish": "Candied ginger",
+  "garnish": "Candied ginger, lime wheel, and edible orchid",
   "attributions": [
     { "role": "Created by", "name": "Jelani Johnson" },
     { "role": "Bar", "name": "Clover Club", "location": "Brooklyn, NY" }
@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 141" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/jamaican-mule.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

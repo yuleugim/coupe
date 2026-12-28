@@ -14,7 +14,7 @@
     "Pour everything into a tiki mug."
   ],
   "glass": "Tiki",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Mint, citrus wedges or wheels, flowers, and swizzle sticks",
   "attributions": [
     { "role": "Created by", "name": "John Bernard" },
@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 112" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/something-tequila.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

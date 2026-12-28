@@ -14,7 +14,7 @@
     "Pour everything into a tiki mug."
   ],
   "glass": "Tiki",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Torched rosemary sprig",
   "attributions": [
     { "role": "Created by", "name": "Chris Vanderginst" },
@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 110" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/privateer.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

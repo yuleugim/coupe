@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 106" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/our-man-in-havana.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/our-man-in-havana.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

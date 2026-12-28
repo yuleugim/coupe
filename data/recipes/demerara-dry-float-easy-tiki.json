@@ -12,18 +12,19 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Overproof Rum with ice.",
-    "Strain into a lowball glass over crushed ice.",
-    "Float the Overproof Rum on top."
+    "Shake everything except the overproof rum with 1 large cracked ice cube until it melts.",
+    "Pour into a lowball glass.",
+    "Top with more cracked ice and the overproof rum."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
-  "garnish": "Rum-soaked lime shell",
+  "garnish": "Rum-soaked lime shell, set alight just before serving",
   "attributions": [
     { "role": "Created by", "name": "Jane Danger" }
   ],
   "references": [
     { "type": "Book", "title": "Easy Tiki", "detail": "page 67" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/demerara-dry-float.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/demerara-dry-float.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

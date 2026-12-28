@@ -14,7 +14,7 @@
     "Pour everything into a highball glass."
   ],
   "glass": "Highball",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Mint, edible orchid, and lime wheel",
   "attributions": [
     { "role": "Created by", "name": "Chris Coy" },
@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 129" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/a-coy-decoy.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

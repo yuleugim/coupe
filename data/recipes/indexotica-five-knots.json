@@ -18,7 +18,8 @@
   "servedOn": "Over crushed ice",
   "garnish": "Toasted cinnamon stick and freshly grated nutmeg",
   "references": [
-    { "type": "Book", "title": "Easy Tiki", "detail": "page 66" }
+    { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 66" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/five-knots.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/five-knots.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

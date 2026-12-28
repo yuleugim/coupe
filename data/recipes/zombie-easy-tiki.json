@@ -7,7 +7,7 @@
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
     { "name": "Jamaican Rum", "variant": "Blended aged rum (Jamaica)", "amount": 1, "unit": "oz" },
-    { "name": "Overproof Rum", "variant": "Don Q 151", "amount": 1, "unit": "oz" }
+    { "name": "Overproof Rum", "variant": "Don Q 151", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
@@ -15,7 +15,7 @@
     "Pour everything into a collins glass and add more ice if it needs filling."
   ],
   "glass": "Collins",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Over ice cubes",
   "garnish": "Mint sprig",
   "attributions": [
     { "role": "Created by", "name": "Jeff 'Beachbum' Berry" },
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 62" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/zombie.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

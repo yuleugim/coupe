@@ -4,17 +4,18 @@
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },
     { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
-    { "name": "Apricot liqueur", "amount": 0.25, "unit": "oz" },
+    { "name": "Apricot liqueur", "amount": 0.5, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1, "unit": "oz" },
     { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 1, "unit": "oz" }
   ],
-  "method": "Flash blend",
+  "method": "Shake",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a collins glass."
+    "Shake all the ingredients with 1 large ice cube until it melts.",
+    "Strain into a collins glass and top with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel and mint sprig",
   "attributions": [
     { "role": "Created by", "name": "Devin Kennedy" },
     { "role": "Bar", "name": "Pouring Ribbons", "location": "New York, NY" }
@@ -23,6 +24,6 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 115" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=p2xacBfTkTk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/staycation.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/02_Modern Recipes/staycation.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -14,7 +14,7 @@
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
-  "garnish": "Maraschino cherries",
+  "garnish": "Maraschino cherries and mint sprig",
   "attributions": [
     { "role": "Created by", "name": "Martin Cate" },
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Easy Tiki", "detail": "page 74" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/trader-vics-grog.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }
