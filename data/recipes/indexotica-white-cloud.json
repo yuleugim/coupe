@@ -8,10 +8,6 @@
     { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a snifter over ice."
-  ],
   "glass": "Snifter",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -20,5 +16,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=LkucjFYkIEU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/white-cloud.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/white-cloud.json" }
 }
