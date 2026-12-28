@@ -1,6 +1,7 @@
 {
   "name": "Fog Cutter",
-  "version": "Easy Tiki",
+  "version": "Lost Lake",
+  "description": "Paul McGee’s version of Trader Vic’s Fog Cutter, from Lost Lake in Chicago. It uses aged Martinique rum in place of light rum, and a spritz of orange oil in place of orange curaçao.",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },
@@ -27,5 +28,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=XEPtHqQ5DzE&t=357s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/easy-tiki/01_Classic Recipes/fog-cutter.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }
