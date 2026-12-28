@@ -18,11 +18,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a snifter."
+    "Flash blend all the ingredients with 12 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled snifter with 8 oz of crushed ice and 3 small ice cubes."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
+  "garnish": "Channeled lemon twist",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -30,6 +31,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 248" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/17_Restoration - Mariano Licudine and the Mai-Kai/incantation.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/17_Restoration - Mariano Licudine and the Mai-Kai/incantation.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

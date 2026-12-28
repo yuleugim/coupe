@@ -10,8 +10,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the lime in a shaker.",
+    "Add everything else and shake with 4 small ice cubes. Taste, and adjust the sour or sweet if it needs it.",
+    "Pour everything into a lowball glass and top with 8 oz of crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -22,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 77" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/pina-brava.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/pina-brava.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

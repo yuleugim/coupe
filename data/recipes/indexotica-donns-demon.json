@@ -16,11 +16,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a collins glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled collins glass with 8 oz of crushed ice and 3 small ice cubes."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple slice, pineapple leaves, and orchid",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -29,6 +30,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 265" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YkgV9Uy5t-g" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/donns-demon.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/donns-demon.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

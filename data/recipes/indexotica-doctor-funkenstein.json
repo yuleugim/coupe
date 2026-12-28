@@ -14,11 +14,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a pilsner glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled pilsner glass with 4 oz of crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and cherry speared to a channeled orange slice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,6 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 267" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/doctor-funkenstein.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/20_Restoration - Donn Beach and Don the Beachcomber/doctor-funkenstein.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -10,10 +10,10 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
+    "Strain into a chilled lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 192" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/from-dusk-till-dawn.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/from-dusk-till-dawn.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

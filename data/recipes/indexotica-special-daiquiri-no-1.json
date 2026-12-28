@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 1, "unit": "tsp" },
-    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.25, "unit": "oz" },
     { "name": "Light Rum", "variant": "Denizen Aged White", "amount": 0.5, "unit": "oz" },
@@ -12,11 +12,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with 1 cup of crushed ice.",
-    "Pour everything into a coupe."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled goblet."
   ],
-  "glass": "Coupe",
+  "glass": "Goblet",
   "servedOn": "Over crushed ice",
+  "garnish": "Optional ice shell",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,5 +27,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=QJTbaGcdCh0" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/special-daiquiri-no-1.json", "sourcedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

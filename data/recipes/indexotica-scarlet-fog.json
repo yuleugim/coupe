@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Peychauds Bitters", "amount": 2, "unit": "dash", "aliases": ["peychaud's bitters"] },
-    { "name": "Fassionola", "variant": "Red Fassionola", "amount": 0.5, "unit": "oz" },
+    { "name": "Fassionola", "variant": "Red Fassionola", "amount": 0.75, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Orange juice", "amount": 0.75, "unit": "oz" },
     { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 0.25, "unit": "oz" },
@@ -15,12 +15,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a collins glass.",
-    "Top with the Club soda."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled collins glass with 4 oz of crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "3 cherries speared to a bamboo leaf",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -28,6 +28,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 233" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/15_Innovation - Liqueurs/scarlet-fog.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/15_Innovation - Liqueurs/scarlet-fog.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

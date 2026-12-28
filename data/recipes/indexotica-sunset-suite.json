@@ -12,11 +12,13 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Shake everything except the wine with ice.",
+    "Strain into a chilled coupe.",
+    "Float the wine on top by pouring it slowly over the back of a spoon."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Grated nutmeg",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 63" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/sunset-suite.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/sunset-suite.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

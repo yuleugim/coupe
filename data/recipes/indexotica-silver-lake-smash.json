@@ -3,14 +3,15 @@
   "ingredients": [
     { "name": "Lemon", "amount": 5, "unit": "whole", "note": "Sectioned" },
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
-    { "name": "Simple Syrup", "variant": "gum syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "gum syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime punch syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Don Q Reserva 7 Rum", "amount": 2.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Muddle the lemon in a shaker.",
+    "Add everything else and shake with 4 small ice cubes. Taste, and adjust the sour or sweet if it needs it.",
+    "Pour everything into a lowball glass and top with 8 oz of crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 74" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/silver-lake-smash.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/silver-lake-smash.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

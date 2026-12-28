@@ -13,6 +13,7 @@
   ],
   "glass": "Nick and Nora",
   "servedOn": "Up, without ice",
+  "garnish": "Freshly ground black pepper",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -20,6 +21,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 131" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/violet-chachki.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/violet-chachki.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -13,9 +13,9 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Shake everything except the club soda briefly with ice.",
+    "Add the club soda to the shaker.",
+    "Strain into a chilled collins glass filled with small ice cubes."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
@@ -27,5 +27,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 223" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=4zd4UpK0CTk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/14_Innovation - Cordials/bourbon-special.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/14_Innovation - Cordials/bourbon-special.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

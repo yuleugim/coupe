@@ -12,12 +12,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a collins glass.",
-    "Top with the Club soda."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled collins glass with 8 oz of crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Raspberries on a pick stuck through a pineapple leaf",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,6 +26,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 199" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZPkl2DaESZ4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/bird-of-paradise.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/bird-of-paradise.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -15,11 +15,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled lowball glass with 8 oz of crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Lime boat with orange peel sails; grated dark chocolate",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -28,6 +29,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 259" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=H97cA0_UVd8&t=99s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/19_Restoration - Victor Bergeron and Trader Vics/yacht-rock.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/19_Restoration - Victor Bergeron and Trader Vics/yacht-rock.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

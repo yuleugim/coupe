@@ -10,11 +10,13 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with ice until smooth.",
-    "Pour into a coupe."
+    "Blend everything except the xanthan gum without ice, until the sugar dissolves.",
+    "With the blender running, slowly add the xanthan gum, then 170 g of crushed ice.",
+    "Pour into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Blended with ice",
+  "garnish": "Lime wheel",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -22,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 92" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frozen-daiquiri.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frozen-daiquiri.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

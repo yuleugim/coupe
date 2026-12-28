@@ -11,11 +11,13 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Strain into a goblet."
+    "Flash blend all the ingredients without ice for 5 seconds.",
+    "Add 12 oz of crushed ice and flash blend for another 5 seconds.",
+    "Double strain into a chilled goblet."
   ],
   "glass": "Goblet",
   "servedOn": "Up, without ice",
+  "garnish": "Grated cassia cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 49" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/winter-in-l-a.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/winter-in-l-a.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

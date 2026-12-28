@@ -14,11 +14,13 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a coupe."
+    "Muddle the mint in a chilled coupe and add 4 oz of crushed ice.",
+    "Flash blend everything else with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into the coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Over crushed ice",
+  "garnish": "Lime twist and ice shell; grated cassia cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,6 +28,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 117" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/manta-ray.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/manta-ray.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

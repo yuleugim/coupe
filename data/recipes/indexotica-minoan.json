@@ -6,17 +6,19 @@
     { "name": "Olive oil", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lime punch syrup", "amount": 0.75, "unit": "oz" },
-    { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 0.25, "unit": "oz" },
+    { "name": "Rum", "variant": "Paranubes Oaxaca Aguardiente de Caña", "amount": 1.5, "unit": "oz" },
     { "name": "Manzanilla sherry", "variant": "Hidalgo \"La Gitana\" Manzanilla Sherry", "amount": 0.5, "unit": "oz" },
     { "name": "Egg White", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a coupe."
+    "Flash blend all the ingredients without ice for 5 seconds.",
+    "Add 12 oz of crushed ice and flash blend for another 5 seconds.",
+    "Double strain into a chilled coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over crushed ice",
+  "servedOn": "Up, without ice",
+  "garnish": "Freshly ground black pepper",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,6 +26,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 159" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/minoan.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/minoan.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -13,11 +13,13 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
+    "Line a lowball glass with crushed ice.",
+    "Flash blend all the ingredients with 6 oz of crushed ice for 5 seconds.",
+    "Pour everything into the glass."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -25,6 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 123" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/colonial-grog.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/colonial-grog.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

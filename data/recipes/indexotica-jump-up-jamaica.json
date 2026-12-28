@@ -12,12 +12,13 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a wine glass over ice.",
-    "Top with the Club soda."
+    "Shake everything except the club soda briefly with ice.",
+    "Add the club soda to the shaker.",
+    "Strain into a chilled red wine glass filled with small ice cubes."
   ],
   "glass": "Wine",
   "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 167" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/jump-up-jamaica.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/jump-up-jamaica.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

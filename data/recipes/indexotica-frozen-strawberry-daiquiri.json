@@ -10,13 +10,13 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend everything except the xanthan gum without ice until the sugar dissolves.",
-    "Add the xanthan gum while the blender is running.",
-    "Add 170 g of crushed ice and blend until smooth.",
+    "Blend everything except the xanthan gum without ice, until the sugar dissolves.",
+    "With the blender running, slowly add the xanthan gum, then 170 g of crushed ice.",
     "Pour into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Blended with ice",
+  "garnish": "Sliced or whole strawberry",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,5 +26,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=LwvhRy0iIfk" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frozen-strawberry-daiquiri.json", "sourcedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

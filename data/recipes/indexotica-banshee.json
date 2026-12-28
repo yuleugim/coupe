@@ -5,18 +5,18 @@
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Mole Bitters", "variant": "Dave Arnold's chocolate bitters", "amount": 1, "unit": "dash" },
     { "name": "Cream", "variant": "Half and half", "amount": 1, "unit": "oz" },
-    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 0.25, "unit": "oz" },
-    { "name": "Jamaican Rum", "variant": "Two James Doctor Bird rum", "amount": 0.5, "unit": "oz" },
+    { "name": "Demerara Rum", "variant": "Hamilton 86 Demerara Rum", "amount": 0.5, "unit": "oz" },
     { "name": "Crème de banane", "variant": "Banana Bunch Liqueur (Tropical Standard)", "amount": 1, "unit": "oz" },
     { "name": "Crème de Cacao (Dark)", "variant": "Tempus Fugit Crème de Cacao", "amount": 1, "unit": "oz" }
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled lowball glass with 4 oz of crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Grated nutmeg",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 45" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/banshee.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/banshee.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

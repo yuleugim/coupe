@@ -7,16 +7,16 @@
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
     { "name": "Orange bell pepper juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Bénédictine", "amount": 0.25, "unit": "oz" },
+    { "name": "Bénédictine", "amount": 0.5, "unit": "oz" },
     { "name": "Rum", "variant": "Dakabend Oaxacan Pot Still Rum", "amount": 0.75, "unit": "oz" },
     { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Strain into a chilled goblet."
   ],
-  "glass": "Coupe",
+  "glass": "Goblet",
   "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 67" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/heroes-and-villains.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/heroes-and-villains.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

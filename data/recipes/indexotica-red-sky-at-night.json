@@ -12,8 +12,9 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with 8 oz of crushed ice for about 5 seconds.",
-    "Pour everything into a chilled collins glass over 4 oz of crushed ice."
+    "Flash blend all the ingredients without ice for 5 seconds.",
+    "Add 8 oz of crushed ice and flash blend for another 5 seconds.",
+    "Pour everything into a collins glass with 4 oz of crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
@@ -26,5 +27,5 @@
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=eOysgDe_76U&t=242s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/19_Restoration - Victor Bergeron and Trader Vics/red-sky-at-night.json", "sourcedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

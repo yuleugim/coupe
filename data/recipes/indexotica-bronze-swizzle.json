@@ -12,11 +12,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a collins glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled collins glass with 8 oz of crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Long cinnamon stick and channeled lime twist; grated nutmeg and cassia cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 231" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/15_Innovation - Liqueurs/bronze-swizzle.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/15_Innovation - Liqueurs/bronze-swizzle.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

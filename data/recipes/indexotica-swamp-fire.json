@@ -6,7 +6,7 @@
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lime punch syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Pineapple juice", "amount": 1, "unit": "oz" },
-    { "name": "Cilantro tincture", "amount": 0.25, "unit": "tsp" },
+    { "name": "Cilantro tincture", "amount": 0.5, "unit": "tsp" },
     { "name": "Green Chartreuse", "amount": 0.25, "unit": "oz" },
     { "name": "Tequila Blanco", "amount": 0.25, "unit": "oz", "note": "Infused with jalapeño", "aliases": ["tequila (blanco)"] },
     { "name": "Tequila Blanco", "variant": "Pueblo Viejo Blanco Tequila", "amount": 0.5, "unit": "oz" },
@@ -14,11 +14,13 @@
   ],
   "method": "Shake",
   "steps": [
+    "Crack 2 small ice cubes into a lowball glass and fill it with small ice cubes.",
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
+    "Strain into the glass."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
+  "garnish": "Pineapple slice and cilantro sprig",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,5 +28,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 155" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/swamp-fire.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/swamp-fire.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

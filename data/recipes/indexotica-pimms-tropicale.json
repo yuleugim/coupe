@@ -13,12 +13,13 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Club soda."
+    "Shake everything except the club soda briefly with ice.",
+    "Add the club soda to the shaker.",
+    "Strain into a chilled collins glass filled with small ice cubes."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
+  "garnish": "Borage or mint sprig, and cucumber wedge",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,5 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 212" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/pimms-tropicale.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/13_Innovation - Punch Syrup/pimms-tropicale.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

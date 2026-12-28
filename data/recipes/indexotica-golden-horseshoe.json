@@ -6,16 +6,17 @@
     { "name": "Thyme liqueur", "amount": 0.25, "unit": "oz" },
     { "name": "Galliano", "sourceName": "Galliano L'Autentico", "amount": 0.25, "unit": "oz" },
     { "name": "Gin", "variant": "Mahón Xoriguer Gin", "amount": 0.5, "unit": "oz" },
-    { "name": "Tequila Blanco", "variant": "Fortaleza Blanco Tequila", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "Fortaleza Blanco Tequila", "amount": 1.5, "unit": "oz" },
     { "name": "Vermouth Bianco", "variant": "Contratto Bianco", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a coupe."
+    "Strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Flamed orange peel",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 139" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/08_Expansion - Stirred - Martini and Manhattan/golden-horseshoe.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/08_Expansion - Stirred - Martini and Manhattan/golden-horseshoe.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

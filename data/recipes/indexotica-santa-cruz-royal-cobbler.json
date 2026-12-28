@@ -11,12 +11,13 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Sparkling wine with ice.",
-    "Strain into a collins glass over crushed ice.",
-    "Top with the Sparkling wine."
+    "Shake everything except the sparkling wine briefly with ice.",
+    "Add the sparkling wine to the shaker.",
+    "Double strain into a chilled collins glass filled with crushed ice."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Lemon wheel, raspberry, and mint sprig",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 85" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/santa-cruz-royal-cobbler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/santa-cruz-royal-cobbler.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

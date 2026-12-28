@@ -4,7 +4,7 @@
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Bittermens Orange Cream Citrate bitters", "amount": 6, "unit": "drop" },
     { "name": "Vanilla-sandalwood syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.75, "unit": "oz" },
+    { "name": "Passionfruit puree", "sourceName": "Passion fruit purée", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Pineapple Syrup", "variant": "Pineapple Gum Syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Gin", "variant": "Fords Gin", "amount": 1.5, "unit": "oz" },
@@ -13,13 +13,13 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda and Dark Rum with crushed ice.",
-    "Pour into a collins glass.",
-    "Top with the Club soda.",
-    "Float the Dark Rum on top."
+    "Flash blend everything except the dark rum with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled collins glass with 4 oz of crushed ice.",
+    "Float the dark rum on top."
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Pineapple wedge and cherry",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -27,6 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 239" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/16_Restoration - Ray Buhen and the Tiki-Ti/rays-mystique.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/16_Restoration - Ray Buhen and the Tiki-Ti/rays-mystique.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

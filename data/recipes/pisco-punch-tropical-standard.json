@@ -13,11 +13,12 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe over ice."
+    "Spray the absinthe into a chilled coupe.",
+    "Shake everything else with ice.",
+    "Strain into a chilled coupe."
   ],
   "glass": "Coupe",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -25,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 198" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pisco-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/12_Innovation - Sugar Adjusting/pisco-punch.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

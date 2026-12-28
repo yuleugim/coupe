@@ -8,15 +8,18 @@
     { "name": "Grand Marnier", "amount": 1, "unit": "tsp" },
     { "name": "Orange Curaçao", "variant": "Clément Créole Shrubb", "amount": 1, "unit": "tsp" },
     { "name": "Dark Rum", "variant": "Coruba", "amount": 0.75, "unit": "oz" },
-    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1.5, "unit": "oz" }
+    { "name": "Brown Rum", "variant": "Chairman's Reserve rum", "amount": 1.5, "unit": "oz" },
+    { "name": "Lime", "amount": 1, "unit": "wedge", "note": "Squeezed out; only the wedge is used" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
+    "Squeeze out the lime wedge and put it in a lowball glass.",
+    "Shake everything else with 4 small ice cubes and pour everything into the glass.",
+    "Top with 8 to 10 oz of crushed ice."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over crushed ice",
+  "garnish": "Mint, orchid, and pineapple wedge",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -25,5 +28,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 179" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=RUE2Rz07qtc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/royal-hawaiian-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/royal-hawaiian-mai-tai.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -12,10 +12,11 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Strain into a chilled coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist (expressed, then discarded)",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,5 +25,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 58" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=wT52TNA706o" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/hemingway-daiquiri.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/02_Preparations - Shaken - Up/hemingway-daiquiri.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

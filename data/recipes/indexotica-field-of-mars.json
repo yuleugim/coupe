@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "tsp", "note": "66 brix" },
-    { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
     { "name": "Apple Juice", "variant": "Granny Smith apple juice", "amount": 0.75, "unit": "oz" },
     { "name": "Fassionola", "variant": "Red Fassionola", "amount": 0.75, "unit": "oz" },
     { "name": "Makrut lime leaf tincture", "amount": 0.25, "unit": "tsp" },
@@ -11,8 +11,8 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Strain over an ice cone in a lowball glass."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 119" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/field-of-mars.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/06_Preparations - Ice Molds and Shaved Ice/field-of-mars.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

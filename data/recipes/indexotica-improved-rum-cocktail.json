@@ -2,7 +2,7 @@
   "name": "Improved Rum Cocktail",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
-    { "name": "Orange bitters", "amount": 3, "unit": "drop" },
+    { "name": "Orange bitters", "amount": 3, "unit": "dash" },
     { "name": "Passionfruit cordial", "amount": 0.375, "unit": "oz" },
     { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 0.25, "unit": "tsp" },
     { "name": "Amaretto", "variant": "Tempus Fugit Crème de Noyaux", "amount": 0.5, "unit": "tsp" },
@@ -12,11 +12,12 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over ice."
+    "Combine all the ingredients in a lowball glass.",
+    "Stir with one large ice cube until cold."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lime twist",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -25,5 +26,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 227" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=8VtblfI1G0I" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/14_Innovation - Cordials/improved-rum-cocktail.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/14_Innovation - Cordials/improved-rum-cocktail.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

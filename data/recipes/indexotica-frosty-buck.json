@@ -12,11 +12,13 @@
   ],
   "method": "Blend",
   "steps": [
-    "Blend all the ingredients with 1 cup of crushed ice until smooth.",
-    "Pour into a goblet."
+    "Stir everything except the lime juice together in an airtight container and freeze for 12 hours.",
+    "Break up the frozen mixture with a fork, stir it, and freeze for another 12 hours.",
+    "Blend the frozen mixture with the lime juice for 3 to 5 seconds, until evenly slushy.",
+    "Pour into a chilled goblet."
   ],
   "glass": "Goblet",
-  "servedOn": "Blended with ice",
+  "servedOn": "Up, without ice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,6 +26,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 112" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frosty-buck.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/05_Preparations - Frozen/frosty-buck.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

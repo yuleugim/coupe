@@ -12,11 +12,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a snifter."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled snifter with 8 oz of crushed ice and 3 small ice cubes."
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
+  "garnish": "Orange slice and cinnamon stick; grated nutmeg and cassia cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -25,6 +26,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 174" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rIbEvkbG4lQ&t=510s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/pkny.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/11_Innovation - Acid Adjusting/pkny.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

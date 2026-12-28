@@ -10,11 +10,13 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a coupe."
+    "Spray the absinthe into a chilled coupe.",
+    "Stir everything else with ice until cold.",
+    "Strain into the coupe."
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Cherry",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -22,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 141" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/08_Expansion - Stirred - Martini and Manhattan/mr-hoys-manhattan.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/08_Expansion - Stirred - Martini and Manhattan/mr-hoys-manhattan.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

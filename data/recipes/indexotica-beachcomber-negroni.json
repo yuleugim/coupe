@@ -13,10 +13,10 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over ice."
+    "Strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
   "garnish": "Grapefruit peel",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
@@ -26,5 +26,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 149" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=goHynJhu_N0&t=163s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/beachcomber-negroni.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/beachcomber-negroni.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

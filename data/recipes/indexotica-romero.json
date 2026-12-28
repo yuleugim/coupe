@@ -10,11 +10,11 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over ice."
+    "Combine all the ingredients in a lowball glass.",
+    "Stir with one large ice cube until cold."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 129" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/romero.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/romero.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

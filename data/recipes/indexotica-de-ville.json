@@ -12,10 +12,11 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over ice."
+    "Strain into a chilled lowball glass."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon twist and a spray of absinthe",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 144" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/de-ville.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/09_Expansion - Stirred - Negroni/de-ville.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

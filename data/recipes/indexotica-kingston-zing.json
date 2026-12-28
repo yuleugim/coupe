@@ -5,17 +5,18 @@
     { "name": "Grapefruit bitters", "variant": "Bittermens Hopped Grapefruit Bitters", "amount": 6, "unit": "drop" },
     { "name": "Lime juice", "amount": 0.375, "unit": "oz" },
     { "name": "Grapefruit punch syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1.5, "unit": "oz" },
-    { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz" }
+    { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1.5, "unit": "oz", "note": "Freezer cold" },
+    { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
   ],
-  "method": "Shake",
+  "method": "Build",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a highball glass over ice.",
-    "Top with the Club soda."
+    "Whisk everything except the rum and club soda with a milk frother, or stir until even, and set it aside.",
+    "Fill a chilled highball glass with small ice cubes. Add the rum, then club soda until the glass is three-quarters full.",
+    "Tilt the glass and pour in the mixture. Top with more club soda and lift once with a bar spoon."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
+  "garnish": "Channeled lime twist and grapefruit slice",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -23,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 87" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/kingston-zing.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/04_Preparations - Shaken - Collins/kingston-zing.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -15,11 +15,13 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Squeeze out the lemon and orange wedges, discard the juice, and put the wedges in a lowball glass.",
+    "Shake everything else with 4 small ice cubes and pour everything into the glass.",
+    "Top with 8 oz of crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Orchid",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -27,5 +29,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 73" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/london-sour.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/03_Preparations - Shaken - Hybrid/london-sour.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

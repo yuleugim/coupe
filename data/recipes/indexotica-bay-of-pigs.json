@@ -12,10 +12,11 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over ice."
+    "Strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Channeled lime twist",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,5 +25,6 @@
     { "type": "Book", "title": "Tropical Standard", "detail": "page 133" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aYGdqtDhRiA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/bay-of-pigs.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/07_Expansion - Stirred - Old Fashioned/bay-of-pigs.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

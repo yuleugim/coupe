@@ -12,11 +12,12 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a goblet."
+    "Flash blend all the ingredients with 4 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled goblet with 4 oz of crushed ice."
   ],
   "glass": "Goblet",
   "servedOn": "Over crushed ice",
+  "garnish": "Channeled lime twist and an orchid dusted with five-spice powder",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -24,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 161" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/lost-navigator.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/10_Expansion - Savory/lost-navigator.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

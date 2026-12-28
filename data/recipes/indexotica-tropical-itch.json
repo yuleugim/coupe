@@ -10,15 +10,16 @@
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Falernum", "variant": "Falernum (Tropical Standard)", "amount": 0.25, "unit": "oz" },
     { "name": "Pear Brandy", "sourceName": "Brandy (pear)", "amount": 1, "unit": "oz" },
-    { "name": "Rhum agricole", "variant": "Saint James blanc", "amount": 1, "unit": "oz" }
+    { "name": "Rhum agricole", "variant": "Barbancourt White", "amount": 1, "unit": "oz" }
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a highball glass."
+    "Flash blend all the ingredients with 8 oz of crushed ice for 5 seconds.",
+    "Pour everything into a chilled hurricane glass with 4 oz of crushed ice."
   ],
-  "glass": "Highball",
+  "glass": "Hurricane",
   "servedOn": "Over crushed ice",
+  "garnish": "Mango slice; grated cassia cinnamon",
   "attributions": [
     { "role": "Created by", "name": "Garret Richard" },
     { "role": "Bar", "name": "Sunken Harbor Club", "location": "Brooklyn, NY" }
@@ -26,6 +27,6 @@
   "references": [
     { "type": "Book", "title": "Tropical Standard", "detail": "page 39" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/tropical-itch.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tropical-standard/01_Preparations - Flash Blended/tropical-itch.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }
