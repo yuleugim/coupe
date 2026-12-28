@@ -8,7 +8,7 @@
     { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 0.5, "unit": "oz" },
     { "name": "Sparkling wine", "amount": 4, "unit": "oz" }
   ],
-  "method": "Stir",
+  "method": "Shake",
   "steps": [
     "Shake everything except the sparkling wine with ice.",
     "Double strain into a chilled flute.",
