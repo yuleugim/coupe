@@ -17,6 +17,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=WYceYlQ2Yj0" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=xVUgObC4jZk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/bicicletta.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/bicicletta.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

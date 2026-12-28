@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 217" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/11_Brandy Stirred/les-verts-monts.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/11_Brandy Stirred/les-verts-monts.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-27"
 }

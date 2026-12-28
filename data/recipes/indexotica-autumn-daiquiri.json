@@ -25,5 +25,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=6k7UMq-lXHM&t=361s" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=3-VJw_EiMz4&t=65s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/autumn-daiquiri.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/22_Daiquiri Variations/autumn-daiquiri.json", "generatedSteps": true, "checkedWith": "Book" }
 }

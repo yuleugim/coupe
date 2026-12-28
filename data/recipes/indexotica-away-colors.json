@@ -17,6 +17,6 @@
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=e6ir4Wj4u9Q" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/away-colors.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/away-colors.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

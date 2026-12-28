@@ -22,5 +22,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 235" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/the-lonesome-crowded-west.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/the-lonesome-crowded-west.json", "generatedSteps": true, "checkedWith": "Book" }
 }

@@ -26,5 +26,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 196" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/false-alarm-low-abv.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/false-alarm-low-abv.json", "generatedSteps": true, "checkedWith": "Book" }
 }

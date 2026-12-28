@@ -16,5 +16,5 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=l8ylB7D9Ifo&t=264s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/well-travelled-man.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/well-travelled-man.json", "generatedSteps": true, "checkedWith": "Video" }
 }

@@ -27,6 +27,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=8ocVfDO-Xfk" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=yML1_7_0Htg&t=139s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/dons-own-grog.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/dons-own-grog.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }

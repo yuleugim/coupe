@@ -21,6 +21,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=-uYrfGNJiHM" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cazuela-voladora.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/cazuela-voladora.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

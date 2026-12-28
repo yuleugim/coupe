@@ -23,5 +23,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 195" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/spanish-caravan.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/spanish-caravan.json", "generatedSteps": true, "checkedWith": "Book" }
 }

@@ -16,6 +16,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=cwunL1zBgnI&t=261s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/dirty-vodka-martini.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/dirty-vodka-martini.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

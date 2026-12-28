@@ -23,5 +23,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 204" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/stunt-double.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/02_Light & Playful (Daiquiri)/stunt-double.json", "generatedSteps": true, "checkedWith": "Book" }
 }

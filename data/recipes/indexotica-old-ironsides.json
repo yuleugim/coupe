@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 179" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BCt6BLN6n_A" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/old-ironsides.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/old-ironsides.json", "generatedSteps": true, "checkedWith": "Book" }
 }

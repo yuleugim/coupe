@@ -24,6 +24,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=LaqklLOgeCY&t=367s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-black-lantern.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-black-lantern.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

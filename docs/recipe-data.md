@@ -11,6 +11,7 @@ Edit the files in `data/`. `npm run build:data` builds what the app reads from t
 | `recipes/<id>.json` | One recipe |
 | `ingredients.json` | Every ingredient a recipe may use, with the names that count as it |
 | `ingredient-recipes.json` | How to make 20 ingredients at home instead of buying them |
+| `no-original-steps.json` | The Indexotica recipes whose original doesn't say how to make the drink. The build refuses steps for them that nobody checked |
 | `sources.json` | The two collections: their licenses, credits, and the commits Coupe copied and last reviewed |
 | `source-review.json` | Which recipe collections were reviewed, and whether their terms allow using them |
 | `bar-assistant-LICENSE.txt` | Bar Assistant's license, which has to stay with its recipes |
@@ -46,7 +47,7 @@ The file is the only place to change a recipe. Its name is the recipe's id, whic
 }
 ```
 
-Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, and `source` are required, and `steps` can be left out when `references` has a video. The page then says "Watch video for steps". Do that rather than making up steps from the method and glass.
+Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, and `source` are required, and `steps` can be left out when `references` has a video. The page then says "Watch video for steps". Do that rather than making up steps from the method and glass: the build refuses steps that weren't checked with the recipe's book, video, or website.
 
 | Field | Meaning |
 | --- | --- |
@@ -62,7 +63,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | `tags` | Other labels from the source. The site doesn't show them, but "IBA Cocktail" and "Classic" decide which recipes search engines may list |
 | `attributions` | Who made the drink: `role` and `name`, with optional `location` and `url` |
 | `references` | Where it was published: `type` and `title`, with optional `detail` and `url` |
-| `source` | The collection and the file it was copied from. A book's wording isn't copied, so Coupe writes the steps: `generatedSteps` marks steps made from only the method and glass, `rewrittenSteps` marks steps written from the original instructions, and `sourcedSteps` marks steps written from the recipe's video, web page, or book. The recipe page says which |
+| `source` | The collection and the file it was copied from. A book's wording isn't copied, so Coupe writes the steps: `generatedSteps` marks steps made from the method and glass, which need `checkedWith` ("Book" or "Video") to say which of the `references` someone checked them with, `rewrittenSteps` marks steps written from the original instructions, and `sourcedSteps` marks steps written from the recipe's video, web page, or book. The recipe page says which |
 | `changedByCoupe` | The day Coupe last changed what it copied, as `2026-12-26`. The recipe page shows it with a link to the file's history on GitHub, and agents get the date |
 
 **Set `changedByCoupe` to today's date** whenever you change what a recipe says, and describe the change in the commit message, which the history shows. Don't set it when you only copy a newer value from the source, because the recipe then says what its source says. Indexotica's license asks for a notice that a recipe was modified, with a date.
@@ -135,7 +136,7 @@ AI agents don't get these recipes. They only get instructions for simple syrup; 
 
 `npm run check:upstream` compares each collection's newest commit with `reviewedUpTo` in `data/sources.json`. It lists changed recipes that Coupe has, with the old and new values, and new, moved, and removed ones. It also says when a license changed. It never edits `data/`.
 
-1. Copy what is worth having into the recipe files by hand, and translate it to Coupe's names. Don't copy a book's wording. Keep what Coupe changed or filled in on purpose, such as a glass or ice.
+1. Copy what is worth having into the recipe files by hand, and translate it to Coupe's names. Don't copy a book's wording. If a new recipe's original doesn't say how to make the drink, add its id to `data/no-original-steps.json`. Keep what Coupe changed or filled in on purpose, such as a glass or ice.
 2. Set `reviewedUpTo` to the commit that the command printed, so the same changes aren't listed again. If a new recipe is still waiting for a decision, open a GitHub issue that links to it first, because it won't be listed again either. Leave `forkedFrom` as it is.
 
 ## Credits and licenses

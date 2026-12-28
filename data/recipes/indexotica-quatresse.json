@@ -19,6 +19,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=6BD7DCZ0RPo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/quatresse.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/quatresse.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

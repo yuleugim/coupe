@@ -21,6 +21,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=_nIr7E-cMOs&t=401s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/amaretto-sour.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/amaretto-sour.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-26"
 }

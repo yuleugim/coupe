@@ -4,7 +4,7 @@
   "versionOf": "missionarys-downfall",
   "ingredients": [
     { "name": "Mint", "sourceName": "Mint leaves", "amount": 15, "unit": "leaves" },
-    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey", "amount": 0.5, "unit": "oz" },
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Pineapple juice", "amount": 1.5, "unit": "oz" },
@@ -13,6 +13,7 @@
   ],
   "method": "Blend",
   "steps": [
+    "Warm the grapefruit juice, stir in the honey until it dissolves, and let it cool.",
     "Blend all the ingredients with ice on high speed for 15 to 20 seconds, until smooth.",
     "Pour into a hurricane glass."
   ],
@@ -23,5 +24,5 @@
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 30" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/missionarys-downfall.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

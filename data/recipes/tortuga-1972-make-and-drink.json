@@ -10,19 +10,14 @@
     { "name": "Crème de Cacao (Dark)", "variant": "Crème de Cacao", "amount": 0.25, "unit": "oz" },
     { "name": "Orange Curaçao", "amount": 0.25, "unit": "oz" },
     { "name": "Sweet Vermouth", "amount": 1, "unit": "oz" },
-    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 1.25, "unit": "oz" }
+    { "name": "Demerara Rum", "variant": "Blended aged rum (Demerara)", "amount": 1.25, "unit": "oz", "note": "The source specifies 151 proof" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all ingredients with ice.",
-    "Strain into a tiki glass over crushed ice.",
-    "The source specifies 151 Demerara rum."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=_wt0HfUVsnQ&t=424s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/tortuga-1972.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-28"
 }

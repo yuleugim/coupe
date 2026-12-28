@@ -17,6 +17,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=FI4wUOzJvUE&t=265s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/arnaud-martini.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/arnaud-martini.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

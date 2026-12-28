@@ -24,5 +24,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 192" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/nitty-gritty.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/nitty-gritty.json", "generatedSteps": true, "checkedWith": "Book" }
 }

@@ -21,6 +21,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=0KvsskL1qJI" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/hustler-hollywood.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/hustler-hollywood.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

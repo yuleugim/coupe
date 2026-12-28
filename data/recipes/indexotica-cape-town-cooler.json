@@ -8,7 +8,7 @@
     { "name": "Grapefruit juice", "amount": 1, "unit": "oz" },
     { "name": "Coffee liqueur", "variant": "Mr. Black coffee liqueur", "amount": 0.75, "unit": "oz" },
     { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 1, "unit": "oz" },
-    { "name": "Light Rum", "variant": "Don Q Cristal Rum", "amount": 1, "unit": "oz" }
+    { "name": "Brown Rum", "variant": "Don Q Gold Rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 23" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/cape-town-cooler.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-28"
+  "changedByCoupe": "2026-12-27"
 }

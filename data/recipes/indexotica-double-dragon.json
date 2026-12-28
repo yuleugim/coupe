@@ -21,5 +21,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 231" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/double-dragon.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/double-dragon.json", "generatedSteps": true, "checkedWith": "Book" }
 }

@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 179" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=1ogDWCO-kns&t=199s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/puerto-rican-racer.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/05_Rum Stirred/puerto-rican-racer.json", "generatedSteps": true, "checkedWith": "Book" }
 }

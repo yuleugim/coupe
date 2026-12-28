@@ -22,6 +22,6 @@
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=JIQ_UNrQZR8&t=248s" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=rziEGJ5xR7c&t=708s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-semester-abroad.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-semester-abroad.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

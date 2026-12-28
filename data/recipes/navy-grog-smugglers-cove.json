@@ -28,6 +28,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JniZAbdeBo8&t=165s" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=XkODYZt8v44" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/navy-grog.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/navy-grog.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }

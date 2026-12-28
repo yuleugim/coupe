@@ -20,6 +20,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DCt0I2x5xls&t=102s" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=iOKebLVlqR8" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/true-history-mai-tai.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/true-history-mai-tai.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

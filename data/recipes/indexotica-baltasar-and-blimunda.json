@@ -20,5 +20,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 258" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/baltasar-and-blimunda.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/baltasar-and-blimunda.json", "generatedSteps": true, "checkedWith": "Book" }
 }

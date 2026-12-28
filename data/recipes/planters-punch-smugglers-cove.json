@@ -24,6 +24,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 258" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=mBYpj845_qQ&t=267s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/planters-punch.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/planters-punch.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }

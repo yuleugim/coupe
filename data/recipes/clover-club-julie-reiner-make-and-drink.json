@@ -22,5 +22,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DW638ly71PY&t=383s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clover-club-julie-reiner.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/clover-club-julie-reiner.json", "generatedSteps": true, "checkedWith": "Video" }
 }

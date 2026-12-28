@@ -21,5 +21,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=jczq-fE4foM&t=274s" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=WAbJ7oOPSG4&t=111s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/kingston-negroni.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/21_Negroni Variations/kingston-negroni.json", "generatedSteps": true, "checkedWith": "Book" }
 }

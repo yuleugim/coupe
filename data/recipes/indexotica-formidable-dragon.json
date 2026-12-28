@@ -27,6 +27,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 93" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YPnIDJNlPlA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/formidable-dragon.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/formidable-dragon.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }

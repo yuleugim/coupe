@@ -19,5 +19,5 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=SCiiWGWCV2I&t=57s" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=jiIHrvqNUB4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/green-pepper.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/green-pepper.json", "generatedSteps": true, "checkedWith": "Video" }
 }

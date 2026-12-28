@@ -22,6 +22,6 @@
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=lHhTXziSBIU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/la-siesta.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/la-siesta.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

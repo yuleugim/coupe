@@ -67,7 +67,14 @@ const ingredientFields = {
 };
 const attributionFields = { role: isText, name: isText, location: isText, url: isWebUrl };
 const referenceFields = { type: isText, title: isText, detail: isText, url: isWebUrl };
-const sourceFields = { id: isText, file: isText, generatedSteps: isTrue, rewrittenSteps: isTrue, sourcedSteps: isTrue };
+const sourceFields = {
+  id: isText,
+  file: isText,
+  generatedSteps: isTrue,
+  checkedWith: (value) => ["Book", "Video"].includes(value),
+  rewrittenSteps: isTrue,
+  sourcedSteps: isTrue
+};
 const listedIngredientFields = { name: isText, otherNames: isTextList, formerNames: isTextList };
 
 function checkFields(value, fields, required, report) {
@@ -139,6 +146,17 @@ function checkRecipe(recipe, ingredientList, sources, report) {
     }
     if (stepNotes.length > 0) report(`has "${stepNotes[0]}" but no "steps"`);
   }
+  const { generatedSteps, sourcedSteps, checkedWith } = recipe.source ?? {};
+  const hasReference = (type) => recipe.references?.some?.((entry) => entry?.type === type);
+  // A method and a glass alone don't say how a drink is made.
+  if (generatedSteps && !checkedWith) {
+    report(`has "generatedSteps" but no "checkedWith". Check the steps with the recipe's book or video first, or leave out "steps"`);
+  }
+  if (checkedWith && !generatedSteps) report(`has "checkedWith" but no "generatedSteps"`);
+  if (checkedWith && !hasReference(checkedWith)) report(`has no ${checkedWith} in "references" to check the steps with`);
+  if (sourcedSteps && !["Book", "Video", "Website"].some(hasReference)) {
+    report(`has "sourcedSteps" but no book, video, or website in "references"`);
+  }
   if (stepNotes.length > 1) report(`can't have both "${stepNotes[0]}" and "${stepNotes[1]}"`);
 
   const each = (key, check) => {
@@ -153,6 +171,19 @@ function checkRecipe(recipe, ingredientList, sources, report) {
   checkFields(recipe.source, sourceFields, ["id", "file"], (problem) => report(`source ${problem}`));
   if (!sources.some(({ id }) => id === recipe.source?.id)) {
     report(`source "${recipe.source?.id}" isn't in data/sources.json`);
+  }
+}
+
+// Steps of these recipes can't be a copy, so they must say what Coupe wrote them from.
+function checkNoOriginalSteps(ids, recipes, problems) {
+  const byId = new Map(recipes.map((recipe) => [recipe.id, recipe]));
+  for (const id of ids) {
+    const recipe = byId.get(id);
+    if (!recipe) {
+      problems.push(`no-original-steps.json: "${id}" isn't a recipe`);
+    } else if (recipe.steps && !recipe.source?.sourcedSteps && !recipe.source?.checkedWith) {
+      problems.push(`recipes/${id}.json: the original has no steps, so check them with the recipe's book or video, or leave them out`);
+    }
   }
 }
 
@@ -195,6 +226,7 @@ function readData(dataDir = defaultDataDir) {
   const sources = read("sources.json") ?? [];
   const ingredients = read("ingredients.json") ?? [];
   const ingredientRecipes = read("ingredient-recipes.json");
+  const noOriginalSteps = read("no-original-steps.json") ?? [];
   const ingredientList = checkIngredientList(ingredients, (problem) =>
     problems.push(`ingredients.json: ${problem}`)
   );
@@ -217,6 +249,7 @@ function readData(dataDir = defaultDataDir) {
     for (const ingredient of recipe.ingredients ?? []) usedNames.add(ingredient?.name);
   }
   checkVersions(recipes, problems);
+  checkNoOriginalSteps(noOriginalSteps, recipes, problems);
   for (const { name } of ingredientList.byName.values()) {
     if (!usedNames.has(name)) problems.push(`ingredients.json: no recipe uses "${name}"`);
   }

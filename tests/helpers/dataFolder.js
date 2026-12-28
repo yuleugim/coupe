@@ -36,16 +36,17 @@ export const fizz = {
   servings: 4,
   attributions: [{ role: "Created by", name: "Test Author" }],
   references: [{ type: "Book", title: "Test Book", detail: "page 12" }],
-  source: { ...source("indexotica", "recipes/book/Sours, etc/test-fizz.json"), generatedSteps: true },
+  source: { ...source("indexotica", "recipes/book/Sours, etc/test-fizz.json"), generatedSteps: true, checkedWith: "Book" },
 };
 
-export function makeDataFolder({ recipes = {}, list = ingredients } = {}) {
+export function makeDataFolder({ recipes = {}, list = ingredients, noOriginalSteps = [] } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "coupe-test-"));
   const write = (file, value) =>
     fs.writeFileSync(path.join(dir, file), typeof value === "string" ? value : JSON.stringify(value));
   fs.mkdirSync(path.join(dir, "recipes"));
   fs.copyFileSync(path.resolve("data/sources.json"), path.join(dir, "sources.json"));
   write("ingredients.json", list);
+  write("no-original-steps.json", noOriginalSteps);
   write("ingredient-recipes.json", { version: 1, recipes: [] });
   for (const [id, recipe] of Object.entries({ "test-sour": sour, "indexotica-test-fizz": fizz, ...recipes })) {
     write(`recipes/${id}.json`, recipe);

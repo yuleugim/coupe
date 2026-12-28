@@ -20,6 +20,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=yyVU7U-8WLc&t=390s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/paloma-no-2.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/paloma-no-2.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

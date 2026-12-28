@@ -59,7 +59,7 @@ describe("building the recipe data", () => {
     expect(recipe).toMatchObject({ servedOn: "Over crushed ice", ice: "crushed", servings: 4 });
     expect(recipe.source.url).toMatch(/\/recipes\/book\/Sours%2C%20etc\/test-fizz\.json$/);
     expect(recipe.source.reuseNote).toBe(
-      "Steps were generated from the listed method and glass. The source doesn't name a garnish.",
+      "Steps were generated from the listed method and glass, and checked with the book. The source doesn't name a garnish.",
     );
     expect(recipe.references).toEqual([{ type: "Book", title: "Test Book", detail: "page 12", url: null }]);
   });
@@ -68,7 +68,7 @@ describe("building the recipe data", () => {
     ["rewrittenSteps", "Steps were written by Coupe from the original instructions."],
     ["sourcedSteps", "Steps were written by Coupe from the recipe's source."],
   ])("says when Coupe wrote the steps, with %s", (key, note) => {
-    const { generatedSteps, ...source } = fizz.source;
+    const { generatedSteps, checkedWith, ...source } = fizz.source;
     const recipes = {
       "indexotica-test-fizz": { ...fizz, garnish: "Mint sprig", source: { ...source, [key]: true } },
     };
@@ -77,7 +77,7 @@ describe("building the recipe data", () => {
 
   it("sends people to the video when a recipe has no steps", () => {
     const { steps, ...rest } = fizz;
-    const { generatedSteps, ...source } = fizz.source;
+    const { generatedSteps, checkedWith, ...source } = fizz.source;
     const video = { type: "Video", title: "Test Channel", url: "https://www.youtube.com/watch?v=test&t=75s" };
     const build = (changes) =>
       buildFolder({ recipes: { "indexotica-test-fizz": { ...rest, source, references: [video], ...changes } } });
@@ -92,6 +92,25 @@ describe("building the recipe data", () => {
   it("refuses steps marked as both generated and rewritten", () => {
     const recipes = { "indexotica-test-fizz": { ...fizz, source: { ...fizz.source, rewrittenSteps: true } } };
     expect(() => buildFolder({ recipes })).toThrow('can\'t have both "generatedSteps" and "rewrittenSteps"');
+  });
+
+  it("refuses steps that weren't checked with a book or video", () => {
+    const { checkedWith, ...unchecked } = fizz.source;
+    const { generatedSteps, ...copied } = unchecked;
+    const build = (changes, options) =>
+      buildFolder({ recipes: { "indexotica-test-fizz": { ...fizz, ...changes } }, ...options });
+    const noOriginalSteps = ["indexotica-test-fizz"];
+
+    expect(() => build({ source: unchecked })).toThrow('has "generatedSteps" but no "checkedWith"');
+    expect(() => build({ source: { ...fizz.source, checkedWith: "Video" } })).toThrow('has no Video in "references"');
+    expect(() => build({ source: { ...copied, sourcedSteps: true }, references: undefined })).toThrow(
+      'has "sourcedSteps" but no book, video, or website',
+    );
+    expect(() => build({ source: copied }, { noOriginalSteps })).toThrow("the original has no steps");
+    expect(() => build({ source: { ...copied, rewrittenSteps: true } }, { noOriginalSteps })).toThrow(
+      "the original has no steps",
+    );
+    expect(() => build({}, { noOriginalSteps })).not.toThrow();
   });
 
   it("draws no ice in a warm drink", () => {

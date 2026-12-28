@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 251" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ve0A397FfA0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/the-mastadon.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/08_The Theater of Exotic Cocktail/the-mastadon.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }

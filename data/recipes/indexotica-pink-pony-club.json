@@ -20,6 +20,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=iaMz62TD2oc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/pink-pony-club.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/pink-pony-club.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

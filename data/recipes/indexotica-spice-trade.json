@@ -21,6 +21,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=amV7m3Ycml8" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=tvO26B13OZc&t=25s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/spice-trade.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/spice-trade.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

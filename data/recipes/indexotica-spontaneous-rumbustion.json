@@ -25,6 +25,6 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 210" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/spontaneous-rumbustion.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/spontaneous-rumbustion.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-26"
 }

@@ -22,5 +22,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 249" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/code-of-the-west.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/code-of-the-west.json", "generatedSteps": true, "checkedWith": "Book" }
 }

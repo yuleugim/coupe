@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 119" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=L2t-4W1J5VA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/juan-ho-royale.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/juan-ho-royale.json", "generatedSteps": true, "checkedWith": "Book" }
 }

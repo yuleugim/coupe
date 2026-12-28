@@ -41,8 +41,10 @@ function buildIngredient(ingredient, sourceId) {
   };
 }
 
-function describeSteps({ generatedSteps, rewrittenSteps, sourcedSteps }) {
-  if (generatedSteps) return "Steps were generated from the listed method and glass.";
+function describeSteps({ generatedSteps, checkedWith, rewrittenSteps, sourcedSteps }) {
+  if (generatedSteps) {
+    return `Steps were generated from the listed method and glass, and checked with the ${checkedWith.toLowerCase()}.`;
+  }
   if (rewrittenSteps) return "Steps were written by Coupe from the original instructions.";
   if (sourcedSteps) return "Steps were written by Coupe from the recipe's source.";
 }

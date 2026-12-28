@@ -1,5 +1,5 @@
 {
-  "name": "The Risky Pool",
+  "name": "The Risk Pool",
   "ingredients": [
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 160" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/the-risky-pool.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/the-risky-pool.json", "generatedSteps": true, "checkedWith": "Book" },
+  "changedByCoupe": "2026-12-28"
 }

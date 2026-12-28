@@ -20,6 +20,6 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=d3dVE7L4Gww" },
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=SWh0dTdEgc0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/negroni-svegliato.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/negroni-svegliato.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

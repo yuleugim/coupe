@@ -1,5 +1,5 @@
 {
-  "name": "The Bitterbender",
+  "name": "The Bittenbender",
   "ingredients": [
     { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled; Muddled" },
     { "name": "Orange", "amount": 1, "unit": "peel", "note": "Peeled; Muddled" },
@@ -26,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 220" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/the-bitterbender.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/the-bitterbender.json", "generatedSteps": true, "checkedWith": "Book" },
+  "changedByCoupe": "2026-12-28"
 }

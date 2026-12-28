@@ -9,11 +9,6 @@
     { "name": "Gin", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all ingredients with ice.",
-    "Strain into a coupe glass.",
-    "Garnish with a lime wheel and cocktail cherry."
-  ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
   "garnish": "Lime wheel and cocktail cherry",
@@ -21,5 +16,5 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=GHQy1w-eB8I" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/green-eyes.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-28"
 }

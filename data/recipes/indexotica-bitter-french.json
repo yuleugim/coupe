@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 220" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=L2t-4W1J5VA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/bitter-french.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/12_Sparkling Cocktails/bitter-french.json", "generatedSteps": true, "checkedWith": "Book" }
 }

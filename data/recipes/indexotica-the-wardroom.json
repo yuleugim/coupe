@@ -22,6 +22,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=y41UN6AZSMs&t=395s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-wardroom.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-wardroom.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

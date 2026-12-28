@@ -23,5 +23,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 272" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/24_Old-Fashioned Variations/la-conferencia.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/24_Old-Fashioned Variations/la-conferencia.json", "generatedSteps": true, "checkedWith": "Book" }
 }

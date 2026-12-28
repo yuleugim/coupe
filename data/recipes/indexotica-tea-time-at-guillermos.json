@@ -23,5 +23,5 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 273" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/24_Old-Fashioned Variations/tea-time-at-guillermos.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/24_Old-Fashioned Variations/tea-time-at-guillermos.json", "generatedSteps": true, "checkedWith": "Book" }
 }

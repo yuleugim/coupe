@@ -22,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 265" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/st-george-and-the-dragon.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/st-george-and-the-dragon.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-27"
 }

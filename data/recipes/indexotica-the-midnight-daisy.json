@@ -22,6 +22,6 @@
   "references": [
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=LaqklLOgeCY&t=217s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-midnight-daisy.json" },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/anders-erickson/the-midnight-daisy.json", "sourcedSteps": true },
   "changedByCoupe": "2026-12-27"
 }

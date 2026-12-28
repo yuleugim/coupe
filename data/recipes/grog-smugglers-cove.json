@@ -20,5 +20,5 @@
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 165" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/grog.json", "generatedSteps": true, "checkedWith": "Book" }
 }

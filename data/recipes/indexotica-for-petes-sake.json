@@ -23,6 +23,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 145" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=gIIod50BWDo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/for-petes-sake.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/for-petes-sake.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }

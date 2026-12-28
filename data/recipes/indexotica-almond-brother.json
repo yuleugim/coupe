@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 181" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BCt6BLN6n_A" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/almond-brother.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/almond-brother.json", "generatedSteps": true, "checkedWith": "Book" }
 }

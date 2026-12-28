@@ -17,6 +17,6 @@
   "references": [
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=nzydMhulR-s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/damn-fine-coffee-martini.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/educated-barfly/damn-fine-coffee-martini.json", "generatedSteps": true, "checkedWith": "Video" },
   "changedByCoupe": "2026-12-27"
 }

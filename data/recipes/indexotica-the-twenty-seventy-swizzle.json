@@ -25,6 +25,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 116" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=EaFb_6zlM6U" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/the-twenty-seventy-swizzle.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/the-twenty-seventy-swizzle.json", "generatedSteps": true, "checkedWith": "Book" },
   "changedByCoupe": "2026-12-28"
 }
