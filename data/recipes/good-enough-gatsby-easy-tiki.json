@@ -1,7 +1,7 @@
 {
   "name": "Good Enough Gatsby",
   "version": "Easy Tiki",
-  "versionOf": "indexotica-good-enough-gatsby",
+  "versionOf": "good-enough-gatsby",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Cinnamon syrup", "amount": 0.75, "unit": "oz" },

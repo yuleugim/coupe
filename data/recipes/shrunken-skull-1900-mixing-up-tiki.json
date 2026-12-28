@@ -1,7 +1,7 @@
 {
   "name": "Shrunken Skull",
   "version": "Mixing Up Tiki (1900)",
-  "versionOf": "indexotica-shrunken-skull",
+  "versionOf": "shrunken-skull",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Cochineal tincture", "amount": 4, "unit": "drop" },

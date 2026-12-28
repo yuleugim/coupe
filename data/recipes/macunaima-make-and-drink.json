@@ -1,7 +1,7 @@
 {
   "name": "Macunaíma",
   "version": "Make and Drink",
-  "versionOf": "indexotica-macunaima",
+  "versionOf": "macunaima",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.75, "unit": "oz", "note": "66 brix" },

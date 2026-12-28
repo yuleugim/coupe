@@ -1,7 +1,7 @@
 {
   "name": "Privateer",
   "version": "Mixing Up Tiki",
-  "versionOf": "indexotica-privateer",
+  "versionOf": "privateer",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Angostura aromatic bitters", "variant": "Bitter Truth Aromatic Bitters", "amount": 2, "unit": "dash" },

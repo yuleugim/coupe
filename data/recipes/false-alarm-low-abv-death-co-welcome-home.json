@@ -1,7 +1,7 @@
 {
   "name": "False Alarm",
   "version": "Death & Co: Welcome Home (Low ABV)",
-  "versionOf": "indexotica-false-alarm",
+  "versionOf": "false-alarm",
   "ingredients": [
     { "name": "Habanero shrub", "variant": "Bittermens Hellfire Habanero Shrub", "amount": 2, "unit": "dash" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

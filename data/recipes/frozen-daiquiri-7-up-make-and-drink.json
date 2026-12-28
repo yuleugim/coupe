@@ -1,7 +1,7 @@
 {
   "name": "Frozen Daiquiri",
   "version": "Make and Drink (7 Up)",
-  "versionOf": "indexotica-frozen-daiquiri",
+  "versionOf": "frozen-daiquiri",
   "ingredients": [
     { "name": "Frozen concentrated lemonade", "amount": 1, "unit": "part" },
     { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "part" },

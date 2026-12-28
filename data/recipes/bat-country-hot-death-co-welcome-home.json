@@ -1,7 +1,7 @@
 {
   "name": "Bat Country",
   "version": "Death & Co: Welcome Home (Hot)",
-  "versionOf": "indexotica-bat-country-cold",
+  "versionOf": "bat-country-cold",
   "ingredients": [
     { "name": "Demerara Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Coffee", "amount": 3, "unit": "oz", "note": "Hot" },

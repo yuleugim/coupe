@@ -58,7 +58,7 @@ describe("mixing view", () => {
   });
 
   it("links to the video when the recipe has no steps", async () => {
-    const { user } = open("/recipes/indexotica-gorilla-milk");
+    const { user } = open("/recipes/gorilla-milk");
     await user.click(await start());
     const view = await findView("Gorilla Milk");
     expect(view.getByRole("link", { name: "Watch video for steps" })).toHaveAttribute(

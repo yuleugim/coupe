@@ -1,7 +1,7 @@
 {
   "name": "Rum Julep",
   "version": "Death & Co",
-  "versionOf": "indexotica-rum-julep",
+  "versionOf": "rum-julep",
   "ingredients": [
     { "name": "Donn's Spices #2", "amount": 0.25, "unit": "oz" },
     { "name": "Orange juice", "amount": 0.5, "unit": "oz" },

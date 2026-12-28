@@ -1,7 +1,7 @@
 {
   "name": "Hot Tiger's Milk",
   "version": "Sippin' Safari",
-  "versionOf": "indexotica-hot-tigers-milk",
+  "versionOf": "hot-tigers-milk",
   "ingredients": [
     { "name": "Clove", "sourceName": "Cloves", "amount": 3, "unit": "whole" },
     { "name": "Tiger's Milk Batter", "variant": "Beachbum's", "amount": 3, "unit": "tsp" },

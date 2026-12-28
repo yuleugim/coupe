@@ -1,7 +1,7 @@
 {
   "name": "Brandy Alexander",
   "version": "Make and Drink",
-  "versionOf": "indexotica-brandy-alexander",
+  "versionOf": "brandy-alexander",
   "ingredients": [
     { "name": "Cream", "variant": "Heavy whipping cream", "amount": 1, "unit": "oz" },
     { "name": "Orange Curaçao", "amount": 0.5, "unit": "oz" },

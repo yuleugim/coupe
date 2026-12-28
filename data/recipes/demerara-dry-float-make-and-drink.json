@@ -1,7 +1,7 @@
 {
   "name": "Demerara dry float",
   "version": "Make and Drink",
-  "versionOf": "indexotica-demerara-dry-float",
+  "versionOf": "demerara-dry-float",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

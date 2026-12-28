@@ -1,7 +1,7 @@
 {
   "name": "Bourbon Special",
   "version": "Make and Drink (Trader Vic)",
-  "versionOf": "indexotica-bourbon-special",
+  "versionOf": "bourbon-special",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },

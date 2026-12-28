@@ -1,7 +1,7 @@
 {
   "name": "Ancient Mariner",
   "version": "Make and Drink (Beginner)",
-  "versionOf": "indexotica-ancient-mariner",
+  "versionOf": "ancient-mariner",
   "ingredients": [
     { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },

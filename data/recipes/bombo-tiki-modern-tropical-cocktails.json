@@ -1,7 +1,7 @@
 {
   "name": "Bombo",
   "version": "Tiki: Modern Tropical Cocktails",
-  "versionOf": "indexotica-bombo",
+  "versionOf": "bombo",
   "ingredients": [
     { "name": "Cinnamon syrup", "amount": 1, "unit": "tsp" },
     { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 2, "unit": "oz" }

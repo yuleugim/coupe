@@ -1,7 +1,7 @@
 {
   "name": "Miami Nice",
   "version": "Make and Drink (Derek Cole)",
-  "versionOf": "indexotica-miami-nice",
+  "versionOf": "miami-nice",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Coconut milk", "amount": 1, "unit": "oz" },

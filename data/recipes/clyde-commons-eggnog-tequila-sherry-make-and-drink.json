@@ -1,7 +1,7 @@
 {
   "name": "Clyde Commons Eggnog",
   "version": "Make and Drink (Tequila-Sherry)",
-  "versionOf": "indexotica-clyde-commons-eggnog-rum",
+  "versionOf": "clyde-commons-eggnog-rum",
   "ingredients": [
     { "name": "Egg", "sourceName": "Whole egg", "amount": 2, "unit": "whole" },
     { "name": "Sugar", "amount": 3, "unit": "oz" },

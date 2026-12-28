@@ -1,7 +1,7 @@
 {
   "name": "Gemini Flyover",
   "version": "Death & Co: Welcome Home (Low ABV)",
-  "versionOf": "indexotica-gemini-flyover",
+  "versionOf": "gemini-flyover",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Madras Curry Syrup", "amount": 0.5, "unit": "oz" },

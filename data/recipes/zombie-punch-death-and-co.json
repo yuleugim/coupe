@@ -1,7 +1,7 @@
 {
   "name": "Zombie Punch",
   "version": "Death & Co",
-  "versionOf": "indexotica-zombie-punch",
+  "versionOf": "zombie-punch",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Donn's Mix", "amount": 0.5, "unit": "oz" },

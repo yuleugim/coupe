@@ -1,7 +1,7 @@
 {
   "name": "Oaxacan Dead",
   "version": "Mixing Up Tiki",
-  "versionOf": "indexotica-oaxacan-dead",
+  "versionOf": "oaxacan-dead",
   "ingredients": [
     { "name": "Peychauds Bitters", "amount": 1, "unit": "dash" },
     { "name": "Orange bitters", "amount": 1, "unit": "dash" },

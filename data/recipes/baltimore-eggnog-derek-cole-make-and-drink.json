@@ -1,7 +1,7 @@
 {
   "name": "Baltimore Eggnog",
   "version": "Make and Drink (Derek Cole)",
-  "versionOf": "indexotica-baltimore-eggnog",
+  "versionOf": "baltimore-eggnog",
   "ingredients": [
     { "name": "Egg", "sourceName": "Whole egg", "amount": 1, "unit": "whole" },
     { "name": "Sugar", "amount": 1, "unit": "tbsp" },

@@ -219,14 +219,14 @@ describe("the version a recipe specifies", () => {
 
 describe("another name for the same ingredient", () => {
   it("is not given as a version", () => {
-    const grog = toAgentRecipe(cocktails.find(({ id }) => id === "indexotica-trader-vics-grog")!);
+    const grog = toAgentRecipe(cocktails.find(({ id }) => id === "trader-vics-grog")!);
     const versions = grog.ingredients.filter((item) => item.recipe_specifies);
     expect(versions.map((item) => item.recipe_specifies)).toEqual(["Planteray OFTD"]);
     expect(JSON.stringify(grog)).not.toContain("sourceName");
   });
 
   it("gives a type of the ingredient as the version", () => {
-    const suite = toAgentRecipe(cocktails.find(({ id }) => id === "indexotica-sunset-suite")!);
+    const suite = toAgentRecipe(cocktails.find(({ id }) => id === "sunset-suite")!);
     expect(suite.ingredients).toContainEqual(
       expect.objectContaining({ name: "Red wine", recipe_specifies: "Pinot Noir" }),
     );

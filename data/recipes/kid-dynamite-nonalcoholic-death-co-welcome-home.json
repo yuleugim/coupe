@@ -1,7 +1,7 @@
 {
   "name": "Kid Dynamite",
   "version": "Death & Co: Welcome Home (Nonalcoholic)",
-  "versionOf": "indexotica-kid-dynamite",
+  "versionOf": "kid-dynamite",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
     { "name": "Seedlip Grove 42 Citrus", "amount": 2, "unit": "oz" },

@@ -1,7 +1,7 @@
 {
   "name": "Doctor funk",
   "version": "Anders Erickson",
-  "versionOf": "indexotica-doctor-funk",
+  "versionOf": "doctor-funk",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },

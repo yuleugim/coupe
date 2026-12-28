@@ -123,7 +123,7 @@ describe("deterministic cocktail matching", () => {
     expect(matches[place("negroni")]).toMatchObject({ ready: true, usedCount: 3 });
     expect(matches[0].usedCount).toBe(3);
     // Ready with one of the three, so after the Negroni but before what isn't ready.
-    expect(place("indexotica-campari-shakerato")).toBeGreaterThan(place("negroni"));
+    expect(place("campari-shakerato")).toBeGreaterThan(place("negroni"));
     const readyCount = matches.filter((match) => match.ready).length;
     expect(matches.slice(0, readyCount).every((match) => match.ready)).toBe(true);
     const others = matches.slice(readyCount).filter((match) => match.usedCount > 0);

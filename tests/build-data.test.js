@@ -70,7 +70,7 @@ describe("building the recipe data", () => {
   ])("says when Coupe wrote the steps, with %s", (key, note) => {
     const { generatedSteps, checkedWith, ...source } = fizz.source;
     const recipes = {
-      "indexotica-test-fizz": { ...fizz, garnish: "Mint sprig", source: { ...source, [key]: true } },
+      "test-fizz": { ...fizz, garnish: "Mint sprig", source: { ...source, [key]: true } },
     };
     expect(buildFolder({ recipes }).cocktails.recipes[1].source.reuseNote).toBe(note);
   });
@@ -80,7 +80,7 @@ describe("building the recipe data", () => {
     const { generatedSteps, checkedWith, ...source } = fizz.source;
     const video = { type: "Video", title: "Test Channel", url: "https://www.youtube.com/watch?v=test&t=75s" };
     const build = (changes) =>
-      buildFolder({ recipes: { "indexotica-test-fizz": { ...rest, source, references: [video], ...changes } } });
+      buildFolder({ recipes: { "test-fizz": { ...rest, source, references: [video], ...changes } } });
 
     const recipe = build({ garnish: "Mint sprig" }).cocktails.recipes[1];
     expect(recipe.steps).toEqual([]);
@@ -90,7 +90,7 @@ describe("building the recipe data", () => {
   });
 
   it("refuses steps marked as both generated and rewritten", () => {
-    const recipes = { "indexotica-test-fizz": { ...fizz, source: { ...fizz.source, rewrittenSteps: true } } };
+    const recipes = { "test-fizz": { ...fizz, source: { ...fizz.source, rewrittenSteps: true } } };
     expect(() => buildFolder({ recipes })).toThrow('can\'t have both "generatedSteps" and "rewrittenSteps"');
   });
 
@@ -98,8 +98,8 @@ describe("building the recipe data", () => {
     const { checkedWith, ...unchecked } = fizz.source;
     const { generatedSteps, ...copied } = unchecked;
     const build = (changes, options) =>
-      buildFolder({ recipes: { "indexotica-test-fizz": { ...fizz, ...changes } }, ...options });
-    const noOriginalSteps = ["indexotica-test-fizz"];
+      buildFolder({ recipes: { "test-fizz": { ...fizz, ...changes } }, ...options });
+    const noOriginalSteps = ["test-fizz"];
 
     expect(() => build({ source: unchecked })).toThrow('has "generatedSteps" but no "checkedWith"');
     expect(() => build({ source: { ...fizz.source, checkedWith: "Video" } })).toThrow('has no Video in "references"');
@@ -114,7 +114,7 @@ describe("building the recipe data", () => {
   });
 
   it("draws no ice in a warm drink", () => {
-    const recipe = buildFolder({ recipes: { "indexotica-test-fizz": { ...fizz, servedOn: "Warm" } } }).cocktails.recipes[1];
+    const recipe = buildFolder({ recipes: { "test-fizz": { ...fizz, servedOn: "Warm" } } }).cocktails.recipes[1];
     expect(recipe.servedOn).toBe("Warm");
     expect(recipe.ice).toBeUndefined();
   });
@@ -145,7 +145,7 @@ describe("building the recipe data", () => {
 
   it("refuses one name for two ingredients", () => {
     const ingredients = [{ name: "Gin", variant: "Cointreau", amount: 1, unit: "oz" }, ...fizz.ingredients];
-    expect(() => buildFolder({ recipes: { "indexotica-test-fizz": { ...fizz, ingredients } } })).toThrow(
+    expect(() => buildFolder({ recipes: { "test-fizz": { ...fizz, ingredients } } })).toThrow(
       '"cointreau" is used for two ingredients: gin and triple sec',
     );
   });

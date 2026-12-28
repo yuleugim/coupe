@@ -3,7 +3,7 @@ import { compareUpstream, formatUpstream, layouts, recipeKey } from "../scripts/
 
 const layout = layouts.indexotica;
 const file = (name) => `packages/data/data/recipes/book/test/${name}.json`;
-const own = (name, more) => ({ id: `indexotica-${name}`, name, source: { file: file(name) }, ...more });
+const own = (name, more) => ({ id: name, name, source: { file: file(name) }, ...more });
 const compare = (before, after, ours) =>
   compareUpstream(new Map(Object.entries(before)), new Map(Object.entries(after)), ours, layout);
 
@@ -15,7 +15,7 @@ describe("changes in the sources", () => {
     const { changed } = compare({ [file("fizz")]: old }, { [file("fizz")]: recipe }, ours);
     expect(changed).toEqual([
       {
-        id: "indexotica-fizz",
+        id: "fizz",
         file: file("fizz"),
         edited: true,
         lines: ['steps - "Strain."', 'steps + "Fine strain."'],
@@ -26,7 +26,7 @@ describe("changes in the sources", () => {
   it("tells a new drink from another version of one Coupe has", () => {
     const after = { [file("a")]: { name: "The Zombie (1930)" }, [file("b")]: { name: "Brand New" } };
     expect(compare({}, after, [own("zombie")]).added).toEqual([
-      { file: file("a"), name: "The Zombie (1930)", existing: "indexotica-zombie" },
+      { file: file("a"), name: "The Zombie (1930)", existing: "zombie" },
       { file: file("b"), name: "Brand New", existing: null },
     ]);
     expect(recipeKey("Corpse Reviver #2")).toBe(recipeKey("Corpse Reviver No. 2"));
@@ -36,8 +36,8 @@ describe("changes in the sources", () => {
     const moved = file("fizz").replace("/test/", "/other/");
     const before = { [file("fizz")]: { name: "Fizz" }, [file("sour")]: { name: "Sour" } };
     const result = compare(before, { [moved]: { name: "Fizz" } }, [own("fizz"), own("sour")]);
-    expect(result.moved).toEqual([{ id: "indexotica-fizz", from: file("fizz"), to: moved }]);
-    expect(result.removed).toEqual([{ id: "indexotica-sour", file: file("sour") }]);
+    expect(result.moved).toEqual([{ id: "fizz", from: file("fizz"), to: moved }]);
+    expect(result.removed).toEqual([{ id: "sour", file: file("sour") }]);
     expect(result.added).toEqual([]);
   });
 

@@ -1,7 +1,7 @@
 {
   "name": "Fog Cutter",
   "version": "Tiki: Modern Tropical Cocktails (The Brother Cleve Remix)",
-  "versionOf": "indexotica-fog-cutter",
+  "versionOf": "fog-cutter",
   "ingredients": [
     { "name": "Sesame syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Calamansi juice", "amount": 0.75, "unit": "oz" },

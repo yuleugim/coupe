@@ -1,7 +1,7 @@
 {
   "name": "Rum Runner",
   "version": "Mixing Up Tiki",
-  "versionOf": "indexotica-rum-runner",
+  "versionOf": "rum-runner",
   "ingredients": [
     { "name": "Blackberries", "sourceName": "Blackberry", "amount": 4, "unit": "whole" },
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },

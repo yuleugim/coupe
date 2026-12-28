@@ -1,7 +1,7 @@
 {
   "name": "Mai Sha Roa Na",
   "version": "Make and Drink",
-  "versionOf": "indexotica-mai-sha-roa-na",
+  "versionOf": "mai-sha-roa-na",
   "ingredients": [
     { "name": "Vanilla Mac Nut Cordial", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },

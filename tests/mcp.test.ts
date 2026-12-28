@@ -157,7 +157,7 @@ describe("endpoint for AI agents", () => {
     const { result } = await request("tools/list");
     expect(result.tools[1].description).toMatch(/steps_in_video[^]*NEVER write steps yourself/);
 
-    const { data } = await callTool("get_recipe", { id: "indexotica-gorilla-milk" });
+    const { data } = await callTool("get_recipe", { id: "gorilla-milk" });
     expect(data).toMatchObject({
       method: "Shake",
       steps_in_video: "https://www.youtube.com/watch?v=GA224aeFg7U",
@@ -168,8 +168,8 @@ describe("endpoint for AI agents", () => {
 
   it.each([
     ["reno", "Throw"],
-    ["indexotica-poniente", "Freeze"],
-    ["indexotica-tropical-berry-highball", "Carbonate"],
+    ["poniente", "Freeze"],
+    ["tropical-berry-highball", "Carbonate"],
   ])("gives the preparation of %s", async (id, method) => {
     expect((await callTool("get_recipe", { id })).data).toMatchObject({ method });
   });

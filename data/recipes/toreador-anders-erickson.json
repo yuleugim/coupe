@@ -1,7 +1,7 @@
 {
   "name": "Toreador",
   "version": "Anders Erickson",
-  "versionOf": "indexotica-toreador",
+  "versionOf": "toreador",
   "ingredients": [
     { "name": "Agave Syrup", "amount": 1, "unit": "tsp" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },

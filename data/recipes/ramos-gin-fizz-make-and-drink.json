@@ -1,7 +1,7 @@
 {
   "name": "Ramos Gin Fizz",
   "version": "Make and Drink",
-  "versionOf": "indexotica-ramos-gin-fizz",
+  "versionOf": "ramos-gin-fizz",
   "ingredients": [
     { "name": "Egg White", "amount": 1, "unit": "whole" },
     { "name": "Orange Flower Water", "amount": 2, "unit": "dash" },

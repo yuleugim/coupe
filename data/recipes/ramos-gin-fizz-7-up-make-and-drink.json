@@ -1,7 +1,7 @@
 {
   "name": "Ramos Gin Fizz",
   "version": "Make and Drink (7 Up)",
-  "versionOf": "indexotica-ramos-gin-fizz",
+  "versionOf": "ramos-gin-fizz",
   "ingredients": [
     { "name": "Sugar", "variant": "superfine sugar", "amount": 1, "unit": "tbsp" },
     { "name": "Lime juice", "amount": 2, "unit": "tbsp" },

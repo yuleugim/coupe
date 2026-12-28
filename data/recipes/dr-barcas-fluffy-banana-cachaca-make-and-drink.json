@@ -1,7 +1,7 @@
 {
   "name": "Dr Barca's Fluffy Banana",
   "version": "Make and Drink (Cachaça)",
-  "versionOf": "indexotica-dr-barcas-fluffy-banana",
+  "versionOf": "dr-barcas-fluffy-banana",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },

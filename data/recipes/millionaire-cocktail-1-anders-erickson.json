@@ -1,7 +1,7 @@
 {
   "name": "Millionaire Cocktail #1",
   "version": "Anders Erickson",
-  "versionOf": "indexotica-millionaire-cocktail-no-1",
+  "versionOf": "millionaire-cocktail-no-1",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

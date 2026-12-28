@@ -1,7 +1,7 @@
 {
   "name": "Fog Cutter",
   "version": "Anders Erickson",
-  "versionOf": "indexotica-fog-cutter",
+  "versionOf": "fog-cutter",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.75, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },

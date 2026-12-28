@@ -237,7 +237,7 @@ function readData(dataDir = defaultDataDir) {
   for (const name of fs.readdirSync(path.join(dataDir, "recipes")).sort()) {
     const file = `recipes/${name}`;
     const report = (problem) => problems.push(`${file}: ${problem}`);
-    // The file name is the recipe's id, which links and saved favorites use.
+    // The file name is the recipe's id, which links and saved marks use.
     const id = name.replace(/\.json$/, "");
     if (!/^[a-z0-9-]+\.json$/.test(name)) {
       report("must be named with lowercase letters, digits, and hyphens, and end in .json");

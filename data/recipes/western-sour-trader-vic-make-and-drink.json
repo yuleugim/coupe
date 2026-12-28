@@ -1,7 +1,7 @@
 {
   "name": "Western Sour",
   "version": "Make and Drink (Trader Vic)",
-  "versionOf": "indexotica-western-sour",
+  "versionOf": "western-sour",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz", "note": "66 brix" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

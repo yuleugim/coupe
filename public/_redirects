@@ -1,0 +1,4 @@
+# Recipes from Indexotica had "indexotica-" in front of their address until December 2026.
+# The first rule that fits is used, so this one, whose name was already taken, comes first.
+/recipes/indexotica-wray-and-ting* /recipes/wray-and-ting-smugglers-cove 301
+/recipes/indexotica-* /recipes/:splat 301

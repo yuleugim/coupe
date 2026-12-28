@@ -74,7 +74,7 @@ describe("what an ingredient does in a drink", () => {
 describe("finding similar drinks", () => {
   it.each([
     ["negroni", ["boulevardier", "americano", "cardinale"]],
-    ["mai-tai", ["indexotica-s-o-s-mai-tai"]],
+    ["mai-tai", ["s-o-s-mai-tai"]],
     ["margarita", ["tommys-margarita", "sidecar"]],
     ["espresso-martini", ["black-russian"]],
   ])("finds well-known relatives of %s", (id, expected) => {

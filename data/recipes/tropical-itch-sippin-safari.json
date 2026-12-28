@@ -1,7 +1,7 @@
 {
   "name": "Tropical Itch",
   "version": "Sippin' Safari",
-  "versionOf": "indexotica-tropical-itch",
+  "versionOf": "tropical-itch",
   "ingredients": [
     { "name": "Almond extract", "amount": 2, "unit": "drop" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

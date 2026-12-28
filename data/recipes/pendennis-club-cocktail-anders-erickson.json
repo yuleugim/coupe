@@ -1,7 +1,7 @@
 {
   "name": "Pendennis Club Cocktail",
   "version": "Anders Erickson",
-  "versionOf": "indexotica-pendennis-club-cocktail",
+  "versionOf": "pendennis-club-cocktail",
   "ingredients": [
     { "name": "Peychauds Bitters", "amount": 2, "unit": "dash" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },

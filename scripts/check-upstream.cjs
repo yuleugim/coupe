@@ -25,7 +25,7 @@ const layouts = {
     sparsePaths: ["/LICENSE", "/packages/data/data/recipes/"],
     folder: "packages/data/data/recipes",
     isRecipe: (file) => file.endsWith(".json") && !path.posix.basename(file).startsWith("_"),
-    toId: (file) => `indexotica-${path.posix.basename(file, ".json")}`
+    toId: (file) => path.posix.basename(file, ".json")
   }
 };
 

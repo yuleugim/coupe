@@ -1,7 +1,7 @@
 {
   "name": "Deshler",
   "version": "Anders Erickson (1917)",
-  "versionOf": "indexotica-deshler",
+  "versionOf": "deshler",
   "ingredients": [
     { "name": "Lemon", "amount": 1, "unit": "peel", "note": "Peeled" },
     { "name": "Orange", "amount": 2, "unit": "peel", "note": "Peeled" },

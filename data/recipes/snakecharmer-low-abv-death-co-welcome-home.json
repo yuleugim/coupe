@@ -1,7 +1,7 @@
 {
   "name": "Snakecharmer",
   "version": "Death & Co: Welcome Home (Low ABV)",
-  "versionOf": "indexotica-snakecharmer",
+  "versionOf": "snakecharmer",
   "ingredients": [
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Raspberry Syrup", "amount": 0.75, "unit": "oz" },

@@ -1,7 +1,7 @@
 {
   "name": "Outrigger",
   "version": "Death & Co: Welcome Home (Nonalcoholic)",
-  "versionOf": "indexotica-outrigger",
+  "versionOf": "outrigger",
   "ingredients": [
     { "name": "Cola extract", "variant": "Terra Spice Cola Extract", "amount": 1, "unit": "drop" },
     { "name": "Acid phosphate", "amount": 1, "unit": "tsp" },

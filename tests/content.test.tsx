@@ -115,7 +115,7 @@ describe("suggestions and recipe details with mocked data", () => {
 
   it("shows how a drink is served and separates attributions from references", async () => {
     setup();
-    renderAt("/recipes/indexotica-alexs-daiquiri");
+    renderAt("/recipes/alexs-daiquiri");
 
     expect(await screen.findByRole("heading", { name: "Alex's Daiquiri" })).toBeInTheDocument();
     const details = [...document.querySelectorAll(".recipe-meta p")].map((line) => line.textContent);
@@ -133,7 +133,7 @@ describe("suggestions and recipe details with mocked data", () => {
 
   it("says how many servings a batch makes", async () => {
     setup();
-    renderAt("/recipes/indexotica-billingsley-punch");
+    renderAt("/recipes/billingsley-punch");
 
     await screen.findByRole("heading", { name: "Billingsley Punch" });
     expect(screen.getByRole("spinbutton", { name: "Servings" })).toHaveValue(6);

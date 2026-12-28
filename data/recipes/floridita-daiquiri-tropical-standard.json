@@ -1,7 +1,7 @@
 {
   "name": "Floridita Daiquiri",
   "version": "Tropical Standard",
-  "versionOf": "indexotica-floridita-daiquiri",
+  "versionOf": "floridita-daiquiri",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Sugar", "variant": "white sugar", "amount": 2, "unit": "tsp" },

@@ -1,7 +1,7 @@
 {
   "name": "Cool-Headed Monkey",
   "version": "Make and Drink (Derek Cole)",
-  "versionOf": "indexotica-cool-headed-monkey",
+  "versionOf": "cool-headed-monkey",
   "ingredients": [
     { "name": "Watermelon syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Pineapple juice", "amount": 1, "unit": "oz" },

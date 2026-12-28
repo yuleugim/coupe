@@ -1,7 +1,7 @@
 {
   "name": "Royal Hawaiian Mai Tai",
   "version": "Make and Drink",
-  "versionOf": "indexotica-royal-hawaiian-mai-tai",
+  "versionOf": "royal-hawaiian-mai-tai",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Orange juice", "amount": 1, "unit": "oz" },

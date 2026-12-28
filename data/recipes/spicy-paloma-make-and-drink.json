@@ -1,7 +1,7 @@
 {
   "name": "Spicy Paloma",
   "version": "Make and Drink",
-  "versionOf": "indexotica-spicy-paloma",
+  "versionOf": "spicy-paloma",
   "ingredients": [
     { "name": "Agave Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

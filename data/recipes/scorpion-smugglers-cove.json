@@ -1,7 +1,7 @@
 {
   "name": "Scorpion",
   "version": "Smuggler's Cove",
-  "versionOf": "indexotica-scorpion",
+  "versionOf": "scorpion",
   "ingredients": [
     { "name": "Demerara Syrup", "amount": 1.5, "unit": "oz", "note": "66 brix" },
     { "name": "Lime juice", "amount": 2, "unit": "oz" },

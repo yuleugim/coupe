@@ -165,6 +165,10 @@ Coupe runs on Cloudflare Workers at <https://coupe.migueluy.workers.dev>. `wrang
 
 Opening pages doesn't count toward the Worker's daily request limit, because they are plain files.
 
+### Old addresses
+
+Until December 2026, the addresses of many recipes started with `indexotica-`. `public/_redirects` sends those to the new ones. The rules use a pattern, because Cloudflare allows only 100 of those and 2,000 for single addresses. `npm run dev` and `npm run preview` don't follow them, so try a change with `npx wrangler dev`.
+
 ### Headers
 
 The build writes `dist/_headers`, which Cloudflare adds to every page. It keeps other sites from showing Coupe inside their pages, and lets a page load only Coupe's own files and connect only to Coupe and the project in `VITE_SUPABASE_URL`. The short script in `index.html` is allowed by its hash, which the build works out, so it can be edited freely. To use another service in the browser, add its address in `worker/siteHeaders.ts`. `npm run dev` and `npm run preview` don't send these headers, so try such a change with `npx wrangler dev`.

@@ -1,7 +1,7 @@
 {
   "name": "Señor Diablo",
   "version": "Mixing Up Tiki",
-  "versionOf": "indexotica-senor-diablo",
+  "versionOf": "senor-diablo",
   "ingredients": [
     { "name": "Peychauds Bitters", "amount": 1, "unit": "dash" },
     { "name": "Honey Syrup", "amount": 1, "unit": "tsp", "note": "Infused with red pepper flake" },

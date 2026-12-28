@@ -1,7 +1,7 @@
 {
   "name": "London Sour",
   "version": "Tropical Standard",
-  "versionOf": "indexotica-london-sour",
+  "versionOf": "london-sour",
   "ingredients": [
     { "name": "Lemon", "amount": 1, "unit": "wedge", "note": "Wedged" },
     { "name": "Orange", "amount": 1, "unit": "wedge", "note": "Wedged" },

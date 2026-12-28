@@ -1,7 +1,7 @@
 {
   "name": "Tropical Itch",
   "version": "Make and Drink (Midori)",
-  "versionOf": "indexotica-tropical-itch",
+  "versionOf": "tropical-itch",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },

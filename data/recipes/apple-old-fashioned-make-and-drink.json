@@ -1,7 +1,7 @@
 {
   "name": "Apple Old Fashioned",
   "version": "Make and Drink",
-  "versionOf": "indexotica-apple-old-fashioned",
+  "versionOf": "apple-old-fashioned",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },

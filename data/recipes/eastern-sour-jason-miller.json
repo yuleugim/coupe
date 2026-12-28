@@ -1,7 +1,7 @@
 {
   "name": "Eastern Sour",
   "version": "Jason Miller",
-  "versionOf": "indexotica-eastern-sour",
+  "versionOf": "eastern-sour",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },

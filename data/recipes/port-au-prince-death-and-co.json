@@ -1,7 +1,7 @@
 {
   "name": "Port au prince",
   "version": "Death & Co",
-  "versionOf": "indexotica-port-au-prince",
+  "versionOf": "port-au-prince",
   "ingredients": [
     { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 6, "unit": "drop" },
     { "name": "Ginger syrup", "amount": 1, "unit": "tsp" },

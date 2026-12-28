@@ -1,7 +1,7 @@
 {
   "name": "Demerara dry float",
   "version": "Easy Tiki",
-  "versionOf": "indexotica-demerara-dry-float",
+  "versionOf": "demerara-dry-float",
   "ingredients": [
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

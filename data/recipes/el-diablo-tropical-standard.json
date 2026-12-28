@@ -1,7 +1,7 @@
 {
   "name": "El Diablo",
   "version": "Tropical Standard",
-  "versionOf": "indexotica-el-diablo",
+  "versionOf": "el-diablo",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Cardamom tincture", "amount": 1, "unit": "dash" },

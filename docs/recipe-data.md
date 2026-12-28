@@ -28,7 +28,7 @@ Edit the files in `data/`. `npm run build:data` builds what the app reads from t
 
 ## Edit a recipe
 
-The file is the only place to change a recipe. Its name is the recipe's id, which links, favorites, ratings, and notes use, so **never rename a file**. The recipe's name inside it can change.
+The file is the only place to change a recipe. Its name is the recipe's id, which links, favorites, ratings, and notes use, so **don't rename a file**. The recipe's name inside it can change. If a file must be renamed after all, add a rule for its old address to `public/_redirects`, and change the id in `recipe_marks` and `agent_changes` in the live database.
 
 ```json
 {
@@ -94,7 +94,7 @@ A recipe is only worth adding as a version when it really differs: it adds, leav
 
 ### Add or remove a recipe
 
-To add one, create a file whose name is a new id, in lowercase letters, digits, and hyphens. Its `source` must be in `data/sources.json`, so a recipe from somewhere else needs an entry there first, and a check that its license allows it. Removing a file breaks links to the recipe and hides what people saved about it.
+To add one, create a file whose name is a new id, in lowercase letters, digits, and hyphens. When another recipe already has the name, put the source at the end, such as `wray-and-ting-smugglers-cove`. Its `source` must be in `data/sources.json`, so a recipe from somewhere else needs an entry there first, and a check that its license allows it. Removing a file breaks links to the recipe and hides what people saved about it.
 
 ## Ingredients
 

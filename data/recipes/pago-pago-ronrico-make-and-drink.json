@@ -1,7 +1,7 @@
 {
   "name": "Pago Pago",
   "version": "Make and Drink (Ronrico)",
-  "versionOf": "indexotica-pago-pago",
+  "versionOf": "pago-pago",
   "ingredients": [
     { "name": "Pineapple", "amount": 3, "unit": "whole", "note": "Chunked" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

@@ -1,7 +1,7 @@
 {
   "name": "Pisco Punch",
   "version": "Tropical Standard",
-  "versionOf": "indexotica-pisco-punch",
+  "versionOf": "pisco-punch",
   "ingredients": [
     { "name": "Absinthe", "variant": "Vieux Pontarlier Absinthe", "amount": 2, "unit": "spray" },
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },

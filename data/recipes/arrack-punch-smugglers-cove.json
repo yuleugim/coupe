@@ -1,7 +1,7 @@
 {
   "name": "Arrack Punch",
   "version": "Smuggler's Cove",
-  "versionOf": "indexotica-arrack-punch",
+  "versionOf": "arrack-punch",
   "ingredients": [
     { "name": "Lemon juice", "amount": 2, "unit": "oz" },
     { "name": "Lime juice", "amount": 2, "unit": "oz" },

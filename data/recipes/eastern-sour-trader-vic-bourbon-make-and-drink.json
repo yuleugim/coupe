@@ -1,7 +1,7 @@
 {
   "name": "Eastern Sour",
   "version": "Make and Drink (Trader Vic Bourbon)",
-  "versionOf": "indexotica-eastern-sour",
+  "versionOf": "eastern-sour",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },
     { "name": "Simple Syrup", "variant": "rock candy syrup", "amount": 0.25, "unit": "oz" },

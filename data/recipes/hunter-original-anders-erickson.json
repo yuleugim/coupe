@@ -1,7 +1,7 @@
 {
   "name": "Hunter",
   "version": "Anders Erickson (Original)",
-  "versionOf": "indexotica-hunter-modern",
+  "versionOf": "hunter-modern",
   "ingredients": [
     { "name": "Cherry liqueur", "variant": "Cherry Heering liqueur", "amount": 0.5, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 1.5, "unit": "oz" }

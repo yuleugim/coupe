@@ -1,7 +1,7 @@
 {
   "name": "Fog Cutter",
   "version": "Cocktail College",
-  "versionOf": "indexotica-fog-cutter",
+  "versionOf": "fog-cutter",
   "ingredients": [
     { "name": "Almond extract", "amount": 3, "unit": "drop" },
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },

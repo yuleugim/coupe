@@ -1,7 +1,7 @@
 {
   "name": "Fog Cutter",
   "version": "Mixing Up Tiki",
-  "versionOf": "indexotica-fog-cutter",
+  "versionOf": "fog-cutter",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Orange juice", "amount": 1, "unit": "oz" },

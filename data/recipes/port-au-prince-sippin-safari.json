@@ -1,7 +1,7 @@
 {
   "name": "Port au prince",
   "version": "Sippin' Safari",
-  "versionOf": "indexotica-port-au-prince",
+  "versionOf": "port-au-prince",
   "ingredients": [
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 6, "unit": "drop" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },

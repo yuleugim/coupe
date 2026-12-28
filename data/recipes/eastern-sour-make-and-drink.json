@@ -1,7 +1,7 @@
 {
   "name": "Eastern Sour",
   "version": "Make and Drink",
-  "versionOf": "indexotica-eastern-sour",
+  "versionOf": "eastern-sour",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },

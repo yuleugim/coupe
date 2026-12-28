@@ -1,7 +1,7 @@
 {
   "name": "Donga Punch",
   "version": "Tropical Standard",
-  "versionOf": "indexotica-donga-punch",
+  "versionOf": "donga-punch",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },

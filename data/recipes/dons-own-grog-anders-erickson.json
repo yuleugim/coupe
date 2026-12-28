@@ -1,7 +1,7 @@
 {
   "name": "Don's own grog",
   "version": "Anders Erickson",
-  "versionOf": "indexotica-dons-own-grog",
+  "versionOf": "dons-own-grog",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 1, "unit": "tsp" },

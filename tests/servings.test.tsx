@@ -115,7 +115,7 @@ describe("every recipe", () => {
   it("counts batches when a pitcher doesn't say how many it serves", () => {
     expect(recipeSize(getRecipeById("sangria")!)).toEqual({ servings: 1, counts: "batch" });
     expect(recipeSize(getRecipeById("negroni")!)).toEqual({ servings: 1, counts: "serving" });
-    expect(recipeSize(getRecipeById("indexotica-billingsley-punch")!)).toEqual({ servings: 6, counts: "serving" });
+    expect(recipeSize(getRecipeById("billingsley-punch")!)).toEqual({ servings: 6, counts: "serving" });
   });
 });
 
@@ -134,7 +134,7 @@ describe("servings control", () => {
       .map((item) => item.firstElementChild!.textContent);
 
   it("scales a punch down, says what stays the same, and resets", async () => {
-    const user = open("/recipes/indexotica-billingsley-punch");
+    const user = open("/recipes/billingsley-punch");
     const input = await number();
     expect(input).toHaveValue(6);
     const before = amounts();
@@ -195,7 +195,7 @@ describe("servings control", () => {
   });
 
   it("is left out of the recipe files, which say what the recipe makes", () => {
-    const recipe = getRecipeById("indexotica-billingsley-punch")!;
+    const recipe = getRecipeById("billingsley-punch")!;
     const html = renderToStaticMarkup(<RecipeBasics recipe={recipe} heading="h2" />);
     expect(html).toContain("</strong> 6 servings");
     expect(html).not.toContain("<input");

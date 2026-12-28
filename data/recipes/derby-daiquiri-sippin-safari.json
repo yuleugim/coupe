@@ -1,7 +1,7 @@
 {
   "name": "Derby Daiquiri",
   "version": "Sippin' Safari",
-  "versionOf": "indexotica-derby-daiquiri",
+  "versionOf": "derby-daiquiri",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

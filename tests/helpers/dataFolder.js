@@ -48,7 +48,7 @@ export function makeDataFolder({ recipes = {}, list = ingredients, noOriginalSte
   write("ingredients.json", list);
   write("no-original-steps.json", noOriginalSteps);
   write("ingredient-recipes.json", { version: 1, recipes: [] });
-  for (const [id, recipe] of Object.entries({ "test-sour": sour, "indexotica-test-fizz": fizz, ...recipes })) {
+  for (const [id, recipe] of Object.entries({ "test-sour": sour, "test-fizz": fizz, ...recipes })) {
     write(`recipes/${id}.json`, recipe);
   }
   return dir;

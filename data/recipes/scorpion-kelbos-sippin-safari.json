@@ -1,7 +1,7 @@
 {
   "name": "Scorpion",
   "version": "Sippin' Safari (Kelbo's)",
-  "versionOf": "indexotica-scorpion",
+  "versionOf": "scorpion",
   "ingredients": [
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },

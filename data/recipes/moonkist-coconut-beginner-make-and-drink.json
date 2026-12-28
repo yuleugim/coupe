@@ -1,7 +1,7 @@
 {
   "name": "Moonkist Coconut",
   "version": "Make and Drink (Beginner)",
-  "versionOf": "indexotica-moonkist-coconut",
+  "versionOf": "moonkist-coconut",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },

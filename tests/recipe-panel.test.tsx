@@ -57,7 +57,7 @@ describe("recipe panel", () => {
   });
 
   it("shows only real versions, not other names for the same ingredient", async () => {
-    setup("/recipes/indexotica-trader-vics-grog");
+    setup("/recipes/trader-vics-grog");
     await screen.findByRole("region", { name: "Recipe data" });
     expect(screen.getByText("Angostura aromatic bitters")).toBeInTheDocument();
     expect(screen.getByText("Passionfruit syrup")).toBeInTheDocument();

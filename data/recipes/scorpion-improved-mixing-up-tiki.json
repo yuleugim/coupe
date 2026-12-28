@@ -1,7 +1,7 @@
 {
   "name": "Scorpion",
   "version": "Mixing Up Tiki (Improved)",
-  "versionOf": "indexotica-scorpion",
+  "versionOf": "scorpion",
   "ingredients": [
     { "name": "Saline solution", "sourceName": "Saline", "amount": 5, "unit": "drop" },
     { "name": "Angostura aromatic bitters", "variant": "Aromatic bitters", "amount": 3, "unit": "dash" },

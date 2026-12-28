@@ -1,7 +1,7 @@
 {
   "name": "Rebalanced Aunt Roberta",
   "version": "Anders Erickson (Pre-Prohibition)",
-  "versionOf": "indexotica-rebalanced-aunt-roberta-mid-century",
+  "versionOf": "rebalanced-aunt-roberta-mid-century",
   "ingredients": [
     { "name": "Absinthe", "variant": "St. George Absinthe Verte", "amount": 1, "unit": "tsp", "note": "To rinse the glass" },
     { "name": "Crème de mûre", "variant": "Combier Crème de Mûre", "amount": 0.25, "unit": "oz" },

@@ -1,7 +1,7 @@
 {
   "name": "Honi Honi",
   "version": "Spike's Breezeway",
-  "versionOf": "indexotica-honi-honi",
+  "versionOf": "honi-honi",
   "ingredients": [
     { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.25, "unit": "oz" },

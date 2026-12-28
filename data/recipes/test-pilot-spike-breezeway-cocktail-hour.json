@@ -1,7 +1,7 @@
 {
   "name": "Test Pilot",
   "version": "Spike's Breezeway",
-  "versionOf": "indexotica-test-pilot",
+  "versionOf": "test-pilot",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Absinthe", "amount": 1, "unit": "dash" },

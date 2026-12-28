@@ -1,7 +1,7 @@
 {
   "name": "Port au prince",
   "version": "Tiki: Modern Tropical Cocktails",
-  "versionOf": "indexotica-port-au-prince",
+  "versionOf": "port-au-prince",
   "ingredients": [
     { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 6, "unit": "drop" },
     { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },

@@ -91,12 +91,12 @@
           "missingRequired": ["bourbon whiskey", "honey syrup"]
         },
         {
-          "recipe": "indexotica-campari-shakerato",
+          "recipe": "campari-shakerato",
           "ready": false,
           "missingRequired": ["campari"]
         }
       ],
-      "ranking": ["indexotica-campari-shakerato", "hot-toddy"]
+      "ranking": ["campari-shakerato", "hot-toddy"]
     },
     {
       "id": "fewest-missing-before-most-used",
@@ -106,12 +106,12 @@
         { "recipe": "martini", "ready": false },
         { "recipe": "eastside", "ready": false },
         {
-          "recipe": "indexotica-campari-shakerato",
+          "recipe": "campari-shakerato",
           "ready": false,
           "missingRequired": ["campari"]
         }
       ],
-      "ranking": ["daiquiri", "martini", "eastside", "indexotica-campari-shakerato"]
+      "ranking": ["daiquiri", "martini", "eastside", "campari-shakerato"]
     }
   ]
 }

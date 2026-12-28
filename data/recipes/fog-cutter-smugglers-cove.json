@@ -1,7 +1,7 @@
 {
   "name": "Fog Cutter",
   "version": "Smuggler's Cove",
-  "versionOf": "indexotica-fog-cutter",
+  "versionOf": "fog-cutter",
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz", "note": "50 brix" },
     { "name": "Lemon juice", "amount": 1.5, "unit": "oz" },
