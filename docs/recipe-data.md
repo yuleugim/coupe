@@ -53,7 +53,7 @@ Leave out a field that has nothing to say. Only `name`, `ingredients`, `steps`, 
 | --- | --- |
 | `version`, `versionOf`, `sameAs` | For a drink with several recipes. See [Versions of a drink](#versions-of-a-drink) |
 | `description` | Text above the recipe. `\n\n` starts a paragraph |
-| `method` | Shake, Stir, Build, Blend, Flash blend, Swizzle, Muddle, or Layer. Use Flash blend when the source says so, or when it blends for about 10 seconds or less |
+| `method` | Shake, Stir, Build, Blend, Flash blend, Swizzle, Muddle, Layer, Throw, Freeze, or Carbonate. Use Flash blend when the source says so, or when it blends for about 10 seconds or less, Blend for a slush machine, and Throw for a drink that is rolled. A new one also needs an icon in `src/components/RecipeIcon.tsx` |
 | `glass` | A glass from `glassIcons` in `src/components/RecipeIcon.tsx`. Without one, nothing is drawn |
 | `ice` | Ice in the finished drink, for the drawing: `cubes`, `large`, `crushed`, or `blended`. Ice that is only for shaking or stirring doesn't count |
 | `servedOn` | Used instead of `ice` by Indexotica recipes, and shown as text: "Up, without ice" (shown as "Up"), "Warm" for a hot drink, "Over ice cubes", "Over one large ice cube", "Over crushed ice", or "Blended with ice" (shown as "Blended") |

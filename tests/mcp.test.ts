@@ -166,6 +166,14 @@ describe("endpoint for AI agents", () => {
     expect((await callTool("get_recipe", { id: "mojito" })).data).not.toHaveProperty("steps_in_video");
   });
 
+  it.each([
+    ["reno", "Throw"],
+    ["indexotica-poniente", "Freeze"],
+    ["indexotica-tropical-berry-highball", "Carbonate"],
+  ])("gives the preparation of %s", async (id, method) => {
+    expect((await callTool("get_recipe", { id })).data).toMatchObject({ method });
+  });
+
   it("gets a recipe by the name of the drink in one call", async () => {
     for (const args of [{ name: "last word" }, { id: "Last Word" }, { id: "last-word" }]) {
       const { data } = await callTool("get_recipe", args);

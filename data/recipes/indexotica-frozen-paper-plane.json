@@ -7,6 +7,7 @@
     { "name": "Amaro Nonino", "amount": 2.8, "unit": "oz" },
     { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2.8, "unit": "oz" }
   ],
+  "method": "Blend",
   "steps": [
     "Pour into a frozen drink machine and run until slushy."
   ],
@@ -16,5 +17,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=FR9gXbdVru4&t=498s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-paper-plane.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/frozen-paper-plane.json" },
+  "changedByCoupe": "2026-12-28"
 }

@@ -7,6 +7,7 @@
     { "name": "Maple syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Angostura aromatic bitters", "amount": 3, "unit": "dash" }
   ],
+  "method": "Stir",
   "steps": [
     "Add all ingredients, except gin for misting, to a mixing tin and mix.",
     "Mist a Nick and Nora glass with extra gin. Pour contents of mixing tin into glass."
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "punchdrink.com", "url": "https://punchdrink.com/recipes/rudolphs-apple-sling/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rudolphs-apple-sling/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/rudolphs-apple-sling/data.json" },
+  "changedByCoupe": "2026-12-28"
 }

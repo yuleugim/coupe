@@ -9,6 +9,7 @@
     { "name": "Simple Syrup", "amount": 2.5, "unit": "ml" },
     { "name": "Mole Bitters", "variant": "Angostura cocoa bitters", "amount": 4, "unit": "drop" }
   ],
+  "method": "Throw",
   "steps": [
     "Pre-chill a coupe glass.",
     "Dust the side of the glass with coconut dust and prepare a lime zest twist.",
@@ -22,5 +23,6 @@
     { "role": "Created by", "name": "Norbert Schök" },
     { "role": "Bar", "name": "Kollázs, Budapest" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-viajero/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/el-viajero/data.json" },
+  "changedByCoupe": "2026-12-28"
 }

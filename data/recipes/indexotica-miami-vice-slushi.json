@@ -12,6 +12,7 @@
     { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 9.5, "unit": "oz", "note": "For the piña colada" },
     { "name": "Light Rum", "variant": "Blended lightly aged rum", "amount": 15.5, "unit": "oz", "note": "For the strawberry daiquiri" }
   ],
+  "method": "Blend",
   "steps": [
     "Combine the lime juice, strawberry syrup, 85 grams of sugar, 15.5 ounces of light rum, and 17 ounces of water for the strawberry daiquiri side.",
     "Combine the pineapple juice, 102 grams of sugar, coconut milk, 9.5 ounces of light rum, and 10.75 ounces of water for the piña colada side.",
@@ -27,5 +28,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=WhOjUVnvW28&t=533s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/miami-vice-slushi.json" },
-  "changedByCoupe": "2026-12-26"
+  "changedByCoupe": "2026-12-28"
 }

@@ -6,6 +6,7 @@
     { "name": "Navy Strength Gin", "variant": "Cadenhead's Old Raj Blue Label Gin", "amount": 1, "unit": "oz" },
     { "name": "Dry Vermouth", "variant": "Noilly Prat Extra Dry Vermouth", "amount": 1.5, "unit": "oz" }
   ],
+  "method": "Freeze",
   "steps": [
     "Combine all the ingredients in a container and freeze for 24 hours.",
     "Strain out the solid oil and pour the drink into a chilled cocktail glass."
@@ -21,5 +22,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 263" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/poniente.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

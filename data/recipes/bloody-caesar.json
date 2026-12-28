@@ -8,6 +8,7 @@
     { "name": "Hot sauce", "variant": "Tabasco", "amount": 2, "unit": "dash" },
     { "name": "Horseradish", "amount": 1, "unit": "barspoon", "note": "to taste" }
   ],
+  "method": "Throw",
   "steps": [
     "Coat the rim of a tall glass with celery salt, fill with ice and set aside.",
     "Add the vodka, Clamato juice, Worcestershire sauce, Tabasco and horseradish into a mixing glass with ice.",
@@ -21,5 +22,6 @@
   "references": [
     { "type": "Website", "title": "liquor.com", "url": "https://www.liquor.com/recipes/bloody-caesar/" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloody-caesar/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/bloody-caesar/data.json" },
+  "changedByCoupe": "2026-12-28"
 }

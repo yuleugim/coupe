@@ -4,6 +4,7 @@
     { "name": "Truffles On The Rocks Umami Lime Cordial", "amount": 2, "unit": "oz" },
     { "name": "Gin", "variant": "Empress 1908 Cucumber Lemon Gin", "amount": 2.5, "unit": "oz", "note": "Fat-washed with sesame oil" }
   ],
+  "method": "Throw",
   "steps": [
     "For the chili oil garnish, pour 150 ml hot neutral oil over 2 tablespoons chili flakes and let infuse until back to room temperature.",
     "Add the gin and cordial to a shaker with ice and roll until thoroughly chilled.",
@@ -15,5 +16,6 @@
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=xW80uP5R3W0" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/spicy-umami-gimlet.json" }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/spicy-umami-gimlet.json" },
+  "changedByCoupe": "2026-12-28"
 }

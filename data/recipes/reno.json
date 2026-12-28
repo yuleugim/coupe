@@ -7,6 +7,7 @@
     { "name": "Vermouth Bianco", "amount": 25, "unit": "ml" },
     { "name": "Bergamot liqueur", "variant": "Italicus Rosolio di Bergamotto", "amount": 5, "unit": "ml" }
   ],
+  "method": "Throw",
   "steps": [
     "Throw all ingredients with ice.",
     "Strain into over a large cube ice.",
@@ -23,5 +24,5 @@
     { "type": "Website", "title": "diffordsguide.com", "url": "https://www.diffordsguide.com/cocktails/recipe/4676/reno" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/reno/data.json" },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

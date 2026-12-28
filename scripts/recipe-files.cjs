@@ -7,7 +7,8 @@ const { noteNames } = require("./tasting-notes.cjs");
 const defaultDataDir = path.resolve(__dirname, "../data");
 
 const methods = [
-  "Shake", "Stir", "Build", "Blend", "Flash blend", "Swizzle", "Muddle", "Layer"
+  "Shake", "Stir", "Build", "Blend", "Flash blend", "Swizzle", "Muddle", "Layer",
+  "Throw", "Freeze", "Carbonate"
 ];
 // How Indexotica says a drink is served, and the ice that is for its drawing.
 const iceByServing = {
@@ -260,4 +261,4 @@ function readData(dataDir = defaultDataDir) {
   return { ingredientRecipes, ingredients, recipes, sources };
 }
 
-module.exports = { defaultDataDir, iceByServing, iceKinds, readData };
+module.exports = { defaultDataDir, iceByServing, iceKinds, methods, readData };

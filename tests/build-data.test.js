@@ -3,8 +3,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { build, buildCatalogs } from "../scripts/build-data.cjs";
-import { readData } from "../scripts/recipe-files.cjs";
-import { glassIcons } from "../src/components/RecipeIcon";
+import { methods, readData } from "../scripts/recipe-files.cjs";
+import { glassIcons, preparationIcons } from "../src/components/RecipeIcon";
 import cocktailsFile from "../src/data/cocktails.json";
 import ingredientsFile from "../src/data/ingredients.json";
 import { fizz, makeDataFolder, sour } from "./helpers/dataFolder.js";
@@ -230,6 +230,11 @@ describe("Coupe's own data", () => {
     const glasses = new Set(recipes.map(({ glass }) => glass));
     glasses.delete("Not specified");
     expect([...glasses].filter((glass) => !glassIcons[glass])).toEqual([]);
+  });
+
+  it("has a preparation for every recipe, and a drawing of each", () => {
+    expect(recipes.filter(({ method }) => !methods.includes(method)).map(({ id }) => id)).toEqual([]);
+    expect(Object.keys(preparationIcons).sort()).toEqual([...methods].sort());
   });
 
   it("has the ice of well-known drinks", () => {
