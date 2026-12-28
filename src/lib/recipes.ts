@@ -81,6 +81,7 @@ export interface Cocktail {
   description?: string;
   ingredients: CocktailIngredient[];
   method: string;
+  // Empty when only the recipe's video shows how to make it.
   steps: string[];
   glass: string;
   // Ice and serving style. Only Indexotica recipes have it.

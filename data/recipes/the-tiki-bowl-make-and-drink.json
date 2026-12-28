@@ -11,14 +11,10 @@
     { "name": "Cognac", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JfgpXUnROBk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-tiki-bowl.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-tiki-bowl.json" }
 }

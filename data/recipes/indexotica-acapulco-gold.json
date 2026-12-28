@@ -9,10 +9,6 @@
     { "name": "Tequila Blanco", "amount": 1, "unit": "oz", "aliases": ["tequila (blanco)"] }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over crushed ice."
-  ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -22,5 +18,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=T1S-71q3Usg" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/acapulco-gold.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/acapulco-gold.json" }
 }

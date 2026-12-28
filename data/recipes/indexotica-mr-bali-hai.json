@@ -10,10 +10,6 @@
     { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a tiki mug."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -22,6 +18,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=NLmyDSU3Vec" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mr-bali-hai.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mr-bali-hai.json" }
 }

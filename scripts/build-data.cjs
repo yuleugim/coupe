@@ -47,11 +47,11 @@ function describeSteps({ generatedSteps, rewrittenSteps, sourcedSteps }) {
   if (sourcedSteps) return "Steps were written by Coupe from the recipe's source.";
 }
 
-function buildSource({ source, garnish, changedByCoupe }, sources) {
+function buildSource({ source, steps, garnish, changedByCoupe }, sources) {
   const { id, name, fileUrl, recipeAttribution, recipeReuseNote } = sources.find(
     (candidate) => candidate.id === source.id
   );
-  const stepsNote = describeSteps(source);
+  const stepsNote = steps ? describeSteps(source) : `Preparation, glass, and ice are from ${name}.`;
   return {
     id,
     name,
@@ -78,7 +78,7 @@ function buildRecipe(recipe, sources, byId) {
     ...(description && { description }),
     ingredients,
     method: method ?? unspecified,
-    steps,
+    steps: steps ?? [],
     glass: glass ?? unspecified,
     ...(servedOn && { servedOn: shorterServing[servedOn] ?? servedOn }),
     ...(ice && { ice }),

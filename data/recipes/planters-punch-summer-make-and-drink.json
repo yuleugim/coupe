@@ -10,14 +10,10 @@
     { "name": "Jamaican Rum", "amount": 2.5, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over ice."
-  ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=VhwLm7dkp20&t=157s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/planters-punch-summer.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/planters-punch-summer.json" }
 }

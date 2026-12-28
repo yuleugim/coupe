@@ -12,14 +12,10 @@
     { "name": "Rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a hurricane glass over ice."
-  ],
   "glass": "Hurricane",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=P7SBGkkQe7c" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-bahama-mama.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/the-bahama-mama.json" }
 }

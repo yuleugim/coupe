@@ -5,10 +5,6 @@
     { "name": "Dr Pepper", "note": "To top" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine everything except the Dr Pepper in a highball glass over ice.",
-    "Top with the Dr Pepper."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -17,5 +13,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=PHt5Y5-6Xe4&t=427s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pepper-mint.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pepper-mint.json" }
 }

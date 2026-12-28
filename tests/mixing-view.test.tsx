@@ -57,6 +57,16 @@ describe("mixing view", () => {
     ).toEqual(amounts);
   });
 
+  it("links to the video when the recipe has no steps", async () => {
+    const { user } = open("/recipes/indexotica-gorilla-milk");
+    await user.click(await start());
+    const view = await findView("Gorilla Milk");
+    expect(view.getByRole("link", { name: "Watch video for steps" })).toHaveAttribute(
+      "href",
+      "https://www.youtube.com/watch?v=GA224aeFg7U",
+    );
+  });
+
   it("says when the amounts in the steps don't change", async () => {
     const { user } = open("/recipes/blue-hawaii");
     await screen.findByRole("region", { name: "Ingredients" });

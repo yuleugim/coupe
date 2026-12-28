@@ -8,11 +8,6 @@
     { "name": "Lemon-lime soda", "variant": "7 Up", "amount": 2, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend everything except the 7 Up with crushed ice.",
-    "Pour into a tiki mug.",
-    "Top with the 7 Up."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -21,6 +16,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=WeRX4n5CrNg" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/kamaaina.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/kamaaina.json" }
 }

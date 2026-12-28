@@ -8,10 +8,6 @@
     { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
-  ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -20,5 +16,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Y_db1-EvQl4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-scorpion.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/trader-vics-scorpion.json" }
 }

@@ -58,7 +58,7 @@ for (const recipe of catalog.recipes) {
   check(typeof recipe.name === "string" && recipe.name.length > 0, `recipe name missing: ${recipe.id}`);
   check(Array.isArray(recipe.ingredients) && recipe.ingredients.length > 0, `ingredients missing: ${recipe.id}`);
   check(typeof recipe.method === "string" && recipe.method.length > 0, `method missing: ${recipe.id}`);
-  check(Array.isArray(recipe.steps) && recipe.steps.length > 0 && recipe.steps.every((step) => typeof step === "string"), `steps missing: ${recipe.id}`);
+  check(Array.isArray(recipe.steps) && recipe.steps.every((step) => typeof step === "string") && (recipe.steps.length > 0 || recipe.references.some(({ type, url }) => type === "Video" && url)), `steps or video missing: ${recipe.id}`);
   check(typeof recipe.glass === "string" && recipe.glass.length > 0, `glass missing: ${recipe.id}`);
   check(typeof recipe.garnish === "string" && recipe.garnish.length > 0, `garnish missing: ${recipe.id}`);
   check(!Object.hasOwn(recipe, "images"), `images should be omitted: ${recipe.id}`);

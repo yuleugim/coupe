@@ -9,10 +9,6 @@
     { "name": "Cachaça", "variant": "Aged cachaça", "amount": 1.75, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
-  ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
   "attributions": [
@@ -21,5 +17,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=yfgkbK3Y7aY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/macunaima.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/macunaima.json" }
 }

@@ -12,16 +12,10 @@
     { "name": "Club soda", "variant": "Seltzer", "amount": 1, "unit": "oz", "note": "To top" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake everything except the Overproof Rum and Club soda with ice.",
-    "Strain into a tiki mug over crushed ice.",
-    "Top with the Club soda.",
-    "Float the Overproof Rum on top."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=s3OWmLQVJaY&t=126s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/lapu-lapu.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/lapu-lapu.json" }
 }

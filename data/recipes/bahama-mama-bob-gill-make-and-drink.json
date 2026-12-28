@@ -11,11 +11,6 @@
     { "name": "Overproof Rum", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake everything except the Overproof Rum with ice.",
-    "Strain into a highball glass over ice.",
-    "Float the Overproof Rum on top."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -25,5 +20,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=bjeAW1ZkVd4&t=220s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bahama-mama-bob-gill.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bahama-mama-bob-gill.json" }
 }

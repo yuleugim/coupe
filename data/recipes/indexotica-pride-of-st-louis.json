@@ -7,14 +7,10 @@
     { "name": "Lemon-lime soda", "variant": "7 Up", "note": "To top" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine everything except the 7 Up in a highball glass over ice.",
-    "Top with the 7 Up."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oG1pEQxTNrc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pride-of-st-louis.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pride-of-st-louis.json" }
 }

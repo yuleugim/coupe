@@ -16,10 +16,6 @@
     { "name": "Overproof Rum", "variant": "Worthy Park Estate 109 Dark Rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a tiki mug over crushed ice."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -29,5 +25,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=KQmE1lDgifU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/adrift-rum-barrel.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/adrift-rum-barrel.json" }
 }

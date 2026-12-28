@@ -8,14 +8,10 @@
     { "name": "Cachaça", "variant": "Unaged cachaça", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
-  ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=rJ34h6D3RCA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/drunken-brazilian-monkey.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/drunken-brazilian-monkey.json" }
 }

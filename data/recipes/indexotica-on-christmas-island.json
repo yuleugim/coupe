@@ -11,10 +11,6 @@
     { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
-  ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -23,5 +19,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=veTzy5GAfDo" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/on-christmas-island.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/on-christmas-island.json" }
 }

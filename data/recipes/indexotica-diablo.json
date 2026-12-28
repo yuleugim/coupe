@@ -7,14 +7,10 @@
     { "name": "Ginger ale", "note": "To top" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine everything except the Ginger ale in a highball glass over ice.",
-    "Top with the Ginger ale."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=oWlJoJUa3NM&t=317s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/diablo.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/diablo.json" }
 }

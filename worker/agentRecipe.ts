@@ -1,6 +1,7 @@
 import { siteAddress } from "../src/lib/pages.ts";
 import { describeDifference } from "../src/lib/recipeDifference.ts";
 import type { Cocktail, CocktailIngredient } from "../src/lib/recipes";
+import { videoForSteps } from "../src/lib/videoForSteps.ts";
 import { makeSimpleSyrup } from "./simpleSyrup.ts";
 
 export function recipeUrl(id: string): string {
@@ -41,7 +42,8 @@ export function toAgentRecipe(recipe: Cocktail, versions: Cocktail[] = []) {
     if_they_only_have_sugar: usesSyrup ? { make_first: makeSimpleSyrup } : undefined,
     ingredients: recipe.ingredients.map(toAgentIngredient),
     method: given(recipe.method),
-    steps: recipe.steps,
+    steps: recipe.steps.length ? recipe.steps : undefined,
+    steps_in_video: videoForSteps(recipe),
     glass: given(recipe.glass),
     served_on: given(recipe.servedOn),
     servings: recipe.servings,

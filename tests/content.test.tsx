@@ -72,6 +72,19 @@ describe("suggestions and recipe details with mocked data", () => {
     expect(await screen.findByRole("alert")).toHaveTextContent("Could not load your bar.");
   });
 
+  it("links to the video, at the right moment, when a recipe has no steps", async () => {
+    setup();
+    renderAt("/recipes/bahama-mama-bob-gill-make-and-drink");
+
+    const steps = within(await screen.findByRole("region", { name: "Steps" }));
+    expect(steps.getByRole("link", { name: "Watch video for steps" })).toHaveAttribute(
+      "href",
+      "https://www.youtube.com/watch?v=bjeAW1ZkVd4&t=220s",
+    );
+    expect(steps.queryByRole("list")).not.toBeInTheDocument();
+    expect(screen.getByText(/^Preparation, glass, and ice are from Indexotica\./)).toBeInTheDocument();
+  });
+
   it("shows the description, creator, and original source", async () => {
     setup();
     renderAt("/recipes/amaro-daiquiri");

@@ -48,6 +48,8 @@ The tools are in `worker/mcp.ts`. Every answer links to `VITE_SOURCE_CODE_URL`, 
 
 `get_recipe` and the tools for similar drinks ignore capitals, accents, punctuation, spaces, and small words such as "the". A small spelling mistake is forgiven: "Negorni" finds the Negroni, with a note that it was spelled differently. When several drinks fit, such as "Corpse Reviver", the agent gets up to 8 to choose from. A different name, such as "Godmother" for the Godfather, only gives suggestions. A name finds the drink's first recipe, and a name with a source, such as "Mai Tai, Smuggler's Cove", that [version](website.md#versions-of-a-drink). The answer lists the others with what differs. The code is in `worker/findByName.ts`.
 
+A recipe that only has a video to show how it is made has no `steps`, but `steps_in_video` with the link. The tool tells agents to pass that on and never to make up steps.
+
 ### Similar drinks
 
 An agent gets up to three drinks, the same ones as on the drink's [recipe page](website.md#similar-drinks), which explains how they are chosen.

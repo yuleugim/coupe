@@ -10,10 +10,6 @@
     { "name": "Overproof Rum", "variant": "Jamaican overproof rum", "amount": 1, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
-  ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -22,5 +18,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=k3YgI7ULs-o&t=156s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-sha-roa-na.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mai-sha-roa-na.json" }
 }

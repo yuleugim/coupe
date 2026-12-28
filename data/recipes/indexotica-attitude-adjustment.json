@@ -8,11 +8,6 @@
     { "name": "Beer", "variant": "Miller High Life", "amount": 3, "unit": "oz", "note": "To top" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake everything except the Beer with ice.",
-    "Strain into a highball glass over ice.",
-    "Top with the Beer."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -22,5 +17,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=GBMlr3qFDlA&t=101s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/attitude-adjustment.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/attitude-adjustment.json" }
 }

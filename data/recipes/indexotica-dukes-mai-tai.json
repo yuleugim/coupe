@@ -8,14 +8,10 @@
     { "name": "Dark Rum", "variant": "Black blended rum", "amount": 1.25, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over ice."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=nn-tVPEIg90" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/dukes-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/dukes-mai-tai.json" }
 }

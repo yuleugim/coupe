@@ -9,13 +9,10 @@
     { "name": "Melon liqueur", "variant": "Midori melon liqueur", "amount": 1, "unit": "oz" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine all the ingredients in a highball glass over ice."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dlQxsft3JIs&t=376s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bermuda-triangle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bermuda-triangle.json" }
 }

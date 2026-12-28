@@ -8,14 +8,10 @@
     { "name": "Amaro Averna", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Stir",
-  "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over one large ice cube."
-  ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
   "references": [
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=0ZHwVXyY2b4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/save-the-last-dance.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/mixing-up-tiki/save-the-last-dance.json" }
 }

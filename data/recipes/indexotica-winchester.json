@@ -12,10 +12,6 @@
     { "name": "Navy Strength Gin", "variant": "Martin Miller Westbourne Strength Gin", "amount": 1, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a highball glass."
-  ],
   "glass": "Highball",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -24,6 +20,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=O0PUAFURZPw" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/winchester.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/winchester.json" }
 }

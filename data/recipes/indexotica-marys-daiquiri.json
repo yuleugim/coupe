@@ -6,10 +6,6 @@
     { "name": "Rhum agricole", "variant": "Barbancourt 110 Haitian Proof", "amount": 2, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
-  ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -18,6 +14,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=h5eBFKwaxeg" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/marys-daiquiri.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/marys-daiquiri.json" }
 }

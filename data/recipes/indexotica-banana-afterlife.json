@@ -11,10 +11,6 @@
     { "name": "Light Rum", "variant": "Denizen Vatted Rum", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a snifter."
-  ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -23,6 +19,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Vj_c2Lt6-1U" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banana-afterlife.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/banana-afterlife.json" }
 }

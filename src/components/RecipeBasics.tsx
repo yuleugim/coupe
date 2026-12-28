@@ -14,6 +14,7 @@ import { IngredientName } from "./IngredientName";
 import { MakeYourOwn } from "./MakeYourOwn";
 import { glassIcons, preparationIcons, RecipeIcon } from "./RecipeIcon";
 import { Mixing } from "./MixingView";
+import { RecipeSteps } from "./RecipeSteps";
 import { ServingsControl } from "./ServingsControl";
 import { useMeasures } from "./useMeasures";
 
@@ -135,10 +136,7 @@ function Basics({
 
         <section aria-labelledby="steps-title">
           <Heading id="steps-title">Steps</Heading>
-          <ol className="recipe-steps">
-            {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
-          </ol>
-          {stepsNote && <p className="steps-note">{stepsNote}</p>}
+          <RecipeSteps recipe={recipe} className="recipe-steps" note={stepsNote} />
         </section>
       </div>
 

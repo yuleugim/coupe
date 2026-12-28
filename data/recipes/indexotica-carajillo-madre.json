@@ -8,10 +8,6 @@
     { "name": "Horchata", "variant": "Licor 43 Horchata", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over ice."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -20,5 +16,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=W8Uf5osP0jk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/carajillo-madre.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/carajillo-madre.json" }
 }

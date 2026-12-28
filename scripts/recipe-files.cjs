@@ -129,9 +129,16 @@ function checkIngredient(ingredient, { byName, replacedBy }, report) {
 }
 
 function checkRecipe(recipe, ingredientList, sources, report) {
-  if (!checkFields(recipe, recipeFields, ["name", "ingredients", "steps", "source"], report)) return;
+  if (!checkFields(recipe, recipeFields, ["name", "ingredients", "source"], report)) return;
   if (recipe.servedOn && recipe.ice) report(`can't have both "servedOn" and "ice"`);
   const stepNotes = ["generatedSteps", "rewrittenSteps", "sourcedSteps"].filter((key) => recipe.source?.[key]);
+  if (!recipe.steps) {
+    // Then the page sends people to the video instead.
+    if (!recipe.references?.some?.((entry) => entry?.type === "Video" && entry.url)) {
+      report(`has no "steps", and no video to watch instead`);
+    }
+    if (stepNotes.length > 0) report(`has "${stepNotes[0]}" but no "steps"`);
+  }
   if (stepNotes.length > 1) report(`can't have both "${stepNotes[0]}" and "${stepNotes[1]}"`);
 
   const each = (key, check) => {

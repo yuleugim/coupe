@@ -110,7 +110,7 @@ The score is in `src/lib/similarDrinks.ts`. `src/lib/ingredientKinds.ts` sorts i
 
 ## Mixing view
 
-**Start mixing** fills the screen with one page in large text: the ingredients, the glass, the garnish, and the steps, for the chosen servings and measurements.
+**Start mixing** fills the screen with one page in large text: the ingredients, the glass, the garnish, and the steps, for the chosen servings and measurements. A recipe without steps has a link to its video instead, here and on its page.
 
 The screen stays on through the browser's Screen Wake Lock. The browser lets go of it whenever people switch to another app, so `src/components/useScreenAwake.ts` asks again when they return. A phone can refuse, for example to save battery, and older browsers can't do it at all. A line in the view then says that the screen may turn off.
 

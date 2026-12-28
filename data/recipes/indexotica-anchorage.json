@@ -7,10 +7,6 @@
     { "name": "Gin", "amount": 2, "unit": "oz" }
   ],
   "method": "Stir",
-  "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a coupe."
-  ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
   "attributions": [
@@ -19,5 +15,5 @@
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=q0WGRUR5DOg" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/anchorage.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/anchorage.json" }
 }

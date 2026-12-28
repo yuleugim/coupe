@@ -2434,6 +2434,10 @@ button {
   font-size: 14px;
 }
 
+.steps-video {
+  margin: 0;
+}
+
 .credit-list {
   display: grid;
   gap: 6px;
@@ -2650,6 +2654,11 @@ html:has(.recipe-panel[open], .mixing-view[open], .install-steps[open]) {
   font-size: 25px;
   font-weight: 600;
   line-height: 1.4;
+}
+
+.mixing-body .steps-video {
+  font-size: 25px;
+  font-weight: 600;
 }
 
 .mixing-steps li {

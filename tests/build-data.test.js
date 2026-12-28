@@ -75,6 +75,20 @@ describe("building the recipe data", () => {
     expect(buildFolder({ recipes }).cocktails.recipes[1].source.reuseNote).toBe(note);
   });
 
+  it("sends people to the video when a recipe has no steps", () => {
+    const { steps, ...rest } = fizz;
+    const { generatedSteps, ...source } = fizz.source;
+    const video = { type: "Video", title: "Test Channel", url: "https://www.youtube.com/watch?v=test&t=75s" };
+    const build = (changes) =>
+      buildFolder({ recipes: { "indexotica-test-fizz": { ...rest, source, references: [video], ...changes } } });
+
+    const recipe = build({ garnish: "Mint sprig" }).cocktails.recipes[1];
+    expect(recipe.steps).toEqual([]);
+    expect(recipe.source.reuseNote).toBe("Preparation, glass, and ice are from Indexotica.");
+    expect(() => build({ references: fizz.references })).toThrow('has no "steps", and no video to watch instead');
+    expect(() => build({ source: fizz.source })).toThrow('has "generatedSteps" but no "steps"');
+  });
+
   it("refuses steps marked as both generated and rewritten", () => {
     const recipes = { "indexotica-test-fizz": { ...fizz, source: { ...fizz.source, rewrittenSteps: true } } };
     expect(() => buildFolder({ recipes })).toThrow('can\'t have both "generatedSteps" and "rewrittenSteps"');

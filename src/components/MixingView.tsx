@@ -3,6 +3,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { getMixing, type MixingState } from "../lib/recipePanel";
 import type { Cocktail, CocktailIngredient } from "../lib/recipes";
 import { IngredientName } from "./IngredientName";
+import { RecipeSteps } from "./RecipeSteps";
 import { useScreenAwake } from "./useScreenAwake";
 
 interface MixingViewProps {
@@ -118,10 +119,7 @@ function MixingView({ recipe, ingredients, details, stepsNote }: MixingViewProps
         ))}
         <section>
           <h3>Steps</h3>
-          <ol className="mixing-steps">
-            {recipe.steps.map((step, index) => <li key={index}>{step}</li>)}
-          </ol>
-          {stepsNote && <p className="steps-note">{stepsNote}</p>}
+          <RecipeSteps recipe={recipe} className="mixing-steps" note={stepsNote} />
         </section>
       </div>
     </dialog>

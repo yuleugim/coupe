@@ -7,14 +7,10 @@
     { "name": "Club soda", "variant": "Seltzer", "note": "To top" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine everything except the Club soda in a collins glass over ice.",
-    "Top with the Club soda."
-  ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=VhwLm7dkp20&t=275s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ron-collins.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ron-collins.json" }
 }

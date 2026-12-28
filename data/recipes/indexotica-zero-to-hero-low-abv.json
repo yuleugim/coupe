@@ -7,14 +7,10 @@
     { "name": "Matcha Tea", "amount": 1, "unit": "oz", "note": "Floated on top" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine everything except the Matcha Tea in a lowball glass over one large ice cube.",
-    "Float the Matcha Tea on top."
-  ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
   "references": [
     { "type": "Video", "title": "Truffles On The Rocks", "url": "https://www.youtube.com/watch?v=NyRkoGaPehA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/zero-to-hero-low-abv.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/truffles-on-the-rocks/zero-to-hero-low-abv.json" }
 }

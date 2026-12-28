@@ -7,14 +7,10 @@
     { "name": "Vodka", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a cocktail glass."
-  ],
   "glass": "Cocktail",
   "servedOn": "Up, without ice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=lyJBhjW_LsQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/lemon-drop.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/lemon-drop.json" }
 }

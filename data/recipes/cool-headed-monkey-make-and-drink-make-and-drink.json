@@ -10,10 +10,6 @@
     { "name": "Light Rum", "variant": "Starr African Rum", "amount": 2.5, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
-  ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -23,6 +19,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=DOWzKPe4h78" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cool-headed-monkey-make-and-drink.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cool-headed-monkey-make-and-drink.json" }
 }

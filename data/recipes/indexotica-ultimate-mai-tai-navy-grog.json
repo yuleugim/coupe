@@ -11,11 +11,6 @@
     { "name": "Club soda", "variant": "Seltzer", "amount": 2, "unit": "oz", "note": "To top" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a lowball glass over ice.",
-    "Top with the Club soda."
-  ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -24,5 +19,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=JniZAbdeBo8&t=165s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ultimate-mai-tai-navy-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/ultimate-mai-tai-navy-grog.json" }
 }

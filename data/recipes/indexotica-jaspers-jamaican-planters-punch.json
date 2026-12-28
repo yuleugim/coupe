@@ -6,10 +6,6 @@
     { "name": "Nutmeg", "amount": 1, "unit": "pinch" }
   ],
   "method": "Swizzle",
-  "steps": [
-    "Add all the ingredients to a tiki mug with crushed ice.",
-    "Swizzle until the outside is frosty."
-  ],
   "glass": "Tiki",
   "servedOn": "Over ice cubes",
   "attributions": [
@@ -18,5 +14,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=cSdWGfMfFa4&t=464s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jaspers-jamaican-planters-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/jaspers-jamaican-planters-punch.json" }
 }

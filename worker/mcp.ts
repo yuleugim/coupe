@@ -104,6 +104,8 @@ The answer to a name is one of these:
 - not_found, with similar: Coupe has no drink with this name. Say so, and offer the similar ones as other drinks. NEVER present one of them as the drink they asked for.
 - An error: Coupe has nothing like it. Say so. If you know a recipe from elsewhere, don't present it as Coupe's.
 
+steps_in_video is there instead of steps when only a video shows how to make the drink. Give the person that link for the steps. NEVER write steps yourself, not even from the method and glass.
+
 recipe_specifies is the version of an ingredient that the recipe asks for, such as Cointreau for triple sec. Always mention it. Another version works, but the drink may taste different.
 
 other_versions lists the same drink from other sources, and how each differs from this one. version says where this one is from. Mention that there are others, and call this again with an id to get one. A name together with a source, such as "Mai Tai, Smuggler's Cove", finds that version.

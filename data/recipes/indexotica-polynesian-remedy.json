@@ -9,10 +9,6 @@
     { "name": "Brown Rum", "variant": "Aged rum", "amount": 1.75, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
-  ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -21,5 +17,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=LGdXH-sV4js&t=113s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/polynesian-remedy.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/polynesian-remedy.json" }
 }

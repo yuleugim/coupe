@@ -7,13 +7,10 @@
     { "name": "Ginger beer", "amount": 4, "unit": "oz" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine all the ingredients in a copper mug over ice."
-  ],
   "glass": "Copper mug",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dYMxCgO869E&t=420s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mountain-dew-moscow-mule.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mountain-dew-moscow-mule.json" }
 }

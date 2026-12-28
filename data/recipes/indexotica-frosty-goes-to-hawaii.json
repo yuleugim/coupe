@@ -10,15 +10,10 @@
     { "name": "Light Rum", "variant": "Hamilton Breezeway Blend", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
-  ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
   "references": [
     { "type": "Video", "title": "Spike's Breezeway Cocktail Hour", "url": "https://www.youtube.com/watch?v=CCCi176S0DU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/spike-breezeway-cocktail-hour/frosty-goes-to-hawaii.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/spike-breezeway-cocktail-hour/frosty-goes-to-hawaii.json" }
 }

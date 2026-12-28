@@ -8,14 +8,10 @@
     { "name": "Brown Rum", "variant": "Denizen Merchants Reserve", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
-  ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=OH2uUeltD60" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cranberry-cinnamon-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cranberry-cinnamon-mai-tai.json" }
 }

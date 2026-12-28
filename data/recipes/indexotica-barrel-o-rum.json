@@ -13,11 +13,6 @@
     { "name": "Club soda", "variant": "Seltzer", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a tiki mug.",
-    "Top with the Club soda."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -28,6 +23,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=i7ovdT1w4yU" },
     { "type": "Website", "title": "The Atomic Grog", "url": "https://www.slammie.com/atomicgrog/blog/2011/06/27/the-rum-barrel-the-rodney-dangerfield-of-tropical-drinks/" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/barrel-o-rum.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/barrel-o-rum.json" }
 }

@@ -14,10 +14,6 @@
     { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a collins glass over crushed ice."
-  ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -27,5 +23,5 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZA5GLI2x6Zo&t=49s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/inferno-room-zombie.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/inferno-room-zombie.json" }
 }

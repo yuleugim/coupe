@@ -153,6 +153,19 @@ describe("endpoint for AI agents", () => {
     expect(data.ingredients).toHaveLength(5);
   });
 
+  it("gives the video instead of steps when a recipe has none", async () => {
+    const { result } = await request("tools/list");
+    expect(result.tools[1].description).toMatch(/steps_in_video[^]*NEVER write steps yourself/);
+
+    const { data } = await callTool("get_recipe", { id: "indexotica-gorilla-milk" });
+    expect(data).toMatchObject({
+      method: "Shake",
+      steps_in_video: "https://www.youtube.com/watch?v=GA224aeFg7U",
+    });
+    expect(data).not.toHaveProperty("steps");
+    expect((await callTool("get_recipe", { id: "mojito" })).data).not.toHaveProperty("steps_in_video");
+  });
+
   it("gets a recipe by the name of the drink in one call", async () => {
     for (const args of [{ name: "last word" }, { id: "Last Word" }, { id: "last-word" }]) {
       const { data } = await callTool("get_recipe", args);

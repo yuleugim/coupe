@@ -6,13 +6,10 @@
     { "name": "Rum", "amount": 2.5, "unit": "oz" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine all the ingredients in a highball glass over ice."
-  ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=HghSXpX5bbw" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cranberry-mojito.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/cranberry-mojito.json" }
 }

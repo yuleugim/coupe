@@ -7,15 +7,10 @@
     { "name": "Champagne", "note": "To top" }
   ],
   "method": "Build",
-  "steps": [
-    "Combine everything except the Cointreau and Champagne in a flute.",
-    "Top with the Champagne.",
-    "Float the Cointreau on top."
-  ],
   "glass": "Champagne",
   "servedOn": "Up, without ice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ZWfeOUh4_RM&t=163s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/champagne-cocktail-no-iii.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/champagne-cocktail-no-iii.json" }
 }
