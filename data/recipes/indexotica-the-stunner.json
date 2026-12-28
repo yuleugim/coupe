@@ -5,7 +5,7 @@
     { "name": "Pamplemousse Liqueur", "variant": "Giffard crème de pamplemousse rose", "amount": 0.5, "unit": "oz" },
     { "name": "Mezcal", "variant": "Illegal Joven Mezcal", "amount": 0.75, "unit": "oz" },
     { "name": "Pineapple Rum", "variant": "Planteray Stiggins' Fancy pineapple rum", "amount": 1.5, "unit": "oz" },
-    { "name": "Ginger beer", "amount": 2, "unit": "oz", "note": "To top" }
+    { "name": "Ginger beer", "amount": 2, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +22,5 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 279" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/the-stunner.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -2,23 +2,21 @@
   "name": "Port Light",
   "version": "Beachbum Berry's Grog Log",
   "description": "In the Trader Vic’s tradition, this drink is served in a Port Light glass, which resembles a rounded lantern with red glass and gold trim; the same glass in green is called a Starboard Light glass. A Port Light Highball appears in Trader Vic’s Bartender’s Guide (1947), but it’s very different from this drink, which Jeff “Beachbum” Berry discovered at the Kahiki Restaurant in Columbus, Ohio, in 1996.\n\nUnusual Tiki cocktail. Buffalo Trace works well here. Rye is not recommended for this one.",
+  "tags": ["Tiki"],
   "ingredients": [
-    { "name": "Bourbon Whiskey", "amount": 45, "unit": "ml" },
+    { "name": "Bourbon Whiskey", "amount": 30, "unit": "ml" },
     { "name": "Lemon juice", "amount": 30, "unit": "ml" },
     { "name": "Passionfruit syrup", "amount": 15, "unit": "ml" },
-    { "name": "Grenadine Syrup", "amount": 7.5, "unit": "ml" }
+    { "name": "Grenadine Syrup", "amount": 15, "unit": "ml" }
   ],
-  "method": "Shake",
+  "method": "Flash blend",
   "steps": [
-    "Shake with ice.",
-    "Pour everything, including the ice, into a lowball glass.",
-    "Garnish with a mint sprig."
+    "Flash blend all the ingredients with 1 cup of crushed ice for 5 seconds.",
+    "Pour everything into a collins glass and fill it with crushed ice."
   ],
-  "glass": "Lowball",
-  "ice": "cubes",
-  "garnish": "Mint",
+  "glass": "Collins",
+  "ice": "crushed",
   "tastingNotes": ["Tropical"],
-  "tags": ["Tiki"],
   "attributions": [
     { "role": "Created by", "name": "Sandro Conti" },
     { "role": "Bar", "name": "Kahiki", "location": "Columbus, OH" }
@@ -26,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Beachbum Berry's Grog Log", "detail": "page 66" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/port-light/data.json" },
-  "changedByCoupe": "2026-12-26"
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/port-light/data.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

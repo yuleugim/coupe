@@ -12,11 +12,12 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Shake or flash blend all the ingredients with crushed ice.",
+    "Pour everything into a lowball glass and fill it with crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig, orchid, and pineapple wedge",
   "attributions": [
     { "role": "Created by", "name": "Eric Bogan" },
     { "role": "Bar", "name": "The Inferno Room", "location": "Indianapolis, IN" }
@@ -26,5 +27,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=ve0A397FfA0" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=rjDO5k2yT14" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/pineapple-paralysis.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/04_Minimalist Tiki Classic Thirty... Modern Take/pineapple-paralysis.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }
