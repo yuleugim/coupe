@@ -5,8 +5,8 @@
   "ingredients": [
     { "name": "Lime", "amount": 0.5, "unit": "wedge", "note": "Wedged" },
     { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Grapefruit juice", "amount": 2, "unit": "oz" },
-    { "name": "Tequila Blanco", "variant": "El Tesoro Blanco", "amount": 1.5, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "El Tesoro Blanco", "amount": 2, "unit": "oz" },
     { "name": "Grapefruit soda", "note": "To top" }
   ],
   "method": "Shake",
@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 148" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/paloma.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

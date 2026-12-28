@@ -6,7 +6,7 @@
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Mezcal", "variant": "Sombra Mezcal", "amount": 2, "unit": "oz" },
-    { "name": "Campari", "amount": 0.5, "unit": "oz", "note": "Floated on top" }
+    { "name": "Campari", "amount": 0.25, "unit": "oz", "note": "Floated on top" }
   ],
   "method": "Shake",
   "steps": [
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 215" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/firing-pin.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -5,10 +5,10 @@
   "ingredients": [
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Raspberry Syrup", "amount": 0.75, "unit": "oz" },
-    { "name": "Green Chartreuse", "amount": 0.125, "unit": "tsp" },
-    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.125, "unit": "tsp" },
-    { "name": "Brandy", "variant": "Cobrafire Eau-de-Vie de Raisin", "amount": 0.75, "unit": "oz" },
-    { "name": "Brown Rum", "variant": "Planteray 5 Year", "amount": 0.75, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.333, "unit": "tsp" },
+    { "name": "Crème de Cacao (White)", "variant": "Marie Brizard White Crème de Cacao", "amount": 0.333, "unit": "tsp" },
+    { "name": "Brandy", "variant": "Cobrafire Eau-de-Vie de Raisin", "amount": 0.333, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "Planteray 5 Year", "amount": 0.333, "unit": "oz" },
     { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
@@ -26,5 +26,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 223" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/snakecharmer-low-abv.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

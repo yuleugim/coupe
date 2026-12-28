@@ -1,22 +1,21 @@
 {
   "name": "Iguanero",
   "ingredients": [
-    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
-    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 0.5, "unit": "oz" },
-    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
-    { "name": "Tequila Reposado", "variant": "Siembra Azul Reposado", "amount": 1.5, "unit": "oz" }
+    { "name": "Mezcal", "variant": "Nuestra Soledad Lachigui Mezcal", "amount": 1, "unit": "oz" },
+    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Cachaça", "variant": "Avua Prata", "amount": 0.5, "unit": "oz" },
+    { "name": "Green Chartreuse", "amount": 0.5, "unit": "oz" },
+    { "name": "Kiwi syrup", "amount": 1, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Shake all the ingredients briefly with ice, for about 5 seconds.",
+    "Strain into a goblet and fill it with crushed ice."
   ],
-  "glass": "Lowball",
-  "servedOn": "Over one large ice cube",
-  "garnish": "1 pineapple frond",
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "2 kiwi slices",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -24,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/iguanero.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/iguanero.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -18,6 +18,7 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Ti leaf or pineapple fronds",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -25,5 +26,5 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 266" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/doctor-funk.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

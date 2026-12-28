@@ -1,7 +1,7 @@
 {
   "name": "Peachtree punch 2.0",
   "ingredients": [
-    { "name": "Peach", "amount": 1, "unit": "whole", "note": "Half a white and half a yellow peach, chopped" },
+    { "name": "Peach", "amount": 0.5, "unit": "whole", "note": "Yellow or white; chopped, with the skin" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Cream of Coconut", "amount": 1, "unit": "oz" },
     { "name": "Orange juice", "amount": 3, "unit": "oz" },
@@ -11,20 +11,19 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Muddle the peach with the orange juice and lemon juice.",
-    "Add the remaining ingredients and flash blend with 12 oz of crushed ice and 4 to 6 small ice cubes.",
-    "Pour everything into a lowball glass."
+    "Muddle the peach with the orange juice and lemon juice in a mixing tin.",
+    "Add everything else and flash blend with 12 oz of crushed ice and 4 to 6 small ice cubes.",
+    "Double strain into a lowball glass filled with ice cubes."
   ],
   "glass": "Lowball",
-  "servedOn": "Over crushed ice",
-  "garnish": "Yellow peach wedge and grated nutmeg",
+  "servedOn": "Over ice cubes",
+  "garnish": "Peach wedge and grated nutmeg",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
-    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 96" },
-    { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/6svkmphpl61ba22xmirgfmrsj/peachtree-punch-20" }
+    { "type": "Book", "title": "Smuggler's Cove", "detail": "page 96" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/peachtree-punch-2-0.json", "sourcedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

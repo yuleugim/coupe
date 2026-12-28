@@ -1,10 +1,8 @@
 {
   "name": "Thunder Road",
   "ingredients": [
-    { "name": "Saline solution", "sourceName": "Saline", "amount": 0.5, "unit": "dash" },
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Sarsaparilla Demerara Syrup", "amount": 1, "unit": "tsp" },
-    { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.5, "unit": "tsp", "aliases": ["fernet-branca"] },
     { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 1, "unit": "oz" },
     { "name": "Oloroso", "variant": "Lustau Oloroso Sherry", "amount": 1, "unit": "oz" },
     { "name": "Sweet Vermouth", "variant": "Ransom Sweet Vermouth", "amount": 1, "unit": "oz" }
@@ -12,11 +10,11 @@
   "method": "Stir",
   "steps": [
     "Stir all the ingredients with ice until cold.",
-    "Strain into a Nick and Nora glass."
+    "Strain into a lowball glass over one large ice cube."
   ],
-  "glass": "Nick and Nora",
-  "servedOn": "Up, without ice",
-  "garnish": "Orange twist (expressed, then discarded)",
+  "glass": "Lowball",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Lemon twist",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -24,6 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 268" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/thunder-road.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/thunder-road.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

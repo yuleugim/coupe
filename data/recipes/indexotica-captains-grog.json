@@ -21,6 +21,7 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -29,5 +30,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=dUajt7tLq1s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/02_The Golden Era/captains-grog.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

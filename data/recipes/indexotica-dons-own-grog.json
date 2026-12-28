@@ -18,6 +18,7 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -27,5 +28,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=yML1_7_0Htg&t=139s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/dons-own-grog.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

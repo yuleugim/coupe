@@ -1,19 +1,21 @@
 {
   "name": "Pablo Honey",
   "ingredients": [
-    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 0.5, "unit": "oz" },
-    { "name": "Cachaça", "variant": "Avua Amburana", "amount": 1.5, "unit": "oz" }
+    { "name": "Gin", "variant": "St. George Terroir Gin", "amount": 1, "unit": "oz" },
+    { "name": "Pisco", "variant": "Capurro Acholado", "amount": 1, "unit": "oz" },
+    { "name": "Génépy", "variant": "Dolin Génépy des Alpes", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Grapefruit juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Double strain into a chilled coupe."
   ],
-  "glass": "Lowball",
-  "servedOn": "Over one large ice cube",
-  "garnish": "1 lime wheel",
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "Lemon wheel",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/pablo-honey.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/pablo-honey.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

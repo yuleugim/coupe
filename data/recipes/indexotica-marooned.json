@@ -1,20 +1,21 @@
 {
   "name": "Marooned",
   "ingredients": [
-    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Cognac", "variant": "Paul Beau VS", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Laird's Bonded Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Campari", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 0.5, "unit": "oz" },
-    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
-    { "name": "Overproof Rum", "variant": "Planteray OFTD", "amount": 1.5, "unit": "oz" }
+    { "name": "Mango puree", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Double strain into a chilled coupe."
+    "Shake all the ingredients with a few pieces of crushed ice, just until combined.",
+    "Pour everything into a lowball glass and fill it with crushed ice."
   ],
-  "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lime wheel and mint bouquet",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -22,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/marooned.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/marooned.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -1,22 +1,22 @@
 {
   "name": "Jungleland",
   "ingredients": [
-    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
-    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Cream sherry", "variant": "Lustau East India Solera Sherry", "amount": 0.5, "unit": "oz" },
-    { "name": "Jamaican Rum", "variant": "Appleton Signature", "amount": 0.75, "unit": "oz" },
-    { "name": "Brown Rum", "variant": "El Dorado 5 Year", "amount": 0.75, "unit": "oz" }
+    { "name": "Orange", "amount": 1, "unit": "wheel", "note": "Muddled" },
+    { "name": "Palo Cortado sherry", "variant": "Lustau Palo Cortado Península", "amount": 2, "unit": "oz" },
+    { "name": "Bourbon Whiskey", "variant": "Old Forester Signature", "amount": 1, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Amaro Ramazzotti", "amount": 0.25, "unit": "oz" },
+    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with a few pieces of crushed ice, just until combined.",
-    "Pour everything into a pilsner glass and fill it with crushed ice."
+    "Gently muddle the orange wheel in a shaker.",
+    "Add everything else and shake briefly with ice, for about 5 seconds.",
+    "Double strain into a collins glass and fill it with crushed ice."
   ],
-  "glass": "Pilsner",
+  "glass": "Collins",
   "servedOn": "Over crushed ice",
-  "garnish": "1 pineapple wedge",
+  "garnish": "Mint sprig, orange wheel, blackberries, and raspberries; powdered sugar",
   "attributions": [
     { "role": "Created by", "name": "Al Sotack" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -24,6 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/jungleland.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/jungleland.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

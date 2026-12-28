@@ -20,6 +20,7 @@
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -28,5 +29,5 @@
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=vWoULgvPRv0&t=74s" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/zombie.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

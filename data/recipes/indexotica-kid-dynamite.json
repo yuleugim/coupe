@@ -2,7 +2,7 @@
   "name": "Kid Dynamite",
   "version": "Death & Co: Welcome Home",
   "ingredients": [
-    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.5, "unit": "oz" },
+    { "name": "Grenadine Syrup", "sourceName": "Grenadine", "amount": 0.25, "unit": "oz" },
     { "name": "Chile liqueur", "variant": "Empirical Spirits Habanero", "amount": 0.5, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Wild Turkey 101 Rye", "amount": 1.5, "unit": "oz" },
     { "name": "Grapefruit soda", "amount": 4, "unit": "oz", "note": "To top" }
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kid-dynamite.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kid-dynamite.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

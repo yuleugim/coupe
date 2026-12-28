@@ -13,13 +13,14 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Divide all the ingredients between two mixing tins filled with ice.",
-    "Flash blend each one.",
-    "Pour everything into a punch bowl."
+    "Mix all the ingredients without ice by pouring them back and forth between two mixing tins, then split them evenly.",
+    "Add ice to each tin and flash blend for 3 seconds.",
+    "Pour everything into a scorpion bowl or punch bowl."
   ],
   "glass": "Punch",
   "servings": 4,
   "servedOn": "Over crushed ice",
+  "garnish": "None",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -28,5 +29,5 @@
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/37qwrhypphsdkczgcsj3n04z4/scorpion" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/scorpion.json", "sourcedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

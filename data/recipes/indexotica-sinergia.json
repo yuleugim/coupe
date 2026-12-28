@@ -16,7 +16,8 @@
     "Float the Lambrusco on top."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
+  "garnish": "None",
   "attributions": [
     { "role": "Created by", "name": "Brandon Parker" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -24,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 189" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/sinergia.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/sinergia.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -5,7 +5,8 @@
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Pamplemousse Liqueur", "variant": "Combier Pamplemousse Rose", "amount": 0.5, "unit": "oz" },
     { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
-    { "name": "Whiskey", "variant": "High West Silver Oat", "amount": 2, "unit": "oz" }
+    { "name": "Whiskey", "variant": "High West Silver Oat", "amount": 2, "unit": "oz" },
+    { "name": "Tropical bitters", "variant": "Bittermens' elemakule tiki bitters", "amount": 1, "unit": "dash" }
   ],
   "method": "Stir",
   "steps": [
@@ -14,6 +15,7 @@
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
+  "garnish": "Grapefruit twist (expressed, then discarded)",
   "attributions": [
     { "role": "Created by", "name": "Tyson Buhler" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -21,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 225" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/waco-kid.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/waco-kid.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

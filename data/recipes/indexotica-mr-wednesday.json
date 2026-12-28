@@ -1,18 +1,21 @@
 {
   "name": "Mr. Wednesday",
   "ingredients": [
-    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Amaro Montenegro", "amount": 0.5, "unit": "oz" },
-    { "name": "Bourbon Whiskey", "variant": "Old Grand-Dad Bonded Bourbon", "amount": 1.5, "unit": "oz" }
+    { "name": "Aquavit", "variant": "Krogstad Aquavit", "amount": 1.25, "unit": "oz" },
+    { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Dark Rum", "variant": "Cruzan Black Strap", "amount": 0.25, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 1, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.75, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Double strain into a chilled coupe."
+    "Shake all the ingredients with a few pieces of crushed ice, just until combined.",
+    "Pour everything into a goblet and fill it with crushed ice."
   ],
-  "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orchid flower",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -20,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/mr-wednesday.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/mr-wednesday.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

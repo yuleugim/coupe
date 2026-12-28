@@ -15,6 +15,7 @@
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
+  "garnish": "Mint sprig, cinnamon stick, and lime wheel",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -22,5 +23,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 209" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=RTxvM8MqchA" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/agricole-guava-cooler.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/07_Understanding Rum/agricole-guava-cooler.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

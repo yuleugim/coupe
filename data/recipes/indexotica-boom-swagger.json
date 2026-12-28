@@ -20,7 +20,7 @@
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
-  "garnish": "Pineapple wedge",
+  "garnish": "Angostura and Peychaud’s bitters, and pineapple wedge",
   "attributions": [
     { "role": "Created by", "name": "Al Sotack" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -29,5 +29,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 210" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/boom-swagger.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

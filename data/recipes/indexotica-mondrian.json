@@ -1,20 +1,23 @@
 {
   "name": "Mondrian",
   "ingredients": [
-    { "name": "Simple Syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Aperol", "amount": 0.5, "unit": "oz" },
-    { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 0.5, "unit": "oz" },
-    { "name": "Gin", "variant": "Tanqueray London Dry Gin", "amount": 1, "unit": "oz" }
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 2, "unit": "oz" },
+    { "name": "Tequila Blanco", "variant": "El Tesoro Blanco", "amount": 1, "unit": "oz" },
+    { "name": "Aperitivo Cappelletti", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry brandy", "variant": "St. George Raspberry Brandy", "amount": 0.25, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Raspberry Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Egg White", "amount": 1, "unit": "whole" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Pour the sparkling wine into a chilled collins glass.",
+    "Shake everything else without ice, then shake again with ice.",
+    "Double strain into the glass."
   ],
-  "glass": "Lowball",
-  "servedOn": "Over one large ice cube",
-  "garnish": "1 lemon wheel",
+  "glass": "Collins",
+  "servedOn": "Up, without ice",
+  "garnish": "Raspberry powder",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -22,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/mondrian.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/mondrian.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -19,6 +19,7 @@
   ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
+  "garnish": "Edible orchid and mint sprigs",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -27,5 +28,5 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=YPnIDJNlPlA" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/03_The Tiki Revival/formidable-dragon.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

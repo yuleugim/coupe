@@ -1,8 +1,8 @@
 {
   "name": "River Child",
   "ingredients": [
-    { "name": "Genever", "variant": "Anchor Genevieve Gin", "amount": 0.75, "unit": "oz" },
-    { "name": "Aloe liqueur", "variant": "Chareau Aloe", "amount": 0.75, "unit": "oz" },
+    { "name": "Genever", "variant": "Anchor Genevieve Gin", "amount": 0.25, "unit": "oz" },
+    { "name": "Aloe liqueur", "variant": "Chareau Aloe", "amount": 0.25, "unit": "oz" },
     { "name": "Vermouth Bianco", "variant": "Dolin Blanc Vermouth de Chambéry", "amount": 1, "unit": "oz" },
     { "name": "Sake", "variant": "Kamiozumi 2 Year Red Maple Sake", "amount": 2, "unit": "oz" }
   ],
@@ -22,5 +22,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 264" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/river-child.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -16,6 +16,7 @@
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -24,5 +25,5 @@
     { "type": "Video", "title": "The Educated Barfly", "url": "https://www.youtube.com/watch?v=8ocVfDO-Xfk" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/pupule.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

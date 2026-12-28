@@ -9,13 +9,14 @@
     { "name": "Orange Curaçao", "variant": "Pierre Ferrand Dry Curaçao", "amount": 0.5, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Blended aged rum", "amount": 2, "unit": "oz" }
   ],
-  "method": "Flash blend",
+  "method": "Shake",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a lowball glass."
+    "Shake all the ingredients with 12 oz of crushed ice and a few ice cubes, until the shaker frosts.",
+    "Pour everything into a lowball glass."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Spent lime shell and mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -23,6 +24,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 261" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=Tauwmtr0GLk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/mai-tai.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/09_Eight Essential Exotic Elixirs/mai-tai.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

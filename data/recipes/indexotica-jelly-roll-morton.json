@@ -7,7 +7,7 @@
     { "name": "Cream", "variant": "Heavy whipping cream", "amount": 0.5, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Wild Turkey Rye", "amount": 0.5, "unit": "oz", "note": "Infused with dried currant" },
     { "name": "Ruby port", "variant": "Sandeman Ruby Port", "amount": 0.75, "unit": "oz" },
-    { "name": "Cognac", "variant": "Hine Rare VSOP Cognac", "amount": 1.25, "unit": "oz" }
+    { "name": "Cognac", "variant": "Hine Rare VSOP Cognac", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 246" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/16_Flips and Fizzes/jelly-roll-morton.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

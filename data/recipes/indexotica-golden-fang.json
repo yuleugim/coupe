@@ -17,7 +17,7 @@
   ],
   "glass": "Goblet",
   "servedOn": "Over crushed ice",
-  "garnish": "Orchid flower and mint bouquet",
+  "garnish": "Orchid flower, mint bouquet, and smoldering cinnamon stick",
   "attributions": [
     { "role": "Created by", "name": "Jon Armstrong" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -26,5 +26,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 219" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/golden-fang.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -16,11 +16,13 @@
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 171" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/daisy-de-santiago.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/daisy-de-santiago.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -13,6 +13,7 @@
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Freshly grated nutmeg and mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -22,5 +23,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=NkFmoezXbII" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=QEuxGvLblXw" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/chartreuse-swizzle.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/04_Creating the Space/chartreuse-swizzle.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

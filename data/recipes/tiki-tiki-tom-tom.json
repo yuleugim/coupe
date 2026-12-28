@@ -1,6 +1,7 @@
 {
   "name": "Tiki-Tiki Tom-Tom",
   "description": "A spirit-forward rum cocktail that combines two rums with herbal liqueurs and a touch of acacia honey syrup.",
+  "tags": ["Honey"],
   "ingredients": [
     { "name": "Dark Rum", "amount": 1.5, "unit": "oz", "note": "El Dorado 15-Year" },
     { "name": "Brown Rum", "amount": 0.5, "unit": "oz", "note": "Scarlet Ibis" },
@@ -14,14 +15,15 @@
     "Strain into a double rocks glass over a large ice cube."
   ],
   "glass": "Lowball",
+  "garnish": "None",
   "ice": "large",
   "tastingNotes": ["Herbal", "Boozy"],
-  "tags": ["Honey"],
   "attributions": [
     { "role": "Created by", "name": "Thomas Waugh" }
   ],
   "references": [
     { "type": "Source", "title": "Death&Co" }
   ],
-  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tiki-tiki-tom-tom/data.json" }
+  "source": { "id": "bar-assistant-data", "file": "data/cocktails/tiki-tiki-tom-tom/data.json" },
+  "changedByCoupe": "2026-12-28"
 }

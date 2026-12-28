@@ -4,7 +4,7 @@
     { "name": "Hopped Pineapple Gum Syrup", "amount": 0.75, "unit": "oz" },
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Cachaça", "variant": "Avua Amburana", "amount": 0.5, "unit": "oz" },
-    { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.5, "unit": "oz" },
+    { "name": "Peach liqueur", "variant": "Giffard Crème de Pêche de Vigne", "amount": 0.25, "unit": "oz" },
     { "name": "Rhum agricole", "variant": "Rhum J.M Blanc", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 215" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/diamond-heist.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

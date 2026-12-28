@@ -2,7 +2,7 @@
   "name": "Melancholy Summer",
   "ingredients": [
     { "name": "Cucumber", "amount": 2, "unit": "wheel", "note": "Wheeled; Muddled" },
-    { "name": "Cantaloupe juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cantaloupe juice", "amount": 0.75, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.5, "unit": "oz" },
     { "name": "Honey Syrup", "variant": "Acacia honey syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.5, "unit": "oz" },
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 231" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/13_Fortified Wine Cocktails/melancholy-summer.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

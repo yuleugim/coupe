@@ -19,6 +19,7 @@
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
+  "garnish": "Three maraschino cherries and a pineapple chunk or frond",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -28,5 +29,5 @@
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=3_FzVbyxupI" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/01_The Birth of Tiki/three-dots-and-a-dash.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

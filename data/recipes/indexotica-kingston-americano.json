@@ -13,7 +13,7 @@
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
-  "garnish": "Grapefruit half wheel",
+  "garnish": "Pinch of salt and grapefruit half wheel",
   "attributions": [
     { "role": "Created by", "name": "Tyson Buhler" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -22,5 +22,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 184" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/kingston-americano.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

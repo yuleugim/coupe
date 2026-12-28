@@ -1,20 +1,24 @@
 {
   "name": "Moonlight Sonata",
   "ingredients": [
-    { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Batavia arrack", "variant": "Batavia Arrack van Oosten", "amount": 0.5, "unit": "oz" },
-    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
-    { "name": "Light Rum", "variant": "El Dorado 3 Year", "amount": 1.5, "unit": "oz" }
+    { "name": "Irish whiskey", "variant": "Tyrconnell Single Malt", "amount": 7.5, "unit": "oz" },
+    { "name": "Watermelon syrup", "amount": 3.75, "unit": "oz" },
+    { "name": "Cocchi Aperitivo Americano", "amount": 3.75, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 3.75, "unit": "oz" },
+    { "name": "Kirsch", "variant": "Massenez Kirsch Vieux", "amount": 1.25, "unit": "oz" },
+    { "name": "Orange bitters", "amount": 5, "unit": "dash" },
+    { "name": "Absinthe", "amount": 5, "unit": "dash" },
+    { "name": "Peychauds Bitters", "amount": 5, "unit": "dash" },
+    { "name": "Sparkling wine", "variant": "Dry sparkling wine", "amount": 5, "unit": "oz" }
   ],
-  "method": "Shake",
+  "method": "Build",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Stir everything except the sparkling wine together in a punch bowl.",
+    "Add ice cubes and top with the sparkling wine."
   ],
-  "glass": "Lowball",
-  "servedOn": "Over crushed ice",
-  "garnish": "1 mint bouquet",
+  "glass": "Punch",
+  "servedOn": "Over ice cubes",
+  "garnish": "Lemon wheels",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -22,5 +26,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/moonlight-sonata.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/moonlight-sonata.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

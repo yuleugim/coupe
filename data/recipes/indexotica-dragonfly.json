@@ -3,9 +3,9 @@
   "ingredients": [
     { "name": "Orgeat Syrup", "sourceName": "Orgeat", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 1, "unit": "oz" },
-    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.5, "unit": "oz" },
+    { "name": "Crème de banane", "variant": "Giffard banane du Brésil", "amount": 0.25, "unit": "oz" },
     { "name": "Jamaican Rum", "variant": "Appleton 8", "amount": 1, "unit": "oz" },
-    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz", "note": "Infused with mosi tea" }
+    { "name": "Cognac", "variant": "Pierre Ferrand 1840 Cognac", "amount": 1, "unit": "oz", "note": "Infused with miso" }
   ],
   "method": "Shake",
   "steps": [
@@ -22,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 215" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/dragonfly.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/dragonfly.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -23,7 +23,7 @@
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
-  "garnish": "Cucumber ribbon and mint sprig",
+  "garnish": "Cucumber ribbon and mint sprig, with 1 or 2 drops of Angostura bitters on the mint",
   "attributions": [
     { "role": "Created by", "name": "Joaquín Simó" }
   ],
@@ -31,5 +31,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 158" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/02_Gin Shaken/overhead-smash.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

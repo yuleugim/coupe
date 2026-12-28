@@ -14,11 +14,13 @@
   ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
   "references": [
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 136" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/swizzle-francais.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/05_Curating the Experience/swizzle-francais.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

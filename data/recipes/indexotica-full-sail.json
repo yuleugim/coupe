@@ -5,7 +5,7 @@
     { "name": "Absinthe", "amount": 1, "unit": "dash" },
     { "name": "Apple Juice", "variant": "Granny Smith apple juice", "amount": 0.5, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
-    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Tequila Blanco", "variant": "Tequila Ocho Blanco", "amount": 0.75, "unit": "oz" },
     { "name": "Pineau des Charentes", "variant": "Jean-Luc Pasquet Pineau des Charentes", "amount": 1.5, "unit": "oz" }
   ],
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 217" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/full-sail.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -9,7 +9,7 @@
     { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 1, "unit": "tsp" },
     { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 2, "unit": "tsp" },
     { "name": "Brandy", "variant": "Glasshouse Trade Winds", "amount": 2, "unit": "tsp" },
-    { "name": "Tequila Reposado", "variant": "Cimarron Reposado Tequila", "amount": 0.5, "unit": "oz" },
+    { "name": "Tequila Reposado", "variant": "Cimarron Reposado Tequila", "amount": 0.25, "unit": "oz" },
     { "name": "Oloroso", "variant": "Lustau Oloroso Sherry", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
@@ -27,5 +27,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 225" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/tradewinds-low-abv.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/tradewinds-low-abv.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

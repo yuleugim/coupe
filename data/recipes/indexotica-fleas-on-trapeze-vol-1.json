@@ -1,23 +1,21 @@
 {
   "name": "Fleas on Trapeze Vol. 1",
   "ingredients": [
-    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
-    { "name": "Ginger syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Fennel liqueur", "variant": "Don Ciccio & Figli Finocchietto", "amount": 0.5, "unit": "oz" },
     { "name": "Navy Strength Gin", "variant": "Plymouth Navy Strength gin", "amount": 0.75, "unit": "oz" },
     { "name": "Pear Brandy", "variant": "Clear Creek Pear Brandy", "amount": 0.75, "unit": "oz" },
-    { "name": "Beer", "variant": "Stillwater Nu-Tropic IPA", "amount": 2, "unit": "oz", "note": "To top" }
+    { "name": "Fennel liqueur", "variant": "Don Ciccio & Figli Finocchietto", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Absinthe", "amount": 2, "unit": "dash" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Beer with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Beer."
+    "Shake all the ingredients briefly with ice, for about 5 seconds.",
+    "Strain into a collins glass over ice."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
-  "garnish": "Lime wheel",
+  "garnish": "Fennel fronds",
   "attributions": [
     { "role": "Created by", "name": "Amanda Harbour" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -25,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 180" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/fleas-on-trapeze-vol-1.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/fleas-on-trapeze-vol-1.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

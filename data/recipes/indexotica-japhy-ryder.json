@@ -1,12 +1,12 @@
 {
   "name": "Japhy Ryder",
   "ingredients": [
-    { "name": "Honey Syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Gin", "variant": "St. George Terroir Gin", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 8 Year Apple Brandy", "amount": 1, "unit": "oz" },
+    { "name": "Génépy", "variant": "Dolin Génépy des Alpes", "amount": 0.5, "unit": "oz" },
     { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 0.5, "unit": "oz" },
-    { "name": "Amontillado sherry", "variant": "Lustau Amontillado Los Arcos Sherry", "amount": 0.5, "unit": "oz" },
-    { "name": "Amaro Nonino", "amount": 0.5, "unit": "oz" },
-    { "name": "Japanese Whiskey", "variant": "Nikka Taketsuru", "amount": 1, "unit": "oz" }
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Orgeat Syrup", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
@@ -15,7 +15,7 @@
   ],
   "glass": "Coupe",
   "servedOn": "Up, without ice",
-  "garnish": "Lemon twist (expressed, then discarded)",
+  "garnish": "None",
   "attributions": [
     { "role": "Created by", "name": "Matthew Belanger" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/japhy-ryder.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/japhy-ryder.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

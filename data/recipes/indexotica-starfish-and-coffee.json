@@ -1,7 +1,7 @@
 {
   "name": "Starfish and Coffee",
   "ingredients": [
-    { "name": "Vanilla syrup", "amount": 0.5, "unit": "oz" },
+    { "name": "Vanilla syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Cold brew coffee", "variant": "Cold-brewed Coffee Concentrate", "amount": 1, "unit": "oz" },
     { "name": "Punt e Mes", "amount": 1, "unit": "oz" },
     { "name": "Dark Rum", "variant": "Goslings Black Seal Rum", "amount": 1, "unit": "oz" },
@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 190" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/starfish-and-coffee.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

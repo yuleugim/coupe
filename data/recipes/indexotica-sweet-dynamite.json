@@ -16,7 +16,7 @@
   ],
   "glass": "Julep",
   "servedOn": "Over crushed ice",
-  "garnish": "Mint bouquet; shaved chocolate",
+  "garnish": "Mint bouquet",
   "attributions": [
     { "role": "Created by", "name": "Shannon Tebay" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 243" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/04_Boozy & Honest (Old-Fashioned)/sweet-dynamite.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

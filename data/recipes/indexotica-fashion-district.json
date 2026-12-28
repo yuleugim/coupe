@@ -2,7 +2,7 @@
   "name": "Fashion District",
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 2, "unit": "dash" },
-    { "name": "Dupont Aigre-Doux", "amount": 1, "unit": "tsp" },
+    { "name": "Dupont Aigre-Doux", "amount": 0.5, "unit": "tsp" },
     { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "oz" },
     { "name": "Aperitivo Cappelletti", "sourceName": "Cappelletti Vino Aperitivo", "amount": 0.5, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Rittenhouse Rye", "amount": 0.5, "unit": "oz" },
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 250" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/fashion-district.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/fashion-district.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -3,7 +3,7 @@
   "version": "Death & Co",
   "versionOf": "mint-julep",
   "ingredients": [
-    { "name": "Simple Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Simple Syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Bourbon Whiskey", "sourceName": "Whiskey (Bourbon)", "amount": 2, "unit": "oz" }
   ],
   "method": "Build",
@@ -20,5 +20,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 147" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/mint-julep.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

@@ -5,13 +5,14 @@
     { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
     { "name": "Barbados Rum", "variant": "Blended aged rum (Barbados)", "amount": 2, "unit": "oz" }
   ],
-  "method": "Stir",
+  "method": "Build",
   "steps": [
-    "Stir all the ingredients with ice until cold.",
-    "Strain into a lowball glass over crushed ice."
+    "Combine all the ingredients in a lowball glass and fill it with crushed ice.",
+    "Stir until the outside of the glass frosts."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "None",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -19,5 +20,6 @@
     { "type": "Book", "title": "Smuggler's Cove", "detail": "page 180" },
     { "type": "Video", "title": "Anders Erickson", "url": "https://www.youtube.com/watch?v=Y2AMcTB_kbY&t=653s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/corn-and-oil.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/corn-and-oil.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

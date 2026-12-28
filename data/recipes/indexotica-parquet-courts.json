@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Vanilla syrup", "amount": 1, "unit": "tsp" },
-    { "name": "Hazelnut brandy", "variant": "Reisetbauer Hazelnut Eau-de-Vie", "amount": 0.5, "unit": "oz" },
+    { "name": "Hazelnut brandy", "variant": "Reisetbauer Hazelnut Eau-de-Vie", "amount": 0.25, "unit": "oz" },
     { "name": "Cachaça", "variant": "Avua Amburana", "amount": 0.75, "unit": "oz" },
     { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.75, "unit": "oz" },
     { "name": "Brandy", "variant": "Château du Tariquet 15 Year Armagnac", "amount": 1, "unit": "oz" }
@@ -24,5 +24,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 261" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/parquet-courts.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

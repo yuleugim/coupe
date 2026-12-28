@@ -3,7 +3,7 @@
   "version": "Death & Co",
   "versionOf": "hanky-panky",
   "ingredients": [
-    { "name": "Sweet Vermouth", "amount": 0.25, "unit": "oz" },
+    { "name": "Sweet Vermouth", "amount": 0.5, "unit": "oz", "variant": "Contratto Americano Rosso" },
     { "name": "Fernet", "variant": "Fernet Branca", "amount": 0.25, "unit": "oz" },
     { "name": "Sweet Vermouth", "variant": "Carpano Antica Formula Vermouth", "amount": 0.5, "unit": "oz" },
     { "name": "Gin", "variant": "Fords Gin", "amount": 2, "unit": "oz" }
@@ -20,5 +20,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 144" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/01_Classic and Vintage/hanky-panky.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

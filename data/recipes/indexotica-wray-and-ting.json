@@ -11,7 +11,7 @@
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
-  "garnish": "Lime wedge",
+  "garnish": "Lime wedge, squeezed and dropped in",
   "attributions": [
     { "role": "Bar", "name": "Smuggler's Cove", "location": "San Francisco, CA" }
   ],
@@ -20,5 +20,5 @@
     { "type": "Website", "title": "bartendersmanual.com", "url": "https://bartendersmanual.com/cocktails/3rq1t02vh2s4xsh23v3cvyw59/wray--ting" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/smugglers-cove/06_Rum Through the Ages/wray-and-ting.json", "sourcedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

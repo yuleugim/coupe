@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
     { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
-    { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 0.5, "unit": "oz" },
+    { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 0.75, "unit": "oz" },
     { "name": "Amaro", "variant": "Amaro Pasubio", "amount": 1, "unit": "oz" },
     { "name": "Red wine", "variant": "Manos Negras Malbec", "amount": 2, "unit": "oz" }
   ],
@@ -21,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 258" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/iron-path.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/iron-path.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

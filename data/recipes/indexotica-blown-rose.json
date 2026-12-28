@@ -2,9 +2,9 @@
   "name": "Blown Rose",
   "ingredients": [
     { "name": "Apple", "variant": "Fuji apple", "amount": 3, "unit": "slice", "note": "Sliced" },
-    { "name": "Pineapple juice", "amount": 0.25, "unit": "oz" },
-    { "name": "Lime juice", "amount": 0.25, "unit": "oz" },
-    { "name": "Cinnamon syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Pineapple juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
+    { "name": "Cinnamon syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Rye whiskey", "variant": "Old Overholt Straight Rye Whiskey", "amount": 2, "unit": "oz", "note": "Infused with chamomile" }
   ],
   "method": "Shake",
@@ -23,5 +23,5 @@
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 198" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/08_Whiskey Shaken/blown-rose.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

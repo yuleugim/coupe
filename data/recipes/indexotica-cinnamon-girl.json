@@ -3,7 +3,7 @@
   "ingredients": [
     { "name": "Orange", "amount": 2, "unit": "wedge", "note": "Wedged; Muddled" },
     { "name": "Orange bitters", "variant": "Death & Co Orange Bitters", "amount": 1, "unit": "dash" },
-    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.25, "unit": "oz" },
+    { "name": "Cinnamon syrup", "variant": "Cassia Cinnamon Bark syrup", "amount": 0.5, "unit": "oz" },
     { "name": "Simple Syrup", "variant": "Cane syrup", "amount": 0.25, "unit": "oz" },
     { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
     { "name": "Jamaican Rum", "variant": "Smith & Cross", "amount": 0.25, "unit": "oz" },
@@ -25,5 +25,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 182" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/cinnamon-girl.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/06_Agave Shaken/cinnamon-girl.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

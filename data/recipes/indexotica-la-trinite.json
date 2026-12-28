@@ -1,22 +1,21 @@
 {
   "name": "La Trinité",
   "ingredients": [
-    { "name": "Angostura aromatic bitters", "sourceName": "Angostura bitters", "amount": 1, "unit": "dash" },
-    { "name": "Demerara Syrup", "amount": 0.25, "unit": "oz" },
-    { "name": "Lime juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Pineapple juice", "amount": 0.75, "unit": "oz" },
-    { "name": "Brown Rum", "variant": "El Dorado 8 Year", "amount": 0.5, "unit": "oz" },
-    { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 0.5, "unit": "oz" },
-    { "name": "Rhum agricole", "variant": "Neisson Rhum Agricole Blanc", "amount": 1, "unit": "oz" }
+    { "name": "Rhum agricole", "variant": "Rhum JM VSOP", "amount": 1, "unit": "oz" },
+    { "name": "Apple Brandy", "variant": "Clear Creek 2 Year Apple Brandy", "amount": 0.5, "unit": "oz" },
+    { "name": "Gentian Liqueur", "variant": "Suze", "amount": 0.5, "unit": "oz" },
+    { "name": "Lemon juice", "amount": 0.75, "unit": "oz" },
+    { "name": "Honey Syrup", "amount": 0.75, "unit": "oz" },
+    { "name": "Celery bitters", "variant": "Scrappy's Celery Bitters", "amount": 0.5, "unit": "dash" }
   ],
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over one large ice cube."
+    "Double strain into a chilled coupe."
   ],
-  "glass": "Lowball",
-  "servedOn": "Over one large ice cube",
-  "garnish": "1 mint bouquet",
+  "glass": "Coupe",
+  "servedOn": "Up, without ice",
+  "garnish": "None",
   "attributions": [
     { "role": "Created by", "name": "Jeremy Oertel" },
     { "role": "Bar", "name": "Death & Co", "location": "New York, NY" }
@@ -24,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/la-trinite.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/la-trinite.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

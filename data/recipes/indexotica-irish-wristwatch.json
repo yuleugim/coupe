@@ -4,7 +4,7 @@
     { "name": "Amaro Nonino", "amount": 0.5, "unit": "oz" },
     { "name": "Punt e Mes", "amount": 0.75, "unit": "oz" },
     { "name": "Irish whiskey", "variant": "Redbreast 12 year Irish whiskey", "amount": 1, "unit": "oz" },
-    { "name": "Plum Brandy", "variant": "Louis Roque La Vieille Prune", "amount": 1, "unit": "oz" }
+    { "name": "Plum Brandy", "variant": "Louis Roque La Vieille Prune", "amount": 0.5, "unit": "oz" }
   ],
   "method": "Stir",
   "steps": [
@@ -22,5 +22,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 258" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/05_Elegant & Graceful (Martini)/irish-wristwatch.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

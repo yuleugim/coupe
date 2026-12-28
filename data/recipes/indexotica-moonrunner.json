@@ -2,8 +2,8 @@
   "name": "Moonrunner",
   "ingredients": [
     { "name": "Lemon juice", "amount": 0.25, "unit": "oz" },
-    { "name": "Grapefruit Cordial", "amount": 0.5, "unit": "oz" },
-    { "name": "Pamplemousse Liqueur", "variant": "Giffard crème de pamplemousse rose", "amount": 0.5, "unit": "oz" },
+    { "name": "Grapefruit Cordial", "amount": 0.75, "unit": "oz" },
+    { "name": "Pamplemousse Liqueur", "variant": "Giffard crème de pamplemousse rose", "amount": 0.25, "unit": "oz" },
     { "name": "Lillet Rose", "amount": 0.75, "unit": "oz", "aliases": ["lillet rosé"] },
     { "name": "Gin", "variant": "Beefeater London Dry Gin", "amount": 1, "unit": "oz" },
     { "name": "Sparkling rosé", "amount": 1.5, "unit": "oz", "note": "To top" }
@@ -27,5 +27,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 186" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/01_Fresh & Lively (Highball)/moonrunner.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

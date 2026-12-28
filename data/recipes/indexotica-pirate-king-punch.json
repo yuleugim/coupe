@@ -5,7 +5,7 @@
     { "name": "Orange juice", "amount": 2, "unit": "oz" },
     { "name": "Passionfruit syrup", "sourceName": "Passion fruit syrup", "amount": 2, "unit": "oz" },
     { "name": "Lime juice", "amount": 3, "unit": "oz" },
-    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.5, "unit": "oz" },
+    { "name": "Allspice dram", "variant": "St-Elizabeth Allspice Dram", "amount": 0.75, "unit": "oz" },
     { "name": "Jamaican Rum", "variant": "Wray & Nephew white overproof", "amount": 1, "unit": "oz" },
     { "name": "Falernum", "variant": "John D. Taylor's Velvet Falernum", "amount": 2, "unit": "oz" },
     { "name": "Tequila Blanco", "variant": "Siembra Valles Blanco", "amount": 3, "unit": "oz" },
@@ -28,5 +28,5 @@
     { "type": "Book", "title": "Death & Co: Welcome Home", "detail": "page 221" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-co-welcome-home/03_Bright & Confident (Sidecar)/pirate-king-punch.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

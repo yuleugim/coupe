@@ -2,7 +2,7 @@
   "name": "Green and Red",
   "ingredients": [
     { "name": "Cucumber", "amount": 3, "unit": "wheel", "note": "Wheeled; Muddled" },
-    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 0.5, "unit": "oz" },
+    { "name": "Cream sherry", "variant": "Alvear Festival Pale Cream", "amount": 0.25, "unit": "oz" },
     { "name": "Cocchi Aperitivo Americano", "sourceName": "Cocchi Americano", "amount": 0.75, "unit": "oz" },
     { "name": "Dry Vermouth", "variant": "Dolin Dry Vermouth de Chambéry", "amount": 0.75, "unit": "oz" },
     { "name": "Tequila Blanco", "variant": "Siete Leguas Blanco Tequila", "amount": 1, "unit": "oz" },
@@ -24,5 +24,6 @@
   "references": [
     { "type": "Book", "title": "Death & Co: Modern Classic Cocktails", "detail": "page 192" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/green-and-red.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/death-and-co/07_Agave Stirred/green-and-red.json", "generatedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }
