@@ -8,7 +8,7 @@
     { "name": "Lime juice", "amount": 1, "unit": "oz" },
     { "name": "Apricot liqueur", "variant": "Giffard abricot du Roussillon", "amount": 0.5, "unit": "oz" },
     { "name": "Coffee liqueur", "variant": "Mr. Black coffee liqueur", "amount": 0.75, "unit": "oz" },
-    { "name": "Overproof Rum", "variant": "Hamilton 151 Demerara rum", "amount": 1.5, "unit": "oz" }
+    { "name": "Jamaican Rum", "variant": "Hamilton Jamaican Pot Still Gold", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
   "steps": [
@@ -25,5 +25,5 @@
     { "type": "Book", "title": "Coconuts & Carnage", "detail": "page 47" }
   ],
   "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/coconuts-and-carnage/krakatoa-punch.json", "rewrittenSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }
