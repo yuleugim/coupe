@@ -11,14 +11,16 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Overproof Rum with ice.",
-    "Strain into a lowball glass over crushed ice.",
-    "Float the Overproof Rum on top."
+    "Shake everything except the overproof rum with ice.",
+    "Strain into a hurricane glass over crushed ice.",
+    "Float the overproof rum on top."
   ],
-  "glass": "Lowball",
+  "glass": "Hurricane",
   "servedOn": "Over crushed ice",
+  "garnish": "Orange slice, cherry, and mint sprig",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=6s63JDzEybo&t=267s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mongoose-mai-tai.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mongoose-mai-tai.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

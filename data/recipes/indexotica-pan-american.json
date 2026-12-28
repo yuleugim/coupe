@@ -10,15 +10,17 @@
     { "name": "Light Rum", "variant": "Hamilton White Stache", "amount": 0.5, "unit": "oz" },
     { "name": "Brown Rum", "variant": "Bacardi 8", "amount": 1, "unit": "oz" }
   ],
-  "method": "Shake",
+  "method": "Flash blend",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Flash blend all the ingredients with crushed ice.",
+    "Pour everything into a goblet and fill it with crushed ice."
   ],
-  "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "glass": "Goblet",
+  "servedOn": "Over crushed ice",
+  "garnish": "Orange slice, cherry, and pineapple",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=9pOV7OBdzLc&t=142s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pan-american.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/pan-american.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

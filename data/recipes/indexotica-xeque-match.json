@@ -6,15 +6,18 @@
     { "name": "Rum", "amount": 2, "unit": "oz" },
     { "name": "Guarana Antarctica", "amount": 2, "unit": "oz", "note": "To top" }
   ],
-  "method": "Build",
+  "method": "Shake",
   "steps": [
-    "Combine everything except the Guarana Antarctica in a highball glass over ice.",
-    "Top with the Guarana Antarctica."
+    "Shake everything except the Guaraná Antarctica with ice.",
+    "Strain into a highball glass over ice.",
+    "Top with the Guaraná Antarctica."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
+  "garnish": "Lime and cherry",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=BgjaKkG-u8g&t=118s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/xeque-match.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/xeque-match.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

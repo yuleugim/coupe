@@ -2,19 +2,20 @@
   "name": "Mexico Punsch",
   "ingredients": [
     { "name": "Apple Juice", "amount": 1.75, "unit": "oz" },
-    { "name": "Gin", "amount": 0.25, "unit": "oz" },
+    { "name": "Gin", "amount": 1, "unit": "splash" },
     { "name": "Rum", "amount": 0.75, "unit": "oz" },
-    { "name": "Cola", "variant": "Coca-Cola", "amount": 4, "unit": "oz", "note": "To top" }
+    { "name": "Cola", "variant": "Coca-Cola", "note": "To top" }
   ],
   "method": "Build",
   "steps": [
-    "Combine everything except the Cola in a highball glass over ice.",
-    "Top with the Cola."
+    "Combine everything except the cola in a highball glass over ice.",
+    "Top with the cola."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=8YKuli3Ab7E&t=610s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mexico-punsch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/mexico-punsch.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

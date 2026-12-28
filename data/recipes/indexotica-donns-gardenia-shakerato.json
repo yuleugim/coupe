@@ -6,16 +6,17 @@
     { "name": "Milk", "variant": "Whole milk", "amount": 4, "unit": "oz" },
     { "name": "Barbados Rum", "variant": "Blended aged rum (Barbados)", "amount": 1, "unit": "oz" }
   ],
-  "method": "Flash blend",
+  "method": "Shake",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a tiki mug."
+    "Shake all the ingredients with 1 cup of ice.",
+    "Pour everything into a footed pilsner glass."
   ],
-  "glass": "Tiki",
+  "glass": "Pilsner",
   "servedOn": "Over crushed ice",
+  "garnish": "Orange twist",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=7GZoSg9VK_M" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/donns-gardenia-shakerato.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/donns-gardenia-shakerato.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

@@ -12,11 +12,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Ginger beer with ice.",
-    "Strain into a collins glass over ice.",
-    "Top with the Ginger beer."
+    "Shake all the ingredients, including the ginger beer, with ice.",
+    "Strain into a highball glass full of ice cubes."
   ],
-  "glass": "Collins",
+  "glass": "Highball",
   "servedOn": "Over ice cubes",
   "attributions": [
     { "role": "Created by", "name": "Trader Vic" }
@@ -24,5 +23,6 @@
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=4zd4UpK0CTk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bourbon-special-trader-vic.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/bourbon-special-trader-vic.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

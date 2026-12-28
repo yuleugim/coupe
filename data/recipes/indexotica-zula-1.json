@@ -13,11 +13,13 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a snifter."
+    "Muddle the mint in a collins glass with 1 cup of crushed ice.",
+    "Flash blend everything else with crushed ice.",
+    "Pour everything into the glass."
   ],
-  "glass": "Snifter",
+  "glass": "Collins",
   "servedOn": "Over crushed ice",
+  "garnish": "Optional mint sprig",
   "attributions": [
     { "role": "Adapted by", "name": "Jim Hayward" }
   ],
@@ -25,6 +27,6 @@
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aQq0eLv4Emo" },
     { "type": "Website", "title": "The Atomic Grog", "url": "https://www.slammie.com/atomicgrog/blog/2012/03/05/mai-kai-cocktail-review-double-your-pleasure-with-the-exotic-and-delicious-zula/" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/zula-1.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/zula-1.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

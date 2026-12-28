@@ -10,12 +10,14 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a coupe."
+    "Strain into a lowball glass over crushed ice."
   ],
-  "glass": "Coupe",
-  "servedOn": "Up, without ice",
+  "glass": "Lowball",
+  "servedOn": "Over crushed ice",
+  "garnish": "Lemon peel wrapped around a cherry",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=2KV63sBHC3M&t=209s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/chinola-saturn.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/chinola-saturn.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

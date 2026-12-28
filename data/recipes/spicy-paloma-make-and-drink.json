@@ -7,17 +7,21 @@
     { "name": "Lime juice", "amount": 0.5, "unit": "oz" },
     { "name": "Grapefruit juice", "amount": 2, "unit": "oz" },
     { "name": "Tequila", "amount": 0.5, "unit": "oz", "note": "Infused with jalapeño and habanero" },
-    { "name": "Tequila", "amount": 1.5, "unit": "oz" }
+    { "name": "Tequila", "amount": 1.5, "unit": "oz" },
+    { "name": "Club soda", "note": "To top" }
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a highball glass over ice."
+    "Pour a little club soda into a highball glass and fill it with ice.",
+    "Shake everything else with ice for 10 seconds and strain into the glass.",
+    "Top with more club soda."
   ],
   "glass": "Highball",
   "servedOn": "Over ice cubes",
+  "garnish": "Grapefruit slice and lime slice",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=4sdcvhg0Ynk" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/spicy-paloma.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/spicy-paloma.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

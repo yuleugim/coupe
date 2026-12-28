@@ -14,15 +14,15 @@
   ],
   "method": "Flash blend",
   "steps": [
-    "Flash blend everything except the Club soda with crushed ice.",
-    "Pour into a collins glass.",
-    "Top with the Club soda."
+    "Flash blend all the ingredients with crushed ice.",
+    "Pour everything into a lowball glass and fill it with crushed ice."
   ],
-  "glass": "Collins",
+  "glass": "Lowball",
   "servedOn": "Over crushed ice",
+  "garnish": "Mint sprig and cinnamon stick",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=aAsPsEtxqLQ" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/qb-cooler.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/qb-cooler.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

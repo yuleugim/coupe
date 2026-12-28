@@ -11,12 +11,14 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over ice."
+    "Strain into a lowball glass over one large ice cube."
   ],
   "glass": "Lowball",
-  "servedOn": "Over ice cubes",
+  "servedOn": "Over one large ice cube",
+  "garnish": "Candied ginger",
   "references": [
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=83cGDjuBdMU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/camparinara-punch-rummy.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/youtube-channel/make-and-drink/camparinara-punch-rummy.json", "sourcedSteps": true },
+  "changedByCoupe": "2026-12-28"
 }
