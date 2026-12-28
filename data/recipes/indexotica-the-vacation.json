@@ -11,10 +11,6 @@
     { "name": "Pisco", "variant": "Capurro Acholado", "amount": 1, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a hurricane glass."
-  ],
   "glass": "Hurricane",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -24,6 +20,5 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 159" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=i9790lVvSMc" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-vacation.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/the-vacation.json" }
 }

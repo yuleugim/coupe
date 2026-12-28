@@ -23,5 +23,5 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 252" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/c-r-e-a-m.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/c-r-e-a-m.json", "rewrittenSteps": true }
 }

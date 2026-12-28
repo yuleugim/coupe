@@ -14,8 +14,8 @@
   "method": "Shake",
   "steps": [
     "Shake everything except the Fernet Branca with ice.",
-    "Strain into a pilsner glass over crushed ice.",
-    "Float the Fernet Branca on top."
+    "Strain into a chilled pilsner glass over crushed ice.",
+    "Top with the Fernet Branca and more crushed ice."
   ],
   "glass": "Pilsner",
   "servedOn": "Over crushed ice",
@@ -23,6 +23,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 60" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/cicada.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/cicada.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-28"
 }

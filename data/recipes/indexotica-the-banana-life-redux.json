@@ -22,5 +22,5 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 216" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/the-banana-life-redux.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/02_Cocktail Wonk Originals/the-banana-life-redux.json", "rewrittenSteps": true }
 }

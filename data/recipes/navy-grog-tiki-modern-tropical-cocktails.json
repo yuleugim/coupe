@@ -13,9 +13,8 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Club soda with ice.",
-    "Strain into a lowball glass over ice.",
-    "Top with the Club soda."
+    "Shake all the ingredients with ice.",
+    "Strain into a chilled lowball glass over a cone of ice, or ice cubes."
   ],
   "glass": "Lowball",
   "servedOn": "Over ice cubes",
@@ -23,5 +22,6 @@
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 32" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/navy-grog.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/navy-grog.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

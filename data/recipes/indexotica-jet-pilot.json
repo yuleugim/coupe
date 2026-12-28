@@ -13,16 +13,17 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake all the ingredients with ice.",
-    "Strain into a lowball glass over crushed ice."
+    "Shake all the ingredients with crushed ice.",
+    "Strain into a lowball glass over fresh crushed ice."
   ],
   "glass": "Lowball",
   "servedOn": "Over crushed ice",
-  "garnish": "2 maraschino cherries",
+  "garnish": "2 maraschino cherries, 2 pineapple leaves, and mint sprig",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 33" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=-CPSno2ibnw&t=621s" },
     { "type": "Video", "title": "Mixing Up Tiki", "url": "https://www.youtube.com/watch?v=37e5XuqCHwc&t=169s" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/jet-pilot.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/jet-pilot.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

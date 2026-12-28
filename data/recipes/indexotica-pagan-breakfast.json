@@ -19,6 +19,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 248" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pagan-breakfast.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pagan-breakfast.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-27"
 }

@@ -21,5 +21,5 @@
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 80" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=PwchTmkVvxU" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/kill-devyl-reef.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/05_Bold and Full-Flavored/kill-devyl-reef.json", "rewrittenSteps": true }
 }

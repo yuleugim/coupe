@@ -11,14 +11,16 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a punch bowl or cups over ice."
+    "Stir all the ingredients together in a container.",
+    "Pour into a punch bowl or cups over ice."
   ],
   "glass": "Punch",
-  "servedOn": "Over ice cubes",
   "servings": 6,
+  "servedOn": "Over ice cubes",
   "garnish": "Citrus wheels and edible flowers",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 144" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/old-rogue.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/08_Communal Drinks/old-rogue.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

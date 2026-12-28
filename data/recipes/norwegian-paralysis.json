@@ -1,6 +1,7 @@
 {
   "name": "Norwegian Paralysis",
   "description": "Scandinavian aquavit is not the first spirit that comes to mind when thinking about tropical tiki libations. However, Martin Cate managed to blend this distinct flavoured spirit into a fruity and indulgent cocktail seemingly with ease and the result is remarkable.\n\nAquavit lays a solid foundation for the cocktail with unmistakable notes of caraway and anise, which are then paired with gentle sweet citrus of orange and vibrant fruitiness of pineapple. Lemon juice introduces a touch of bright and refreshing tartness later balanced by deep molasses of demerara syrup and almond nuttiness of orgeat.\n\nAll in all, Norwegian Paralysis is a quite unique tiki cocktail with rather complex flavour profile. Delicious to the very last drop.",
+  "tags": ["Complex", "Tiki", "Refreshing"],
   "ingredients": [
     { "name": "Aquavit", "amount": 45, "unit": "ml" },
     { "name": "Orgeat Syrup", "amount": 7.5, "unit": "ml" },
@@ -15,11 +16,10 @@
     "Add ice and shake until chilled.",
     "Strain into a cocktail glass over fresh cracked ice."
   ],
-  "glass": "Highball",
-  "ice": "crushed",
+  "glass": "Cocktail",
   "garnish": "Skewered cherry, mint sprig, and orange twist",
+  "ice": "crushed",
   "tastingNotes": ["Tropical", "Citrusy", "Fruity", "Sweet"],
-  "tags": ["Complex", "Tiki", "Refreshing"],
   "attributions": [
     { "role": "Created by", "name": "Martin Cate" },
     { "role": "Bar", "name": "Smuggler’s Cove" }
@@ -28,5 +28,5 @@
     { "type": "Website", "title": "grouchy-bartender.com", "url": "https://www.grouchy-bartender.com/cocktails/norwegian-paralysis" }
   ],
   "source": { "id": "bar-assistant-data", "file": "data/cocktails/norwegian-paralysis/data.json" },
-  "changedByCoupe": "2026-12-27"
+  "changedByCoupe": "2026-12-28"
 }

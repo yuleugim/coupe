@@ -10,15 +10,16 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Angostura aromatic bitters with ice.",
+    "Shake everything except the Angostura bitters with ice.",
     "Strain into a collins glass over ice.",
-    "Float the Angostura aromatic bitters on top."
+    "Top with the Angostura bitters."
   ],
   "glass": "Collins",
   "servedOn": "Over ice cubes",
-  "garnish": "Maraschino cherries",
+  "garnish": "Maraschino cherries and pineapple wedge",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 19" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/planters-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/02_Essential Tiki Classics/planters-punch.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

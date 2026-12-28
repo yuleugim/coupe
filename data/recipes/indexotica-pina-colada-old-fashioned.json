@@ -8,7 +8,9 @@
   ],
   "method": "Build",
   "steps": [
-    "Combine all the ingredients in a lowball glass over one large ice cube."
+    "Freeze coconut water into a large ice cube ahead of time.",
+    "Combine all the ingredients in a lowball glass over the coconut water ice cube and stir.",
+    "Wipe the rim with an orange twist."
   ],
   "glass": "Lowball",
   "servedOn": "Over one large ice cube",
@@ -19,5 +21,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 224" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pina-colada-old-fashioned.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/pina-colada-old-fashioned.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

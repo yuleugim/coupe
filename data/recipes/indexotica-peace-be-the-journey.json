@@ -22,5 +22,5 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 148" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/peace-be-the-journey.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/peace-be-the-journey.json", "rewrittenSteps": true }
 }

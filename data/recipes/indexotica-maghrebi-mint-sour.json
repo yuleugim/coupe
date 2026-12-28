@@ -20,5 +20,5 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 244" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/maghrebi-mint-sour.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/maghrebi-mint-sour.json", "rewrittenSteps": true }
 }

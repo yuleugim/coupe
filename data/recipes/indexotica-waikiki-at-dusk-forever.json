@@ -11,10 +11,6 @@
     { "name": "Brown Rum", "variant": "Angostura 7", "amount": 1, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a tiki mug."
-  ],
   "glass": "Tiki",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -25,6 +21,5 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 201" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=nXvITxdowiY" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/waikiki-at-dusk-forever.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/waikiki-at-dusk-forever.json" }
 }

@@ -23,5 +23,5 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 253" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/red-wedding.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/03_The Next Wave/red-wedding.json", "rewrittenSteps": true }
 }

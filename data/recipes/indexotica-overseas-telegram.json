@@ -9,10 +9,10 @@
   ],
   "method": "Shake",
   "steps": [
-    "Shake everything except the Peychauds Bitters and Beer with ice.",
-    "Strain into a pilsner glass over ice.",
-    "Top with the Beer.",
-    "Float the Peychauds Bitters on top."
+    "Shake everything except the beer and Peychaud's bitters with ice.",
+    "Strain into a pilsner glass over 3 or 4 large ice cubes.",
+    "Top with the beer and stir gently.",
+    "Float the Peychaud's bitters on top."
   ],
   "glass": "Pilsner",
   "servedOn": "Over ice cubes",
@@ -23,5 +23,6 @@
   "references": [
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 211" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/overseas-telegram.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/overseas-telegram.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }

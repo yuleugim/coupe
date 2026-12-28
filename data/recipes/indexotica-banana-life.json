@@ -9,10 +9,6 @@
     { "name": "Light Rum", "variant": "Column still lightly aged rum", "amount": 2, "unit": "oz" }
   ],
   "method": "Flash blend",
-  "steps": [
-    "Flash blend all the ingredients with crushed ice.",
-    "Pour into a snifter."
-  ],
   "glass": "Snifter",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -22,6 +18,5 @@
     { "type": "Book", "title": "Minimalist Tiki", "detail": "page 159" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=zJib_S-2-Y4" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/banana-life.json", "generatedSteps": true },
-  "changedByCoupe": "2026-12-27"
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/minimalist-tiki/01_The New Tiki Vanguard/banana-life.json" }
 }

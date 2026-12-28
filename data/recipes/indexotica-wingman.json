@@ -8,16 +8,16 @@
   ],
   "method": "Stir",
   "steps": [
-    "Stir everything except the Pineapple cider with ice until cold.",
-    "Strain into a lowball glass over one large ice cube.",
-    "Top with the Pineapple cider."
+    "Stir everything except the pineapple cider briefly with a little ice.",
+    "Strain into a collins glass over one large ice cube.",
+    "Top with the pineapple cider."
   ],
-  "glass": "Lowball",
+  "glass": "Collins",
   "servedOn": "Over one large ice cube",
   "garnish": "Fresh pineapple leaves",
   "references": [
     { "type": "Book", "title": "Tiki: Modern Tropical Cocktails", "detail": "page 68" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/wingman.json", "generatedSteps": true },
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/tiki-modern-tropical-cocktails/04_Long Drinks and Coolers/wingman.json", "rewrittenSteps": true },
   "changedByCoupe": "2026-12-28"
 }

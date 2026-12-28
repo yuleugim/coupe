@@ -13,11 +13,6 @@
     { "name": "Sarsaparilla", "amount": 1.5, "unit": "oz" }
   ],
   "method": "Shake",
-  "steps": [
-    "Shake everything except the Sarsaparilla with ice.",
-    "Strain into a collins glass over crushed ice.",
-    "Top with the Sarsaparilla."
-  ],
   "glass": "Collins",
   "servedOn": "Over crushed ice",
   "attributions": [
@@ -27,5 +22,5 @@
     { "type": "Book", "title": "Sippin' Safari", "detail": "page 36" },
     { "type": "Video", "title": "Make and Drink", "url": "https://www.youtube.com/watch?v=laOctsP6v4U" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/caribbean-punch.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/caribbean-punch.json" }
 }

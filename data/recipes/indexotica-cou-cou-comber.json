@@ -9,7 +9,7 @@
   "method": "Shake",
   "steps": [
     "Shake all the ingredients with ice.",
-    "Strain into a tiki mug."
+    "Strain into a hollowed-out cucumber standing upright in a holder, or into a tiki mug."
   ],
   "glass": "Tiki",
   "servedOn": "Up, without ice",
@@ -20,5 +20,6 @@
   "references": [
     { "type": "Book", "title": "Sippin' Safari" }
   ],
-  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/cou-cou-comber.json", "generatedSteps": true }
+  "source": { "id": "indexotica", "file": "packages/data/data/recipes/book/sippin-safari/cou-cou-comber.json", "rewrittenSteps": true },
+  "changedByCoupe": "2026-12-28"
 }
